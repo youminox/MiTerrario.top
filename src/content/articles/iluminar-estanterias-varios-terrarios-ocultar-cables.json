@@ -1,0 +1,150 @@
+{
+  "id": "info-063",
+  "slug": "iluminar-estanterias-varios-terrarios-ocultar-cables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Iluminar Estanterías con Varios Terrarios Ocultando Cables",
+  "metaDescription": "Trucos de canaletas discretas, regletas con temporizador único y distribución de alturas para una estantería biofílica limpia.",
+  "primaryKeyword": "como iluminar estanteria con terrarios",
+  "secondaryKeywords": [
+    "como iluminar estanteria con terrarios guia",
+    "como iluminar estanteria con terrarios consejos",
+    "como iluminar estanteria con terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Barrina T5 LED Crecimiento Plantas",
+    "D-Line Canaleta Cables Adhesiva"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Estanterías)",
+    "humidityRange": "No aplica",
+    "lightRequirement": "LED 4000K–6500K · 10–12 h/día",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar una estantería con varios terrarios sin cables a la vista, fija barras LED de perfil fino (como tiras T5 de 4000K–5000K) bajo cada balda usando sujeciones magnéticas o cinta de doble cara, interconéctalas en cadena (*daisy-chain*) por la parte trasera y baja un único cable principal dentro de una canaleta pintable hasta un enchufe inteligente con temporizador.",
+  "comparisonTable": {
+    "caption": "Opciones de iluminación LED para estanterías botánicas según número de baldas y ocultación de cableado.",
+    "headers": ["Sistema LED", "Ideal para", "Conexión en cadena", "Gestión de cables", "Temperatura color"],
+    "rows": [
+      ["Barras LED T5 enlazables", "2 a 5 baldas completas", "Sí (1 solo enchufe final)", "Ocultación trasera con canaleta", "4000K – 5000K blanco neutro"],
+      ["Focos LED de pinza o brazo", "1 o 2 urnas grandes aisladas", "No (cables individuales)", "Bridas velcro por el perfil trasero", "5000K – 6500K"],
+      ["Bases de madera con LED USB", "Frascos individuales pequeños", "Por hub USB oculto", "Ranura trasera o taladro en balda", "4000K – 6000K"],
+      ["Tiras LED COB en perfil aluminio", "Estanterías de diseño minimalista", "Sí (con fuente 24V única)", "Fresado o perfil esquinero discreto", "4000K CRI >90"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Barrina T5 LED Crecimiento Plantas",
+      "badge": "Estándar en Estanterías",
+      "bestFor": "Iluminar 3 o 4 baldas con un único enchufe temporizado",
+      "dimensionsSpec": "Barras de 30 cm o 60 cm · Perfil ultrafino 2.2 cm",
+      "materialSpec": "Cuerpo de aluminio disipador + difusor policarbonato",
+      "ecosystemSpec": "Estanterías mixtas de terrarios cerrados y abiertos",
+      "lightOrMoistureSpec": "Espectro completo 5000K · Bajo calor superficial",
+      "priceRange": "32 € – 48 € / $35 – $52 (pack 4 barras)",
+      "keySpecs": [
+        "Sistema enlazable con cables conectores cortos incluidos",
+        "Incluye clips metálicos, bridas y cinta 3M para montaje sin taladrar",
+        "Luz blanca natural agradable para el salón (sin tono morado)",
+        "Bajo consumo térmico que no recalienta las cúpulas de cristal"
+      ],
+      "pros": [
+        "Un solo temporizador controla todas las baldas a la vez",
+        "Perfil muy delgado que queda oculto tras el canto frontal de la balda",
+        "Intensidad homogénea para musgos, helechos y fitonias"
+      ],
+      "cons": [
+        "Los conectores blancos destacan en muebles oscuros si no se tapan",
+        "No son sumergibles; evitar salpicaduras directas al pulverizar"
+      ],
+      "analysis": "Las barras T5 de Barrina son la solución más limpia cuando pasas de tener un terrario aislado a coleccionar cuatro o seis urnas en una librería tipo Kallax o estantería metálica. Su gran ventaja frente a los focos individuales es la conexión en serie: enlazas la balda superior con la inferior mediante un cable discreto por la trasera del mueble y solo sale un enchufe hacia la pared. Además, su espectro blanco natural de 5000K realza el verde del musgo sin teñir la habitación de luz magenta.",
+      "queryES": "Barrina T5 LED plantas espectro completo blanco",
+      "queryUS": "Barrina T5 grow lights full spectrum white"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planificar-alturas-baldas-distancia-led",
+      "heading": "Planificar la altura de las baldas y la distancia al cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pegar ninguna luz, mide la altura exacta de tus recipientes más altos y deja entre 10 y 20 cm libres entre la tapa del terrario y la barra LED superior. Si la lámpara queda pegada a menos de 5 cm de una cúpula cerrada, el ligero calor residual del aluminio generará condensación excesiva en la parte superior del vidrio.",
+        "Agrupa en la misma balda terrarios con necesidades lumínicas similares. Las urnas cerradas de musgos, *Fittonia* y helechos funcionan muy bien con una sola barra T5 por balda; si tienes una balda dedicada a terrarios abiertos de suculentas, instala dos barras paralelas para duplicar la intensidad."
+      ],
+      "bullets": [
+        "Altura libre recomendada para balda estándar: 35 a 42 cm entre estantes.",
+        "Coloca la barra ligeramente adelantada (al primer tercio de la balda) para iluminar la cara frontal de las plantas."
+      ]
+    },
+    {
+      "id": "tecnicas-ocultar-cables-canaletas",
+      "heading": "Cómo ocultar los cables de forma invisible sin obras.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de una estantería biofílica limpia está en ocultar tanto las fuentes de luz como los cables de bajada. Si la estantería tiene un pequeño listón o reborde frontal, pega las barras LED justo detrás para que no deslumbren al estar sentado en el sofá. Si las baldas son totalmente planas, puedes añadir un perfil de aluminio en ángulo de 1 cm en el borde delantero.",
+        "Para los cables que unen una balda con otra, pégalos al canto trasero de los montantes verticales usando canaletas adhesivas estrechas (como las de D-Line) pintadas del mismo color que la pared o el mueble. Si tu estantería tiene fondo de madera, un simple pasacables de 16 mm en la esquina trasera permite sacar los conectores por detrás sin que nada asome por delante."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica básica",
+        "text": "Deja un pequeño bucle de goteo (el cable baja unos centímetros antes de subir al enchufe o regleta) para que cualquier salpicadura accidental de riego nunca resbale hacia la toma de corriente."
+      }
+    },
+    {
+      "id": "temporizador-unico-regleta-inteligente",
+      "heading": "Temporizador único para automatizar todo el rincón botánico.",
+      "level": 2,
+      "paragraphs": [
+        "Encender y apagar manualmente cuatro o cinco lámparas todos los días termina provocando horarios irregulares que estresan a las plantas y disparan algas verdes en el cristal. Al enlazar todas las barras LED o conectar los adaptadores USB en una sola regleta oculta en la balda inferior, puedes controlar toda la colección con un único enchufe temporizador Wi-Fi o mecánico.",
+        "Programa un fotoperiodo estable de 10 horas diarias para terrarios cerrados tropicales y de 12 horas si incluyes suculentas. En verano, si la habitación sube por encima de 27 °C, adelanta el horario de encendido a primera hora de la mañana para evitar picos térmicos."
+      ]
+    },
+    {
+      "id": "elegir-temperatura-color-cri",
+      "heading": "Elegir la temperatura de color y el CRI para salón o estudio.",
+      "level": 2,
+      "paragraphs": [
+        "Para integrar terrarios en la decoración del salón, evita los focos agrícolas de luz violeta o rosada. Busca luminarias LED de espectro completo entre 4000K (blanco neutro cálido) y 5000K (luz día natural) con un índice de reproducción cromática (CRI) superior a 85 o 90.",
+        "Un CRI alto hace que los rojos de las *Fittonia*, los cobrizos de *Ludisia discolor* y los distintos matices de verde del musgo se vean vivos y naturales, convirtiendo la estantería en un punto focal relajante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista rápida de materiales para montar tu estantería iluminada.",
+    "paragraphs": [
+      "Calcula una barra LED de 30 o 60 cm por cada balda de anchura equivalente, un juego de cables de extensión entre baldas si el fabricante no incluye tramos largos, canaleta adhesiva estrecha para ocultar la bajada vertical y un enchufe temporizador.",
+      "Comprueba siempre la longitud de los cables puente incluidos en el pack antes de comprar, ya que muchas barras traen conectores cortos de apenas 20 cm pensados para ir en línea recta y no alcanzan para saltar de una balda a la siguiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas horas al día debo encender las luces de la estantería de terrarios?",
+      "answer": "Entre 10 y 11 horas diarias es el rango óptimo para la mayoría de terrarios cerrados con musgos, helechos y plantas tropicales. Superar las 14 horas suele provocar crecimiento de algas verdes en la cara interior del vidrio."
+    },
+    {
+      "question": "¿Puedo usar tiras LED decorativas normales de colores para iluminar terrarios?",
+      "answer": "Las tiras LED decorativas de baja potencia (tipo iluminación ambiental de TV) no aportan suficiente flujo PAR para mantener vivas las plantas a medio plazo. Necesitas barras o tiras LED de alto rendimiento en blanco neutro/frío diseñadas para cultivo o acuarios."
+    },
+    {
+      "question": "¿Calientan mucho el vidrio las barras LED pegadas bajo la balda?",
+      "answer": "Las barras LED modernas de aluminio tipo T5 generan muy poco calor hacia abajo, mucho menos que los antiguos tubos fluorescentes. Aun así, dejar de 10 a 15 cm libres sobre la tapa del terrario evita acumulaciones térmicas y facilita el acceso al abrir las urnas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

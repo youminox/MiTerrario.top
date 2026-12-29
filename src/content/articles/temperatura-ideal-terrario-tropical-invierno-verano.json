@@ -1,0 +1,182 @@
+{
+  "id": "info-105",
+  "slug": "temperatura-ideal-terrario-tropical-invierno-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Temperatura Ideal para un Terrario Tropical en Casa (18–26 °C)",
+  "metaDescription": "Cómo proteger tus urnas frente a picos de calor estival, radiadores invernales y descensos nocturnos junto a cristales fríos.",
+  "primaryKeyword": "temperatura ideal terrario plantas tropicales",
+  "secondaryKeywords": [
+    "temperatura ideal terrario plantas tropicales guia",
+    "temperatura ideal terrario plantas tropicales consejos",
+    "temperatura ideal terrario plantas tropicales terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Govee H5074 Mini Termohigrómetro",
+    "ThermoPro TP49 Mini Higrómetro Digital"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta sin radiación térmica directa",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para un terrario tropical de plantas en casa se sitúa entre 18 °C y 26 °C, con una ligera bajada nocturna natural de 2 a 4 °C. Por encima de 28–30 °C el efecto invernadero dentro del vidrio cuece el follaje y dispara los hongos, mientras que por debajo de 15 °C las especies tropicales detienen su crecimiento y sufren necrosis por frío.",
+  "comparisonTable": {
+    "caption": "Rangos térmicos en terrarios tropicales de interior y respuesta fisiológica de las plantas.",
+    "headers": [
+      "Rango térmico interno",
+      "Estado del microclima",
+      "Reacción de musgos y plantas",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "18 °C – 24 °C",
+        "Óptimo equilibrado",
+        "Crecimiento compacto, condensación suave matinal",
+        "Mantener ubicación y fotoperiodo habituales"
+      ],
+      [
+        "24 °C – 26 °C",
+        "Cálido aceptable",
+        "Mayor transpiración y condensación densa",
+        "Vigilar ventilación semanal si hay hojas pegadas al vidrio"
+      ],
+      [
+        "Más de 28 °C",
+        "Estrés térmico / Efecto lupa",
+        "Amarilleo rápido, hojas cocidas y moho agresivo",
+        "Alejar de ventanas/sol y mover a zona fresca"
+      ],
+      [
+        "12 °C – 16 °C",
+        "Frío de ralentización",
+        "Crecimiento detenido; manchas oscuras en Fittonia",
+        "Separar de cristales fríos nocturnos"
+      ],
+      [
+        "Menos de 10 °C",
+        "Riesgo de colapso tropical",
+        "Muerte celular en plantas de sotobosque",
+        "Trasladar al interior cálido de forma gradual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 / H5100 Mini Termohigrómetro Bluetooth para Interiores",
+      "badge": "Control de Temperatura y Humedad Preciso",
+      "bestFor": "Monitorizar picos térmicos diarios dentro o junto al terrario desde el móvil",
+      "dimensionsSpec": "3.5 × 3.5 × 1.5 cm · Sensor compacto",
+      "materialSpec": "Carcasa ABS ligera con sensor suizo Sensirion",
+      "ecosystemSpec": "Cerrado tropical, vitrinas y salas de cultivo",
+      "lightOrMoistureSpec": "Precisión ±0.3 °C y ±3 % HR; historial gráfico en app",
+      "priceRange": "13 € – 18 € / $13 – $17",
+      "keySpecs": [
+        "Tamaño diminuto que cabe discreto tras una roca o tronco",
+        "Registro histórico cada pocos minutos para detectar picos de sol",
+        "Alertas en el smartphone si supera 27 °C o baja de 16 °C",
+        "Batería de larga duración (varios meses)"
+      ],
+      "pros": [
+        "Descubre si tu terrario sufre golpes de calor cuando no estás en casa",
+        "Alta precisión frente a higrómetros analógicos de aguja",
+        "Muy discreto visualmente"
+      ],
+      "cons": [
+        "La electrónica no debe sumergirse ni recibir chorro directo de agua",
+        "En urnas muy selladas el alcance Bluetooth se reduce unos metros"
+      ],
+      "analysis": "Muchos terrarios fracasan en verano o invierno por picos térmicos invisibles que ocurren al mediodía o de madrugada cuando nadie mira el frasco. Colocar un sensor miniatura como el Govee H5074 dentro de una urna mediana o justo al lado de un frasco pequeño permite ver la gráfica real de 24 horas en el móvil. Así comprobarás en un vistazo si el rayo de sol de las cuatro de la tarde eleva la temperatura interna a 32 °C o si el cristal de la ventana en enero desploma el ambiente por debajo de 14 °C.",
+      "queryES": "Govee mini termohigrometro bluetooth",
+      "queryUS": "Govee mini hygrometer thermometer bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rango-termico-y-efecto-invernadero",
+      "heading": "Por qué el vidrio multiplica los grados respecto a la habitación.",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual consiste en pensar que si el termostato del salón marca 23 °C, el interior del terrario está exactamente a la misma temperatura. Cuando la radiación solar atraviesa una ventana e incide sobre el frasco, aunque sea durante treinta minutos, el vidrio atrapa la energía infrarroja y dispara la temperatura interna entre 6 y 12 °C por encima del aire exterior.",
+        "En ese escenario, una habitación agradable a 25 °C se convierte en un horno de 35 °C dentro de la urna cerrada, cociendo literalmente las puntas del musgo y ablandando los tallos de Fittonia y Peperomia."
+      ]
+    },
+    {
+      "id": "proteger-terrario-en-verano",
+      "heading": "Cómo evitar el golpe de calor estival sin aire acondicionado.",
+      "level": 2,
+      "paragraphs": [
+        "Durante los meses de julio y agosto, la trayectoria del sol cambia y puede alcanzar estanterías que en invierno permanecían a la sombra. Revisa la ubicación de tus terrarios a distintas horas del día y muévelos hacia el interior de la habitación si detectas un solo rayo directo.",
+        "Si la vivienda alcanza los 27–29 °C de forma ambiental, sitúa los terrarios en la estancia más fresca, cerca del suelo o lejos de luminarias halógenas y electrodomésticos. En caso de usar luz LED artificial, programa el encendido durante las horas frescas de la tarde-noche o primera hora de la mañana."
+      ],
+      "bullets": [
+        "Cambia el fotoperiodo LED al tramo de 19:00 a 04:00 o de 06:00 a 14:00 en olas de calor.",
+        "Evita pulverizar agua fría si el vidrio está muy caliente; espera al anochecer.",
+        "Si ves condensación opaca persistente todo el día, destapa un par de horas para liberar calor."
+      ]
+    },
+    {
+      "id": "peligros-invierno-radiadores-y-ventanas",
+      "heading": "Invierno: el doble peligro de los radiadores y el cristal helado.",
+      "level": 2,
+      "paragraphs": [
+        "En invierno solemos cometer dos fallos opuestos. El primero es dejar el terrario en el alféizar de la ventana: aunque durante el día reciba buena claridad, por la noche el vidrio exterior irradia frío y puede bajar la temperatura del frasco a 10–13 °C, provocando manchas acuosas oscuras en hojas tropicales sensibles.",
+        "El segundo fallo es colocarlo sobre una estantería encima de un radiador o cerca de una bomba de calor. El aire seco ascendente calienta la base del cristal por encima de 30 °C, seca la parte superior del sustrato y provoca una condensación desequilibrada en las paredes."
+      ],
+      "callout": {
+        "label": "Regla de distancia invernal",
+        "text": "Mantén tus terrarios al menos a 1 metro de distancia de radiadores y estufas, y separados unos 20–30 cm del cristal de la ventana durante las noches de helada."
+      }
+    },
+    {
+      "id": "como-afecta-temperatura-a-condensacion",
+      "heading": "Relación entre cambios de temperatura y condensación en el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "La famosa niebla de gotitas en la pared del terrario no depende solo de cuánta agua hayas echado, sino de la diferencia térmica entre el interior húmedo y el aire de la habitación. Cuando la sala se enfría por la noche, el vapor interno se condensa sobre el vidrio más frío.",
+        "Por eso es completamente normal ver un velo de humedad al amanecer que desaparece a media mañana cuando la casa se templa. Si no hay cambio térmico alguno, tampoco verás ese ciclo visual, lo que no significa que el terrario esté seco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ubicar tu terrario para estabilizar la temperatura todo el año.",
+    "paragraphs": [
+      "El mejor emplazamiento doméstico suele ser una mesa auxiliar o estantería a media altura dentro de una habitación luminosa, orientada al norte o al este, a entre 1 y 2 metros de la ventana. Allí las oscilaciones térmicas entre el día y la noche son suaves y predecibles.",
+      "Si cultivas colecciones valiosas o especies delicadas, un pequeño termohigrómetro digital te ahorrará sustos estacionales al avisarte antes de que un rincón aparentemente tranquilo alcance temperaturas críticas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué temperatura máxima aguanta un terrario cerrado de plantas?",
+      "answer": "La mayoría de plantas tropicales de terrario (Fittonia, helechos, musgo cojín, Ficus pumila) toleran picos puntuales de hasta 27–28 °C. A partir de 30 °C sostenidos dentro de la urna, el riesgo de cocción foliar y proliferación de hongos aumenta drásticamente."
+    },
+    {
+      "question": "¿Se puede dejar un terrario junto a la ventana en invierno?",
+      "answer": "Solo si las ventanas tienen buen aislamiento térmico y no bajan de 16 °C por la noche. Si el cristal se siente helado al tacto al anochecer, conviene retirar el terrario unos 30 centímetros hacia el interior o correr la cortina entre el vidrio y la urna."
+    },
+    {
+      "question": "¿La luz LED calienta demasiado el interior del terrario?",
+      "answer": "Las lámparas LED modernas de 5 W a 15 W apenas emiten calor radiante hacia abajo si se mantienen a 15–25 centímetros de la tapa. No obstante, si apoyas el foco directamente pegado al vidrio superior, el calor del casquillo sí puede elevar varios grados la zona alta del frasco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

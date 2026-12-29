@@ -1,0 +1,193 @@
+{
+  "id": "info-012",
+  "slug": "como-disenar-nano-terrario-escritorio-250ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Diseñar un Nano Terrario de Menos de 250 ml para Escritorio",
+  "metaDescription": "Retos térmicos de los micro-ecosistemas, elección de briófitos diminutos y proporción exacta de grava fina para mini frascos.",
+  "primaryKeyword": "como hacer nano terrario escritorio",
+  "secondaryKeywords": [
+    "como hacer nano terrario escritorio guia",
+    "como hacer nano terrario escritorio consejos",
+    "como hacer nano terrario escritorio terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Pinzas Largas Precisión 27cm",
+    "Roca Dragón Ohko Stone Nano"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Nano (<250 ml)",
+    "humidityRange": "80–95% HR",
+    "lightRequirement": "Luz indirecta suave o LED 5W",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para diseñar un nano terrario funcional de menos de 250 ml para escritorio, debes reducir la escala de cada capa y elegir exclusivamente especies de crecimiento ultracompacto como musgos tapizantes (Leucobryum, Hypnum), esquejes diminutos de Ficus pumila quercifolia o helechos microscópicos. Utiliza grava volcánica de 2–4 mm (1 cm de espesor) y evita por completo el sol directo o la cercanía a portátiles calientes, ya que el escaso volumen de aire se sobrecalienta en minutos.",
+  "comparisonTable": {
+    "caption": "Proporciones exactas de capas y materiales recomendados para un nano frasco de 150 a 250 ml.",
+    "headers": [
+      "Capa del montaje",
+      "Material recomendado",
+      "Grosor exacto",
+      "Granulometría",
+      "Función crítica en 250 ml"
+    ],
+    "rows": [
+      [
+        "1. Falso fondo",
+        "Grava volcánica o arena gruesa",
+        "0.8 – 1.2 cm",
+        "2 a 4 mm",
+        "Drenar sin robar altura útil al paisaje"
+      ],
+      [
+        "2. Separador",
+        "Malla mosquitera fina o fibra sintética",
+        "1 lámina recortada",
+        "Malla <1 mm",
+        "Impedir que el sustrato tape el mini drenaje"
+      ],
+      [
+        "3. Filtrado",
+        "Carbón activado triturado",
+        "0.3 – 0.5 cm",
+        "1 a 3 mm",
+        "Neutralizar descomposición en volumen mínimo"
+      ],
+      [
+        "4. Sustrato vegetal",
+        "Mezcla ABG tamizada fina",
+        "1.5 – 2.5 cm",
+        "Fina (<5 mm)",
+        "Permitir anclaje de musgo y mini raíces"
+      ],
+      [
+        "5. Hardscape y flora",
+        "Piedra dragón mini + musgo / Ficus quercifolia",
+        "Máx. 2/3 del frasco",
+        "Fragmentos 2–4 cm",
+        "Dejar espacio libre de aire en la parte superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Dragón (Ohko Stone) Pack Nano Fragmentos",
+      "badge": "Escala Perfecta",
+      "bestFor": "Crear sensación de acantilado o montaña en frascos pequeños de 150 a 500 ml",
+      "dimensionsSpec": "Piezas pequeñas de 2 a 8 cm · 1–2 kg",
+      "materialSpec": "Roca arcillosa natural erosionada (inerte)",
+      "ecosystemSpec": "Nano terrarios cerrados y wabi-kusa",
+      "lightOrMoistureSpec": "No altera el pH del sustrato",
+      "priceRange": "12 € – 17 € / $13 – $19",
+      "keySpecs": [
+        "Textura porosa con oquedades donde enraíza el musgo fácilmente",
+        "Fácil de fragmentar con martillo y cincel para sacar mini esquirlas",
+        "Color ocre-marrón cálido que contrasta con el verde del musgo",
+        "Completamente segura para briófitos sensibles"
+      ],
+      "pros": [
+        "Aporta escala realista en recipientes diminutos",
+        "Muy ligera comparada con basaltos o pizarras",
+        "Permite encajar esquejes de Ficus pumila en sus grietas"
+      ],
+      "cons": [
+        "Trae polvo arcilloso de origen; hay que lavarla bien bajo el grifo antes de usar",
+        "No todas las bolsas incluyen suficientes fragmentos por debajo de 4 cm"
+      ],
+      "analysis": "En un nano terrario de menos de 250 ml, una piedra lisa redonda parece un simple canto rodado; en cambio, una pequeña esquirla de Roca Dragón de apenas 3 centímetros con vetas diagonales simula un acantilado completo. Su porosidad natural retiene humedad superficial y facilita que el musgo se adhiera sin necesidad de pegamento.",
+      "queryES": "roca dragon ohko stone nano terrario",
+      "queryUS": "dragon stone ohko nano rocks terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "retos-termicos-micro-ecosistemas",
+      "heading": "Por qué un frasco de 250 ml es más delicado térmicamente que una urna grande.",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto menor es el volumen de aire y sustrato dentro de un recipiente cerrado, menor es su inercia térmica. Una urna de 10 litros tarda horas en calentarse si recibe un rayo de sol accidental o si sube la temperatura de la habitación; un frasco de especias, bote de mermelada o bombilla de cristal de apenas 200 ml alcanza los 35–40 °C internos en cuestión de quince minutos.",
+        "En un escritorio real, existen además dos fuentes de calor que suelen pasar desapercibidas: la salida de aire caliente de un ordenador portátil o torre de PC y el calor residual de una lámpara halógena o bombilla incandescente de flexo. Colocar tu nano terrario al menos a 40 centímetros de cualquier rejilla de ventilación electrónica es fundamental para no cocer el musgo."
+      ],
+      "callout": {
+        "label": "Regla de ubicación",
+        "text": "Sitúa el nano terrario en una esquina fresca del escritorio con luz ambiental indirecta o bajo un LED frío de 5W a 25 cm. Jamás lo dejes junto a la ventana sur ni al lado del cargador o ventilador del portátil."
+      }
+    },
+    {
+      "id": "proporcion-exacta-capas-grava-fina",
+      "heading": "Proporción exacta de grava fina, carbón y sustrato en recipientes diminutos.",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al montar un nano terrario es copiar los grosores de un terrario estándar: si pones 3 cm de arlita y 4 cm de sustrato en un tarro de 9 cm de altura total, te quedas sin espacio vertical para el paisaje y las plantas tocarán el corcho el primer día. En volúmenes inferiores a 250 ml, cada milímetro cuenta.",
+        "Sustituye la arlita gruesa (que deja huecos enormes y desproporcionados) por grava volcánica fina o gravilla de sílice de 2 a 4 mm formando una base de apenas 1 cm. Recorta un círculo exacto de malla mosquitera, espolvorea una fina película de carbón activado triturado (3 mm) y termina con 1.5 a 2 cm de mezcla ABG tamizada para retirar trozos grandes de corteza."
+      ],
+      "bullets": [
+        "Tamiza el sustrato con un colador de malla gruesa (4–5 mm) para quedarte solo con la fracción fina manejable.",
+        "No llenes más del 35–40% de la altura total del frasco con la suma de drenaje y sustrato.",
+        "Usa una jeringuilla o pipeta cuentagotas para hidratar la tierra gota a gota sin formar charcos en el fondo."
+      ]
+    },
+    {
+      "id": "eleccion-briofitos-y-micro-plantas",
+      "heading": "Qué plantas y musgos sobreviven de verdad en menos de 250 ml.",
+      "level": 2,
+      "paragraphs": [
+        "Olvida las plantas de terrario habituales como Fittonia estándar, helechos Nephrolepis o Syngonium: incluso sus variedades enanas superan en pocas semanas la altura de un frasco de 250 ml. Un nano terrario duradero se diseña a base de briófitos y micro-plantas de crecimiento muy contenido.",
+        "Los musgos como Leucobryum glaucum (musgo bola en fragmentos pequeños), Hypnum o musgo de Java adaptado a emergido forman praderas densas que apenas crecen un par de milímetros al mes. Si quieres añadir un toque vascular con hojas diminutas, elige Ficus pumila 'Quercifolia' (hoja de roble miniatura de 3–5 mm) o un único brote muy joven de Pilea depressa."
+      ],
+      "bullets": [
+        "Musgos compactos: ideales como protagonistas absolutos acompañados de una micro-roca.",
+        "Ficus pumila 'Quercifolia': crece pegado a la piedra o al cristal con hojas diminutas fáciles de podar.",
+        "Marcgravia micro o pequeñas hepáticas (Riccardia): excelentes para entusiastas con experiencia."
+      ]
+    },
+    {
+      "id": "herramientas-y-mantenimiento-escritorio",
+      "heading": "Montaje con pinzas de precisión y control de humedad con pipeta.",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar en una boca de 4 o 5 centímetros de diámetro resulta imposible con los dedos. Necesitarás unas pinzas finas de precisión (de 15 a 27 cm según el frasco), un pincel limpio para limpiar las paredes internas de cristal tras colocar la tierra y un palillo de madera o brocheta para compactar suavemente alrededor de las piedras.",
+        "Una vez cerrado, el mantenimiento se limita a observar la condensación. En un volumen de 250 ml, un solo chorro de pulverizador convencional puede inundar el frasco; por eso conviene tener a mano una pipeta Pasteur de plástico o cuentagotas para añadir 3 a 5 gotas de agua destilada si el musgo pierde brillo tras varios meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué recipiente y materiales elegir para tu primer nano terrario de escritorio.",
+    "paragraphs": [
+      "Si es tu primer montaje en formato mini, elige un frasco de vidrio liso transparente (sin tintes verdes ni relieves gruesos) de entre 200 y 250 ml con boca ancha y cierre hermético de corcho natural o tapa metálica con junta. Los frascos de cuello estrecho por debajo de 3 cm dificultan mucho la limpieza y la poda posterior.",
+      "Invierte en unas pinzas finas y un par de fragmentos de Roca Dragón o pizarra oscura: en escalas tan pequeñas, la textura del hardscape marca la diferencia entre un tarro con tierra y un paisaje en miniatura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter una Fittonia pequeña en un nano terrario de 200 ml?",
+      "answer": "Solo un esqueje muy pequeño de variedad mini durante unos meses, pero crecerá rápido y presionará sus hojas contra la tapa húmeda, pudriéndose con facilidad. Para menos de 250 ml funcionan mucho mejor los musgos compactos y Ficus pumila 'Quercifolia'."
+    },
+    {
+      "question": "¿Cuánto dura un nano terrario cerrado de menos de 250 ml sin regar?",
+      "answer": "Si la tapa cierra bien (por ejemplo, corcho ajustado o tapa con junta de silicona), puede mantenerse hidratado entre 3 y 8 meses sin añadir agua. Al tener menos volumen total, pierde humedad algo antes que una damajuana grande si el corcho transpira."
+    },
+    {
+      "question": "¿Cómo limpio el moho o las algas si salen en un frasco tan pequeño?",
+      "answer": "Enrolla un trozo pequeño de papel absorbente limpio en la punta de unas pinzas finas o usa un bastoncillo de algodón humedecido en agua destilada para limpiar la cara interna del vidrio con suavidad sin levantar el sustrato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "info-010",
+  "slug": "reciclar-botes-conservas-peceras-mini-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Reciclar Botes de Vidrio y Peceras en Mini Terrarios Elegantes",
+  "metaDescription": "Cómo quitar pegamento de etiquetas, esterilizar el cristal y adaptar tapas de corcho en frascos reutilizados de cocina.",
+  "primaryKeyword": "reciclar frascos vidrio hacer terrario",
+  "secondaryKeywords": [
+    "reciclar frascos vidrio hacer terrario guia",
+    "reciclar frascos vidrio hacer terrario consejos",
+    "reciclar frascos vidrio hacer terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Tapones de Corcho Natural Cónicos Varios Tamaños",
+    "Piedras de Drenaje y Carbón Activado para Mini Terrarios"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "75–90% HR (cerrados) / 35–50% HR (abiertos)",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reciclar un bote de conservas o una pecera en un mini terrario elegante, retira la etiqueta y el adhesivo frotando con una pasta de aceite vegetal y bicarbonato, desinfecta el vidrio con agua caliente y alcohol isopropílico o vinagre blanco, y sustituye la tapa metálica de rosca por un tapón de corcho cónico o un disco de cristal para eliminar el aspecto de envase de cocina.",
+  "comparisonTable": {
+    "caption": "Tipos de envases reciclados aptos para terrarios y cómo adaptarlos.",
+    "headers": [
+      "Envase reciclado",
+      "Capacidad típica",
+      "Ecosistema recomendado",
+      "Solución para la tapa",
+      "Calidad óptica del vidrio"
+    ],
+    "rows": [
+      [
+        "Bote grande de aceitunas / encurtidos",
+        "1,5 – 3 litros",
+        "Cerrado tropical (fitonias, musgo)",
+        "Tapón de corcho grande o tapa pintada",
+        "Buena (cristal grueso y claro)"
+      ],
+      [
+        "Frasco de café o mermelada ancho",
+        "0,5 – 1 litro",
+        "Mini paisaje de musgo y roca única",
+        "Corcho cónico sellado con cera",
+        "Muy buena si es liso sin relieves"
+      ],
+      [
+        "Pecera bola o cubo pequeño",
+        "3 – 8 litros",
+        "Abierto de suculentas o semiabierto",
+        "Sin tapa o disco de metacrilato",
+        "Media (las bolas distorsionan algo)"
+      ],
+      [
+        "Botella de vino / aceite sin color",
+        "0,75 – 1,5 litros",
+        "Cerrado miniatura con pinzas finas",
+        "Corcho original o tapón de vidrio",
+        "Solo apta si es vidrio transparente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack de Tapones de Corcho Natural Cónicos (Varios Diámetros 40–100 mm)",
+      "badge": "Acabado Artesanal",
+      "bestFor": "Sustituir tapas metálicas de rosca en botes reciclados",
+      "dimensionsSpec": "Diámetros desde 40 mm hasta 100 mm · Altura 25–30 mm",
+      "materialSpec": "Corcho natural macizo sin tintes",
+      "ecosystemSpec": "Cerrado tropical en frascos reciclados",
+      "lightOrMoistureSpec": "Se recomienda sellar cara inferior con cera de abeja",
+      "priceRange": "9 € – 15 € / $10 – $16",
+      "keySpecs": [
+        "Forma cónica que se adapta a bocas de frascos con ligeras variaciones",
+        "Transforma al instante un bote de conserva en pieza decorativa",
+        "Fácil de lijar unos milímetros si queda ligeramente ancho"
+      ],
+      "pros": [
+        "Oculta la rosca de cristal si el tapón asienta bien o se acompaña de cuerda de yute",
+        "Evita el óxido inevitable de las tapas metálicas de conserva"
+      ],
+      "cons": [
+        "Hay que medir bien la boca del frasco antes de pedir",
+        "Requiere sellado inferior contra el moho"
+      ],
+      "analysis": "El detalle que delata a un bote reciclado es su tapa metálica original impresa con marcas comerciales o su rosca oxidándose a los dos meses por la humedad interna. Reemplazar la tapa por un tapón cónico de corcho natural cambia por completo la percepción estética del conjunto, acercándolo a los terrarios artesanales de tienda especializada. Mide el diámetro interior de la boca de tu frasco y elige un tapón cuya medida intermedia coincida con ese ancho; si la rosca exterior del vidrio sigue viéndose, rodea el cuello con dos vueltas discretas de cordel de cáñamo natural.",
+      "queryES": "tapones corcho grandes frascos varios tamaños",
+      "queryUS": "large tapered cork stoppers assortment"
+    },
+    {
+      "name": "Kit Básico de Grava Volcánica + Carbón Activado para Mini Terrarios",
+      "badge": "Base Limpia",
+      "bestFor": "Montar de 3 a 5 mini frascos reciclados sin comprar sacos enormes",
+      "dimensionsSpec": "Packs 1–2 litros · Grano fino 3–6 mm",
+      "materialSpec": "Piedra volcánica / arlita fina + carbón vegetal",
+      "ecosystemSpec": "Universal mini terrarios",
+      "lightOrMoistureSpec": "Drenaje proporcional a botes pequeños",
+      "priceRange": "10 € – 16 € / $11 – $17",
+      "keySpecs": [
+        "Granulometría fina adaptada a recipientes de menos de 2 litros",
+        "Evita que las capas de drenaje ocupen la mitad de la altura del bote"
+      ],
+      "pros": [
+        "Proporción estética realista en frascos pequeños",
+        "Incluye carbón limpio para evitar olores en tarros herméticos"
+      ],
+      "cons": [
+        "Precio por litro algo superior al de los sacos grandes"
+      ],
+      "analysis": "En un frasco de conservas de 750 ml o 1 litro, usar bolas de arcilla expandida de 12 mm resulta desproporcionado porque dos capas ocupan casi toda la altura disponible para las plantas. Elegir grava volcánica fina o gravilla de cuarzo de 3 a 5 mm permite crear un falso fondo funcional de apenas 1,5 cm que deja espacio suficiente para el sustrato, el musgo y una mini fitonia.",
+      "queryES": "grava volcanica fina terrario mini carbon activado",
+      "queryUS": "fine lava rock horticultural charcoal terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-envases-que-parezcan-diseno",
+      "heading": "Qué botes y peceras lucen elegantes y cuáles conviene descartar.",
+      "level": 2,
+      "paragraphs": [
+        "No todos los frascos de cocina sirven para crear un paisaje botánico atractivo. Descarta los botes con cristales tintados de verde o ámbar porque filtran parte de la luz fotosintética y apagan los colores reales del musgo. Evita también los frascos con relieves comerciales grabados en el vidrio o formas hexagonales muy estrechas que distorsionan la visión desde casi cualquier ángulo.",
+        "Los mejores candidatos son los tarros cilíndricos altos de conservas grandes (encurtidos, espárragos, alubias de formato familiar) y las peceras antiguas de cristal transparente liso. Cuanto más delgado y sin ondas sea el vidrio, más nítido se verá el interior."
+      ],
+      "bullets": [
+        "Prioriza bocas de al menos 7 cm si quieres plantar cómodamente con pinzas cortas.",
+        "Las peceras esféricas sin tapa son perfectas para arreglos abiertos de suculentas con arena y grava.",
+        "Evita tarros con grietas finas en la base: el peso de la grava húmeda puede terminar partiéndolos."
+      ]
+    },
+    {
+      "id": "eliminar-etiquetas-y-pegamento-sin-rayar",
+      "heading": "Cómo quitar etiquetas y pegamento rebelde sin rayar el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Sumergir el bote en agua caliente con unas gotas de lavavajillas durante 20 minutos desprende el papel de la mayoría de etiquetas. El problema suele ser la película pegajosa sintética que queda adherida al vidrio. Nunca uses estropajos metálicos ni cuchillas oxidadas sin jabón porque dejarán microrayaduras permanentes que afean el terrario bajo la luz LED.",
+        "Mezcla a partes iguales aceite vegetal de cocina y bicarbonato de sodio hasta formar una pasta espesa, extiéndela sobre los restos de adhesivo y deja actuar 15 minutos. Frota con un paño o estropajo suave que no raye: el aceite disuelve el polímero del pegamento y el bicarbonato arrastra los residuos sin dañar el vidrio."
+      ]
+    },
+    {
+      "id": "esterilizacion-del-vidrio-reciclado",
+      "heading": "Esterilización previa para evitar hongos de restos de comida.",
+      "level": 2,
+      "paragraphs": [
+        "Un bote de aceitunas, miel o pepinillos conserva restos microscópicos de vinagre, salmuera o azúcares en la rosca incluso tras un lavado rápido. Antes de montar el terrario, lava el recipiente en el lavavajillas a alta temperatura o lávalo a mano con agua muy caliente y jabón neutro, enjuagando a conciencia.",
+        "Como paso final, pulveriza el interior con alcohol isopropílico o una solución de vinagre blanco y agua, deja actuar cinco minutos, vuelve a aclarar con agua limpia y seca con un paño sin pelusas. Así partes de un recipiente químicamente neutro para las raíces."
+      ],
+      "callout": {
+        "label": "Nota de seguridad",
+        "text": "Nunca viertas agua hirviendo directamente sobre un bote de vidrio frío recién sacado de la despensa; el choque térmico puede rajar el fondo al instante. Usa agua tibia-caliente de grifo."
+      }
+    },
+    {
+      "id": "sustituir-tapa-metalica-y-proporciones",
+      "heading": "Cómo sustituir la tapa metálica y ajustar las capas al mini formato.",
+      "level": 2,
+      "paragraphs": [
+        "Las tapas metálicas pintadas de fábrica se oxidan en contacto con la condensación tropical y delatan el origen del frasco. Si el bote tiene rosca, puedes sustituirla por un tapón de corcho cónico encajado, o bien colocar un pequeño plato de cristal transparente encima si la boca es completamente plana. Otra opción creativa es recortar un disco de metacrilato transparente que apoye en el borde.",
+        "En mini terrarios de menos de 1,5 litros, reduce el grosor de las capas para respetar la regla visual de tercios: 1,5 cm de grava fina, una pizca de carbón activado, 3 cm de sustrato ABG aireado y el resto libre para que el musgo, una roca pequeña y un esqueje de fitonia o ficus pumila respiren sin tocar el techo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué plantas enanas caben de verdad en un frasco reciclado.",
+    "paragraphs": [
+      "El error más común al reciclar botes pequeños es comprar plantas de maceta estándar que llenan el frasco el primer día y se aplastan contra el cristal en dos semanas. Busca especies de crecimiento lento o muy bajo: esquejes pequeños de Ficus pumila 'Quercifolia', tallos sueltos de Fittonia mini, musgo cojín (Leucobryum) y selaginela.",
+      "Si reciclas una pecera redonda abierta, evita los terrarios cerrados húmedos y aprovecha la ventilación natural para montar un paisaje desértico en miniatura con Haworthia, gravilla clara y una piedra volcánica llamativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la tapa metálica original si la pinto por dentro?",
+      "answer": "No es recomendable pintar el interior de la tapa: la humedad continua termina levantando la pintura y liberando partículas sobre el sustrato, además de oxidar la rosca metálica por los bordes sin pintar. Es mucho más limpio y duradero cambiarla por corcho o cristal."
+    },
+    {
+      "question": "¿Cuánto dura un mini terrario hecho en un bote de conservas de 1 litro?",
+      "answer": "Con buenas capas de drenaje, carbón activado y plantas de crecimiento lento como musgo y ficus miniatura, un frasco de 1 litro bien equilibrado puede mantenerse estable durante más de 2 o 3 años con apenas dos podas ligeras al año."
+    },
+    {
+      "question": "¿Cómo evito que la condensación tape la vista en un frasco tan pequeño?",
+      "answer": "Los tarros pequeños se calientan rápido si reciben luz cercana. Mantenlos lejos de ventanas con sol directo y reduce el riego inicial al mínimo: basta que la tierra esté húmeda al tacto sin agua visible en el fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

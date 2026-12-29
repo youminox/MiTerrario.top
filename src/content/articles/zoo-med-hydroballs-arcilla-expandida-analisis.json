@@ -1,0 +1,227 @@
+{
+  "id": "tx-050",
+  "slug": "zoo-med-hydroballs-arcilla-expandida-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sustratos-y-kits",
+  "title": "Zoo Med HydroBalls (Arcilla Expandida): Análisis para Falso Fondo",
+  "metaDescription": "Analizamos las bolas de arcilla expandida ligera Zoo Med HydroBalls: peso sobre el vidrio, lavado previo y capacidad de retención de agua.",
+  "primaryKeyword": "zoo med hydroballs drenaje terrario",
+  "secondaryKeywords": [
+    "zoo med hydroballs drenaje terrario amazon",
+    "zoo med hydroballs drenaje terrario precio",
+    "zoo med hydroballs drenaje terrario opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "Zoo Med HydroBalls 1.13kg",
+    "Arlita Fina 4-8mm",
+    "Grava Volcánica Porosa"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Paludario",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Universal",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1696,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Zoo Med HydroBalls es el estándar comercial de arcilla expandida (LECA) para crear el falso fondo de drenaje en terrarios cerrados de vidrio. Su principal ventaja frente a la grava de río o piedra volcánica es su peso ultrabajo (hasta un 65 % menos carga sobre fondos de cristal fino) y su microporosidad interna que libera humedad por capilaridad de forma constante. Requiere un enjuague previo intenso para eliminar el polvo arcilloso de fábrica.",
+  "comparisonTable": {
+    "caption": "Comparativa de Zoo Med HydroBalls frente a arlita genérica y grava volcánica como capa de drenaje.",
+    "headers": [
+      "Material de drenaje",
+      "Granulometría",
+      "Peso relativo en 5 L",
+      "Capacidad capilar",
+      "Coste por montaje"
+    ],
+    "rows": [
+      [
+        "Zoo Med HydroBalls (1,13 kg)",
+        "8 – 14 mm uniforme",
+        "Muy bajo (~380 g por litro)",
+        "Alta (núcleo poroso cerámico)",
+        "Medio (10–14 € por bolsa)"
+      ],
+      [
+        "Arlita Fina Hidropónica (4–8 mm)",
+        "4 – 8 mm compacta",
+        "Muy bajo (~400 g por litro)",
+        "Alta (ideal frascos pequeños)",
+        "Bajo (6–9 € por 5 L)"
+      ],
+      [
+        "Grava Volcánica Porosa (Puzolana)",
+        "5 – 12 mm irregular",
+        "Alto (~950 g por litro)",
+        "Media-Alta (superficie rugosa)",
+        "Bajo-Medio (8–12 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoo Med HydroBalls Sustrato de Arcilla Expandida (1,13 kg / 2.5 lb)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Urnas medianas y grandes de vidrio fino donde importa reducir el peso total del terrario",
+      "dimensionsSpec": "Bolsa 1,13 kg (~3 litros de volumen) · Bolas 8–14 mm",
+      "materialSpec": "Arcilla natural cocida expandida (100% inerte)",
+      "ecosystemSpec": "Cerrado tropical, húmedo y paludario",
+      "lightOrMoistureSpec": "Drenaje activo + liberación gradual de humedad",
+      "priceRange": "10 € – 15 € / $9 – $14",
+      "keySpecs": [
+        "Volumen aproximado de 3 litros por bolsa estándar de 1,13 kg",
+        "pH neutro estable que no altera la química del sustrato superior",
+        "Estructura esférica hueca con miles de microporos internos",
+        "Compatible con malla separadora geotextil o mosquitera"
+      ],
+      "pros": [
+        "Peso mínimo: ideal para estanterías de pared o urnas de vidrio soldado",
+        "No se pudre ni se descompone jamás dentro de un terrario eterno",
+        "Mantiene una reserva de humedad constante sin encharcar las raíces"
+      ],
+      "cons": [
+        "Trae abundante polvo rojizo-grisáceo en la bolsa que obliga a lavarlas bien",
+        "Diámetro de 8–14 mm algo grande para microfrascos de menos de 1 litro"
+      ],
+      "analysis": "Zoo Med HydroBalls se ha ganado su reputación como el material de drenaje más seguro para recipientes de vidrio doméstico. Al cocerse a más de 1.100 °C, la arcilla natural se expande formando esferas ligeras llenas de microcavidades. En un terrario cerrado de 6 litros, una capa de 3 cm de HydroBalls pesa menos de 350 gramos, frente a casi un kilo si usaras grava de cuarzo o basalto; esa diferencia protege las juntas de vidrio fino al mover o limpiar el terrario. Además, sus esferas no tienen aristas cortantes, por lo que nunca rajan la base al asentarse. El único inconveniente real es el polvo fino generado por el roce durante el transporte: si no las enjuagas en un colador hasta que el agua salga cristalina, ese barro rojizo acabará tiñendo el fondo de agua turbia.",
+      "queryES": "Zoo Med HydroBalls arcilla expandida 1.13 kg",
+      "queryUS": "Zoo Med HydroBalls lightweight expanded clay"
+    },
+    {
+      "name": "Arlita Fina Expandida 4–8 mm (Calibre Pequeño para Hidroponía)",
+      "badge": "Alternativa para Frascos Mini",
+      "bestFor": "Tarros pequeños de 1 a 3 litros donde las bolas de Zoo Med quedan visualmente desproporcionadas",
+      "dimensionsSpec": "Saco 5 L · Gránulo fino 4–8 mm",
+      "materialSpec": "Arcilla expandida triturada/calibrada",
+      "ecosystemSpec": "Cerrado tropical pequeño",
+      "lightOrMoistureSpec": "Drenaje fino y capilaridad rápida",
+      "priceRange": "7 € – 11 € / $9 – $13",
+      "keySpecs": [
+        "Calibre reducido (4–8 mm) proporcionado a frascos de escritorio",
+        "Menor altura de capa necesaria (1,5–2 cm bastan)",
+        "Excelente relación volumen-precio para varios montajes"
+      ],
+      "pros": [
+        "Estética mucho más fina y natural vista a través del cristal",
+        "Sacos de 5 L muy económicos por litro"
+      ],
+      "cons": [
+        "Suele venir más sucia y con gránulos partidos que flotan al principio",
+        "Menos disponible en formato pequeño de 1 kg"
+      ],
+      "analysis": "Si vas a montar tarros pequeños de mermelada o botellas de 1,5 litros, las bolas de 12 mm de Zoo Med ocupan demasiada altura visual. La arlita calibrada de 4 a 8 mm ofrece exactamente la misma física de arcilla expandida ligera, pero a una escala reducida que deja más espacio vertical para el sustrato y las plantas.",
+      "queryES": "arlita fina 4-8 mm arcilla expandida plantas",
+      "queryUS": "small LECA expanded clay pebbles 4-8mm"
+    },
+    {
+      "name": "Grava Volcánica Negra / Roja Porosa (Puzolana 5–10 mm)",
+      "badge": "Alternativa Estética Natural",
+      "bestFor": "Terrarios de cristal grueso donde buscas un corte lateral oscuro o volcánico más natural",
+      "dimensionsSpec": "Bolsa 2 kg · Grava 5–10 mm",
+      "materialSpec": "Roca volcánica natural triturada",
+      "ecosystemSpec": "Cerrado tropical y abierto de suculentas",
+      "lightOrMoistureSpec": "Drenaje rápido · No flota",
+      "priceRange": "8 € – 12 € / $10 – $15",
+      "keySpecs": [
+        "Color negro o rojo oscuro muy discreto tras el vidrio",
+        "No flota nunca aunque suba el nivel de agua",
+        "Superficie rugosa apta para colonización bacteriana beneficiosa"
+      ],
+      "pros": [
+        "Aspecto 100 % mineral natural en el perfil del terrario",
+        "Aporta estabilidad de peso en urnas altas que podrían volcar"
+      ],
+      "cons": [
+        "Pesa más del doble que Zoo Med HydroBalls",
+        "Aristas irregulares que pueden rayar el fondo si se agita en seco"
+      ],
+      "analysis": "La grava volcánica es la alternativa preferida por paisajistas que no quieren ver bolitas redondas uniformes de color terracota en la base del frasco. Aunque es bastante más pesada que las HydroBalls, no flota si riegas de más y aporta un contraste oscuro elegante debajo de la fibra de coco.",
+      "queryES": "grava volcanica negra drenaje terrario 5-10 mm",
+      "queryUS": "volcanic lava rock drainage terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-sobre-vidrio-ventaja-leca",
+      "heading": "Peso sobre el vidrio y estanterías: por qué importa la ligereza de HydroBalls.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario pequeño de 2 litros el peso del drenaje apenas se nota, pero cuando pasas a urnas de 10, 15 o 25 litros —o cuando colocas varios frascos en una balda flotante de pared— la densidad del falso fondo se vuelve crítica. La grava de río estándar pesa alrededor de 1,5 kg por litro; las Zoo Med HydroBalls pesan apenas 380 gramos por litro.",
+        "Esto significa que una capa de drenaje de 4 cm en una urna ancha pesa menos de la tercera parte que la piedra tradicional. Además, al tratarse de esferas cerámicas lisas sin picos afilados, eliminas el riesgo de microrayaduras o tensiones puntuales en el fondo de cristal fino de urnas geométricas o damajuanas artesanales."
+      ],
+      "bullets": [
+        "Una bolsa de 1,13 kg (~3 L) rinde para dos terrarios medianos de 5–6 litros con capa de 3 cm.",
+        "Al ser un material ligero, también facilita inclinar o girar el terrario durante la poda."
+      ]
+    },
+    {
+      "id": "lavado-previo-obligatorio",
+      "heading": "Lavado previo obligatorio: cómo quitar el polvo cerámico en 3 minutos.",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quienes compran Zoo Med HydroBalls por primera vez es volcarlas directamente de la bolsa al fondo del terrario. Durante el envasado y transporte, las bolas rozan entre sí generando un polvillo fino de arcilla cocida que se acumula en el fondo del saco.",
+        "Si no las lavas antes, al primer riego ese polvo bajará al fondo y formará un sedimento espeso de color marrón rojizo que afea el cristal y puede obturar la malla separadora. Coloca la cantidad que necesites en un colador grande de cocina y pásalas bajo el chorro de agua fría removiendo con la mano durante dos minutos hasta que el agua escurra completamente limpia."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si quieres acelerar el establecimiento de la humedad inicial en un terrario cerrado, deja las HydroBalls ya lavadas en remojo 15 minutos y escúrrelas; sus poros absorberán agua limpia que irán liberando poco a poco."
+      }
+    },
+    {
+      "id": "capilaridad-y-malla-separadora",
+      "heading": "Capilaridad, reserva hídrica y el papel de la malla geotextil.",
+      "level": 2,
+      "paragraphs": [
+        "El falso fondo de HydroBalls cumple dos funciones simultáneas: primero, recoge el exceso de agua gravitacional para que las raíces de Fittonia, helechos o Ficus nunca queden sumergidas en barro anóxico; segundo, gracias a la estructura microporosa de la arcilla cocida, parte de esa agua asciende por capilaridad en forma de vapor hacia el sustrato cuando el ambiente se seca.",
+        "Para que este sistema funcione durante años, es obligatorio colocar una malla separadora (fibra de vidrio tipo mosquitera o tela geotextil) entre las HydroBalls y el sustrato. Sin malla, la fibra de coco y la tierra se filtran entre los huecos de las bolas de 10 mm en pocos meses, anulando por completo la cámara de aire del drenaje."
+      ]
+    },
+    {
+      "id": "cuando-elegir-hydroballs-vs-alternativas",
+      "heading": "Cuándo elegir Zoo Med HydroBalls y cuándo optar por grava o arlita fina.",
+      "level": 2,
+      "paragraphs": [
+        "Zoo Med HydroBalls es la opción más cómoda y segura para terrarios cerrados de tamaño mediano o grande (a partir de 3–4 litros), especialmente si valoras comprar una bolsa dosificada de 1,13 kg sin tener que almacenar un saco industrial de 20 litros de construcción en casa.",
+        "En cambio, si montas microterrarios en bombillas o frascos de menos de 1,5 litros, el calibre de 8–14 mm de HydroBalls resulta demasiado grueso y resta altura útil; en ese caso conviene arlita fina de 4–8 mm o grava volcánica fina. También es mejor usar grava volcánica si prefieres un acabado lateral oscuro que se disimule bajo el sustrato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuántos centímetros de Zoo Med HydroBalls poner según el tamaño del recipiente.",
+    "paragraphs": [
+      "Como regla proporcional, dedica entre el 15 % y el 20 % de la altura útil del sustrato al falso fondo. En un frasco mediano de 25 cm de alto, una capa de 2,5 a 3,5 cm de HydroBalls es suficiente para acumular el agua sobrante sin robar protagonismo visual al paisaje.",
+      "Si el terrario lleva tapa hermética, añade por encima una fina capa de carbón activado (0,5 cm) sobre la malla antes de colocar la mezcla de sustrato; así el agua que circule por las bolas de arcilla permanecerá libre de olores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Para cuántos terrarios alcanza una bolsa de Zoo Med HydroBalls de 1,13 kg?",
+      "answer": "La bolsa contiene aproximadamente 3 litros de volumen. Rinde para 2 terrarios medianos de 5 a 6 litros (usando unos 1,5 L de drenaje por frasco) o para 1 urna grande de 12–15 litros con una base amplia."
+    },
+    {
+      "question": "¿Las bolas de Zoo Med HydroBalls flotan si hay mucha agua en el fondo?",
+      "answer": "Algunas esferas muy ligeras pueden flotar si llenas el falso fondo de agua por encima de su nivel antes de poner el sustrato. Sin embargo, en un terrario normal el nivel de agua debe quedar siempre por debajo de la mitad de la capa de drenaje, y el peso del sustrato superior las mantiene fijas."
+    },
+    {
+      "question": "¿Es igual la arcilla expandida de construcción que Zoo Med HydroBalls?",
+      "answer": "Químicamente es arcilla cocida similar, pero la arlita de obra suele venir sin cribar, con mucho polvo, restos de caliza y gránulos de 10–20 mm irregulares. HydroBalls ofrece un tamaño más homogéneo (8–14 mm), pH neutro garantizado para plantas y un formato limpio de 1,13 kg pensado para interior."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

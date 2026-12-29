@@ -1,0 +1,215 @@
+{
+  "id": "tx-065",
+  "slug": "mezcla-abg-sybasoil-vs-fluval-stratum",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sustratos-y-kits",
+  "title": "Mezcla ABG / SYBASoil vs Fluval Stratum: ¿Cuál Enraíza Mejor?",
+  "metaDescription": "Duelo técnico entre sustrato orgánico aireado ABG y sustrato volcánico granular Fluval Stratum según el tipo de plantas de tu urna.",
+  "primaryKeyword": "sustrato abg vs fluval stratum terrario",
+  "secondaryKeywords": [
+    "sustrato abg vs fluval stratum terrario amazon",
+    "sustrato abg vs fluval stratum terrario precio",
+    "sustrato abg vs fluval stratum terrario opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "SYBASoil Mezcla Terrarios 5L",
+    "Josh's Frogs ABG Mix",
+    "Fluval Plant & Shrimp Stratum"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa / Propagación",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Luz indirecta media / LED 4000K-6500K",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mezcla ABG (como SYBASoil o Josh's Frogs ABG Mix) es superior para terrarios cerrados clásicos de larga duración con helechos, fitonias, ficus y begonias, ya que conserva su aireación esponjosa de 3 a 5 años sin deshacerse. Fluval Stratum, en cambio, gana en enraizamiento explosivo de esquejes finos, wabi-kusa y plantas palustres (Anubias, Bucephalandra, Cryptocoryne), gracias a su porosidad volcánica ligera y pH ligeramente ácido, aunque sus gránulos pueden desmoronarse si se manipulan en exceso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre mezcla orgánica ABG / SYBASoil y sustrato volcánico Fluval Stratum.",
+    "headers": [
+      "Parámetro",
+      "Mezcla ABG / SYBASoil",
+      "Fluval Plant & Shrimp Stratum"
+    ],
+    "rows": [
+      [
+        "Composición base",
+        "Fibra de coco, corteza, sphagnum, carbón, humus/pómice",
+        "Suelo volcánico Andosol horneado en gránulos de 2–4 mm"
+      ],
+      [
+        "pH habitual",
+        "Neutro a ligeramente ácido (5,8 – 6,6)",
+        "Ligeramente ácido (6,0 – 6,5)"
+      ],
+      [
+        "Velocidad de enraizamiento inicial",
+        "Media-alta y estable en plantas terrestres tropicales",
+        "Muy alta en esquejes tiernos, aroides y plantas semiacuáticas"
+      ],
+      [
+        "Estabilidad estructural (3+ años)",
+        "Excelente (3–5 años sin compactarse)",
+        "Media (los gránulos se ablandan tras 1,5–2,5 años si se aplastan)"
+      ],
+      [
+        "Limpieza en montaje",
+        "Aspecto natural terroso; requiere enjuagar manos",
+        "Muy limpio visualmente, sin fibras sueltas"
+      ],
+      [
+        "Mejor ecosistema",
+        "Terrarios cerrados eternos de bosque tropical",
+        "Wabi-kusa, paludarios emergidos y cajas de propagación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Mezcla Terrarios (5 Litros) / Josh's Frogs ABG Mix",
+      "badge": "Ganador Terrario Eterno",
+      "bestFor": "Terrarios cerrados de larga duración con fitonias, begonias, helechos y microfauna",
+      "dimensionsSpec": "Bolsa 5 L (SYBASoil) / 4 Qt ~4,4 L (Josh's Frogs)",
+      "materialSpec": "Corteza de pino/helecho arborescente, sphagnum, fibra de coco, carbón activo y áridos",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Alta aireación radicular incluso con 85–90 % HR",
+      "priceRange": "18 € – 25 € / $16 – $24",
+      "keySpecs": [
+        "Receta inspirada en el Atlanta Botanical Garden diseñada para no pudrirse",
+        "Aporte equilibrado de materia orgánica para colémbolos y raíces",
+        "Granulometría mixta que evita el apelmazamiento bajo humedad constante",
+        "No requiere prelavado antes de usar en la urna"
+      ],
+      "pros": [
+        "Dura entre 3 y 5 años manteniendo su estructura esponjosa",
+        "Sostiene bien plantas de porte mediano y raíces gruesas",
+        "Aspecto de suelo de bosque natural muy realista"
+      ],
+      "cons": [
+        "Al ser ligero y fibroso, cuesta un poco anclar esquejes diminutos sin raíz",
+        "Menor capacidad de intercambio catiónico rápido que un suelo volcánico"
+      ],
+      "analysis": "La mezcla ABG (tanto en la formulación europea SYBASoil como en la clásica Josh's Frogs ABG Mix en América) nació precisamente para resolver el colapso de los sustratos convencionales en terrarios cerrados. Su combinación de corteza estable, musgo sphagnum picado, carbón activo y fibra gruesa crea miles de microbolsas de oxígeno alrededor de las raíces. Esto permite que especies sensibles al encharcamiento como Begonia rex, Peperomia o helechos prosperen durante años sin desarrollar podredumbre. Además, su contenido orgánico alimenta de forma natural a los colémbolos encargados de limpiar el ecosistema. Es la opción más fiable para cualquier terrario eterno tradicional.",
+      "queryES": "SYBASoil mezcla sustrato terrario 5L",
+      "queryUS": "Joshs Frogs ABG Mix terrarium substrate"
+    },
+    {
+      "name": "Fluval Plant & Shrimp Stratum (2 kg / 4 kg / 8 kg)",
+      "badge": "Ganador Propagación y Wabi-Kusa",
+      "bestFor": "Enraizar esquejes difíciles, montajes wabi-kusa, musgos y plantas palustres emergidas",
+      "dimensionsSpec": "Bolsa 2 kg (~2 L) o 4 kg (~4 L) · Gránulo 2–4 mm",
+      "materialSpec": "Tierra volcánica japonesa Andosol porosa ricas en minerales",
+      "ecosystemSpec": "Wabi-kusa, paludario, propagación en caja húmeda",
+      "lightOrMoistureSpec": "Alta capilaridad y pH ácido óptimo para absorción mineral",
+      "priceRange": "17 € – 28 € / $16 – $29",
+      "keySpecs": [
+        "Gránulos volcánicos muy porosos que oxigenan y retienen humedad a la vez",
+        "Rico en hierro y oligoelementos disponibles para raíces jóvenes",
+        "Estética negra volcánica uniforme y muy limpia junto al cristal",
+        "Favorece la rápida emisión de pelos radiculares blancos"
+      ],
+      "pros": [
+        "Acelera de forma notable el enraizamiento de esquejes sin raíz previa",
+        "No flota ni ensucia tanto si hay nivel de agua en la base (wabi-kusa)",
+        "Perfecto para Cryptocoryne, Anubias, Bucephalandra y aroides jóvenes"
+      ],
+      "cons": [
+        "Si se aprieta con los dedos o pinzas con fuerza, las bolitas se deshacen en barro",
+        "Más caro por litro en montajes grandes que una mezcla ABG"
+      ],
+      "analysis": "Aunque Fluval Stratum se diseñó originalmente para acuarios plantados, la comunidad de terrarios y propagación de plantas raras lo ha adoptado como un medio excepcional para enraizar esquejes y construir montajes wabi-kusa. Cada pequeña esfera volcánica está repleta de microporos que permiten a las raíces nuevas respirar mientras absorben humedad y minerales por capilaridad. En pruebas prácticas con esquejes de Syngonium, Philodendron o plantas palustres emergidas, Fluval Stratum suele generar raíces secundarias más densas en las primeras tres semanas que un sustrato fibroso. Su única limitación es mecánica: las bolitas no deben aplastarse y, tras un par de años de saturación hídrica continua, tienden a perder firmeza.",
+      "queryES": "Fluval Plant and Shrimp Stratum 2kg 4kg",
+      "queryUS": "Fluval Plant and Shrimp Stratum volcanic soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-organico-vs-volcanico",
+      "heading": "Estructura orgánica fibrosa frente a gránulo volcánico poroso.",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia esencial entre ambos sustratos está en cómo gestionan el aire y el agua alrededor de la raíz. Una mezcla tipo ABG funciona como una esponja elástica compuesta por fibras vegetales de distinta velocidad de descomposición; la corteza y los áridos mantienen la arquitectura mientras el sphagnum retiene el agua.",
+        "Fluval Stratum, en cambio, es un sustrato mineral volcánico sinterizado en bolitas uniformes. No contiene fibras ni palos: el aire circula por los huecos entre esferas y el agua queda retenida dentro de la porosidad interna de cada gránulo."
+      ]
+    },
+    {
+      "id": "rendimiento-en-enraizamiento-de-esquejes",
+      "heading": "Velocidad de enraizamiento: por qué Fluval Stratum brilla en esquejes.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando introduces un tallo recién cortado sin raíces previas en un terrario, la clave para evitar que se pudra es el contacto uniforme sin bolsas de aire vacías ni encharcamiento pegajoso. Los gránulos de 2–4 mm de Fluval Stratum abrazan el tallo suavemente, manteniendo una humedad constante junto a un pH ligeramente ácido (~6,2) que estimula la formación de raíces adventicias.",
+        "En plantas ya enraizadas con cepellón firme —como helechos, peperomias o fitonias de vivero—, la mezcla ABG ofrece un anclaje mecánico superior y una nutrición orgánica más sostenida a medio plazo."
+      ],
+      "callout": {
+        "label": "Truco híbrido profesional",
+        "text": "Muchos paisajistas colocan una capa base de mezcla ABG para estabilidad a largo plazo y añaden un bolsillo o capa superficial de Fluval Stratum en las zonas donde van a plantar esquejes delicados o musgos tapizantes."
+      }
+    },
+    {
+      "id": "durabilidad-y-limpieza-del-vidrio",
+      "heading": "Durabilidad a largo plazo y estética de las capas en el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Si valoras ver las capas a través del vidrio, Fluval Stratum ofrece una línea negra volcánica minimalista muy limpia, sin hebras que sobresalgan. Eso sí, no debe lavarse antes de usarlo (al frotarlo se convierte en lodo oscuro) y conviene añadir el agua despacio para no levantar polvo volcánico.",
+        "Por su parte, SYBASoil o ABG Mix presentan un aspecto orgánico de tierra de bosque natural con partículas de corteza y perlita o pómice, y superan claramente a los suelos volcánicos en longevidad cuando el terrario permanece cerrado durante más de tres años."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-microfauna",
+      "heading": "Comportamiento con colémbolos e isópodos enanos.",
+      "level": 2,
+      "paragraphs": [
+        "Si planeas crear un terrario bioactivo vegetal con colémbolos blancos para prevenir mohos, la mezcla ABG es el hábitat ideal: la materia orgánica en lenta descomposición y los recovecos entre cortezas les proporcionan alimento y refugio.",
+        "En Fluval Stratum puro apenas hay materia orgánica inicial, por lo que los colémbolos tardan más en establecer una colonia estable salvo que añadas hojas secas trituradas o musgo sphagnum en la superficie."
+      ]
+    },
+    {
+      "id": "cuando-comprar-abg-o-fluval-stratum",
+      "heading": "Veredicto de compra: cuál elegir según tu proyecto.",
+      "level": 2,
+      "paragraphs": [
+        "Elige SYBASoil o Josh's Frogs ABG Mix si vas a montar un terrario cerrado eterno con plantas tropicales terrestres, rocas y raíces, y quieres olvidarte de cambiar la tierra durante años.",
+        "Elige Fluval Plant & Shrimp Stratum si vas a montar un wabi-kusa, un paludario con zona emergida muy húmeda, una caja de propagación para aroides o si priorizas enraizar esquejes pequeños con máxima rapidez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular la cantidad necesaria sin gastar de más.",
+    "paragraphs": [
+      "Para un terrario mediano de 4 a 6 litros de capacidad total, necesitarás entre 1,2 y 1,8 litros de sustrato (descontando la capa inferior de drenaje). Una bolsa de 5 litros de SYBASoil rinde cómodamente para tres o cuatro urnas medianas, mientras que la bolsa de 2 kg de Fluval Stratum (~2 litros) cubre un par de boles wabi-kusa o un terrario panorámico pequeño.",
+      "En ambos casos, recuerda colocar siempre una malla geotextil separadora entre la grava de drenaje y el sustrato: en el caso de Fluval Stratum evita que las bolitas negras caigan entre las piedras blancas del fondo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede mezclar Fluval Stratum con sustrato ABG o SYBASoil?",
+      "answer": "Sí, mezclar un 20–30 % de Fluval Stratum dentro de una mezcla ABG aporta minerales volcánicos extra y mejora el anclaje de musgos en la capa superior, combinando la longevidad estructural del ABG con la capacidad de enraizamiento del Stratum."
+    },
+    {
+      "question": "¿Hay que lavar el Fluval Stratum antes de meterlo al terrario?",
+      "answer": "No. A diferencia de la grava de río o la arlita, los gránulos de Fluval Stratum son tierra volcánica cocida blanda; si los lavas bajo el grifo se deshacen y sueltan barro negro. Colócalos directamente secos y humedece suavemente con pulverizador."
+    },
+    {
+      "question": "¿Sirve el Fluval Stratum para suculentas o cactus en terrarios abiertos?",
+      "answer": "No es recomendable. Fluval Stratum retiene demasiada humedad en sus poros internos y está pensado para plantas húmedas o semiacuáticas; para suculentas debes usar mezcla mineral gruesa de piedra pómez, akadama y arena de sílice."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

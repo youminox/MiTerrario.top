@@ -1,0 +1,177 @@
+{
+  "id": "info-069",
+  "slug": "iluminar-damajuanas-vidrio-verdoso-reciclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Iluminar Damajuanas de Vidrio Verdoso Reciclado sin Etiolación",
+  "metaDescription": "Ajuste de intensidad y enfoque cenital estrecho para compensar la mayor absorción óptica del vidrio soplado reciclado.",
+  "primaryKeyword": "iluminar damajuana vidrio verde terrario",
+  "secondaryKeywords": [
+    "iluminar damajuana vidrio verde terrario guia",
+    "iluminar damajuana vidrio verde terrario consejos",
+    "iluminar damajuana vidrio verde terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "80–95% HR",
+    "lightRequirement": "LED 5000K–6500K foco cenital 10–15W",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vidrio soplado reciclado de color verdoso absorbe entre un 20% y un 35% de la luz útil para la fotosíntesis y distorsiona el ángulo de entrada por su grosor irregular. Para evitar que las plantas se estiren débiles buscando la luz (etiolación), debes colocar un foco LED cenital de haz estrecho (10W a 15W reales, 5000K–6500K) justo por encima del cuello o utilizar una tapa LED integrada en lugar de depender de la luz lateral de una ventana.",
+  "comparisonTable": {
+    "caption": "Pérdida lumínica aproximada y ajuste LED recomendado según el tipo de vidrio.",
+    "headers": [
+      "Tipo de vidrio del recipiente",
+      "Transmisión lumínica",
+      "Distancia hasta el fondo",
+      "Potencia LED recomendada",
+      "Riesgo de etiolación"
+    ],
+    "rows": [
+      [
+        "Cristal óptico bajo hierro",
+        "91% – 94%",
+        "15–25 cm",
+        "5W – 8W difuso",
+        "Muy bajo"
+      ],
+      [
+        "Vidrio sódico-cálcico claro",
+        "84% – 88%",
+        "25–35 cm",
+        "8W – 10W estándar",
+        "Bajo"
+      ],
+      [
+        "Damajuana vidrio verdoso reciclado",
+        "65% – 78%",
+        "35–55 cm",
+        "10W – 15W haz concentrado",
+        "Alto con luz lateral"
+      ],
+      [
+        "Damajuana verde esmeralda oscuro",
+        "45% – 60%",
+        "35–55 cm",
+        "15W – 18W cenital directo",
+        "Muy alto (solo sombra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED Cultivo 10W / 15W E27 (4000K Full Spectrum)",
+      "badge": "Foco Cenital Potente",
+      "bestFor": "Proyectar un haz concentrado desde arriba hacia el fondo de damajuanas altas",
+      "dimensionsSpec": "Casquillo E27 · Haz óptico 60° · Cuerpo cerámico disipador",
+      "materialSpec": "Cerámica de disipación térmica + lente óptica secundaria",
+      "ecosystemSpec": "Damajuanas grandes de 10 a 25 litros",
+      "lightOrMoistureSpec": "4000K natural · Alta penetración PAR a 45 cm",
+      "priceRange": "15 € – 24 € / $16 – $26",
+      "keySpecs": [
+        "Lente secundaria de 60° que concentra los lúmenes hacia el fondo de la botella",
+        "Tono blanco cálido-neutro (4000K) agradable para salón sin luz morada",
+        "Tecnología cerámica que reduce el calor frontal frente a focos baratos",
+        "Compatible con cualquier lámpara de pie o flexo metálico estándar E27"
+      ],
+      "pros": [
+        "Atraviesa sin problemas el hombro grueso de damajuanas de 45 cm de altura",
+        "Frena la etiolación en *Fittonia*, *Ficus pumila* y musgos en el fondo",
+        "Permite regular la intensidad simplemente subiendo o bajando el flexo"
+      ],
+      "cons": [
+        "Requiere un soporte o lámpara de pinza aparte",
+        "Si se acerca a menos de 12 cm del tapón de corcho puede recalentar la parte alta"
+      ],
+      "analysis": "Iluminar una damajuana reciclada de diez o veinte litros exige pensar en términos de penetración vertical, no de lúmenes genéricos. Un panel LED plano y ancho desperdicia el 70% de su luz fuera del cuello de la botella y choca contra el vidrio verdoso grueso del hombro. En cambio, una bombilla óptica de espectro completo como la SANSI de 10W o 15W concentra el flujo en un cono de 60 grados que atraviesa la boca y llega limpio hasta el sustrato inferior. Al colocarla a unos 18–25 centímetros por encima del tapón, compensa el filtrado verde del vidrio reciclado sin convertir el terrario en un invernadero hirviente.",
+      "queryES": "SANSI bombilla LED cultivo 10W E27",
+      "queryUS": "SANSI 10W LED grow light bulb E27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-vidrio-verdoso-reciclado",
+      "heading": "Qué ocurre realmente cuando la luz atraviesa vidrio reciclado verde.",
+      "level": 2,
+      "paragraphs": [
+        "El tono aguamarina o verde botella de las damajuanas recicladas proviene del óxido de hierro en el vidrio. Ese tinte filtra la luz verde y absorbe parte de las longitudes roja y azul, justo las que impulsan la fotosíntesis.",
+        "Además, el grosor irregular del vidrio soplado en los hombros alcanza los cinco o seis milímetros y dispersa los rayos laterales, dejando el sustrato del fondo en una penumbra engañosa."
+      ],
+      "bullets": [
+        "Reducción de entre el 20% y el 35% del PAR útil frente al cristal transparente",
+        "Refracción irregular en los hombros curvos de la damajuana",
+        "Mayor calentamiento superficial del vidrio si recibe sol directo"
+      ]
+    },
+    {
+      "id": "por-que-falla-la-luz-de-ventana",
+      "heading": "Por qué la luz lateral de una ventana provoca tallos largos y débiles.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas una damajuana reciclada junto a una ventana sin apoyo artificial, las plantas reciben luz únicamente desde un lateral y tras atravesar la doble curvatura del vidrio grueso. Como respuesta natural de supervivencia (fototropismo y síndrome de evitación de sombra), los tallos de *Fittonia*, *Pilea* o *Tradescantia* alargan sus entrenudos buscando salir hacia el cuello estrecho.",
+        "El resultado tras seis semanas es una planta desgarbada con hojas pequeñas muy separadas entre sí y el tercio inferior desnudo. Además, si intentas compensarlo acercando la damajuana al sol directo, el efecto lupa y el hierro del vidrio disparan la temperatura interior por encima de los 36 °C en minutos."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Si tu damajuana depende de la luz natural de una ventana, gírala 90 grados cada semana para equilibrar el crecimiento, pero mantén siempre un metro de distancia respecto al cristal exterior si entra sol directo."
+      }
+    },
+    {
+      "id": "angulo-cenital-y-tapas-led",
+      "heading": "Iluminación cenital estrecha: cómo colocar el foco sin efecto invernadero.",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia para el vidrio verdoso es iluminar desde arriba en línea vertical hacia la boca de la botella. Al entrar por la apertura superior —o atravesar la parte alta del cuello justo debajo de un tapón LED—, la luz recorre el aire interior sin obstáculos hasta chocar con el musgo del fondo.",
+        "Si utilizas una lámpara externa de flexo o brazo articulado con bombilla óptica de 10W a 15W, sitúala entre 15 y 25 cm por encima del cuello de la damajuana durante 9 a 10 horas diarias con temporizador. Si prefieres un acabado sin cables colgando por fuera, existen tapones de corcho con aro LED integrado (de 5W a 7W), aunque solo resultan suficientes en damajuanas de hasta 5 o 10 litros con plantas de sombra."
+      ]
+    },
+    {
+      "id": "plantas-compatibles-con-vidrio-tintado",
+      "heading": "Especies botánicas que mejor toleran el filtro verde del vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "No intentes cultivar suculentas ni especies de coloración roja intensa (como *Fittonia* rosa o begonias de hojas muy claras) dentro de una damajuana verde oscuro: perderán el pigmento y se volverán completamente verdes para captar más luz. Apuesta por plantas de sotobosque umbrío adaptadas a luz filtrada bajo copas de árboles.",
+        "Helechos miniatura (*Nephrolepis* enano, *Asplenium*), musgo de hoja estrella, *Ficus pumila* verde, *Selaginella* y *Peperomia rotundifolia* conservan un porte compacto y saludable bajo luz cenital moderada dentro de vidrio reciclado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lámpara elegir según la altura de tu damajuana.",
+    "paragraphs": [
+      "En damajuanas de 4 o 5 litros (<30 cm), una base LED regulable de 9W–10W a 5000K–6500K es suficiente. Para garrafas de 15 a 25 litros (40–55 cm), usa un foco direccional de 10W a 15W con haz cerrado (45°–60°) suspendido sobre el cuello."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tapón de corcho bloquea la luz si ilumino desde arriba?",
+      "answer": "Sí: un corcho opaco proyecta una sombra circular justo en el centro de la damajuana si el foco está pegado arriba. Para evitarlo, sustituye el corcho por un disco fino de vidrio transparente o metacrilato cuando enciendas la luz, o coloca el foco ligeramente inclinado a 20 cm de altura para que el haz rodee el cuello."
+    },
+    {
+      "question": "¿Cuántas horas de luz necesita una damajuana de vidrio verdoso?",
+      "answer": "Un fotoperiodo estable de 9 a 10 horas diarias con temporizador es el rango óptimo. Superar las 12 horas no compensa una bombilla débil y suele favorecer algas verdes pegadas a la cara húmeda del cristal."
+    },
+    {
+      "question": "¿Puedo usar una bombilla LED doméstica normal de 10W en lugar de una de cultivo?",
+      "answer": "Sí, siempre que sea de tono frío o neutro (4000K a 6500K), tenga reflector o haz concentrado hacia abajo y entregue al menos 900–1,200 lúmenes reales. Evita bombillas cálidas de 2700K porque aportan poca luz azul y favorecen el alargamiento de tallos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

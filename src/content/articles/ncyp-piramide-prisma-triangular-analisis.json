@@ -1,0 +1,228 @@
+{
+  "id": "tx-015",
+  "slug": "ncyp-piramide-prisma-triangular-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "terrarios-de-vidrio",
+  "title": "NCYP Terrario Pirámide Triangular de Vidrio: Análisis y Usos",
+  "metaDescription": "Analizamos la pirámide geométrica de cristal NCYP: estabilidad, acceso frontal para plantar, plantas compatibles y alternativas en Amazon.",
+  "primaryKeyword": "ncyp terrario piramide cristal",
+  "secondaryKeywords": [
+    "ncyp terrario piramide cristal amazon",
+    "ncyp terrario piramide cristal precio",
+    "ncyp terrario piramide cristal opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "NCYP Pirámide Triangular",
+    "NCYP Dodecaedro Geométrico",
+    "Homtone Prisma Cristal"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto / Semiabierto",
+    "humidityRange": "35–65% HR",
+    "lightRequirement": "Luz indirecta brillante",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1676,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pirámide triangular de cristal NCYP es una urna geométrica artesanal de vidrio soldado con estaño negro, diseñada específicamente para suculentas, cactus miniatura, Tillandsias o musgos en ambiente semiabierto. Destaca por su amplia abertura frontal que facilita el plantado sin pinzas largas y su estabilidad en estanterías estrechas; sin embargo, no es estanca al agua y requiere riego controlado con pipeta o pulverizador.",
+  "comparisonTable": {
+    "caption": "Comparativa de la pirámide NCYP frente a sus dos alternativas geométricas directas en Amazon.",
+    "headers": [
+      "Modelo",
+      "Dimensiones habituales",
+      "Tipo de acceso",
+      "Estanqueidad en base",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "NCYP Pirámide Triangular",
+        "17 × 17 × 22 cm (según talla)",
+        "Cara frontal abierta (sin puerta)",
+        "No estanca (requiere drenaje fino)",
+        "Suculentas, Haworthia y plantas aéreas"
+      ],
+      [
+        "NCYP Dodecaedro Geométrico",
+        "18 × 18 × 20 cm",
+        "Puerta lateral con pestillo o boca superior",
+        "No estanca (juntas soldadas)",
+        "Musgos, Fittonia (versión con puerta) o crasas"
+      ],
+      [
+        "Homtone Prisma Cristal",
+        "16 × 16 × 23 cm",
+        "Ventana frontal triangular abierta",
+        "No estanca (soldadura cobre/estaño)",
+        "Centros de mesa y decoración seca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NCYP Terrario Pirámide Triangular de Cristal con Soldadura Negra",
+      "badge": "Modelo Analizado",
+      "bestFor": "Escritorios y alféizares luminosos con suculentas compactas, Haworthia o Tillandsia",
+      "dimensionsSpec": "17 × 17 × 22 cm (aprox. 2,1 L útiles)",
+      "materialSpec": "Vidrio flotado 3 mm + soldadura estaño negro",
+      "ecosystemSpec": "Abierto seco / Semiabierto aireado",
+      "lightOrMoistureSpec": "Luz brillante indirecta · 35–55% HR",
+      "priceRange": "28 € – 39 € / $29 – $42",
+      "keySpecs": [
+        "Base triangular de 3 puntos que evita balanceos en superficies irregulares",
+        "Abertura frontal amplia que permite trabajar directamente con los dedos",
+        "Juntas de estaño patinado en negro mate resistentes a la oxidación leve",
+        "Espacio inferior de 4–5 cm apto para capa fina de grava y sustrato mineral"
+      ],
+      "pros": [
+        "Ventilación excelente que previene la podredumbre en suculentas",
+        "Estética arquitectónica minimalista que encaja en estilos modernos",
+        "Limpieza interior muy sencilla gracias al ángulo abierto de la cara frontal"
+      ],
+      "cons": [
+        "Las juntas no son impermeables: si riegas en exceso, filtrará agua por las esquinas",
+        "La altura piramidal estrecha el espacio útil para plantas altas en la parte trasera"
+      ],
+      "analysis": "La pirámide triangular de NCYP es uno de los recipientes geométricos más equilibrados para iniciarse con plantas de interior sin miedo al exceso de humedad. Fabricada con paneles de vidrio de 3 mm unidos mediante cinta de cobre y soldadura de estaño negro, ofrece una rigidez notable frente a modelos genéricos más delgados. Su mayor ventaja práctica es la gran ventana frontal: puedes acomodar piedras decorativas, gravilla volcánica y rosetas de Echeveria o Haworthia usando tus propias manos o una cuchara pequeña, sin pelearte con cuellos estrechos. Eso sí, conviene entender su límite físico: al igual que casi todos los terrarios tipo Tiffany soldados a mano, las uniones no llevan silicona de acuario, por lo que nunca debes verter agua abundante dentro; basta con humedecer ligeramente la raíz con una pipeta.",
+      "queryES": "NCYP terrario piramide triangular cristal",
+      "queryUS": "NCYP geometric pyramid glass terrarium"
+    },
+    {
+      "name": "NCYP Terrario Dodecaedro Geométrico de Vidrio (Con Puerta)",
+      "badge": "Alternativa para Humedad",
+      "bestFor": "Quienes prefieren la estética NCYP pero quieren cultivar Fittonia, musgo o helechos con más humedad",
+      "dimensionsSpec": "18 × 18 × 20 cm",
+      "materialSpec": "Vidrio 3 mm + marco metálico negro con pestillo",
+      "ecosystemSpec": "Semiabierto / Cerrado ventilado",
+      "lightOrMoistureSpec": "Luz indirecta media · 60–80% HR",
+      "priceRange": "36 € – 48 € / $39 – $52",
+      "keySpecs": [
+        "Incluye panel frontal abatible con pequeño cierre metálico",
+        "Volumen interior más redondeado y aprovechable en altura",
+        "Retiene mejor la humedad ambiental que la pirámide abierta"
+      ],
+      "pros": [
+        "Compatible con plantas tropicales de hoja blanda y musgos",
+        "Misma calidad de soldadura artesanal que la pirámide",
+        "Permite acceso cómodo abriendo la puerta frontal"
+      ],
+      "cons": [
+        "Precio entre un 20 % y 30 % más elevado",
+        "La puerta no sella herméticamente al 100 %; exige pulverización semanal"
+      ],
+      "analysis": "Si te atrae el acabado de soldadura negra de NCYP pero tu objetivo es montar un paisaje húmedo con musgo y Fittonia en lugar de cactus o suculentas, el modelo dodecaedro con puerta abatible es mucho más adecuado. Al cerrar parcialmente la cara frontal, reduce las corrientes de aire seco de la habitación y conserva una humedad relativa en torno al 65–75 %, evitando que las puntas de los helechos se sequen.",
+      "queryES": "NCYP terrario geometrico puerta cristal",
+      "queryUS": "NCYP geometric terrarium with door"
+    },
+    {
+      "name": "Homtone Prisma Geométrico de Cristal para Plantas",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados o composiciones con plantas aéreas (Tillandsia) sin sustrato",
+      "dimensionsSpec": "16 × 16 × 23 cm",
+      "materialSpec": "Vidrio fino + marco latón/negro",
+      "ecosystemSpec": "Abierto seco",
+      "lightOrMoistureSpec": "Luz brillante · 30–50% HR",
+      "priceRange": "21 € – 28 € / $22 – $30",
+      "keySpecs": [
+        "Formato vertical estilizado con abertura frontal amplia",
+        "Peso ligero fácil de reubicar en estantes altos",
+        "Disponible en acabado negro y latón dorado"
+      ],
+      "pros": [
+        "Precio más bajo que NCYP en campañas promocionales",
+        "Buen escaparate visual para Tillandsias sobre corteza o arena seca"
+      ],
+      "cons": [
+        "Vidrio ligeramente más fino y soldaduras menos uniformes",
+        "Base estrecha que limita el diámetro de las suculentas"
+      ],
+      "analysis": "Homtone ofrece una silueta muy similar a la pirámide de NCYP a un coste algo inferior. Cumple perfectamente para exhibir plantas aéreas que no requieren tierra o composiciones secas decorativas, aunque al tacto se percibe una soldadura más delgada y bordes menos pulidos que en las piezas de NCYP.",
+      "queryES": "Homtone terrario prisma cristal geometrico",
+      "queryUS": "Homtone geometric glass terrarium prism"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-materiales-ncyp-piramide",
+      "heading": "Diseño, grosor del vidrio y calidad de la soldadura en la pirámide NCYP.",
+      "level": 2,
+      "paragraphs": [
+        "La pirámide triangular NCYP está construida mediante la técnica clásica de vidriería con cinta de cobre y soldadura de estaño sin plomo teñida en negro mate. Cada una de sus caras utiliza vidrio flotado transparente de aproximadamente 3 mm de espesor, lo que le otorga una claridad óptica excelente sin las distorsiones verdosas propias de los frascos reciclados gruesos.",
+        "La base triangular tiene una ventaja física inmediata: tres vértices apoyan siempre de forma plana sobre cualquier mesa o repisa sin cojear jamás. Sin embargo, al no llevar cordón interno de silicona impermeabilizante en las aristas inferiores, las microfisuras entre el estaño y el cristal pueden dejar escapar agua si encharcas el fondo. Por eso el diseño está pensado para retener sustrato ligeramente húmedo, nunca agua libre."
+      ],
+      "bullets": [
+        "Peso en vacío: ligero (~550–700 g según talla), pero estable cuando añades 3 cm de grava volcánica.",
+        "Borde de la abertura: rematado con estaño redondeado para evitar cortes al introducir la mano."
+      ]
+    },
+    {
+      "id": "acceso-frontal-plantado-comodo",
+      "heading": "Acceso frontal y aprovechamiento del espacio interior piramidal.",
+      "level": 2,
+      "paragraphs": [
+        "Plantar dentro de la pirámide NCYP resulta muchísimo más rápido que trabajar en una damajuana de cuello estrecho. La cara frontal abierta deja un triángulo amplio por el que entran la mano, una cuchara dosificadora y unas tijeras de poda sin chocar contra las paredes.",
+        "La única restricción geométrica aparece en el fondo: al converger las paredes hacia el vértice superior, la zona útil para plantas de cierta altura se concentra justo en el centro de la base, mientras que las esquinas traseras quedan reservadas para piedras decorativas o especies rastreras muy bajas. Si colocas una planta alta pegada al fondo, sus hojas tocarán el vidrio inclinado en cuestión de semanas."
+      ],
+      "callout": {
+        "label": "Truco de montaje",
+        "text": "Antes de añadir la grava de drenaje, aplica una fina línea de silicona transparente neutra por las juntas interiores de la base si planeas regar con frecuencia; así convertirás el fondo en una cubeta 100 % estanca."
+      }
+    },
+    {
+      "id": "microclima-plantas-compatibles",
+      "heading": "Microclima abierto: qué plantas funcionan y cuáles evitar.",
+      "level": 2,
+      "paragraphs": [
+        "Debido a su gran abertura frontal permanente, el aire del interior se renueva constantemente con el de la habitación. La humedad relativa dentro de la pirámide NCYP oscila entre el 35 % y el 55 %, prácticamente igual que en el resto del salón. Este microclima seco y ventilado es el paraíso para suculentas compactas (Haworthia fasciata, Haworthia cooperi, Echeveria minima, Crassula ovata joven), cactus globosos pequeños y plantas aéreas (Tillandsia ionantha).",
+        "Por el contrario, debes evitar especies de terrario cerrado húmedo como musgos vivos de bosque, helechos Nephrolepis o Fittonia albivenis. Sin una puerta que retenga la transpiración, el musgo se secará y amarilleará en menos de diez días a menos que lo pulverices dos veces al día."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-conviene",
+      "heading": "Para quién sí vale la pena la pirámide NCYP y cuándo elegir otro modelo.",
+      "level": 2,
+      "paragraphs": [
+        "La pirámide triangular NCYP merece la pena si buscas una pieza escultórica para un escritorio luminoso o cerca de una ventana, quieres montar un terrario abierto de suculentas en menos de 20 minutos y prefieres un mantenimiento mínimo basado en riegos puntuales cada 12–15 días.",
+        "No es la compra adecuada si sueñas con un terrario eterno autosuficiente con musgo verde y condensación en el cristal, ni si quieres hacer un paisaje acuático o paludario con agua encharcada en la base. En esos casos, un frasco hermético con tapa de corcho o el dodecaedro con puerta de la misma marca cumplirán mucho mejor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar la pirámide NCYP paso a paso sin fugas de agua.",
+    "paragraphs": [
+      "Coloca primero una capa de 2 cm de grava volcánica o piedra pómez de grano fino (4–8 mm) en la base, seguida de una lámina fina de malla mosquitera o musgo seco para que la tierra no baje al drenaje. Encima añade 3 a 4 cm de sustrato específico para cactus y suculentas muy poroso (rico en arena gruesa y perlita).",
+      "Al regar, utiliza siempre una botella de cuello curvo (piseta) o una pipeta aplicando apenas 15–25 ml de agua directamente junto a la base de cada suculenta, solo cuando el sustrato esté completamente seco al tacto. Así evitarás filtraciones por las juntas soldadas y protegerás las raíces de la pudrición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El terrario pirámide NCYP tiene fugas si echo agua en el fondo?",
+      "answer": "Sí, puede gotear si acumulas agua libre en la base. Las juntas están soldadas con estaño artesanalmente, no selladas con silicona de acuario. Está diseñado para sustratos secos o ligeramente húmedos regados con moderación usando pipeta o pulverizador."
+    },
+    {
+      "question": "¿Qué tamaño de plantas cabe cómodamente en la pirámide de 17×17×22 cm?",
+      "answer": "Encajan perfectamente entre 2 y 3 suculentas o cactus en maceta pequeña de 5 a 6 cm de diámetro, dejando margen alrededor para decorar con cantos rodados blancos o roca volcánica sin que las hojas toquen el cristal."
+    },
+    {
+      "question": "¿Se oxida la soldadura negra con el tiempo al pulverizar las plantas?",
+      "answer": "El estaño patinado en negro resiste bien las pulverizaciones ocasionales de agua destilada. No obstante, evita usar agua del grifo muy dura o fertilizantes líquidos sobre el metal, y seca las gotas que caigan en los bordes con un paño de microfibra para mantener el acabado mate intacto."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

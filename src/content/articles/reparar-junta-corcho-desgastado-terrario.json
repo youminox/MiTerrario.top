@@ -1,0 +1,209 @@
+{
+  "id": "info-091",
+  "slug": "reparar-junta-corcho-desgastado-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Medir y Sustituir una Tapa de Corcho Desgastada o Hinchada",
+  "metaDescription": "Guía de medición del diámetro interior superior e inferior de la boca para comprar un tapón cónico que encaje perfecto.",
+  "primaryKeyword": "reparar cambiar tapa corcho terrario",
+  "secondaryKeywords": [
+    "reparar cambiar tapa corcho terrario guia",
+    "reparar cambiar tapa corcho terrario consejos",
+    "reparar cambiar tapa corcho terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Tapón Corcho Cónico Grande 90-115mm",
+    "Lámina Corcho Adhesivo Sellado"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado con Tapón de Corcho",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Compatible con luz lateral LED",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1562,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir una tapa de corcho hinchada o enmohecida en tu terrario, mide con un pie de rey o regla milimetrada el diámetro interior exacto de la boca del cristal y el grosor del cuello. Compra un tapón cónico cuyo diámetro inferior sea de 2 a 4 milímetros menor que la boca y su diámetro superior de 3 a 6 milímetros mayor, asegurando así un encaje firme sin forzar el vidrio.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias para elegir tapón de corcho cónico según la boca del frasco.",
+    "headers": [
+      "Diámetro interior boca (D)",
+      "Diámetro inferior tapón",
+      "Diámetro superior tapón",
+      "Altura recomendada",
+      "Ajuste esperado"
+    ],
+    "rows": [
+      [
+        "60 mm (botellas boca media)",
+        "56 – 58 mm",
+        "64 – 66 mm",
+        "25 – 30 mm",
+        "Encaje medio (penetra ~12 mm)"
+      ],
+      [
+        "85 mm (tarros pequeños)",
+        "80 – 82 mm",
+        "89 – 92 mm",
+        "25 – 35 mm",
+        "Firme y fácil de extraer"
+      ],
+      [
+        "100 mm (urnas 3L–5L)",
+        "95 – 97 mm",
+        "104 – 107 mm",
+        "30 – 35 mm",
+        "Estanqueidad óptima"
+      ],
+      [
+        "120 mm (damajuanas anchas)",
+        "114 – 116 mm",
+        "125 – 128 mm",
+        "35 – 40 mm",
+        "Soporta peso sin hundirse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tapones de Corcho Cónico de Gran Diámetro (90 a 130 mm)",
+      "badge": "Repuesto Estándar",
+      "bestFor": "Sustituir tapones agrietados o deformados en frascos cilíndricos y damajuanas",
+      "dimensionsSpec": "Varias medidas: Ø superior 95–130 mm · Altura 25–35 mm",
+      "materialSpec": "Corcho natural aglomerado o macizo de grano fino",
+      "ecosystemSpec": "Terrarios cerrados de vidrio con boca circular",
+      "lightOrMoistureSpec": "Transpiración mínima que regula excesos de condensación",
+      "priceRange": "8 € – 16 € / $9 – $18",
+      "keySpecs": [
+        "Diseño troncocónico que compensa pequeñas tolerancias del vidrio soplado",
+        "Borde biselado inferior para facilitar la entrada sin pellizcar",
+        "Se puede lijar suavemente con lija grano 180 para ajuste milimétrico",
+        "Apto para sellar con cera de abejas alimentaria si se desea mayor duración"
+      ],
+      "pros": [
+        "Disponible en incrementos de 5 mm en Amazon",
+        "Fácil de adaptar a mano con papel de lija si queda ligeramente grande",
+        "Aspecto orgánico idéntico al tapón original"
+      ],
+      "cons": [
+        "Los modelos aglomerados muy baratos pueden desmigajarse si se fuerzan en seco",
+        "Sigue siendo opaco para lámparas cenitales"
+      ],
+      "analysis": "Encontrar un repuesto exacto para una damajuana o un tarro comprado hace años suele frustrar a muchos aficionados porque los fabricantes de vidrio no siguen un único estándar universal. Los tapones cónicos vendidos por medidas exactas en Amazon resuelven el problema gracias a su conicidad de 8 a 12 milímetros entre la base y la coronilla. Al elegir un tamaño donde el diámetro interno de tu frasco caiga justo en el tercio medio del tapón, garantizas un sellado estable aunque el cuello del vidrio tenga ligeras imperfecciones.",
+      "queryES": "tapon corcho grande conico 100mm 110mm",
+      "queryUS": "large tapered cork stopper lid 100mm"
+    },
+    {
+      "name": "Cinta o Lámina de Corcho Autoadhesiva (2 mm) para Ajuste",
+      "badge": "Solución de Emergencia",
+      "bestFor": "Recuperar un tapón original que ha encogido o baila en la boca del frasco",
+      "dimensionsSpec": "Rollo 2 mm grosor · Recortable con cúter",
+      "materialSpec": "Corcho fino flexible con adhesivo acrílico",
+      "ecosystemSpec": "Reparación rápida de tapas de corcho o madera",
+      "lightOrMoistureSpec": "Aumenta el diámetro efectivo en 4 mm",
+      "priceRange": "7 € – 12 € / $8 – $14",
+      "keySpecs": [
+        "Permite ensanchar el perímetro de un tapón desgastado en 2 minutos",
+        "Se corta fácilmente con tijeras o cúter según la altura del cuello",
+        "Aumenta la fricción para evitar que la tapa resbale hacia dentro",
+        "Útil también para forrar el borde interior de tapas metálicas oxidadas"
+      ],
+      "pros": [
+        "Reparación económica sin esperar envíos de medidas raras",
+        "Aprovecha la tapa original si tiene luz LED integrada",
+        "Fácil de reemplazar cuando vuelva a desgastarse"
+      ],
+      "cons": [
+        "El adhesivo puede despegarse si el corcho está constantemente empapado",
+        "Estética menos uniforme que un tapón macizo nuevo"
+      ],
+      "analysis": "Cuando la tapa original incorpora un foco LED empotrado o tiene un diámetro atípico imposible de encontrar, tirar el conjunto entero no tiene sentido. Envolver el contorno cónico del tapón viejo con una tira de corcho fino de 1,5 o 2 milímetros devuelve la presión necesaria contra el vidrio. Es una solución limpia que te permite conservar la electrónica de la tapa mientras renuevas la superficie de sellado.",
+      "queryES": "lamina corcho adhesivo 2mm rollo",
+      "queryUS": "self adhesive cork sheet roll 2mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-degrada-el-corcho-en-terrarios",
+      "heading": "Por qué se hincha, agrieta o enmohece el corcho de un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "El corcho es la corteza del alcornoque y está formado por millones de células rellenas de aire y suberina, una cera natural hidrófoba. Sin embargo, los tapones económicos de muchos terrarios comerciales se fabrican con virutas de corcho aglomerado prensado con colas sintéticas. Al quedar expuestos de forma continua a un 90% de humedad relativa y condensación caliente, el agua penetra entre las virutas, hincha el tapón y acaba ablandando el aglomerante.",
+        "Cuando un tapón hinchado se intenta sacar a tirones, suele partirse por la mitad o desmigajarse dentro del terrario. Por otro lado, si el sustrato tiene esporas fúngicas activas y poca ventilación, la cara inferior del corcho actúa como esponja tibia donde aparece pelusa verde o blanca difícil de erradicar sin reemplazar la pieza."
+      ],
+      "bullets": [
+        "La condensación diaria en la base del tapón acelera el oscurecimiento por taninos.",
+        "Forzar un tapón hinchado puede rajar el cuello del tarro si el vidrio es fino.",
+        "El corcho natural de una pieza dura el doble que el aglomerado de grano grueso."
+      ]
+    },
+    {
+      "id": "como-medir-la-boca-del-terrario-sin-errores",
+      "heading": "Cómo medir la boca del cristal con precisión milimétrica antes de comprar.",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al pedir un tapón de repuesto por internet es medir el diámetro exterior del tarro en lugar del diámetro interior de la boca. En un frasco de vidrio grueso, la pared puede medir entre 3 y 6 milímetros por cada lado; equivocarse por un centímetro hará que el tapón se cuele hasta el fondo del musgo o no entre ni un milímetro.",
+        "Toma un metro rígido o un pie de rey y mide únicamente el hueco libre interior de borde a borde en dos direcciones perpendiculares (muchos frascos artesanales son ligeramente ovalados). Anota el promedio en milímetros. Verifica también si el cuello del frasco es recto o tiene un reborde estrecho por dentro para calcular la altura máxima que puede penetrar el cono."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de compra",
+        "text": "Tu diámetro interior medido (D) debe quedar exactamente entre el diámetro inferior y el superior del tapón nuevo. Idealmente: Inferior = D - 3 mm y Superior = D + 5 mm."
+      }
+    },
+    {
+      "id": "como-extraer-tapon-atascado-y-reparar-el-actual",
+      "heading": "Cómo sacar un tapón hinchado sin romper el vidrio y cuándo rescatarlo.",
+      "level": 2,
+      "paragraphs": [
+        "Si tu tapón actual está atascado por hinchazón, jamás hagas palanca con un cuchillo o destornillador apoyado contra el borde del cristal: un punto de presión concentrado astillará la boca al instante. En su lugar, deja el terrario en una habitación fresca o aplica aire frío con un secador en modo frío alrededor del cuello para reducir ligeramente la dilatación, y gira el tapón con ambas manos haciendo movimientos suaves de vaivén mientras tiras hacia arriba.",
+        "Si el corcho está entero pero presenta moho superficial en la base, puedes rescatarlo: líjalo suavemente en seco con papel de lija de grano 180 hasta retirar 1 milímetro de capa oscura, pásale un paño humedecido en agua oxigenada al 3% y déjalo secar al sol durante 24 horas antes de volver a colocarlo."
+      ]
+    },
+    {
+      "id": "sellado-preventivo-para-prolongar-vida-util",
+      "heading": "Cómo sellar la cara inferior del corcho nuevo para que dure años.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que tengas tu tapón nuevo ajustado a la medida perfecta, puedes multiplicar su vida útil aplicando una barrera física en la cara inferior que mira hacia las plantas. Evita barnices sintéticos con disolventes fuertes, ya que los vapores quedarían atrapados dentro del ecosistema.",
+        "La técnica más segura consiste en frotar cera de abejas pura ligeramente tibia sobre la base del corcho o pegar un disco recortado de plástico transparente rígido (como una lámina fina de acetato o polietileno) en la cara inferior con silicona neutra de acuario. De este modo, el borde lateral de corcho sigue sellando contra el vidrio pero la humedad directa no empapa el corazón del tapón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos finales antes de encargar tu tapón de corcho nuevo.",
+    "paragraphs": [
+      "Ante la duda entre dos tallas muy cercanas, elige siempre la talla ligeramente superior (1 o 2 mm más ancha). Reducir un tapón de corcho demasiado grande es tan sencillo como frotar su contorno contra una lija de grano medio sobre la mesa durante dos minutos; en cambio, un tapón que queda flojo obligará a añadir cintas o perderá toda la humedad del terrario.",
+      "Si tu urna tiene una boca completamente irregular o de más de 15 centímetros donde no existen tapones cónicos estándar, considera sustituir el corcho por un disco de metacrilato transparente cortado a medida con una junta fina de silicona: ganarás además paso de luz cenital."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo lijar un tapón de corcho si entra muy apretado?",
+      "answer": "Sí, es una práctica habitual. Usa una lija de madera de grano 150 o 180 y ve rebajando el perímetro inferior de forma uniforme girando el tapón mientras lijas. Limpia bien el polvillo de corcho con un paño seco antes de probarlo en la boca del terrario."
+    },
+    {
+      "question": "¿Qué hago si el tapón de corcho tiene moho verde por debajo?",
+      "answer": "Sácalo del terrario, límpialo con un cepillo seco y aplica agua oxigenada al 3% con un algodón para eliminar las esporas. Déjalo secar al aire libre 24 horas. Si el corcho ya huele a humedad rancia o se deshace al tacto, es mejor sustituirlo por uno nuevo."
+    },
+    {
+      "question": "¿Es mejor corcho natural macizo o aglomerado para terrarios?",
+      "answer": "El corcho natural macizo de una sola pieza resiste mucho mejor la humedad prolongada sin hincharse ni desmigajarse, aunque en diámetros grandes (>100 mm) es caro y difícil de encontrar. En medidas grandes, busca corcho aglomerado de grano extrafino (tipo champán) y sella la base inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

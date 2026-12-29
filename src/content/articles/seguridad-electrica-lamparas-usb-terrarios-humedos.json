@@ -1,0 +1,178 @@
+{
+  "id": "info-070",
+  "slug": "seguridad-electrica-lamparas-usb-terrarios-humedos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Seguridad Eléctrica con Lámparas LED y Pulverizadores en Terrarios",
+  "metaDescription": "Bucle de goteo en cables, protección contra salpicaduras IP y buenas prácticas antes de atomizar cerca de enchufes.",
+  "primaryKeyword": "seguridad electrica luces cerca terrarios",
+  "secondaryKeywords": [
+    "seguridad electrica luces cerca terrarios guia",
+    "seguridad electrica luces cerca terrarios consejos",
+    "seguridad electrica luces cerca terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado / Abierto / Wabi-Kusa)",
+    "humidityRange": "40–95% HR ambiental",
+    "lightRequirement": "LED 5V USB / 12V-24V DC aislado",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La seguridad electrica luces cerca terrarios depende de tres medidas básicas: emplear luminarias de bajo voltaje (5V USB o 12V–24V DC) con certificación CE/UL, formar un bucle de goteo en cada cable para que el agua nunca resbale hacia el enchufe y desconectar o apartar la lámpara antes de pulverizar. Mantener las regletas elevadas y fuera de la línea de atomización elimina casi por completo el riesgo de cortocircuitos.",
+  "comparisonTable": {
+    "caption": "Grados de protección IP y voltajes recomendados para iluminación junto a terrarios húmedos.",
+    "headers": [
+      "Nivel de protección o voltaje",
+      "Resistencia real al agua",
+      "Ubicación segura",
+      "Riesgo si se pulveriza encima",
+      "Recomendación de uso"
+    ],
+    "rows": [
+      [
+        "IP20 (Lámpara escritorio estándar)",
+        "Ninguna; solo polvo y uso en seco",
+        "Mínimo 20–30 cm sobre vidrio cerrado",
+        "Alto (oxidación de placa y fallo LED)",
+        "Solo sobre tapas cerradas; apartar al abrir"
+      ],
+      [
+        "IP44 (Salpicaduras ligeras)",
+        "Protegido contra gotas desde cualquier ángulo",
+        "A 10–20 cm sobre terrarios abiertos",
+        "Medio (no sumergir ni mojar el conector)",
+        "Adecuado para zonas con pulverización ocasional"
+      ],
+      [
+        "IP65 / IP67 (Sellado húmedo)",
+        "Estanco frente a chorros suaves y niebla",
+        "Muy cerca de boca abierta o wabi-kusa",
+        "Bajo en el cabezal; proteger el adaptador",
+        "Ideal para urnas abiertas y nebulizadores"
+      ],
+      [
+        "5V USB / 12V–24V DC (Baja tensión)",
+        "Depende de la carcasa, pero sin descarga grave",
+        "Cualquier escritorio o estantería",
+        "Riesgo eléctrico mínimo para el usuario",
+        "Estándar obligatorio en nano terrarios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 7W USB con Temporizador",
+      "badge": "Bajo Voltaje Seguro (5V USB)",
+      "bestFor": "Terrarios cerrados en frasco de hasta 25 cm que necesitan luz estable con mínimo riesgo eléctrico.",
+      "dimensionsSpec": "Base 22 × 22 cm · Brazo regulable hasta 38 cm",
+      "materialSpec": "Bambú tratado hidrófugo + aluminio disipador",
+      "ecosystemSpec": "Cerrado tropical y wabi-kusa",
+      "lightOrMoistureSpec": "5V DC USB · 6000K Full Spectrum",
+      "priceRange": "34 € – 44 € / $36 – $46",
+      "keySpecs": [
+        "Alimentación segura a 5V DC mediante cable USB estándar",
+        "Temporizador integrado de 8, 10 o 12 horas en el cable",
+        "Base de bambú sellada frente a condensación superficial",
+        "Brazo metálico giratorio para apartar el cabezal al pulverizar"
+      ],
+      "pros": [
+        "Funciona a muy bajo voltaje sin transformadores expuestos dentro del frasco",
+        "Permite girar el foco a un lado durante el mantenimiento húmedo",
+        "Disipación pasiva en aluminio sin ventiladores que aspiren niebla"
+      ],
+      "cons": [
+        "El controlador del cable no es sumergible ni IP65",
+        "No incluye adaptador de pared USB en todas las versiones"
+      ],
+      "analysis": "Trabajar con luminarias de 5V USB como la base Hiro Aquatics reduce drásticamente la peligrosidad frente a antiguas bombillas conectadas directamente a 220V–230V. Su brazo articulado facilita apartar el cabezal LED antes de destapar el frasco o atomizar agua, evitando que la niebla fina se deposite sobre los diodos y los acabe sulfatando. Como precaución adicional, conviene colocar el pequeño interruptor temporizador por encima o a un lado del frasco, nunca apoyado en el plato donde pueda acumularse agua.",
+      "queryES": "Hiro Aquatics Bamboo LED terrario",
+      "queryUS": "Hiro Aquatics Bamboo LED light terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bucle-de-goteo-regla-de-oro",
+      "heading": "El bucle de goteo: la técnica más simple para salvar tus enchufes.",
+      "level": 2,
+      "paragraphs": [
+        "El accidente doméstico más frecuente al combinar plantas y electricidad no ocurre por sumergir una lámpara, sino por capilaridad y gravedad. Si un cable sale recto desde la lámpara hacia un enchufe situado en la pared o en el suelo, cualquier gota de condensación o salpicadura que caiga sobre el cable resbalará por la funda plástica directamente hasta las clavijas metálicas.",
+        "Para impedirlo, forma siempre un bucle de goteo (drip loop): deja que el cable baje formando una U holgada por debajo del nivel del enchufe o regleta antes de volver a subir hacia la toma de corriente. Así, cualquier humedad que recorra el cable caerá por gravedad en el punto más bajo de la curva sobre el suelo o un paño, sin alcanzar jamás los contactos eléctricos."
+      ],
+      "bullets": [
+        "Nunca dejes cables tensos en línea recta hacia abajo hasta una regleta en el suelo.",
+        "Sujeta las regletas en la pared o debajo del tablero con velcro o tornillos, nunca boca arriba junto a macetas.",
+        "Revisa periódicamente la parte baja de la U para comprobar que no haya humedad acumulada."
+      ]
+    },
+    {
+      "id": "voltaje-seguro-5v-frente-a-220v",
+      "heading": "Por qué priorizar lámparas de 5V USB o 12V–24V DC frente a 220V directos.",
+      "level": 2,
+      "paragraphs": [
+        "Las bombillas domésticas tradicionales y muchos focos antiguos de pinza llevan corriente alterna de 110V–230V directamente hasta el casquillo situado encima de las plantas. Si atomizas agua cerca de un casquillo abierto o con un interruptor defectuoso, el riesgo de descarga o disparo del diferencial es real.",
+        "Las mini lámparas LED modernas para nano terrarios utilizan adaptadores externos que reducen la tensión a 5V (USB) o 12V–24V en corriente continua antes de llegar al cable de la luminaria. Incluso si una gota alcanza el cabezal LED, el riesgo de electrocución es prácticamente nulo; el único daño posible sería la corrosión de los diodos si la placa electrónica carece de recubrimiento."
+      ],
+      "callout": {
+        "label": "Regla antes de pulverizar",
+        "text": "Gira o apaga la lámpara LED antes de atomizar agua en un terrario abierto. Además de proteger la electrónica de la niebla fina, evitarás que las gotas de agua fría impacten contra el disipador caliente del LED."
+      }
+    },
+    {
+      "id": "proteccion-ip-y-condensacion-interna",
+      "heading": "Qué significa el índice IP y por qué nunca debes meter un LED normal dentro del frasco.",
+      "level": 2,
+      "paragraphs": [
+        "Algunos aficionados intentan pegar tiras LED económicas o discos USB directamente en la cara interior de la tapa de corcho para ganar estética. Sin una certificación mínima IP65 o IP67, la humedad constante del 85% al 95% penetra en las soldaduras en cuestión de semanas, oxida las pistas de cobre y provoca parpadeos o fallos completos.",
+        "La solución segura en terrarios cerrados consiste en iluminar siempre desde el exterior a través de la tapa de vidrio transparente o desde un lateral elevado. El cristal limpio transmite más del 90% de la luz útil para la fotosíntesis y mantiene la electrónica completamente seca."
+      ]
+    },
+    {
+      "id": "adaptadores-usb-y-temporizadores",
+      "heading": "Cuidado con adaptadores USB baratos y temporizadores en cadena.",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lámparas USB de 5W a 10W incluyen un cable con temporizador integrado, pero no traen el adaptador de pared. Conectarlas a cargadores de móvil antiguos de dudosa procedencia o a puertos USB de ordenadores sobrecargados puede generar calentamiento excesivo tras 10 horas diarias de funcionamiento continuo.",
+        "Utiliza un adaptador de pared certificado (CE en Europa, UL/ETL en América) de 5V y al menos 2A por cada luminaria de 7W–10W, dejándolo ventilado y alejado de la zona donde rellenas el pulverizador. Si usas una regleta múltiple, elige una con interruptor general luminoso y protección contra sobretensiones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de seguridad antes de encender la iluminación de tu terrario.",
+    "paragraphs": [
+      "Antes de dejar tu terrario funcionando con temporizador automático cuando no estás en casa, dedica dos minutos a verificar la instalación: comprueba que el adaptador no quema al tacto tras dos horas encendido, que la regleta está elevada lejos del alcance de derrames y que el cable describe un bucle de goteo claro antes de entrar en el enchufe.",
+      "Si vas a comprar una nueva lámpara para un terrario abierto que requiere pulverización diaria, busca modelos con brazo abatible o cabezal sellado IP44/IP65 y alimentación de bajo voltaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar la lámpara LED de mi terrario al USB del ordenador todo el día?",
+      "answer": "Es posible con modelos de 5W o menos, pero no es lo más recomendable si el ordenador se suspende o se apaga y corta el fotoperiodo de las plantas. Un adaptador de pared certificado de 5V 2A mantiene un encendido estable y evita sobrecargar la placa base del PC."
+    },
+    {
+      "question": "¿Qué pasa si salpico agua sin querer sobre una lámpara LED USB?",
+      "answer": "Desenchúfala de inmediato, sécala con un paño de microfibra sin frotar los diodos y déjala secar al aire al menos 24 horas antes de volver a conectarla. Si el agua era destilada dejará pocos residuos, pero el agua del grifo puede dejar sales conductoras."
+    },
+    {
+      "question": "¿Es seguro colocar una tira LED adhesiva pegada por dentro de la tapa de corcho?",
+      "answer": "No, salvo que sea una luminaria específicamente sellada IP67 para inmersión y con cableado estanco. La condensación continua de un terrario cerrado pudre el adhesivo, despega la tira y oxida los contactos en pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

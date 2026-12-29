@@ -1,0 +1,210 @@
+{
+  "id": "info-122",
+  "slug": "cuidados-fittonia-planta-mosaico-terrario-cerrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Cuidados de la *Fittonia* (Planta Mosaico) en Terrario Cerrado",
+  "metaDescription": "Cómo mantener sus nervaduras rojas, rosas o blancas intensas, por qué se desmaya al secarse y cómo podarla para que no espigue.",
+  "primaryKeyword": "fittonia en terrario cerrado cuidados",
+  "secondaryKeywords": [
+    "fittonia en terrario cerrado cuidados guia",
+    "fittonia en terrario cerrado cuidados consejos",
+    "fittonia en terrario cerrado cuidados terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "DecoAlive Pack Mini Plantas para Terrario",
+    "Kit Herramientas Aquascaping 5 en 1 Acero Inoxidable 27 cm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media-alta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Fittonia albivenis prospera en terrarios cerrados porque necesita humedad constante entre el 75% y el 90% y sustrato ligeramente húmedo sin encharcar. Colócala bajo luz indirecta media-alta para que sus nervaduras rojas, rosas o blancas no pierdan intensidad, y pinza los brotes apicales cada pocas semanas para mantenerla compacta y evitar que espigue hacia la tapa.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de síntomas frecuentes de la Fittonia en terrario cerrado.",
+    "headers": [
+      "Síntoma en hojas/tallos",
+      "Causa probable",
+      "Nivel de urgencia",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Tallos caídos y hojas lacias (desmayo)",
+        "Falta de agua o humedad ambiental baja",
+        "Media (reversible en horas)",
+        "Pulverizar agua destilada y cerrar tapa"
+      ],
+      [
+        "Pérdida de color en nervaduras (verde pálido)",
+        "Falta de luz indirecta",
+        "Baja",
+        "Acercar a ventana luminosa o LED 5000K"
+      ],
+      [
+        "Tallos largos con mucha distancia entre nudos",
+        "Falta de luz y ausencia de poda",
+        "Baja",
+        "Podar sobre nudo inferior y mejorar luz"
+      ],
+      [
+        "Hojas blandas, oscuras o translúcidas en la base",
+        "Exceso de agua y sustrato encharcado",
+        "Alta (riesgo de podredumbre)",
+        "Retirar hojas dañadas y ventilar 24–48 h"
+      ],
+      [
+        "Puntas marrones crujientes",
+        "Sol directo, calor o riego con agua con cal",
+        "Media",
+        "Alejar del sol y cambiar a agua destilada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DecoAlive Pack Mini Plantas para Terrario",
+      "badge": "Ejemplares Jóvenes",
+      "bestFor": "Conseguir Fittonias en formato mini listas para tarros cerrados",
+      "dimensionsSpec": "Maceta 5.5 cm · Altura 8–12 cm",
+      "materialSpec": "Planta viva cultivada en invernadero húmedo",
+      "ecosystemSpec": "Terrario cerrado tropical",
+      "lightOrMoistureSpec": "75–90% HR · Luz indirecta",
+      "priceRange": "18 € – 26 € / $20 – $29",
+      "keySpecs": [
+        "Formato compacto que encaja con musgos y helechos pequeños",
+        "Follaje denso ya acostumbrado a humedad ambiental elevada",
+        "Incluye compañeras de hábitat compatibles",
+        "Fácil de dividir en esquejes pequeños"
+      ],
+      "pros": [
+        "No requiere recortar media planta para meterla por bocas estrechas",
+        "Coloración viva desde el primer día",
+        "Buena tasa de adaptación al trasplante"
+      ],
+      "cons": [
+        "El color exacto de la Fittonia (rosa, roja o blanca) puede variar según lote",
+        "Hay que limpiar el exceso de turba antes de plantar"
+      ],
+      "analysis": "Conseguir una Fittonia en el tamaño adecuado marca la diferencia en un terrario pequeño. Los ejemplares de maceta grande suelen venir con tallos gruesos y leñosos que crecen rápido contra el cristal, mientras que las mini plantas de 5.5 cm incluidas en lotes como el DecoAlive Pack Mini Plantas para Terrario se integran a escala desde el primer minuto. Puedes plantar la mata entera como punto focal colorido o separarla con cuidado en dos grupos pequeños para equilibrar ambos lados de una roca principal.",
+      "queryES": "DecoAlive pack mini plantas terrario",
+      "queryUS": "mini terrarium plants live assortment"
+    },
+    {
+      "name": "Kit Herramientas Aquascaping 5 en 1 Acero Inoxidable 27 cm",
+      "badge": "Poda y Pinzado",
+      "bestFor": "Despuntar brotes de Fittonia y replantar esquejes sin dañar el musgo",
+      "dimensionsSpec": "27 cm · Tijera curva y pinza de precisión",
+      "materialSpec": "Acero inoxidable",
+      "ecosystemSpec": "Cerrado tropical",
+      "lightOrMoistureSpec": "Uso en ambientes húmedos",
+      "priceRange": "13 € – 19 € / $14 – $20",
+      "keySpecs": [
+        "Tijera curva para cortar tallos al ras de los nudos en zonas bajas",
+        "Pinza recta de punta fina para replantar los esquejes cortados",
+        "Alcance de 27 cm para frascos altos sin meter la mano",
+        "Acero fácil de desinfectar entre podas"
+      ],
+      "pros": [
+        "Permite podar la Fittonia con precisión milimétrica",
+        "Ideal para pinchar esquejes apicales en huecos traseros",
+        "Evita aplastar las hojas vecinas con los dedos"
+      ],
+      "cons": [
+        "Conviene limpiar la savia de las tijeras tras cada sesión",
+        "En tarros diminutos de menos de 12 cm sobra longitud"
+      ],
+      "analysis": "El secreto para que una Fittonia mantenga forma de arbusto compacto durante años dentro de un terrario es la poda periódica. Con las tijeras curvas del kit 5 en 1 de acero inoxidable puedes alcanzar el interior de cualquier frasco y cortar justo por encima de un par de hojas sin dañar los tallos vecinos. Además, la pinza recta te permite recoger el esqueje recién cortado y clavarlo directamente en un rincón húmedo del sustrato o entre el musgo, donde enraizará en menos de dos semanas.",
+      "queryES": "kit herramientas aquascaping acero inoxidable 27 cm",
+      "queryUS": "aquascaping tools kit 5 in 1 stainless steel 27 cm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fittonia-ama-terrarios-cerrados",
+      "heading": "Por qué la Fittonia es la reina indiscutible del terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Originaria del suelo húmedo de las selvas tropicales de Perú y Colombia, la Fittonia albivenis sufre muchísimo en salones secos con calefacción o aire acondicionado, donde sus hojas se arrugan y caen con facilidad. Dentro de un terrario cerrado, en cambio, encuentra exactamente el microclima para el que evolucionó: humedad relativa constante entre el 75% y el 90%, temperaturas suaves de 18 a 25 °C y ausencia de corrientes de aire.",
+        "Además de su resistencia en ambientes sellados, su crecimiento es moderado y su sistema radicular es superficial, por lo que no necesita macetas profundas ni rompe la estética del paisaje. Sus variedades 'Red Star', 'White Anne' o 'Pink Angel' aportan un contraste cromático que pocas plantas tan pequeñas consiguen."
+      ]
+    },
+    {
+      "id": "luz-para-mantener-nervaduras-intensas",
+      "heading": "Luz ideal para conservar sus venas rojas, rosas o blancas.",
+      "level": 2,
+      "paragraphs": [
+        "El error más común con la Fittonia en terrarios es colocarla en un rincón oscuro creyendo que es una planta de sombra total. Aunque nunca debe recibir sol directo —el efecto lupa del cristal quemaría sus hojas en minutos—, sí necesita luz indirecta brillante o una lámpara LED de espectro completo (4000K–6500K) situada encima durante 8 a 10 horas diarias.",
+        "Cuando recibe poca luz, la planta produce más clorofila verde para compensar y las nervaduras pierden contraste, volviéndose apagadas o verdosas. También notarás que los tallos se estiran de forma desgarbada buscando claridad (etiolación)."
+      ],
+      "bullets": [
+        "Ubicación ideal: a 1–2 metros de una ventana luminosa orientada al este o norte, o bajo LED de 5 a 10 W.",
+        "Señal de exceso de luz: hojas encogidas, bordes secos o decoloración blanquecina.",
+        "Señal de falta de luz: entrenudos largos y nervaduras poco marcadas."
+      ]
+    },
+    {
+      "id": "el-famoso-desmayo-de-la-fittonia",
+      "heading": "Por qué se desmaya de golpe y cómo recuperarla sin dañarla.",
+      "level": 2,
+      "paragraphs": [
+        "La Fittonia es famosa entre aficionados por su dramatismo: cuando la humedad del sustrato cae por debajo de su umbral, pierde turgencia celular en cuestión de horas y todos sus tallos se desploman sobre el musgo como si estuviera muerta. Afortunadamente, es una señal de alarma reversible si actúas rápido.",
+        "Pulveriza unas cuantas dosis de agua destilada sobre el sustrato alrededor de la base (sin encharcar) y cierra la tapa del terrario. En un plazo de 2 a 6 horas, las células recuperan presión hídrica y la planta vuelve a erguirse por completo. Si el desmayo ocurre a menudo en un frasco cerrado, revisa si la junta de la tapa sella bien."
+      ],
+      "callout": {
+        "label": "Diferencia clave",
+        "text": "Si los tallos están caídos pero firmes al tacto y secos, tiene sed. Si están caídos, oscuros y blandos/viscosos en la base con el cristal muy empañado, sufre podredumbre por exceso de agua y debes ventilar de inmediato."
+      }
+    },
+    {
+      "id": "poda-pinzado-y-reproduccion-esquejes",
+      "heading": "Cómo podar la Fittonia para que no espigue y multiplicarla.",
+      "level": 2,
+      "paragraphs": [
+        "Si dejas crecer la Fittonia sin intervenir, acabará apoyando sus puntas contra la tapa del terrario o generando tallos largos desnudos en la base. Para mantener un porte tupido y en forma de cojín bajo, practica el pinzado cada 4 o 6 semanas.",
+        "Corta la punta de los tallos más altos justo por encima de un par de hojas bien formadas (un nudo). De ese punto nacerán dos brotes laterales nuevos, duplicando la densidad del arbusto. Si además cortas cualquier pequeña espiga floral verde que aparezca, evitarás que la planta gaste energía en flores poco vistosas y conservarás el follaje compacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y plantar Fittonias con éxito.",
+    "paragraphs": [
+      "Al elegir ejemplares para terrario cerrado, busca variedades de hoja pequeña ('Minima' o 'Nana') en macetas de 5 a 6 cm como las del DecoAlive Pack Mini Plantas para Terrario. Sus hojas menudas mantienen la escala visual junto a rocas y musgos sin tapar el resto del paisaje.",
+      "Plántala en un sustrato suelto con mezcla de fibra de coco, turba, corteza fina y carbón activo, nunca en tierra arcillosa pesada. Ten siempre a mano unas tijeras curvas de aquascaping para despuntar brotes cada mes y aprovechar los recortes como nuevos esquejes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo plantar los recortes de poda de la Fittonia dentro del mismo terrario?",
+      "answer": "Sí, es facilísimo. Corta un esqueje de unos 4–5 cm con al menos dos pares de hojas, retira el par inferior dejando el tallo limpio y clávalo un centímetro en el sustrato húmedo o entre el musgo. Con la humedad del terrario cerrado echará raíces en 10–15 días sin necesidad de hormonas."
+    },
+    {
+      "question": "¿Es tóxica la Fittonia para gatos o perros si la muerden al abrir el frasco?",
+      "answer": "No. Según la ASPCA, la Fittonia albivenis es una planta segura y no tóxica tanto para gatos como para perros, aunque conviene mantener el terrario cerrado para proteger el microclima de la propia planta."
+    },
+    {
+      "question": "¿Por qué a mi Fittonia se le ponen amarillas las hojas de abajo?",
+      "answer": "Si solo amarillean una o dos hojas muy pegadas al sustrato tras plantar, puede ser adaptación normal o falta de luz en esa zona sombreada. Retíralas con pinzas para evitar moho. Si amarillean varias a la vez y están blandas, hay exceso de humedad en el sustrato y conviene ventilar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

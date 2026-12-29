@@ -1,0 +1,216 @@
+{
+  "id": "info-118",
+  "slug": "guia-diagnostico-visual-terrario-enfermo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Guía de Diagnóstico Rápido de un Terrario Enfermo: Tabla de Síntomas",
+  "metaDescription": "Tabla completa síntoma → causa exacta → acción correctiva en 24 horas para salvar cualquier ecosistema doméstico.",
+  "primaryKeyword": "diagnostico problemas terrario hojas amarillas",
+  "secondaryKeywords": [
+    "diagnostico problemas terrario hojas amarillas guia",
+    "diagnostico problemas terrario hojas amarillas consejos",
+    "diagnostico problemas terrario hojas amarillas terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Govee H5074 Mini Termohigrómetro Bluetooth",
+    "Flairosol Original Pulverizador Niebla Fina"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Abierto (Diagnóstico Universal)",
+    "humidityRange": "40–90% HR según especie",
+    "lightRequirement": "Luz indirecta controlada",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1522,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un terrario muestra hojas amarillas, bordes marrones o moho blanco, el problema casi siempre se reduce a tres variables: **exceso o falta de agua**, **radiación solar directa** o **ausencia de ventilación**. La regla de rescate en 24 horas consiste en observar primero el cristal y el sustrato: si hay condensación permanente que impide ver el interior y olor agrio, destapa de inmediato para airear y retirar tejido blando; si las hojas están crujientes y el musgo pálido, rehidrata con pulverizaciones suaves de agua destilada.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico visual: síntoma, causa exacta y acción correctiva en las primeras 24 horas.",
+    "headers": [
+      "Síntoma Visual",
+      "Causa Probable",
+      "Tipo de Terrario",
+      "Acción Correctiva en 24 Horas"
+    ],
+    "rows": [
+      [
+        "Hojas inferiores amarillas y blandas",
+        "Encharcamiento radicular / exceso de riego",
+        "Cerrado y abierto",
+        "Retirar hojas afectadas, destapar 12–24 h y drenar fondo si hay agua alta"
+      ],
+      [
+        "Puntas secas, crujientes o enrolladas",
+        "Humedad ambiental baja o sales del grifo",
+        "Abierto / Cloche",
+        "Pulverizar con agua destilada y revisar cierre o corriente de aire"
+      ],
+      [
+        "Manchas marrones o blanquecinas quemadas",
+        "Sol directo a través del cristal (efecto lupa)",
+        "Cerrado y abierto",
+        "Mover a luz indirecta brillante; podar hojas quemadas"
+      ],
+      [
+        "Pelusa blanca tipo telaraña en madera/suelo",
+        "Moho saprófito por exceso de humedad estancada",
+        "Cerrado nuevo",
+        "Limpiar con bastoncillo, ventilar 2 h/día e introducir colémbolos"
+      ],
+      [
+        "Musgo marrón o amarillento sin brotes",
+        "Cal/cloro del agua del grifo o exceso de calor",
+        "Cerrado / Wabi-Kusa",
+        "Lavar suavemente con agua destilada y bajar temperatura < 24 °C"
+      ],
+      [
+        "Tallos muy largos y hojas pequeñas (etiolación)",
+        "Falta severa de luz",
+        "Todos",
+        "Acercar a ventana norte/este o añadir LED 4000K–6500K"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 Mini Termohigrómetro Bluetooth",
+      "badge": "Diagnóstico Preciso",
+      "bestFor": "Medir picos nocturnos de temperatura y humedad real dentro de terrarios medianos",
+      "dimensionsSpec": "3.5 × 3.5 × 1.6 cm (ultracompacto)",
+      "materialSpec": "Carcasa ABS compacta con sensor suizo Sensirion",
+      "ecosystemSpec": "Cerrado / Semicerrado / Abierto",
+      "lightOrMoistureSpec": "Precisión ±0.3 °C y ±3% HR",
+      "priceRange": "13 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Tamaño minúsculo que cabe oculto tras una roca o raíz",
+        "Registro histórico de 20 días en app sin abrir el frasco",
+        "Alertas personalizables si la temperatura supera los 27 °C",
+        "Respuesta rápida ante cambios de ventilación"
+      ],
+      "pros": [
+        "Permite detectar golpes de calor por sol vespertino sin adivinar",
+        "No requiere cables ni perforar la tapa de cristal",
+        "Lectura fiable en entornos de humedad alta (75–95%)"
+      ],
+      "cons": [
+        "No es sumergible; debe colocarse sobre una piedra seca",
+        "En terrarios nano menores de 2 L puede resultar visible"
+      ],
+      "analysis": "Adivinar si un terrario sufre exceso de calor o sequedad tocando el cristal desde fuera suele llevar a riegos innecesarios que empeoran la situación. El **Govee H5074** cabe perfectamente escondido detrás de una piedra volcánica y registra cada 10 minutos la temperatura y humedad real del microclima. Al revisar la gráfica en el móvil, descubrirás enseguida si un rayo de sol de tarde está disparando el interior a 32 °C o si la humedad cae por debajo del 65 % en un montaje de musgos.",
+      "queryES": "Govee H5074 mini termohigrometro",
+      "queryUS": "Govee H5074 mini hygrometer thermometer"
+    },
+    {
+      "name": "Flairosol Original Pulverizador de Niebla Ultrafina",
+      "badge": "Riego Controlado",
+      "bestFor": "Rehidratar musgos y fittonias sin encharcar el sustrato",
+      "dimensionsSpec": "Botella de 300 ml / 160 ml · Boquilla 0.3 mm",
+      "materialSpec": "PET libre de propulsores químicos",
+      "ecosystemSpec": "Cerrado / Cloche / Wabi-Kusa",
+      "lightOrMoistureSpec": "Microgotas uniformes sin goteo pesado",
+      "priceRange": "11 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Niebla continua de gota fina que moja el musgo sin compactar la tierra",
+        "Control exacto del volumen de agua añadido en cada pulsación",
+        "Funciona en cualquier ángulo incluso boca abajo",
+        "Recargable indefinidamente con agua destilada"
+      ],
+      "pros": [
+        "Evita los encharcamientos accidentales de las regaderas convencionales",
+        "Ideal para pulverizar sobre hojas sin dejar charcos en las axilas",
+        "Muy duradero frente a pulverizadores baratos que gotean"
+      ],
+      "cons": [
+        "No debe llenarse con agua dura del grifo para no obstruir la boquilla",
+        "Requiere varias pulsaciones si necesitas hidratar un drenaje seco"
+      ],
+      "analysis": "La mayoría de los problemas de hojas amarillas nacen de regar con un vaso o botella directamente sobre el sustrato. El **Flairosol Original** genera una bruma muy fina que hidrata las frondes de helechos y los cojines de musgo sin saturar la capa de drenaje. Usado exclusivamente con agua destilada, permite recuperar terrarios ligeramente secos con precisión milimétrica.",
+      "queryES": "Flairosol pulverizador niebla fina",
+      "queryUS": "Flairosol fine mist spray bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hojas-amarillas-vs-hojas-marrones",
+      "heading": "Hojas amarillas blandas frente a puntas marrones secas: cómo diferenciarlos.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos síntomas asustan al principio, indican problemas opuestos. Una hoja que amarillea desde la base del tallo y se siente blanda o translúcida al tacto casi siempre delata **asfixia radicular por exceso de agua**. Cuando el sustrato permanece saturado, las raíces dejan de absorber oxígeno y mueren, impidiendo que la planta nutra el follaje antiguo.",
+        "Por el contrario, cuando las puntas y los bordes se vuelven marrones, finos y quebradizos mientras el centro de la hoja sigue verde, la planta está sufriendo **estrés hídrico o toxicidad por sales**. Esto ocurre con frecuencia en terrarios abiertos o cúpulas mal selladas cerca de radiadores, o bien cuando se ha regado repetidamente con agua del grifo rica en cal y cloro."
+      ],
+      "bullets": [
+        "Amarillo blando en hojas bajas = exceso de agua y falta de oxígeno en raíces.",
+        "Marrón seco en bordes = aire demasiado seco o acumulación de cal.",
+        "Mancha blanca o marrón en el centro de la hoja superior = quemadura solar."
+      ]
+    },
+    {
+      "id": "pelusa-blanca-y-moho-en-el-terrario",
+      "heading": "Moho blanco en el sustrato y las maderas: cuándo actuar y cómo frenarlo.",
+      "level": 2,
+      "paragraphs": [
+        "La aparición de una pelusa blanca algodonosa durante las primeras dos o tres semanas tras montar un terrario cerrado es extremadamente común. Se trata de hongos saprófitos que aprovechan la humedad alta y la ausencia de corrientes de aire para colonizar restos orgánicos frescos o maderas recién introducidas.",
+        "Si el brote es pequeño y está localizado sobre un trozo de raíz, retira la capa superficial con un bastoncillo de algodón humedecido en agua oxigenada diluida al 3 % o simplemente ventila el frasco un par de horas al día durante tres jornadas. Si además añades una pequeña colonia de colémbolos al sustrato, mantendrán estas hifas bajo control de forma permanente."
+      ],
+      "callout": {
+        "label": "Señal de alarma",
+        "text": "Si el moho cubre tallos vivos de fittonias o helechos y estos se vuelven negros en la base, corta de inmediato la parte sana por encima de la zona afectada y trasplántala a sustrato limpio."
+      }
+    },
+    {
+      "id": "condensacion-excesiva-vs-terrario-seco",
+      "heading": "La prueba de la condensación para calibrar el ciclo del agua.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario cerrado, las paredes de vidrio actúan como un termómetro visual de la humedad interna. Un ciclo saludable muestra una neblina ligera o gotitas muy finas en un lateral durante la mañana o al anochecer, despejándose parcialmente en las horas centrales del día.",
+        "Si el cristal permanece completamente opaco por gotas gruesas que chorrean durante más de 24 horas seguidas, hay demasiada agua en el sistema: deja la tapa abierta entre 6 y 12 horas y seca el interior del vidrio con papel absorbente limpio. Si por el contrario pasan varios días sin rastro alguno de vaho y el musgo pierde brillo, pulveriza suavemente con agua destilada hasta recuperar el equilibrio."
+      ]
+    },
+    {
+      "id": "protocolo-rescate-paso-a-paso",
+      "heading": "Protocolo de rescate en 4 pasos para salvar un terrario decadente.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar todo el recipiente, aplica una secuencia ordenada de primeros auxilios. Primero, limpia con pinzas largas todas las hojas muertas, amarillas o con moho para cortar la fuente de esporas. Segundo, comprueba el nivel de agua en la grava del fondo: si supera la mitad de la capa de drenaje, extráela con una jeringa y un tubo fino.",
+        "Tercero, corrige la ubicación: aléjalo de ventanas con sol directo y de fuentes de calor como radiadores o portátiles. Por último, observa la evolución durante 7 días sin volver a regar ni abonar; las plantas tropicales tardan unos días en reactivar sus brotes nuevos tras corregir el microclima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas básicas para diagnosticar y corregir a tiempo.",
+    "paragraphs": [
+      "Contar con un **minitermohigrómetro fiable** como el Govee H5074 y un **pulverizador de niebla fina** con agua destilada evita el 90 % de las pérdidas en terrarios domésticos. Medir la temperatura máxima real dentro del cristal te protege frente a golpes de calor invisibles en primavera y verano.",
+      "Completa tu pequeño botiquín con unas pinzas largas de acero inoxidable de 25 cm para retirar hojas senescentes sin aplastar el musgo y una jeringa de 20 ml con tubo flexible para drenar excesos puntuales de agua sin deshacer el paisaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se ponen marrones las puntas de mi helecho dentro del terrario?",
+      "answer": "Casi siempre ocurre por falta de humedad ambiental (en terrarios abiertos o cúpulas mal cerradas), por contacto continuo de las frondes con el cristal frío condensado o por acumulación de sales al usar agua del grifo. Poda las puntas secas y riega solo con agua destilada."
+    },
+    {
+      "question": "¿Puedo echar fungicida químico de jardín contra el moho del terrario?",
+      "answer": "No es aconsejable en espacios cerrados pequeños. Los fungicidas sistémicos o de cobre pueden quemar el musgo vivo y eliminar las bacterias beneficiosas del sustrato. Es mucho más seguro retirar el moho manualmente, ventilar unas horas y equilibrar la humedad."
+    },
+    {
+      "question": "¿Cuánto tarda en recuperarse un terrario tras un exceso de riego?",
+      "answer": "Si las raíces principales no se han podrido por completo, verás brotes nuevos firmes en 10 a 15 días después de drenar el exceso y ventilar. Si el tallo principal ya está negro y blando en la base, conviene sanear cortando esquejes superiores sanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

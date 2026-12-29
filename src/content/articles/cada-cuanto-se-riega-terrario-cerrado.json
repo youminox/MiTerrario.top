@@ -1,0 +1,199 @@
+{
+  "id": "info-096",
+  "slug": "cada-cuanto-se-riega-terrario-cerrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Cada Cuánto se Riega Realmente un Terrario Cerrado y Cuánto Pulverizar",
+  "metaDescription": "Frecuencia real según estación y cierre del frasco, cómo comprobar la humedad del sustrato y el número exacto de pulverizaciones.",
+  "primaryKeyword": "cada cuanto se riega un terrario cerrado",
+  "secondaryKeywords": [
+    "cada cuanto se riega un terrario cerrado guia",
+    "cada cuanto se riega un terrario cerrado consejos",
+    "cada cuanto se riega un terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Flairosol Original Pulverizador Niebla",
+    "Govee H5074 / H5100 Mini Termohigrómetro"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical (Eterno)",
+    "humidityRange": "75% – 90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un terrario cerrado con tapa hermética bien equilibrado se riega muy pocas veces al año: normalmente cada 3 a 6 meses, e incluso una sola vez al año si el cierre de goma es estanco. En frascos con tapón de corcho poroso suele requerir un aporte ligero cada 4 a 8 semanas. Cuando toque hidratar, aplica entre 2 y 6 pulverizaciones de agua destilada en niebla fina, nunca a chorro.",
+  "comparisonTable": {
+    "caption": "Frecuencia real de riego y dosis recomendada según el tipo de cierre y volumen del terrario.",
+    "headers": [
+      "Tipo de cierre del recipiente",
+      "Frecuencia orientativa",
+      "Dosis en frasco 2–4 L",
+      "Dosis en frasco 5–10 L",
+      "Señal para volver a regar"
+    ],
+    "rows": [
+      [
+        "Junta de goma hermética (tipo Fido)",
+        "Cada 6 – 12 meses",
+        "2 – 3 pulsaciones finas",
+        "4 – 6 pulsaciones finas",
+        "Sin vaho en 72h + musgo mate"
+      ],
+      [
+        "Tapa de vidrio apoyada (cierre parcial)",
+        "Cada 3 – 6 semanas",
+        "3 – 4 pulsaciones finas",
+        "5 – 8 pulsaciones finas",
+        "Sustrato claro en capa superior"
+      ],
+      [
+        "Tapón de corcho natural",
+        "Cada 4 – 8 semanas",
+        "3 – 5 pulsaciones finas",
+        "6 – 8 pulsaciones finas",
+        "Musgo menos esponjoso y cero vaho"
+      ],
+      [
+        "Terrario semiabierto (boca pequeña sin tapa)",
+        "Cada 7 – 14 días",
+        "4 – 6 pulsaciones finas",
+        "8 – 10 pulsaciones finas",
+        "Tierra seca al tacto a 1 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flairosol Original Pulverizador de Niebla Continua",
+      "badge": "Dosificación Precisa",
+      "bestFor": "Hidratar musgo y follaje con microgotas sin encharcar el sustrato",
+      "dimensionsSpec": "Capacidad 300 ml · Boquilla presurizada de 0.3 mm",
+      "materialSpec": "PET libre de BPA sin propelentes químicos",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "Niebla continua ultrafina (1.25 ml por pulsación)",
+      "priceRange": "11 € – 16 € / $12 – $17",
+      "keySpecs": [
+        "Genera una nube homogénea de microgotas en lugar de chorro",
+        "Caudal controlado que evita golpear plantas pequeñas",
+        "Funciona en cualquier ángulo, incluso inclinado sobre bocas estrechas",
+        "Depósito dedicado exclusivamente a agua destilada"
+      ],
+      "pros": [
+        "Permite medir el riego por pulsaciones cortas con total seguridad",
+        "No levanta tierra ni mueve grava decorativa al pulverizar",
+        "El musgo absorbe la niebla al instante sin gotear al fondo"
+      ],
+      "cons": [
+        "Con agua del grifo dura puede obstruirse la boquilla con cal",
+        "No apto para fertilizantes espesos"
+      ],
+      "analysis": "El mayor peligro al regar un terrario cerrado es pasarse de cantidad en dos segundos usando un spray común de chorro grueso o una regadera. El pulverizador Flairosol Original transforma el agua destilada en una niebla tan fina que humedece uniformemente las hojas y las almohadillas de musgo sin saturar la capa de drenaje. Conocer que cada pulsación corta aporta poco más de un mililitro te da control real sobre el microclima.",
+      "queryES": "Flairosol pulverizador niebla fina plantas terrario",
+      "queryUS": "Flairosol Spray Bottle Continuous Fine Mist"
+    },
+    {
+      "name": "Govee H5074 / H5100 Mini Termohigrómetro Bluetooth",
+      "badge": "Control de Humedad",
+      "bestFor": "Saber con exactitud cuándo baja la humedad por debajo del 70% HR",
+      "dimensionsSpec": "3.6 × 3.6 × 1.6 cm",
+      "materialSpec": "ABS compacto con sensor digital de precisión",
+      "ecosystemSpec": "Cerrado tropical",
+      "lightOrMoistureSpec": "Medición 0–99% HR en app móvil",
+      "priceRange": "14 € – 19 € / $14 – $18",
+      "keySpecs": [
+        "Gráficas de evolución semanal para detectar fugas por el corcho",
+        "Tamaño mini fácil de ocultar en el paisaje",
+        "Sin cables ni necesidad de abrir el frasco para leer datos"
+      ],
+      "pros": [
+        "Elimina las dudas entre esperar más tiempo o pulverizar ya",
+        "Permite verificar cómo responde el terrario tras 2 o 3 pulsaciones"
+      ],
+      "cons": [
+        "Hay que apartarlo o evitar mojarlo directamente al pulverizar"
+      ],
+      "analysis": "Si quieres dejar de adivinar cuándo le toca agua a tu terrario, colocar un mini higrómetro Bluetooth como el Govee H5074 resuelve la duda por completo. Mientras el sensor marque entre el 75% y el 88% de humedad relativa, no necesitas abrir ni añadir una sola gota de agua. Solo cuando la gráfica desciende de forma sostenida por debajo del 70% sabes con certeza que ha llegado el momento de hacer tres o cuatro pulverizaciones.",
+      "queryES": "Govee mini termohigrometro bluetooth H5074 H5100",
+      "queryUS": "Govee Mini Hygrometer Thermometer Bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-hay-calendario-fijo",
+      "heading": "Por qué no existe un calendario fijo (y qué factores aceleran la pérdida de agua).",
+      "level": 2,
+      "paragraphs": [
+        "Preguntar cada cuántos días exactos se riega un terrario cerrado es como preguntar cuánto dura un depósito de gasolina sin saber qué coche conduces. Un tarro con junta de goma gruesa y clip metálico es prácticamente estanco y puede pasar ocho o doce meses sin recibir agua adicional. En cambio, un frasco decorativo con tapón de corcho poroso o una tapa de cristal simplemente apoyada pierde vapor de forma lenta cada semana.",
+        "La temperatura de la estancia y la luz también influyen. En verano, con temperaturas superiores a 26 °C, la presión de vapor interior aumenta y escapa más humedad por microfisuras del cierre. En invierno, la calefacción seca el aire exterior y acentúa la diferencia de presión si el tapón no sella al 100%."
+      ],
+      "bullets": [
+        "Cierre hermético de silicona o goma: riego casi nulo (2 a 4 veces al año como máximo).",
+        "Cierre de corcho natural: microevaporación continua (revisar cada 1 o 2 meses).",
+        "Recipiente con tapa suelta o agujero de ventilación: aporte ligero cada 2 o 4 semanas."
+      ]
+    },
+    {
+      "id": "senales-reales-falta-agua",
+      "heading": "Cómo comprobar si el sustrato necesita agua antes de pulverizar.",
+      "level": 2,
+      "paragraphs": [
+        "Nunca riegues un terrario cerrado por rutina de calendario si no ves señales claras de sequía. La primera pista está en el cristal: cuando desaparece por completo la condensación matutina durante tres días seguidos, el aire interior ha perdido saturación.",
+        "La segunda pista es visual y directa sobre los materiales: observa la capa de tierra a través del vidrio lateral y la textura del musgo. Un sustrato hidratado luce de color marrón oscuro o negro intenso; cuando empieza a secarse se vuelve marrón claro o grisáceo y se separa ligeramente de la pared del frasco. El musgo deshidratado pierde su tacto elástico y se encoge."
+      ],
+      "callout": {
+        "label": "Prueba del dedo o palillo en caso de duda",
+        "text": "Si dudas si falta agua, abre el frasco e introduce un palillo de madera limpio unos 2 cm en un rincón del sustrato durante cinco segundos. Si sale completamente seco y sin partículas adheridas, toca hidratar; si sale húmedo y oscuro, cierra sin regar."
+      }
+    },
+    {
+      "id": "cuanto-pulverizar-paso-a-paso",
+      "heading": "Cuántas pulverizaciones aplicar exactamente y qué agua utilizar.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando confirmes que el ecosistema necesita hidratación, utiliza siempre agua destilada, de ósmosis inversa o de lluvia filtrada. El agua del grifo contiene cal y cloro que dejan manchas blancas permanentes en el vidrio, obstruyen los poros del musgo y alteran el pH ácido que prefieren la mayoría de plantas tropicales.",
+        "Apunta con un pulverizador de niebla fina hacia el musgo y las paredes internas (evitando empapar directamente el corazón de helechos o begonias) y aplica entre 2 y 4 pulsaciones en frascos pequeños de 2 a 4 litros, o entre 4 y 6 pulsaciones en recipientes grandes de 5 a 10 litros. Espera 24 horas con el frasco cerrado antes de decidir si hace falta una segunda tanda."
+      ]
+    },
+    {
+      "id": "que-hacer-si-te-pasas-regando",
+      "heading": "Qué hacer de inmediato si te has pasado regando un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario sin agujero de drenaje en el fondo, el exceso de agua no tiene adónde escapar. Si tras pulverizar ves que el agua sube cubriendo más de la mitad de la capa de grava volcánica o arlita, actúa el mismo día para evitar la asfixia radicular.",
+        "Deja la tapa abierta entre 4 y 6 horas para evaporar el exceso superficial y, si hay agua libre acumulada en la base, introduce un tubo fino de silicona conectado a una jeringa por una esquina hasta el fondo de drenaje para aspirarla limpiamente sin remover las plantas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede regar un terrario cerrado con jeringa o cuentagotas en lugar de pulverizador?",
+      "answer": "Sí, especialmente en terrarios con boca muy estrecha donde es difícil pulverizar sin mojar el cuello. Usa una jeringa con agua destilada para depositar entre 5 y 15 ml repartidos por los bordes del sustrato, evitando echar el chorro de golpe sobre una sola raíz."
+    },
+    {
+      "question": "¿Cuánta agua se echa la primera vez al montar un terrario nuevo?",
+      "answer": "Al terminar el montaje inicial, pulveriza hasta que el sustrato se vea húmedo y oscuro y aparezca una película ligera de agua en la parte superior de las piedras de drenaje sin encharcarlas (normalmente entre 30 y 80 ml según el tamaño del frasco). Luego ajústalo durante las dos primeras semanas."
+    },
+    {
+      "question": "¿Es mejor regar por la mañana o por la noche?",
+      "answer": "Es preferible hidratar por la mañana o a primera hora de la tarde. De este modo, el agua sobrante sobre las hojas tiene varias horas de luz y temperatura templada para redistribuirse y absorberse antes de la bajada térmica nocturna, reduciendo el riesgo de hongos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

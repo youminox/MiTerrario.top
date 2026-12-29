@@ -1,0 +1,267 @@
+{
+  "id": "tx-072",
+  "slug": "luces-led-sansi-terrarios-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-led",
+  "title": "Luces LED SANSI para Terrarios: Bombillas Cerámicas y Focos Pinza",
+  "metaDescription": "Guía de compra de iluminación SANSI en Amazon: tecnología cerámica sin ventilador, PPFD real, casquillo E27 10W/15W/24W y focos con temporizador.",
+  "primaryKeyword": "luces led sansi terrarios plantas",
+  "secondaryKeywords": [
+    "luces led sansi terrarios plantas amazon",
+    "luces led sansi terrarios plantas precio",
+    "luces led sansi terrarios plantas opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla 10W E27",
+    "SANSI Bombilla 15W E27",
+    "SANSI Foco Doble Pinza 20W",
+    "SANSI Bombilla 24W E27"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado Tropical / Abierto / Wabi-Kusa)",
+    "humidityRange": "Uso externo sobre la tapa o boca de la urna",
+    "lightRequirement": "4000K Full Spectrum · CRI > 90",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 1990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las luces LED SANSI destacan en terrarios de interior por su cuerpo cerámico patentado sin ventilador (cero ruido y excelente disipación térmica) y un espectro completo blanco cálido-neutro de 4000K con CRI superior a 90 que respeta los colores reales del musgo. Para frascos pequeños y medianos basta la bombilla SANSI 10W E27; para urnas altas o varios tarros agrupados conviene la versión de 15W o el foco doble con pinza de 20W.",
+  "comparisonTable": {
+    "caption": "Comparativa de bombillas y focos LED SANSI recomendados para terrarios en Amazon.",
+    "headers": [
+      "Modelo SANSI",
+      "Potencia / Casquillo",
+      "PPFD a 30 cm",
+      "Distancia Ideal",
+      "Precio Aprox."
+    ],
+    "rows": [
+      [
+        "SANSI 10W E27",
+        "10W · Rosca E27",
+        "~95 µmol/m²/s",
+        "25 – 35 cm sobre tapa",
+        "16 € – 22 €"
+      ],
+      [
+        "SANSI 15W E27",
+        "15W · Rosca E27",
+        "~145 µmol/m²/s",
+        "35 – 50 cm sobre urna",
+        "22 € – 29 €"
+      ],
+      [
+        "SANSI Foco Pinza 20W",
+        "2×10W · Cuello flexible + timer",
+        "~110 µmol/m²/s por cabeza",
+        "25 – 40 cm (2 terrarios)",
+        "34 € – 44 €"
+      ],
+      [
+        "SANSI 24W E27",
+        "24W · Rosca E27",
+        "~230 µmol/m²/s",
+        "45 – 70 cm (urna grande)",
+        "30 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED Cultivo 10W E27 Espectro Completo",
+      "badge": "Mejor para Tarros y Frascos",
+      "bestFor": "Terrarios cerrados de 2 a 10 litros colocados en estanterías o escritorios",
+      "dimensionsSpec": "Ø 60 × 85 mm · Rosca E27 estándar",
+      "materialSpec": "Disipador cerámico COC + lente óptica PC",
+      "ecosystemSpec": "Cerrado tropical / musgos / fitonias",
+      "lightOrMoistureSpec": "4000K Full Spectrum · ~95 PPFD a 30 cm",
+      "priceRange": "16 € – 22 € / $16 – $22",
+      "keySpecs": [
+        "Tecnología Chip-on-Ceramic (COC) sin aluminio ni ventiladores",
+        "Índice de reproducción cromática CRI cercano a 95",
+        "Ángulo de haz de 60° que concentra la luz hacia la urna",
+        "Compatible con cualquier flexo o lámpara de pinza E27"
+      ],
+      "pros": [
+        "Luz natural agradable sin tonos violetas artificiales",
+        "No sobrecalienta el cristal si se mantiene a 25–30 cm",
+        "Silencio absoluto y vida útil estimada de 25.000 horas"
+      ],
+      "cons": [
+        "No incluye portalámparas ni temporizador propio",
+        "Insuficiente si la colocas a más de 50 cm en urnas profundas"
+      ],
+      "analysis": "La bombilla SANSI de 10W con casquillo E27 es probablemente la opción más equilibrada para iluminar un terrario cerrado en un salón o dormitorio. A diferencia de los tubos rosados antiguos que distorsionan la habitación, su espectro completo de 4000K ofrece una luz blanca limpia que realza el contraste entre el verde del musgo Leucobryum y las nervaduras rosadas o plateadas de una Fittonia. Su ángulo óptico de 60 grados evita desperdiciar luz hacia las paredes laterales y dirige el flujo fotónico directamente a través del cristal. Al carecer de ventilador interno, no genera ningún zumbido ni acumula polvo mecánico. Basta enroscarla en un flexo metálico bonito o una lámpara colgante y conectarla a un enchufe temporizador de 8 a 10 horas.",
+      "queryES": "SANSI bombilla LED plantas 10W E27",
+      "queryUS": "SANSI 10W grow light bulb E27"
+    },
+    {
+      "name": "SANSI Bombilla LED Cultivo 15W E27",
+      "badge": "Más Polivalente",
+      "bestFor": "Urnas medianas/altas (15–40 L) o terrarios abiertos con suculentas compactas",
+      "dimensionsSpec": "Ø 72 × 112 mm · Rosca E27",
+      "materialSpec": "Cuerpo cerámico hueco de disipación pasiva",
+      "ecosystemSpec": "Terrario alto / Wabi-Kusa / abierto",
+      "lightOrMoistureSpec": "4000K Full Spectrum · ~145 PPFD a 30 cm",
+      "priceRange": "22 € – 29 € / $22 – $29",
+      "keySpecs": [
+        "Equivalente aproximado a 150W convencionales en flujo útil",
+        "Óptica secundaria que mejora la penetración hasta el fondo",
+        "Disipación térmica por convección natural",
+        "Protección IP20 para uso en interior seco"
+      ],
+      "pros": [
+        "Atraviesa tapas de vidrio grueso y copas densas de helechos",
+        "Sirve tanto para especies tropicales a 45 cm como para Haworthias a 25 cm",
+        "Excelente relación potencia-consumo para funcionamiento diario"
+      ],
+      "cons": [
+        "Algo más pesada y voluminosa: requiere flexo con brazo rígido",
+        "Si se acerca a menos de 20 cm puede blanquear hojas de musgo"
+      ],
+      "analysis": "Cuando un terrario supera los 35 centímetros de altura o incluye plantas tapizantes en la base bajo la sombra de troncos y helechos, los 10W se quedan cortos. La SANSI de 15W da ese extra de penetración lumínica que mantiene compactos los tallos de Pilea glauca o Ficus pumila sin necesidad de pegar la bombilla al cristal. Además, al poder separarla entre 35 y 45 centímetros de la tapa, el calor radiante que llega al interior del recipiente es mínimo, evitando picos térmicos peligrosos que dispararían la condensación excesiva. Ten en cuenta su peso cerámico antes de comprarla: asegúrate de montarla en un portalámparas sólido o lámpara de pie estable.",
+      "queryES": "SANSI bombilla LED plantas 15W E27",
+      "queryUS": "SANSI 15W grow light bulb E27"
+    },
+    {
+      "name": "SANSI Foco Doble Pinza LED 20W con Temporizador",
+      "badge": "Mejor Todo en Uno",
+      "bestFor": "Iluminar dos terrarios juntos en una mesa o estantería sin lámpara previa",
+      "dimensionsSpec": "2 cabezales 10W · Cuellos de ganso 360°",
+      "materialSpec": "Pinza metálica + cabezales cerámicos reemplazables",
+      "ecosystemSpec": "Múltiples terrarios / estantería botánica",
+      "lightOrMoistureSpec": "4000K · Timer 4/8/12h + dimmer",
+      "priceRange": "34 € – 44 € / $35 – $45",
+      "keySpecs": [
+        "Incluye dos bombillas SANSI de 10W reemplazables en el futuro",
+        "Temporizador integrado en el cable (ciclos de 4, 8 o 12 horas)",
+        "Regulador de intensidad por niveles según sensibilidad de la planta",
+        "Pinza ancha con almohadilla antideslizante para tableros de hasta 5 cm"
+      ],
+      "pros": [
+        "Solución lista para enchufar sin comprar flexos ni timers aparte",
+        "A diferencia de otras pinzas baratas, las bombillas se pueden cambiar",
+        "Permite orientar cada foco a una altura distinta"
+      ],
+      "cons": [
+        "El temporizador integrado requiere encendido manual tras cortes de luz",
+        "Los cuellos largos pueden ceder si se doblan en ángulos extremos"
+      ],
+      "analysis": "El foco doble de 20W con pinza resuelve la gran limitación de la mayoría de lámparas de cultivo con clip del mercado: en las marcas genéricas, cuando los LEDs pierden brillo al cabo de dos años, tienes que tirar todo el aparato. SANSI utiliza sus propias bombillas cerámicas desenroscables dentro de cada cabezal, lo que convierte el conjunto en una inversión duradera. Para coleccionistas que tienen dos o tres frascos de vidrio alineados en una balda oscura, poder dirigir un haz a cada urna y ajustar el temporizador a 8 horas en el mismo cable resulta comodísimo.",
+      "queryES": "SANSI foco pinza doble LED 20W",
+      "queryUS": "SANSI 20W gooseneck clip grow light"
+    },
+    {
+      "name": "SANSI Bombilla LED Cultivo 24W E27 Alta Potencia",
+      "badge": "Máxima Cobertura",
+      "bestFor": "Grandes urnas de más de 50 L, estanterías completas o terrarios desérticos",
+      "dimensionsSpec": "Ø 82 × 125 mm · Rosca E27",
+      "materialSpec": "Cerámica de alta conductividad térmica",
+      "ecosystemSpec": "Terrario abierto árido / urna XL",
+      "lightOrMoistureSpec": "4000K Full Spectrum · ~230 PPFD a 30 cm",
+      "priceRange": "30 € – 38 € / $28 – $36",
+      "keySpecs": [
+        "Flujo elevado ideal para iluminación cenital a 50–70 cm",
+        "Cubre un diámetro útil amplio para agrupar varios terrarios bajo un foco",
+        "Espectro equilibrado rico en banda azul y roja útil para fotosíntesis",
+        "Sin parpadeo perceptible (flicker-free)"
+      ],
+      "pros": [
+        "Permite iluminar suculentas en terrario abierto sin etiolación",
+        "Una sola bombilla colgada del techo cubre una mesa entera de frascos"
+      ],
+      "cons": [
+        "Excesiva para un terrario cerrado pequeño: riesgo de algas y estrés térmico",
+        "Emite calor apreciable en la carcasa cerámica (no tocar encendida)"
+      ],
+      "analysis": "La versión de 24W está pensada para distancias mayores o plantas con alta demanda lumínica. En un terrario cerrado húmedo pequeño colocado cerca de esta bombilla, el exceso de fotones provocaría algas verdes en el cristal y quemaduras en el musgo. Sin embargo, cuando la cuelgas a 60 centímetros sobre una mesa con cuatro o cinco terrarios, o cuando mantienes un terrario abierto con Echeverias, Sedum y cactus miniatura en una habitación interior, ofrece la densidad de PPFD necesaria para que las rosetas conserven su color compacto.",
+      "queryES": "SANSI bombilla LED plantas 24W E27",
+      "queryUS": "SANSI 24W grow light bulb E27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-ceramica-coc-sansi",
+      "heading": "Por qué la tecnología cerámica COC de SANSI funciona tan bien en casa.",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bombillas LED de cultivo económicas montan los diodos sobre placas de circuito impreso encapsuladas en plástico o aluminio fino con pequeños ventiladores que acaban haciendo ruido o fallando. SANSI patentó un diseño llamado Chip-on-Ceramic (COC) donde los diodos LED se sueldan directamente sobre un cuerpo de cerámica porosa con ranuras de ventilación pasiva.",
+        "La cerámica disipa el calor por convección natural de forma muy eficiente sin necesidad de piezas móviles. Para un terrario doméstico esto aporta dos ventajas inmediatas: silencio total en salones o despachos y menor caída de rendimiento lumínico tras miles de horas de encendido."
+      ],
+      "bullets": [
+        "Cero ruido mecánico frente a focos con ventilador activo.",
+        "Espectro 4000K con CRI > 90 que no tiñe la estancia de luz morada.",
+        "Lentes ópticas de policarbonato que concentran el haz hacia abajo."
+      ]
+    },
+    {
+      "id": "distancia-y-fotoperiodo-para-terrarios",
+      "heading": "Distancia segura y horas de encendido según el tipo de terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los LEDs emiten mucha menos radiación infrarroja que las antiguas bombillas halógenas, una fuente de 15W o 24W colocada pegada a la tapa de un terrario cerrado actúa como un pequeño invernadero por efecto lupa. Si el interior sube por encima de 28 °C de forma sostenida, los musgos se amarillean y aparece condensación opaca permanente.",
+        "Como norma práctica, mantén la SANSI de 10W a unos 25–30 cm de la tapa en terrarios tropicales con 8 a 9 horas diarias de fotoperiodo. Si usas la de 15W, súbela a 35–45 cm; y reserva la de 24W para alturas superiores a 50 cm o para urnas abiertas de crasas y suculentas."
+      ],
+      "callout": {
+        "label": "Señal de alerta",
+        "text": "Si notas que las puntas del musgo se vuelven blanquecinas o marrones justo en la zona más alta del paisaje, aleja el foco SANSI 10 centímetros adicionales o reduce el temporizador a 8 horas."
+      }
+    },
+    {
+      "id": "donde-colocar-bombillas-sansi-sin-arruinar-decoracion",
+      "heading": "Cómo integrar bombillas E27 SANSI en la decoración del salón.",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente al comprar bombillas de rosca E27 es cómo sujetarlas sin que parezca un montaje industrial. Al utilizar el casquillo estándar europeo/americano E27, puedes enroscar una SANSI 10W o 15W en casi cualquier flexo metálico de diseño nórdico, lámpara de pinza arquitectónica o portalámparas colgante con cable textil.",
+        "Solo debes comprobar dos detalles técnicos antes de elegir la lámpara soporte: que la pantalla no sea completamente cerrada por detrás (la cerámica necesita aire circulando alrededor para disipar calor) y que el brazo soporte al menos 350 gramos en el caso del modelo de 15W o 24W."
+      ]
+    },
+    {
+      "id": "comparativa-sansi-vs-bases-led-integradas",
+      "heading": "SANSI frente a bases LED integradas tipo Hiro Aquatics o Chihiros.",
+      "level": 2,
+      "paragraphs": [
+        "Las bases de madera con poste LED integrado resultan más minimalistas para un solo frasco pequeño sobre la mesilla, pero ofrecen poca flexibilidad si más adelante compras un terrario más alto o quieres iluminar tres urnas a la vez. Los focos y bombillas SANSI destacan por su versatilidad y potencia real.",
+        "Mientras una base USB de 5W apenas aporta luz para musgos y fitonias a 15 centímetros, una SANSI de 10W o 15W permite cultivar especies más exigentes en coloración, como begonias rex mini, Macodes petola o peperomias compactas, a distancias mucho más cómodas para trabajar y observar la urna."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo SANSI comprar según el número y tamaño de tus terrarios.",
+    "paragraphs": [
+      "Si tienes un único terrario cerrado de entre 2 y 12 litros —como un tarro hermético o una esfera mediana— la bombilla SANSI 10W E27 combinada con un flexo abierto y un enchufe temporizador es la compra más sensata y económica. Ofrece luz de sobra sin riesgo de sobrecalentar el vidrio.",
+      "Si estás montando un rincón con dos o tres frascos en una estantería sin lámpara previa, el foco doble de pinza SANSI 20W te resuelve iluminación, sujeción y temporizador en una sola caja, con la tranquilidad de poder cambiar cada bombilla por separado en el futuro. Deja los modelos de 15W y 24W para urnas altas de más de 40 centímetros o terrarios abiertos de suculentas que exigen mayor intensidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se calientan mucho las bombillas cerámicas SANSI?",
+      "answer": "El cuerpo cerámico alcanza temperaturas altas al tacto cuando lleva horas encendido porque su función es extraer el calor de los diodos LED hacia el aire. Por eso deben usarse siempre en portalámparas abiertos ventilados, nunca dentro de tulipas cerradas, y mantenerse a distancia prudente del cristal."
+    },
+    {
+      "question": "¿Puedo usar una bombilla SANSI de 10W dentro de un baño o cocina húmeda?",
+      "answer": "Las bombillas SANSI tienen protección IP20 para interior doméstico normal. Pueden iluminar desde fuera un terrario cerrado sin problema, pero no deben instalarse dentro de urnas húmedas ni recibir salpicaduras directas de agua al pulverizar."
+    },
+    {
+      "question": "¿Cuántas horas al día debo encender la luz SANSI sobre un terrario cerrado?",
+      "answer": "El rango óptimo para terrarios tropicales cerrados con musgos, helechos y fitonias está entre 8 y 10 horas diarias continuas. Superar las 12 horas suele favorecer la aparición de algas verdes en las paredes húmedas del cristal."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "info-071",
+  "slug": "fotografiar-terrarios-con-movil-sin-reflejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Fotografiar Terrarios con el Móvil sin Reflejos en el Vidrio",
+  "metaDescription": "Aprovecha la luz cenital LED del terrario, apaga luces de fondo y controla la exposición para retratos macro impecables.",
+  "primaryKeyword": "como fotografiar terrarios sin reflejos cristal",
+  "secondaryKeywords": [
+    "como fotografiar terrarios sin reflejos cristal guia",
+    "como fotografiar terrarios sin reflejos cristal consejos",
+    "como fotografiar terrarios sin reflejos cristal terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Hiro Aquatics Bamboo Base LED",
+    "Filtro Polarizador CPL Clip Móvil 52mm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cristal Cerrado y Abierto)",
+    "humidityRange": "N/A (Fotografía)",
+    "lightRequirement": "Luz LED cenital + habitación a oscuras",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aprender como fotografiar terrarios sin reflejos cristal con el teléfono móvil, apaga todas las luces de la habitación, cierra persianas y deja encendida únicamente la lámpara LED cenital del propio terrario. Limpia el vidrio exterior con alcohol, bloquea la exposición manualmente bajando el brillo un 20% en la pantalla y coloca la lente perpendicular al cristal o usa un filtro polarizador CPL de clip para anular brillos curvos.",
+  "comparisonTable": {
+    "caption": "Ajustes y soluciones rápidas según el tipo de reflejo en el cristal del terrario.",
+    "headers": [
+      "Problema visual",
+      "Causa principal",
+      "Solución inmediata sin equipo",
+      "Accesorio recomendado"
+    ],
+    "rows": [
+      [
+        "Reflejo de ventanas o lámparas",
+        "Luz ambiental más fuerte que la del frasco",
+        "Apagar luces de sala y cerrar cortinas",
+        "Cortina opaca o cartulina negra"
+      ],
+      [
+        "Silueta del móvil y manos en el vidrio",
+        "Ropa clara y pantalla brillante frente al cristal",
+        "Vestir oscuro y bajar brillo de pantalla",
+        "Paño negro con agujero para lente"
+      ],
+      [
+        "Brillos blancos en cristal curvo",
+        "Rebote angular de la luz LED sobre curva",
+        "Cambiar ángulo 15° o alejar y usar zoom 2x",
+        "Filtro polarizador CPL clip 52 mm"
+      ],
+      [
+        "Plantas quemadas y musgo oscuro",
+        "Exposición automática promedia el fondo negro",
+        "Tocar hoja clara y bajar control de exposición",
+        "Modo Pro / RAW del teléfono"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Filtro Polarizador CPL Clip Móvil 52mm",
+      "badge": "Cero Reflejos Curvos",
+      "bestFor": "Fotografiar frascos cilíndricos, damajuanas y urnas con mucha condensación",
+      "dimensionsSpec": "Rosca universal 52 mm con pinza acolchada",
+      "materialSpec": "Cristal óptico multicapa + aro giratorio de aluminio",
+      "ecosystemSpec": "Compatible con cualquier smartphone y terrario",
+      "lightOrMoistureSpec": "Reduce reflejos especulares girando el aro",
+      "priceRange": "14 € – 22 € / $15 – $25",
+      "keySpecs": [
+        "Pinza adaptable a módulos multicámara actuales",
+        "Aro giratorio fluido para ajustar el grado de polarización",
+        "Satura ligeramente los verdes del musgo de forma natural",
+        "Incluye tapa protectora y paño de microfibra"
+      ],
+      "pros": [
+        "Elimina reflejos imposibles de quitar en tarros redondos",
+        "Mejora el contraste entre rocas, madera y hojas húmedas",
+        "Funciona sin apps externas ni edición compleja"
+      ],
+      "cons": [
+        "Resta alrededor de 1 paso de luz (compénsalo con luz LED)",
+        "Si la funda del móvil es muy gruesa conviene quitarla"
+      ],
+      "analysis": "Los terrarios en frascos cilíndricos o esféricos curvan la luz en todas direcciones, haciendo casi imposible encontrar un ángulo libre de brillos a simple vista. Un filtro polarizador circular (CPL) con pinza de 52 mm permite filtrar los rayos reflejados directamente en el vidrio sin oscurecer el interior iluminado por la lámpara cenital. Basta con colocar la pinza sobre la lente principal o el teleobjetivo 2x del móvil y girar el aro frontal hasta que el reflejo del cristal desaparezca en la pantalla.",
+      "queryES": "filtro polarizador CPL clip movil 52mm",
+      "queryUS": "52mm clip on CPL polarizing lens filter smartphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-fisica-contraste-luminico",
+      "heading": "La regla física básica: ilumina solo el interior del terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Un cristal transparente solo refleja aquello que está más iluminado que lo que hay detrás de él. Si fotografías tu terrario a plena luz del día junto a una ventana o con la lámpara del salón encendida, el vidrio actúa como un espejo y plasma tu sofá, tu ropa y la ventana encima de las fitonias.",
+        "La solución más efectiva es gratuita: fotografía de noche o con las persianas bajadas, apaga todas las bombillas de la habitación y enciende únicamente la pantalla LED situada encima del terrario. Al quedar el interior diez veces más brillante que el cuarto oscuro, el cristal se vuelve ópticamente invisible."
+      ],
+      "bullets": [
+        "Coloca una cartulina o tela negra mate detrás del terrario si la pared es blanca.",
+        "Baja el brillo de la pantalla del teléfono al mínimo para que no se refleje en el vidrio.",
+        "Si usas ropa clara, ponte una sudadera oscura o cubre el móvil con un paño negro."
+      ]
+    },
+    {
+      "id": "distancia-y-lente-teleobjetivo",
+      "heading": "Por qué alejarte y usar el zoom 2x o 3x mejora la nitidez en vidrio curvo.",
+      "level": 2,
+      "paragraphs": [
+        "Acercar el gran angular principal (1x) a cinco centímetros del frasco provoca dos problemas: proyecta la sombra de tu propio cuerpo sobre las plantas y distorsiona la perspectiva curvando las rocas laterales. Además, los frascos redondos actúan como lentes que deforman el enfoque en los bordes.",
+        "Aléjate medio metro del terrario y selecciona la lente teleobjetivo óptica de tu móvil (2x o 3x, evitando el zoom digital excesivo). Al estrechar el ángulo de visión, reduces drásticamente la porción de habitación que puede reflejarse en la superficie curva del cristal y consigues proporciones mucho más naturales y cinematográficas."
+      ]
+    },
+    {
+      "id": "control-exposicion-evitar-hojas-quemadas",
+      "heading": "Ajuste manual de exposición para no quemar las hojas bajo el LED.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando fotografías un terrario iluminado en una habitación oscura, la cámara automática del móvil detecta mucho negro alrededor, sube demasiado la sensibilidad ISO y sobreexpone las hojas superiores bajo el foco LED. El resultado son manchas blancas sin textura en el musgo y grano digital en las sombras.",
+        "Para corregirlo en iOS o Android, pulsa sobre la hoja más iluminada del terrario para fijar el enfoque y desliza el icono del sol hacia abajo entre un 15% y un 25%. Las sombras del sustrato ganarán profundidad, los verdes recuperarán su saturación real y las gotitas de condensación brillarán sin reventar el blanco."
+      ],
+      "callout": {
+        "label": "Tip macro",
+        "text": "Si quieres fotografiar detalles de colémbolos o esporofitos de musgo, limpia primero el exterior del vidrio con alcohol y papel sin pelusa; el enfoque automático suele engancharse a cualquier mota de polvo."
+      }
+    },
+    {
+      "id": "que-hacer-con-condensacion-excesiva",
+      "heading": "Cómo manejar el vaho interior antes de la sesión de fotos.",
+      "level": 2,
+      "paragraphs": [
+        "Un ligero halo de microgotas en la parte superior aporta realismo, pero una pared frontal completamente empañada impide enfocar las plantas. Si tu urna cerrada amaneció muy condensada, destápala entre 10 y 15 minutos antes de hacer las fotos para que se disipe el vaho de la cara delantera.",
+        "En terrarios de boca ancha puedes pasar suavemente un imán limpiacristales limpio o un trozo de papel absorbente sujeto con pinzas largas por el interior del vidrio frontal sin alterar la composición de musgos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar el flash del móvil al fotografiar un terrario cerrado?",
+      "answer": "Nunca. El flash frontal del teléfono rebota directamente contra el cristal creando un destello blanco que arruina toda la fotografía y aplana los volúmenes del paisaje interior. Utiliza siempre luz LED continua situada arriba del frasco."
+    },
+    {
+      "question": "¿Cuál es la mejor hora para fotografiar terrarios sin luz LED propia?",
+      "answer": "A media mañana o media tarde junto a una ventana con luz difusa lateral, colocando el móvil en el mismo lado de la ventana o ligeramente en diagonal y tapando los reflejos traseros con una manta o cartulina oscura."
+    },
+    {
+      "question": "¿Sirve el modo retrato del móvil para hacer fotos a terrarios?",
+      "answer": "Suele fallar con frecuencia porque el software confunde las paredes de vidrio o los bordes curvos del frasco con el fondo y desenfoca parte de las hojas. Es preferible usar el modo Foto estándar con la lente 2x o 3x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

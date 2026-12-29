@@ -1,0 +1,267 @@
+{
+  "id": "tx-141",
+  "slug": "packs-mini-plantas-tropicales-vivas-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "decoracion-y-plantas",
+  "title": "Mejores Packs de Mini Plantas Tropicales Vivas para Terrario Cerrado",
+  "metaDescription": "Cómo elegir lotes de plantas de maceta 5–6 cm (Fittonia, Pilea, Ficus pumila, helechos) que encajen a escala en frascos y urnas.",
+  "primaryKeyword": "pack mini plantas tropicales terrario cerrado",
+  "secondaryKeywords": [
+    "pack mini plantas tropicales terrario cerrado amazon",
+    "pack mini plantas tropicales terrario cerrado precio",
+    "pack mini plantas tropicales terrario cerrado opiniones",
+    "decoracion y plantas interior"
+  ],
+  "amazonBrandsModels": [
+    "DECOALIVE Pack Mini Plantas Interior",
+    "Costa Farms Mini Foliage Pack",
+    "Josh's Frogs Terrarium Plant Kit",
+    "Hirt's Gardens 5 Terrarium Plants"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Luz indirecta media / LED 5000K",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un terrario cerrado pequeño o mediano (3 a 10 litros), el mejor lote es aquel que incluye macetas de 5 a 6 cm de diámetro (2 pulgadas) con especies de crecimiento lento y alta tolerancia a la humedad, como Fittonia, Ficus pumila, Pilea depressa y helechos enanos. En España destaca el pack de DECOALIVE por su envío rápido sin sufrir heladas, mientras que en EE. UU. y Latinoamérica lideran Josh's Frogs (libre de pesticidas) y Costa Farms.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores packs de mini plantas tropicales vivas en Amazon.",
+    "headers": [
+      "Pack / Marca",
+      "Unidades y maceta",
+      "Especies habituales",
+      "Disponibilidad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "DECOALIVE Pack Mini Plantas Interior",
+        "4 a 6 uds · Ø 5,5 cm",
+        "Fittonia, Helecho, Syngonium, Chamaedorea",
+        "Amazon.es (España/UE)",
+        "Frascos de 4 a 8 litros con entrega rápida"
+      ],
+      [
+        "Josh's Frogs Terrarium Plant Kit",
+        "3 a 5 uds · Maceta 2\"–2.5\"",
+        "Ficus pumila, Peperomia, Fittonia, Neoregelia",
+        "Amazon.com (USA)",
+        "Terrarios cerrados exigentes y 100% sin pesticidas"
+      ],
+      [
+        "Costa Farms Mini Foliage Pack",
+        "4 a 6 uds · Maceta 2\" (5 cm)",
+        "Fittonia, Polka Dot, Helecho botón, Pilea",
+        "Amazon.com (USA)",
+        "Principiantes con presupuesto ajustado"
+      ],
+      [
+        "Hirt's Gardens 5 Terrarium Plants",
+        "5 uds · Maceta 2\" (5 cm)",
+        "Selección mixta tropical húmeda",
+        "Amazon.com (USA)",
+        "Urnas medianas y diseños variados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DECOALIVE Pack Mini Plantas de Interior (Maceta 5,5 cm)",
+      "badge": "Mejor en Amazon España",
+      "bestFor": "Compradores en España que buscan plantas vivas recién salidas de vivero sin esperas aduaneras",
+      "dimensionsSpec": "Macetas Ø 5,5 cm · Altura total 8–14 cm",
+      "materialSpec": "Plantas vivas en sustrato de turba/coco",
+      "ecosystemSpec": "Cerrado tropical húmedo",
+      "lightOrMoistureSpec": "Humedad 70–90% · Luz indirecta",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Formato mini real de 5,5 cm compatible con bocas de frasco desde 8 cm",
+        "Embalaje en caja ventilada con sujeción individual de cepellones",
+        "Combinación equilibrada entre porte vertical y tapizante",
+        "Envío directo desde vivero español en 24–72 horas"
+      ],
+      "pros": [
+        "Cepellones jóvenes fáciles de dividir en 2 o 3 esquejes con raíz",
+        "Muy bajo índice de rotura de tallos durante el transporte",
+        "No requiere cuarentena compleja si se lava la raíz antes de plantar"
+      ],
+      "cons": [
+        "La selección exacta varía según temporada (a veces incluye suculentas no aptas para cerrado)",
+        "Solo disponible en mercado europeo"
+      ],
+      "analysis": "El pack de mini plantas de DECOALIVE resuelve el mayor problema al comprar flora para terrarios en España: recibir plantas de tamaño realmente compacto y no macetas de 12 cm imposibles de meter en una botella. Sus tiestos de 5,5 cm permiten introducir el cepellón limpio por cuellos de frasco estrechos usando pinzas largas de aquascaping. En nuestros montajes de prueba, suelen incluir Fittonia albivenis, pequeños helechos Nephrolepis o Pteris y alguna palmera de salón joven (Chamaedorea elegans). Ten en cuenta que, si el lote surtido incluye una planta de porte alto o una crasa, conviene reservarla para maceta abierta y usar dentro del frasco cerrado únicamente las especies de hoja blanda tropical.",
+      "queryES": "DECOALIVE pack mini plantas interior 5.5 cm",
+      "queryUS": "mini tropical terrarium plants 2 inch pack"
+    },
+    {
+      "name": "Josh's Frogs Terrarium Plant Kit (Pack Especies Tropicales)",
+      "badge": "Máxima Calidad Botánica",
+      "bestFor": "Terrarios cerrados de larga duración donde se priorizan especies enanas reales y cero pesticidas",
+      "dimensionsSpec": "Macetas 2\" – 2.5\" (5–6,3 cm)",
+      "materialSpec": "Cultivo controlado en invernadero libre de químicos",
+      "ecosystemSpec": "Cerrado tropical de alta humedad (75–95%)",
+      "lightOrMoistureSpec": "LED 5000K–6500K · Humedad alta constante",
+      "priceRange": "$28 – $38",
+      "keySpecs": [
+        "Selección curada específicamente para microclimas cerrados",
+        "Garantía de ausencia de pesticidas sistémicos peligrosos para colémbolos",
+        "Incluye especies rastreras y epífitas de crecimiento contenido",
+        "Embalaje térmico disponible para envíos en invierno o verano extremo"
+      ],
+      "pros": [
+        "Todas las plantas incluidas toleran el 90 % de humedad sin pudrirse",
+        "No daña la microfauna limpiadora (colémbolos e isópodos)",
+        "Etiquetado individual con nombre científico de cada especie"
+      ],
+      "cons": [
+        "Precio por planta superior a lotes genéricos de supermercado",
+        "Stock intermitente según la estación en Amazon.com"
+      ],
+      "analysis": "Josh's Frogs es una marca especializada en ecosistemas húmedos y se nota en la selección botánica: a diferencia de los lotes genéricos de floristería donde mezclan plantas de interior seco con especies tropicales, aquí cada ejemplar está pensado para vivir bajo cristal cerrado. Sus packs suelen combinar Ficus pumila (ideal para trepar por troncos o rocas), Fittonia enana, Peperomia rotundifolia o pequeñas Begonias. Otro punto crítico a favor es que cultivan sin insecticidas residuales; si introduces colémbolos para controlar el moho en tu terrario eterno, no morirán intoxicados por el sustrato original de la maceta.",
+      "queryES": "plantas tropicales terrario cerrado sin pesticidas",
+      "queryUS": "Josh's Frogs Terrarium Plant Kit"
+    },
+    {
+      "name": "Costa Farms Mini Foliage Indoor Plant Pack (2-Inch)",
+      "badge": "Mejor Relación Cantidad-Precio",
+      "bestFor": "Quienes montan 2 o 3 frascos a la vez en Estados Unidos buscando volumen económico",
+      "dimensionsSpec": "Macetas 2\" (5 cm) · 4 a 6 unidades",
+      "materialSpec": "Follaje tropical joven en fibra de coco",
+      "ecosystemSpec": "Cerrado o semiabierto tropical",
+      "lightOrMoistureSpec": "Luz indirecta media · Humedad 65–85%",
+      "priceRange": "$22 – $29",
+      "keySpecs": [
+        "Macetas estándar de 2 pulgadas fáciles de extraer y dividir",
+        "Hojas de colores contrastados (nervaduras rojas, rosas y verdes)",
+        "Sustrato ligero de vivero fácil de enjuagar bajo el grifo",
+        "Formato ideal para centros de mesa y talleres grupales"
+      ],
+      "pros": [
+        "Excelente precio por unidad cuando compras el lote de 6",
+        "Plantas vigorosas con buen sistema radicular desde el primer día",
+        "Gran contraste cromático con Fittonia y Hypoestes"
+      ],
+      "cons": [
+        "Algunas variedades como Hypoestes phyllostachya crecen rápido y exigen poda",
+        "No siempre especifican de antemano qué 4–6 especies exactas llegarán"
+      ],
+      "analysis": "Costa Farms domina los envíos de mini follaje en Amazon Estados Unidos gracias a su logística directa desde invernaderos en Florida. Sus macetas de 2 pulgadas llegan con plantas jóvenes muy sanas, normalmente con una mezcla de Fittonia, Pilea, helechos suaves y Hypoestes. Para un terrario cerrado pequeño, cada maceta de Costa Farms suele traer dos o tres tallos enraizados que puedes separar suavemente con los dedos al lavar la tierra, duplicando así el número de puntos de plantación. Si te toca una Hypoestes (planta lunares), recuerda pinzar sus puntas cada dos meses para que no toque la tapa del frasco.",
+      "queryES": "mini plantas follaje interior 5 cm terrario",
+      "queryUS": "Costa Farms Mini Foliage 2 inch terrarium plants"
+    },
+    {
+      "name": "Hirt's Gardens 5 Terrarium Plants Collection",
+      "badge": "Gran Variedad de Texturas",
+      "bestFor": "Urnas geométricas y frascos medianos de 5 a 12 litros",
+      "dimensionsSpec": "5 macetas de 2\" (5 cm)",
+      "materialSpec": "Especies seleccionadas para terrario húmedo",
+      "ecosystemSpec": "Cerrado o semicerrado",
+      "lightOrMoistureSpec": "Luz filtrada media · 70–90% HR",
+      "priceRange": "$24 – $32",
+      "keySpecs": [
+        "Incluye siempre 5 texturas distintas (helecho, tapizante, follaje)",
+        "Envío protegido con papel térmico y viruta amortiguadora",
+        "Tamaño compacto listo para trasplantar sin podar raíces",
+        "Compatible con musgo vivo y maderas decorativas"
+      ],
+      "pros": [
+        "Equilibrio visual inmediato entre plantas bajas, medias y frondosas",
+        "Raíces bien hidratadas en el envío",
+        "Buena tasa de supervivencia tras el trasplante inicial"
+      ],
+      "cons": [
+        "Ocasionalmente puede incluir alguna hiedra (Hedera) que requiere poda frecuente",
+        "Solo envío dentro de EE. UU."
+      ],
+      "analysis": "Hirt's Gardens lleva décadas enviando colecciones de 5 mini plantas específicamente etiquetadas para terrarios en Amazon.com. Su punto fuerte es la diversidad morfológica: en una sola caja suelen reunir un helecho pequeño (como Adiantum o Pteris), una planta de nervadura marcada (Fittonia), una rastrera de hoja diminuta (Pilea depressa o Selaginella) y un par de especies de porte medio. Al trabajar con macetas de 5 cm, las raíces ocupan poco volumen y te permiten dejar espacio suficiente entre la capa de drenaje y el cuello de la planta para que el musgo respiratorio luzca limpio.",
+      "queryES": "pack 5 plantas para terrario cerrado",
+      "queryUS": "Hirt's Gardens 5 Terrarium Plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escala-maceta-5-cm",
+      "heading": "Por qué el diámetro de maceta de 5 a 6 cm es la regla de oro.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al montar un primer terrario es comprar plantas estándar de vivero en maceta de 10 o 12 cm. Aunque parezcan pequeñas en una estantería, su cepellón ocupa casi la mitad de un frasco de 4 litros y sus hojas tocan inmediatamente el cristal húmedo, provocando manchas negras y podredumbre.",
+        "Las mini plantas en maceta de 5 a 6 cm (equivalente a 2 pulgadas en Amazon EE. UU.) poseen raíces jóvenes y flexibles de apenas 4 a 6 cm de profundidad. Esto permite asentarlas cómodamente sobre una capa de sustrato de 5 cm sin doblar el tallo y mantener un margen de aire libre de al menos 3 cm respecto a las paredes del recipiente."
+      ],
+      "bullets": [
+        "Frasco de 2 a 4 litros: usa 2 o 3 mini plantas divididas en esquejes pequeños.",
+        "Urna de 5 a 10 litros: un pack completo de 4 a 5 mini plantas cubre todo el paisaje con equilibrio."
+      ]
+    },
+    {
+      "id": "especies-que-sobreviven-cerrado",
+      "heading": "Especies imprescindibles que prosperan en humedad constante.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las plantas etiquetadas como 'mini interior' sobreviven dentro de un ecosistema hermético. Especies como las suculentas, los cactus, los ficus de hoja gruesa o las pileas peperomioides se pudren en cuestión de días cuando la humedad relativa supera el 80 % de forma continua.",
+        "Al revisar la descripción o reseñas de un pack en Amazon, busca siempre que contenga especies de sotobosque tropical: Fittonia albivenis (planta mosaico), Ficus pumila 'Quercifolia' o estándar, Pilea depressa, Selaginella kraussiana, Peperomia rotundifolia y helechos enanos como Nephrolepis exaltata 'Fluffy Ruffles' o Pteris cretica."
+      ],
+      "callout": {
+        "label": "Alerta antes de plantar",
+        "text": "Si tu pack surtido incluye una Echeveria, Haworthia o Aloe, apártala para una maceta de escritorio con tierra arenosa; nunca la metas en un frasco cerrado con helechos o Fittonia."
+      }
+    },
+    {
+      "id": "lavado-raices-aclimatacion",
+      "heading": "Cómo limpiar las raíces al recibir el paquete para evitar plagas.",
+      "level": 2,
+      "paragraphs": [
+        "Los viveros comerciales cultivan las mini plantas en turba muy fertilizada y, en ocasiones, con bolitas de abono de liberación lenta o huevos de mosca del sustrato (Sciaridae). Si introduces ese cepellón tal cual en tu terrario cerrado, el exceso de nitrógeno disparará las algas verdes en el cristal y aparecerán mosquitos diminutos.",
+        "Sumerge el cepellón en un recipiente con agua templada sin cloro y masajea suavemente las raíces con los dedos hasta retirar el 80–90 % de la tierra original. Aprovecha ese momento para separar los tallos individuales si la maceta trae varias plántulas juntas y recorta un tercio de las puntas radiculares más largas para estimular raíces nuevas adaptadas al sustrato del terrario."
+      ]
+    },
+    {
+      "id": "dividir-un-pack-en-varios-terrarios",
+      "heading": "Cómo multiplicar un solo pack de 5 plantas para montar dos o tres frascos.",
+      "level": 2,
+      "paragraphs": [
+        "Un solo lote de 4 a 6 mini macetas suele traer suficiente masa vegetal para montar dos frascos medianos o tres pequeños si aplicas la técnica de división. Plantas como la Fittonia y la Pilea depressa vienen casi siempre con 3 a 5 esquejes independientes en cada tiesto de 5 cm.",
+        "Al separarlos cuidadosamente tras el lavado de raíces, obtienes grupos de una o dos ramitas con raíz propia. En un terrario cerrado, plantar esquejes más pequeños y espaciados da un resultado mucho más natural al cabo de tres meses, ya que el follaje rellena los huecos gradualmente sin ahogarse ni competir por la poca luz interior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de pedir plantas vivas por Amazon.",
+    "paragraphs": [
+      "Revisa siempre la previsión meteorológica de tu zona para los próximos cuatro días antes de pulsar comprar. Las plantas tropicales sufren daños celulares irreversibles por debajo de 4 °C o por encima de 38 °C dentro de una furgoneta de reparto. En invierno, elige vendedores que incluyan bolsa de calor (heat pack) o compra cuando las mínimas nocturnas superen los 7 °C.",
+      "Por último, abre la caja el mismo día de la entrega, pulveriza ligeramente las hojas con agua destilada o filtrada y deja las macetas en un lugar luminoso sin sol directo durante 24 horas para que recuperen la turgencia antes de manipularlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas mini plantas necesito para un terrario de 4 litros?",
+      "answer": "Para un frasco o damajuana de 4 litros bastan 3 mini plantas de maceta de 5 cm, o incluso 2 divididas en varios brotes, combinadas con una porción de musgo vivo para cubrir la base. Llenar demasiado el espacio desde el día uno impide la circulación del aire y dificulta el crecimiento."
+    },
+    {
+      "question": "¿Qué hago si llega alguna hoja doblada o amarilla en el paquete?",
+      "answer": "Es normal tras 48 horas a oscuras en una caja. Usa unas tijeras limpias para cortar desde la base únicamente las hojas rotas, chafadas o amarillentas antes de plantar. Dejar tejido dañado dentro del terrario cerrado favorece la aparición de moho gris (Botrytis)."
+    },
+    {
+      "question": "¿Puedo plantar las mini plantas directamente con su tierra original?",
+      "answer": "No conviene. La tierra de vivero suele contener fertilizantes concentrados que queman el musgo y generan exceso de algas en el vidrio, además de posibles larvas de mosquito del mantillo. Lava siempre la mayor parte del cepellón en agua templada antes de introducirlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plantas-pequenas-terrario-cerrado-principiantes",
+    "cuidados-fittonia-planta-mosaico-terrario-cerrado",
+    "principios-paisajismo-japones-iwagumi-terrarios",
+    "como-crear-profundidad-perspectiva-terrario-pequeno"
+  ]
+}

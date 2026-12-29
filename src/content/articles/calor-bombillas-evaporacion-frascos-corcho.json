@@ -1,0 +1,176 @@
+{
+  "id": "info-064",
+  "slug": "calor-bombillas-evaporacion-frascos-corcho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Efecto del Calor de las Luces LED sobre la Condensación en Frascos",
+  "metaDescription": "Por qué un foco demasiado cercano dispara el empañado continuo y cómo los LEDs de baja temperatura mantienen estable el cristal.",
+  "primaryKeyword": "calor luz led condensacion terrario",
+  "secondaryKeywords": [
+    "calor luz led condensacion terrario guia",
+    "calor luz led condensacion terrario consejos",
+    "calor luz led condensacion terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Hiro Aquatics Bamboo Base LED",
+    "ONF Flat Nano Plus"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical (Frascos y Urnas)",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "LED frío 5000K–6500K a 15–30 cm",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1269,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque los diodos LED emiten mucha menos radiación infrarroja que las bombillas halógenas o incandescentes, el disipador trasero o un foco colocado a menos de 8 cm del tapón calienta la cúpula de aire del frasco. Esa subida de 3 a 6 °C dispara la evaporación del sustrato y provoca condensación permanente o goteo excesivo contra el cristal en cuanto la luz se apaga.",
+  "comparisonTable": {
+    "caption": "Relación entre tipo de lámpara, distancia al cristal y estabilidad de la condensación.",
+    "headers": [
+      "Tipo de iluminación",
+      "Calor irradiado al frasco",
+      "Distancia mínima recomendada",
+      "Efecto en la condensación"
+    ],
+    "rows": [
+      [
+        "Bombilla halógena / incandescente",
+        "Muy alto (infrarrojos)",
+        "No recomendada en cerrados",
+        "Efecto horno y cocción foliar"
+      ],
+      [
+        "Tubo fluorescente compacto (CFL)",
+        "Medio-Alto",
+        "25–35 cm",
+        "Evaporación acelerada por la tarde"
+      ],
+      [
+        "LED integrado sin disipador (pegado)",
+        "Medio por conducción térmica",
+        "Separar o ventilar tapa",
+        "Empañado constante en el tercio superior"
+      ],
+      [
+        "LED cuello de cisne / brazo 5–10 W",
+        "Muy bajo hacia abajo",
+        "15–25 cm sobre la tapa",
+        "Ciclo suave: vaho matinal y cristal limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 5W / 9W",
+      "badge": "Disipación Pasiva",
+      "bestFor": "Frascos con tapón de corcho que necesitan luz estable sin recalentar la cúpula",
+      "dimensionsSpec": "Base bambú 15–20 cm · Brazo regulable en altura",
+      "materialSpec": "Bambú natural + cabezal aluminio disipador",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "LED 6000K espectro completo · 5W–9W",
+      "priceRange": "32 € – 48 € / $34 – $49",
+      "keySpecs": [
+        "Cabezal de aluminio que evacua el calor hacia arriba, lejos del vidrio",
+        "Altura ajustable para alejar el foco entre 10 y 28 cm",
+        "Chip LED de baja emisión térmica frontal",
+        "Base estable compatible con frascos cilíndricos de hasta 18 cm"
+      ],
+      "pros": [
+        "Mantiene el cristal limpio durante las horas centrales del día",
+        "Permite regular la intensidad térmica simplemente girando el brazo",
+        "Acabado decorativo cálido para escritorios y estanterías"
+      ],
+      "cons": [
+        "El diámetro de la base limita el tamaño máximo del recipiente",
+        "No incluye temporizador programable integrado en la versión básica"
+      ],
+      "analysis": "La lámpara con base de bambú de Hiro Aquatics ilustra bien cómo gestionar el calor en terrarios de frasco cerrado. Al incorporar un cuerpo de aluminio en la parte superior del foco y permitir elevar el brazo entre 15 y 25 centímetros sobre el tapón de corcho, el calor generado por el driver y los diodos se disipa en el aire de la habitación en lugar de calentar la masa de aire atrapada dentro del vidrio. Esto permite mantener entre 8 y 10 horas de fotoperiodo diario sin convertir el recipiente en una sauna opaca.",
+      "queryES": "lampara led base madera bambu terrario",
+      "queryUS": "Hiro Aquatics bamboo LED grow light terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-punto-de-rocio-en-frascos-cerrados",
+      "heading": "Física básica: por qué el calor cambia el empañado del vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un frasco sellado con tapón de corcho, la cantidad total de agua es fija, pero su estado cambia según la temperatura del aire. El aire caliente retiene mucho más vapor de agua en suspensión que el aire frío. Cuando una lámpara calienta el interior del terrario aunque sea 4 °C por encima de la temperatura de la habitación, el sustrato húmedo y las hojas transpiran más rápido para saturar ese aire cálido.",
+        "El problema visible ocurre en dos momentos. Mientras la luz está encendida y el vidrio está más frío que el aire interior, el exceso de vapor se condensa en gotas gruesas que impiden ver las plantas. Y cuando el temporizador apaga la luz por la noche, la caída brusca de temperatura obliga a todo ese vapor acumulado a precipitarse de golpe sobre las paredes."
+      ]
+    },
+    {
+      "id": "mitos-sobre-que-los-led-no-calientan",
+      "heading": "El mito de que las luces LED no generan calor.",
+      "level": 2,
+      "paragraphs": [
+        "Es cierto que un LED de 7 W apenas emite radiación infrarroja en el haz de luz frontal comparado con un foco halógeno de 35 W. Sin embargo, los LEDs no son eficientes al 100 %: entre el 50 % y el 65 % de la electricidad que consumen se transforma en calor en la parte trasera de la placa de circuito.",
+        "Si colocas una tira LED adhesiva o una bombilla LED económica pegada directamente sobre el cristal superior o embutida dentro de un tapón de corcho sin disipador de aluminio, ese calor residual se transfiere por conducción directa al vidrio y a la cámara superior del terrario. El resultado es un techo caliente que seca las puntas de las plantas altas mientras empaña la mitad inferior."
+      ],
+      "callout": {
+        "label": "Prueba rápida de distancia",
+        "text": "Coloca la palma de la mano justo encima de la tapa de tu terrario tras 2 horas de luz encendida. Si notas el vidrio tibio al tacto, el foco está demasiado cerca o carece de disipación suficiente."
+      }
+    },
+    {
+      "id": "como-colocar-el-foco-para-un-ciclo-de-condensacion-sano",
+      "heading": "Distancia ideal y cómo ajustar el fotoperiodo sin empañar.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario equilibrado buscas ver una ligera neblina por la mañana o al atardecer y el cristal prácticamente despejado durante el resto del día. Para lograrlo con iluminación artificial, mantén cualquier foco LED de 5 a 12 W a una distancia de entre 15 y 25 centímetros por encima de la tapa de corcho o vidrio.",
+        "También conviene evitar las habitaciones con grandes saltos térmicos junto a ventanas mal aisladas. Si la luz LED calienta ligeramente el frasco y justo detrás hay una corriente fría nocturna, el contraste térmico multiplicará la condensación en la cara orientada a la ventana."
+      ],
+      "bullets": [
+        "Potencia de 5 a 8 W: distancia óptima de 12 a 18 cm sobre frascos pequeños (1 a 4 L).",
+        "Potencia de 10 a 15 W: distancia óptima de 20 a 30 cm sobre urnas medianas (5 a 15 L).",
+        "Fotoperiodo recomendado: 8 a 10 horas continuas con temporizador, nunca 24 horas seguidas."
+      ]
+    },
+    {
+      "id": "ventajas-de-los-drivers-externos-y-cuerpos-de-aluminio",
+      "heading": "Por qué importan el aluminio y el driver externo en LEDs.",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar lámparas para terrarios, fíjate en el material del cabezal. Los modelos con carcasa de plástico cerrado atrapan el calor del transformador interno y lo proyectan hacia abajo, además de acortar la vida útil de los diodos. Las lámparas de brazo con aletas o cuerpo de aluminio mecanizado y transformador externo en el cable mantienen una temperatura superficial muy inferior.",
+        "Si utilizas tapas de corcho con LED integrado por USB, asegúrate de que incluyan un anillo de ventilación regulable o ábrelo un par de milímetros durante las horas de luz para liberar el pequeño exceso de presión térmica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una luz LED para frascos cerrados.",
+    "paragraphs": [
+      "Prioriza luminarias de cuello de cisne o brazo regulable con cabezal metálico frente a focos rígidos que apoyan directamente sobre el cristal. Una potencia real de entre 5 W y 10 W con temperatura de color de 5000K a 6500K es más que suficiente para fitonias, helechos y musgos sin elevar la temperatura interior.",
+      "Combina siempre la lámpara con un enchufe temporizador sencillo para evitar encendidos nocturnos accidentales y mantener un ciclo constante de evaporación y condensación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que el frasco se empañe justo cuando se enciende la luz LED?",
+      "answer": "Sí, es completamente normal durante los primeros 30 a 60 minutos si la luz aporta algo de calor suave: el aire interior se templa antes que las paredes de cristal y el vapor se condensa temporalmente hasta que la temperatura se iguala."
+    },
+    {
+      "question": "¿Puedo usar una bombilla LED doméstica E27 en un flexo de escritorio?",
+      "answer": "Sí, siempre que sea de luz fría o neutra (4000K–6500K), de entre 6 y 10 W reales (unos 700–1000 lúmenes) y la mantengas a unos 20–25 cm del vidrio. Evita bombillas de más de 15 W en flexos cerrados porque acumulan calor."
+    },
+    {
+      "question": "¿Qué hago si el terrario sigue chorreando agua todo el día incluso con el LED apagado?",
+      "answer": "Si gotea de forma continua sin calor externo, el problema no es la lámpara sino un exceso de agua en el sustrato. Destapa el frasco durante 12 a 24 horas y seca el interior del cristal con papel absorbente antes de volver a cerrarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

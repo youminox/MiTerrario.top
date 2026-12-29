@@ -1,0 +1,267 @@
+{
+  "id": "tx-075",
+  "slug": "onf-lighting-terrarios-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-led",
+  "title": "ONF Lighting: Lámparas de Diseño Minimalista para Terrarios",
+  "metaDescription": "Comparativa de la gama ONF (Flat Nano, Flat Nano+ y Mist O): por qué son las favoritas en interiorismo biofílico de alta gama.",
+  "primaryKeyword": "onf lighting lamparas terrarios",
+  "secondaryKeywords": [
+    "onf lighting lamparas terrarios amazon",
+    "onf lighting lamparas terrarios precio",
+    "onf lighting lamparas terrarios opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "ONF Flat Nano+ LED",
+    "ONF Flat Nano Stand",
+    "ONF Mist O Magnetic"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa / Nano Urnas",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "LED ColorFull 4000K–7000K · CRI >90",
+    "difficulty": "Principiante a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 2072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "ONF Lighting se ha consolidado como la marca de referencia en iluminación minimalista para terrarios botánicos y wabi-kusa gracias a su tecnología ColorFull LED (alto índice de reproducción cromática CRI), su disipación de aluminio anodizado sin ventiladores y un diseño limpio que se integra en salones modernos. Si tienes urnas rectangulares sin tapa, el ONF Flat Nano+ ofrece control Bluetooth con amanecer y atardecer; para tarros redondos o cúpulas cloche, el ONF Flat Nano Stand y el foco magnético ONF Mist O son las opciones más versátiles.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama ONF Lighting para terrarios de interior en Amazon.",
+    "headers": [
+      "Modelo ONF",
+      "Sistema de montaje",
+      "Potencia y flujo",
+      "Control y temperatura",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "ONF Flat Nano+ LED",
+        "Pinza lateral para cristal (hasta 8 mm)",
+        "15 W · 1,300 lm",
+        "App Bluetooth + dimmer 7000K",
+        "125 € – 155 € / $129 – $149"
+      ],
+      [
+        "ONF Flat Nano Stand",
+        "Base peana plana de escritorio",
+        "15 W · 1,300 lm",
+        "Control táctil 4 niveles (7000K)",
+        "115 € – 145 € / $119 – $139"
+      ],
+      [
+        "ONF Mist O Magnetic",
+        "Imán / Soporte aro o mesa",
+        "10 W · 500 lm",
+        "Táctil 3 tonos (2700K–7000K)",
+        "75 € – 95 € / $79 – $89"
+      ],
+      [
+        "ONF Flat Nano Clip (Estándar)",
+        "Pinza lateral clásica",
+        "15 W · 1,300 lm",
+        "Dimmer táctil 4 pasos (sin app)",
+        "95 € – 115 € / $99 – $115"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ONF Flat Nano+ LED (Versión Bluetooth)",
+      "badge": "Tope de Gama para Urnas",
+      "bestFor": "Terrarios abiertos, paludarios bajos y wabi-kusa en urnas de cristal de 25 a 45 cm",
+      "dimensionsSpec": "23 × 14 × 21.5 cm · Pinza cristal 5–8 mm",
+      "materialSpec": "Aluminio anodizado mate + difusor óptico",
+      "ecosystemSpec": "Wabi-Kusa / Nano terrario abierto o semiabierto",
+      "lightOrMoistureSpec": "15 W · 1,300 lm · 7000K ColorFull LED · App ONF Link",
+      "priceRange": "125 € – 155 € / $129 – $149",
+      "keySpecs": [
+        "Control completo mediante app Bluetooth ONF Link (temporizador y rampas)",
+        "Simulación gradual de amanecer y atardecer que evita sobresaltos lumínicos",
+        "Brazo giratorio de 360° y altura regulable en aluminio sólido",
+        "Espectro ColorFull optimizado para resaltar rojos, cobres y verdes profundos"
+      ],
+      "pros": [
+        "Acabado de aluminio premium sin plásticos baratos ni cables visibles toscos",
+        "Elimina la necesidad de enchufes temporizadores externos gracias a la app",
+        "Potencia sobrada para plantas tapizantes exigentes y *Begonia* botánicas"
+      ],
+      "cons": [
+        "La pinza requiere borde de vidrio plano de hasta 8 mm (no sirve en tarros redondos)",
+        "Precio elevado frente a focos LED genéricos sin espectro calibrado"
+      ],
+      "analysis": "El ONF Flat Nano+ lleva años siendo el estándar visual en estudios de paisajismo botánico y acuarismo de diseño. Su virtud principal frente a lámparas económicas no es solo la potencia (15 W reales con 1,300 lúmenes muy concentrados), sino la fidelidad cromática de sus diodos ColorFull LED: bajo su haz, las venas rosadas de una *Fittonia*, los tonos cobrizos de *Marcgravia* o el terciopelo verde de *Leucobryum* lucen saturados sin artificialidad violácea. La versión Plus añade conectividad Bluetooth para programar rutinas de encendido gradual de 8 o 9 horas, permitiendo además limitar la intensidad máxima al 40 % o 60 % si cultivas musgos de sombra.",
+      "queryES": "ONF Flat Nano Plus LED terrario",
+      "queryUS": "ONF Flat Nano+ LED aquarium terrarium light"
+    },
+    {
+      "name": "ONF Flat Nano Stand (Con Peana Base)",
+      "badge": "Ideal Tarros y Cloches",
+      "bestFor": "Terrarios cerrados en frasco apotecario, damajuanas y cúpulas cloche",
+      "dimensionsSpec": "Base 24 × 17 cm · Altura total ~33 cm",
+      "materialSpec": "Base metálica pesada + cuerpo aluminio anodizado",
+      "ecosystemSpec": "Cerrado tropical / Semiabierto en frasco",
+      "lightOrMoistureSpec": "15 W · 1,300 lm · 7000K · Dimmer táctil 4 niveles",
+      "priceRange": "115 € – 145 € / $119 – $139",
+      "keySpecs": [
+        "Base plana estable donde apoyar directamente tarros de hasta 17 cm",
+        "Cabezal orientable para centrar el haz sobre recipientes redondos",
+        "Regulación táctil en 4 escalones (25 %, 50 %, 75 %, 100 %)",
+        "Memoria de intensidad compatible con temporizador de enchufe externo"
+      ],
+      "pros": [
+        "No necesita borde recto donde sujetar pinzas: compatible con cualquier frasco",
+        "Mantiene la misma óptica de alta gama que el Flat Nano de pinza",
+        "Disipación pasiva silenciosa apta para dormitorios y despachos"
+      ],
+      "cons": [
+        "No incluye Bluetooth en la versión Stand estándar (requiere enchufe horario)",
+        "La altura fija de la columna limita tarros muy altos de más de 30 cm"
+      ],
+      "analysis": "Cuando trabajas con recipientes cerrados de vidrio soplado —como tarros apotecarios, botellas o cúpulas cloche—, no tienes un borde plano donde apretar una pinza. El ONF Flat Nano Stand resuelve ese límite integrando una peana sólida y minimalista sobre la que descansa directamente el terrario. Su regulador táctil de cuatro niveles resulta clave en recipientes cerrados: al colocar el cabezal cerca de la tapa de cristal, el nivel al 50 % o 75 % suele entregar exactamente los 1,500–2,500 lux óptimos para musgos sin sobrecalentar el vidrio.",
+      "queryES": "ONF Flat Nano Stand base LED terrario",
+      "queryUS": "ONF Flat Nano Stand LED terrarium plant light"
+    },
+    {
+      "name": "ONF Mist O Magnetic (Foco Compacto)",
+      "badge": "Más Versátil y Discreto",
+      "bestFor": "Microterrarios, tapas metálicas o metálicas-magnéticas y estanterías pequeñas",
+      "dimensionsSpec": "Disco de 12.2 cm diámetro × 2.5 cm grosor",
+      "materialSpec": "Aluminio anodizado + base magnética integrada",
+      "ecosystemSpec": "Cerrado tropical / Microterrarios / Wabi-Kusa",
+      "lightOrMoistureSpec": "10 W · 500 lm · 3 temperaturas (2700K / 4000K / 7000K)",
+      "priceRange": "75 € – 95 € / $79 – $89",
+      "keySpecs": [
+        "Fijación magnética ultracompacta para tapas o soportes metálicos",
+        "Selector táctil de 3 temperaturas de color (cálida, neutra, fría)",
+        "4 niveles de brillo por pulsación con alimentación USB-C",
+        "Posibilidad de combinar con el soporte de mesa ONF Mist O Stand"
+      ],
+      "pros": [
+        "Permite elegir 4000K cálido-neutro para integrarse con la luz del salón",
+        "Tamaño diminuto que desaparece visualmente sobre el terrario",
+        "Excelente relación diseño-precio dentro de la marca ONF"
+      ],
+      "cons": [
+        "Sus 500 lúmenes se quedan cortos para urnas grandes de más de 30 cm",
+        "No incluye el brazo de pie en el paquete básico del disco magnético"
+      ],
+      "analysis": "El ONF Mist O es la respuesta de la marca a quienes buscan iluminar microterrarios de 1 a 4 litros o estanterías estrechas sin instalar un brazo metálico alto. Este disco de apenas 2.5 centímetros de grosor se adhiere magnéticamente bajo una balda metálica, sobre una tapa de acero o acoplado a su peana auxiliar. Su gran ventaja diferencial frente al Flat Nano es el selector de temperatura de color en tres pasos (2700K, 4000K y 7000K): por la noche puedes bajar la intensidad a un tono cálido de 2700K que convierte el terrario en una lámpara ambiental de mesilla sin estresar las plantas.",
+      "queryES": "ONF Mist O Magnetic LED terrario",
+      "queryUS": "ONF Mist O Magnetic LED plant light"
+    },
+    {
+      "name": "ONF Flat Nano Clip (Edición Clásica)",
+      "badge": "Alternativa Sin App",
+      "bestFor": "Usuarios que prefieren un enchufe temporizador clásico frente a apps Bluetooth",
+      "dimensionsSpec": "23 × 14 × 21.5 cm · Pinza cristal 5–8 mm",
+      "materialSpec": "Aluminio anodizado + LED ColorFull",
+      "ecosystemSpec": "Wabi-Kusa / Nano urna abierta",
+      "lightOrMoistureSpec": "15 W · 1,300 lm · 7000K · Dimmer táctil",
+      "priceRange": "95 € – 115 € / $99 – $115",
+      "keySpecs": [
+        "Mismo chasis, óptica y potencia exacta que el Flat Nano+",
+        "Regulación directa en el cuerpo mediante botón capacitivo",
+        "Retiene el último brillo seleccionado tras cortes de corriente",
+        "Menor coste al prescindir del módulo Bluetooth"
+      ],
+      "pros": [
+        "Ahorra entre 25 y 35 euros manteniendo exactamente la misma luz",
+        "Cero dependencias de actualizaciones de app móvil a largo plazo",
+        "Fiabilidad mecánica total con cualquier temporizador horario"
+      ],
+      "cons": [
+        "Sin rampa progresiva de amanecer ni atardecer automático",
+        "Misma limitación de pinza exclusiva para bordes rectos de cristal"
+      ],
+      "analysis": "Si valoras la estética y la reproducción de color del ONF Flat Nano+ pero no necesitas controlar el terrario desde el teléfono, la versión clásica con botón táctil ofrece idéntico rendimiento lumínico por menos dinero. Al conservar en memoria el nivel de brillo elegido cuando se corta la corriente, funciona a la perfección conectada a un enchufe inteligente Wi-Fi o a un programador mecánico de diez euros.",
+      "queryES": "ONF Flat Nano LED pinza",
+      "queryUS": "ONF Flat Nano LED clip light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-colorfull-led-cri",
+      "heading": "Qué diferencia al espectro ColorFull LED de un foco doméstico.",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier bombilla LED doméstica de 6000K puede mantener viva una planta de terrario básica, pero muchas veces apaga los matices del follaje dejando un aspecto verdoso plano o amarillento. ONF Lighting diseña sus matrices con tecnología ColorFull LED de alto índice de reproducción cromática (CRI superior a 90), reforzando longitudes de onda específicas en los picos azul, verde y rojo profundo.",
+        "En un terrario botánico rico en texturas —donde conviven musgos esmeralda, hojas aterciopeladas oscuras de *Anthurium* o *Begonia*, venas fucsias de *Fittonia* y piedras ocres tipo Dragon Stone—, esa riqueza espectral marca la diferencia entre una urna que parece un experimento de laboratorio y una pieza viva de interiorismo."
+      ],
+      "bullets": [
+        "Temperatura de 7000K en la serie Flat Nano para blancos cristalinos sin tinte amarillo.",
+        "Disipación térmica por cuerpo completo de aluminio sin zumbidos ni ventiladores.",
+        "Difusor translúcido que suaviza el deslumbramiento si el terrario está a la altura de los ojos."
+      ]
+    },
+    {
+      "id": "flat-nano-plus-vs-mist-o",
+      "heading": "Flat Nano+ frente a Mist O: cuál encaja en tu espacio.",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre la familia Flat Nano y el compacto Mist O depende directamente de la geometría y el volumen de tu terrario. El Flat Nano (en versiones Clip o Stand) entrega 1,300 lúmenes a 15 W: es una fuente intensa pensada para cubrir áreas de 25 a 45 cm de lado o atravesar tapas gruesas de vidrio en frascos medianos de hasta 12 litros.",
+        "El Mist O, con 10 W y 500 lúmenes, está optimizado para microterrarios de sobremesa, bolas de cristal pequeñas o montajes wabi-kusa en cuencos bajos de 15 a 20 cm. Su punto fuerte es la versatilidad de instalación magnética bajo estanterías de madera (usando la placa metálica adhesiva incluida) y la posibilidad de cambiar a luz cálida de 2700K."
+      ],
+      "callout": {
+        "label": "Precaución térmica en terrarios cerrados",
+        "text": "Aunque los LEDs de ONF son muy eficientes, el bloque de aluminio del Flat Nano alcanza unos 40–45 °C tras horas encendido al 100 %. Deja siempre al menos 8 a 12 cm de aire libre entre el cabezal LED y la tapa de vidrio de un terrario cerrado para no recalentar el microclima interno."
+      }
+    },
+    {
+      "id": "ajuste-brillo-y-fotoperiodo",
+      "heading": "Cómo regular potencia y horas de luz para evitar algas en el vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes al estrenar una lámpara potente como la ONF Flat Nano+ es dejarla al 100 % durante doce horas seguidas sobre un terrario cerrado pequeño. Ese exceso de energía dispara rápidamente la aparición de algas verdes en las caras húmedas del cristal y sobre las puntas del musgo.",
+        "Para empezar con seguridad, programa un fotoperiodo de 8 horas diarias e inicia al 50 % de intensidad (niveles 2 o 3 en la versión táctil). Observa la respuesta de las plantas durante tres semanas: si los brotes nuevos de *Fittonia* o *Ficus* salen compactos y con color intenso, mantén ese ajuste; solo sube al 75 % si notas tallos alargándose hacia arriba."
+      ]
+    },
+    {
+      "id": "estetica-biofilica-hogar",
+      "heading": "Por qué ONF domina en proyectos de interiorismo biofílico.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las barras LED industriales con carcasas de plástico negro y cables colgantes, ONF concibe sus lámparas como objetos de diseño industrial escandinavo-asiático. Los acabados en aluminio cepillado, plata mate o negro satinado dialogan con mesas de madera, estanterías metálicas y cerámica artesanal.",
+        "Además, el sistema de giro de 360 grados en el brazo del Flat Nano permite apartar el cabezal hacia un lado en un segundo cuando necesitas abrir la tapa para podar o pulverizar, devolviéndolo exactamente a su posición original sin desajustar el enfoque."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra rápida dentro del catálogo de ONF Lighting.",
+    "paragraphs": [
+      "Elige ONF Flat Nano+ (o Flat Nano Clip si prefieres enchufe temporizador) cuando montes terrarios abiertos o wabi-kusa en urnas cúbicas o rectangulares de cristal sin marco. Si trabajas con tarros apotecarios cerrados o cúpulas cloche sin borde recto, ve directo al ONF Flat Nano Stand con base integrada.",
+      "Reserva el ONF Mist O Magnetic para microterrarios compactos en mesitas auxiliares, escritorios pequeños o estanterías donde quieras ocultar el punto de luz bajo una balda y disfrutar de luz cálida ambiental por la noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el ONF Flat Nano+ encima de un terrario cerrado con tapa de vidrio?",
+      "answer": "Sí, pero ten en cuenta que la pinza del Flat Nano+ solo sujeta bordes verticales de cristal abierto. Para un tarro cerrado con tapa, necesitarás la versión ONF Flat Nano Stand con base plana o colocar el foco de pinza sujeto a una urna o soporte auxiliar junto al tarro."
+    },
+    {
+      "question": "¿La app Bluetooth de ONF Flat Nano+ funciona sin internet?",
+      "answer": "Sí. La conexión se realiza directamente por Bluetooth de corto alcance entre tu teléfono y la lámpara para configurar horarios y porcentajes de brillo. Una vez guardada la programación, la lámpara ejecuta el ciclo diario de forma autónoma sin necesidad de tener el móvil cerca."
+    },
+    {
+      "question": "¿Es resistente al agua y a la humedad ambiental el ONF Mist O?",
+      "answer": "Resiste sin problemas la humedad ambiental normal de una habitación y salpicaduras accidentales leves al pulverizar cerca, pero no es sumergible ni está diseñado para instalarse dentro de un terrario cerrado con condensación constante al 95 %."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "info-095",
+  "slug": "como-leer-condensacion-cristal-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Cómo Leer la Condensación del Cristal de tu Terrario (Regla Práctica)",
+  "metaDescription": "Aprende a distinguir el vaho sano matutino del goteo excesivo las 24 horas y ajusta la humedad en 10 minutos.",
+  "primaryKeyword": "condensacion cristal terrario normal o exceso",
+  "secondaryKeywords": [
+    "condensacion cristal terrario normal o exceso guia",
+    "condensacion cristal terrario normal o exceso consejos",
+    "condensacion cristal terrario normal o exceso terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Govee H5074 / H5100 Mini Termohigrómetro",
+    "ThermoPro TP49 Mini Higrómetro"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical (Eterno)",
+    "humidityRange": "75% – 90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La condensación en un terrario cerrado es normal cuando aparece como un vaho fino en una parte del cristal por la mañana o al anochecer y se aclara durante las horas centrales del día. Si el vidrio permanece completamente opaco con gotas gruesas que resbalan las 24 horas, hay exceso de agua y debes ventilar; si pasan dos días sin rastro de vaho y el sustrato se ve claro, falta humedad.",
+  "comparisonTable": {
+    "caption": "Diagnóstico visual rápido según el patrón de condensación en las paredes de vidrio.",
+    "headers": [
+      "Estado del cristal",
+      "Qué significa",
+      "Humedad estimada",
+      "Riesgo para las plantas",
+      "Acción en 10 minutos"
+    ],
+    "rows": [
+      [
+        "Vaho ligero parcial (1–2 caras) al amanecer/anochecer",
+        "Ciclo hídrico equilibrado",
+        "75% – 88% HR",
+        "Ninguno (punto óptimo)",
+        "No tocar; mantener cerrado"
+      ],
+      [
+        "Gotas grandes cubriendo el 100% todo el día",
+        "Saturación excesiva de agua",
+        "> 95% HR constante",
+        "Moho blanco, pudrición de raíces",
+        "Destapar 2–4 horas y secar vidrio con papel"
+      ],
+      [
+        "Cero vaho durante 48–72 horas seguidas",
+        "Déficit de agua o fuga en tapa",
+        "< 65% HR",
+        "Musgo crujiente y hojas marchitas",
+        "Pulverizar 3–5 veces con agua destilada"
+      ],
+      [
+        "Condensación solo en un lado del frasco",
+        "Diferencia térmica por ventana o LED",
+        "75% – 85% HR",
+        "Bajo (efecto normal de pared fría)",
+        "Girar el frasco 180° cada dos semanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 / H5100 Mini Termohigrómetro Bluetooth",
+      "badge": "Lectura sin Abrir el Frasco",
+      "bestFor": "Monitorizar humedad y temperatura en el móvil sin romper el sello",
+      "dimensionsSpec": "3.6 × 3.6 × 1.6 cm (ultracompacto)",
+      "materialSpec": "Carcasa ABS compacta con sensor suizo Sensirion",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "Rango 0–99% HR · Precisión ±3% HR",
+      "priceRange": "14 € – 19 € / $14 – $18",
+      "keySpecs": [
+        "Registro histórico de humedad y temperatura en app por Bluetooth",
+        "Tamaño diminuto fácil de ocultar detrás de una roca o tronco",
+        "Sensor de respuesta rápida a cambios de ventilación",
+        "Alertas configurables si la humedad cae por debajo del 70%"
+      ],
+      "pros": [
+        "Permite comprobar datos exactos sin destapar el terrario",
+        "Las gráficas muestran cuándo ocurre el pico de condensación diaria",
+        "Ayuda a detectar si una lámpara LED está calentando de más"
+      ],
+      "cons": [
+        "No debe mojarse directamente al pulverizar agua",
+        "Requiere pila de botón cada 6–12 meses"
+      ],
+      "analysis": "Aprender a leer el cristal a ojo lleva unas semanas, y un mini sensor como el Govee H5074/H5100 acorta esa curva de aprendizaje al instante. Al ocultarlo en la parte trasera del paisaje, puedes ver desde el teléfono si ese vaho ligero corresponde a un saludable 82% HR o si el frasco está rozando el 98% por exceso de agua o calor. Es especialmente útil durante los primeros 15 días de estabilización.",
+      "queryES": "Govee mini termohigrometro bluetooth H5074 H5100",
+      "queryUS": "Govee Mini Hygrometer Thermometer Bluetooth"
+    },
+    {
+      "name": "ThermoPro TP49 Mini Higrómetro Digital",
+      "badge": "Pantalla Directa Económica",
+      "bestFor": "Comprobar de un vistazo temperatura y humedad en terrarios medianos",
+      "dimensionsSpec": "5.5 × 6.6 × 1.5 cm",
+      "materialSpec": "Plástico ABS con soporte abatible e imán trasero",
+      "ecosystemSpec": "Cerrado tropical / Abierto",
+      "lightOrMoistureSpec": "Rango 10–99% HR · Actualización cada 10 segundos",
+      "priceRange": "10 € – 14 € / $10 – $13",
+      "keySpecs": [
+        "Números grandes legibles a través del cristal",
+        "Indicador de confort en pantalla",
+        "Funciona con una pila AAA estándar",
+        "Lectura rápida de temperatura en °C y °F"
+      ],
+      "pros": [
+        "Muy barato y sin necesidad de aplicaciones móviles",
+        "Ideal para colocar junto al terrario o dentro de urnas grandes",
+        "Pila AAA fácil de conseguir"
+      ],
+      "cons": [
+        "Algo grande para frascos pequeños de menos de 3 litros",
+        "Sin memoria histórica ni alertas"
+      ],
+      "analysis": "Si prefieres no depender del móvil y tienes un terrario de más de 5 litros o una urna geométrica, el ThermoPro TP49 ofrece una lectura continua y fiable a un precio mínimo. Su tamaño algo mayor lo hace menos discreto en tarros diminutos, pero resulta muy práctico para vigilar la temperatura ambiente de la habitación justo al lado del cristal.",
+      "queryES": "ThermoPro TP49 mini higrometro digital",
+      "queryUS": "ThermoPro TP49 Digital Hygrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-ciclo-agua-cristal",
+      "heading": "Por qué aparece vaho en el cristal: el ciclo del agua en miniatura.",
+      "level": 2,
+      "paragraphs": [
+        "La condensación no es un defecto ni un síntoma automático de problema; es la prueba visual de que tu terrario está vivo y reciclando su propia agua. Durante el día, las raíces absorben humedad del sustrato y las hojas la liberan en forma de vapor mediante la transpiración, sumándose a la evaporación directa del musgo.",
+        "Cuando la temperatura de la habitación baja al caer la tarde o cuando el aire cálido interior choca con una pared de vidrio más fría, ese vapor pasa de gas a microgotas líquidas sobre el cristal. Al día siguiente, al subir unos grados la temperatura ambiental o encenderse la luz LED, gran parte de ese vaho vuelve a evaporarse y cae en forma de lluvia fina hacia el sustrato."
+      ],
+      "bullets": [
+        "Es completamente normal ver niebla ligera entre las 7:00 y las 10:00 de la mañana.",
+        "Es normal que se condense más humedad en la cara del frasco orientada hacia la ventana fría.",
+        "No es normal que el cristal parezca un espejo opaco durante todo el mediodía."
+      ]
+    },
+    {
+      "id": "regla-practica-tres-escenarios",
+      "heading": "La regla práctica para leer el cristal en 10 segundos.",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si debes intervenir o dejar el frasco tranquilo, aplica la regla de las tres observaciones a mediodía (entre las 13:00 y las 16:00, con la luz habitual encendida). En un terrario sano, a esa hora al menos el 70% de la superficie del vidrio debe estar transparente y permitir ver con nitidez las hojas.",
+        "Si a mediodía sigue habiendo gotas gruesas que resbalan por todas las paredes, el ecosistema está sobresaturado. Por el contrario, si tras dos mañanas seguidas no aparece ni un halo tenue de vaho en ningún punto del vidrio y el color del sustrato pasa de marrón oscuro a grisáceo claro, el frasco ha perdido humedad."
+      ],
+      "callout": {
+        "label": "No confundas condensación lateral con exceso",
+        "text": "Si el terrario está cerca de una ventana o pared exterior fría en invierno, es habitual que solo esa cara tenga vaho continuo mientras el resto está despejado. Antes de destapar, gira el frasco media vuelta para confirmar si el agua realmente sobra."
+      }
+    },
+    {
+      "id": "como-corregir-exceso-humedad",
+      "heading": "Cómo corregir el exceso de condensación en 10 minutos (sin desestabilizarlo).",
+      "level": 2,
+      "paragraphs": [
+        "Cuando detectes goteo constante las 24 horas, el peor error es dejar el terrario abierto varios días seguidos, porque puedes secar de golpe las puntas del musgo. El método controlado consiste en destapar el recipiente durante dos a cuatro horas en una habitación ventilada sin sol directo.",
+        "Mientras está abierto, seca el interior de las paredes con un paño limpio o papel absorbente enrollado en unas pinzas largas para retirar físicamente el agua sobrante sin esperar a que toda salga por evaporación. Vuelve a cerrar el frasco y observa el comportamiento a la mañana siguiente: si sigue goteando en exceso, repite una sesión corta de dos horas."
+      ]
+    },
+    {
+      "id": "ajustes-estacionales-invierno-verano",
+      "heading": "Por qué cambia la condensación entre invierno y verano.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario que pasó todo el verano completamente nítido puede amanecer cubierto de vaho en noviembre sin que hayas añadido ni una gota de agua. Esto ocurre porque la condensación depende del contraste térmico entre el interior del frasco y el aire de la sala: en invierno la calefacción se apaga por la noche y el cristal se enfría rápido.",
+        "Mientras el agua no se acumule encharcando la capa inferior de grava ni aparezca moho blanco sobre el musgo, ese aumento puntual de vaho invernal es inofensivo. En verano, en cambio, vigila que el calor de la habitación no eleve demasiado la temperatura interna junto a ventanas soleadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que las hojas toquen el cristal cuando hay condensación?",
+      "answer": "Sí. Aunque la condensación en el cristal sea normal y sana, las hojas de fitonia, begonia o helecho que permanecen pegadas a esa película de agua sufren maceración y acaban pudriéndose. Poda los brotes que toquen el vidrio."
+    },
+    {
+      "question": "¿Por qué mi terrario recién montado tiene muchísima condensación la primera semana?",
+      "answer": "Durante los primeros 7 a 15 días el sustrato fresco, las piedras húmedas y el musgo liberan el exceso de agua del montaje hasta alcanzar el equilibrio. Es el periodo normal de ajuste: destapa 1 o 2 horas al día si gotea mucho hasta estabilizarlo."
+    },
+    {
+      "question": "¿La condensación excesiva siempre significa que regué demasiado?",
+      "answer": "Casi siempre sí, pero también puede deberse a que el terrario recibe luz solar directa o tiene una lámpara LED demasiado cerca. El calor dispara la evaporación interna y hace que el cristal sude aunque el volumen total de agua sea correcto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

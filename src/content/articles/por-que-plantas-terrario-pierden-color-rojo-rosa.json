@@ -1,0 +1,173 @@
+{
+  "id": "info-145",
+  "slug": "por-que-plantas-terrario-pierden-color-rojo-rosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Por Qué las Plantas de mi Terrario Pierden el Color Rojo o Rosa",
+  "metaDescription": "Relación entre intensidad lumínica, antocianinas y temperatura de color para recuperar la pigmentación viva.",
+  "primaryKeyword": "plantas terrario pierden color rojo rosa",
+  "secondaryKeywords": [
+    "plantas terrario pierden color rojo rosa guia",
+    "plantas terrario pierden color rojo rosa consejos",
+    "plantas terrario pierden color rojo rosa terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Semicerrado",
+    "humidityRange": "70–88% HR",
+    "lightRequirement": "LED Full Spectrum 4000K-6500K (1500–3000 lux)",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las plantas de terrario como fitonias rosas, begonias rex, alternantheras o cryptanthus pierden sus tonos rojos, púrpuras o rosados y se vuelven verdes por una razón fisiológica directa: falta de intensidad lumínica o espectro incompleto. Cuando la luz cae por debajo de su umbral, la planta reduce la producción de pigmentos protectores (antocianinas) y aumenta la síntesis de clorofila verde para capturar cada fotón disponible.",
+  "comparisonTable": {
+    "caption": "Causas frecuentes de pérdida de pigmentación roja/rosa y soluciones técnicas.",
+    "headers": [
+      "Síntoma en la Hoja",
+      "Causa Principal",
+      "Parámetro Desajustado",
+      "Solución Práctica"
+    ],
+    "rows": [
+      [
+        "Hojas nuevas salen totalmente verdes o muy pálidas",
+        "Luz insuficiente (< 800 lux)",
+        "Baja producción de antocianinas",
+        "Acercar LED Full Spectrum (1.800–3.000 lux, 10–12 h/día)"
+      ],
+      [
+        "Venas rosas se atenúan y tallos se estiran (etiolación)",
+        "Espectro pobre o distancia excesiva a la ventana",
+        "Falta de longitudes azul/roja útiles",
+        "Usar foco 4000K–6500K CRI >85 a 15–25 cm de la tapa"
+      ],
+      [
+        "Color apagado pese a luz decente + crecimiento lento",
+        "Exceso de nitrógeno o sustrato agotado",
+        "Desequilibrio nutricional / pH",
+        "Renovar capa superior con mezcla aireada baja en nitrógeno"
+      ],
+      [
+        "Manchas marrones o bordes quemados al subir la luz",
+        "Cambio brusco o sol directo a través del vidrio",
+        "Estrés térmico (> 30 °C en urna)",
+        "Aumentar horas de LED gradualmente, nunca sol directo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Lámpara LED Cultivo Full Spectrum 10W–15W (Pinza o Bombilla E27)",
+      "badge": "Solución Lumínica",
+      "bestFor": "Devolver la pigmentación roja y rosa a fitonias, begonias y bromelias en terrarios de interior",
+      "dimensionsSpec": "10W (900 lm) o 15W (1350 lm) · Espectro completo 4000K natural",
+      "materialSpec": "Cuerpo cerámico patentado con alta disipación térmica",
+      "ecosystemSpec": "Cerrado tropical, semicerrado y wabi-kusa",
+      "lightOrMoistureSpec": "CRI ~95 · PPFD alto a 20–35 cm sin calentar en exceso el vidrio",
+      "priceRange": "22 € – 34 € / $20 – $32",
+      "keySpecs": [
+        "Luz blanca natural 4000K agradable para el salón (sin tono morado artificial)",
+        "Índice de reproducción cromática CRI 95 que realza rojos y púrpuras reales",
+        "Tecnología cerámica que evita sobrecalentar la tapa del terrario",
+        "Ideal para fotoperiodos constantes de 10 a 12 horas con temporizador"
+      ],
+      "pros": [
+        "Recupera el color vivo de fitonias y begonias en 3–5 semanas",
+        "No distorsiona la estética decorativa de la habitación",
+        "Muy bajo consumo eléctrico y larga vida útil"
+      ],
+      "cons": [
+        "La versión bombilla E27 requiere un flexo o portalámparas aparte",
+        "A menos de 10 cm de distancia puede ser demasiado intensa para musgos"
+      ],
+      "analysis": "Cuando un terrario se ubica en una estantería o rincón interior lejos de la ventana, la luz ambiental que percibe el ojo humano resulta engañosa: lo que parece una sala luminosa apenas entrega 300 lux a las plantas, insuficiente para sostener pigmentos rojos. Las lámparas LED Full Spectrum de SANSI (10W o 15W en 4000K) entregan radiación fotosintéticamente activa real con un índice CRI cercano a 95, lo que estimula la síntesis de antocianinas sin teñir la habitación de luz púrpura. Colocada a unos 20–30 cm por encima del frasco durante 10 horas al día, detiene la etiolación y devuelve el contraste rojo o rosa intenso en los brotes nuevos.",
+      "queryES": "SANSI lampara LED cultivo plantas 10W 15W espectro completo",
+      "queryUS": "SANSI grow light 10W 15W full spectrum 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biologia-del-color-clorofila-vs-antocianinas",
+      "heading": "Clorofila frente a antocianinas: por qué la planta se vuelve verde.",
+      "level": 2,
+      "paragraphs": [
+        "El color rojo, rosa o púrpura de especies populares de terrario —como Fittonia albivenis 'Red Anne', Hypoestes phyllostachya, Begonia rex o Alternanthera reineckii mini— no es un mero adorno: proviene de pigmentos llamados antocianinas. En la naturaleza, estos pigmentos actúan como filtro solar para proteger los cloroplastos del exceso de radiación y mejorar el aprovechamiento de la luz en sotobosques moteados.",
+        "Cuando metemos la planta en un rincón poco iluminado dentro de casa, la prioridad biológica cambia de inmediato. Para no morir de hambre energética, la planta deja de invertir energía en fabricar antocianinas y multiplica la clorofila verde en sus hojas nuevas, volviéndose más oscura o completamente verde."
+      ]
+    },
+    {
+      "id": "intensidad-luminica-y-espectro-adecuado",
+      "heading": "Cuánta luz necesitan realmente y qué temperatura de color funciona.",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener venas rosas intensas o follaje rojo vivo dentro de un terrario cerrado, la mayoría de especies pigmentadas requieren entre 1.500 y 3.000 lux durante 10 a 12 horas diarias. Si dependes únicamente de luz natural, el frasco debe situarse a menos de 1,5 metros de una ventana luminosa sin sol directo fuerte.",
+        "Con iluminación artificial, evita bombillas domésticas cálidas de 2700K muy alejadas o tiras LED decorativas de baja potencia. Busca focos LED de espectro completo entre 4000K y 6500K con buen índice de reproducción cromática (CRI > 85), que aportan tanto longitudes de onda azules (compactación) como rojas (fotosíntesis y pigmentación)."
+      ],
+      "callout": {
+        "label": "Las hojas viejas no cambian de golpe",
+        "text": "Cuando mejores la iluminación, las hojas que ya nacieron verdes rara vez recuperan el rojo por completo; el éxito se nota en los brotes nuevos que emergen en las 2 a 4 semanas siguientes."
+      }
+    },
+    {
+      "id": "el-papel-del-sustrato-y-exceso-de-nitrogeno",
+      "heading": "El efecto oculto del exceso de nitrógeno y el vidrio tintado.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la luz es el factor dominante en el 85 % de los casos, un exceso de nitrógeno en el sustrato —por ejemplo, si usaste tierra muy abonada o humus en proporción excesiva— empuja a la planta a producir tejido verde blando y rápido a costa de sacrificar antocianinas. Mantener un sustrato moderado tipo ABG ayuda a conservar colores compactos.",
+        "También conviene revisar el propio recipiente: algunos frascos reciclados tienen vidrio verdoso grueso o recubrimientos sucios de cal y algas microscópicas que filtran hasta un 25 % de la luz útil antes de llegar a las hojas."
+      ]
+    },
+    {
+      "id": "como-recuperar-el-color-paso-a-paso",
+      "heading": "Plan de cuatro semanas para recuperar los tonos rojos y rosas.",
+      "level": 2,
+      "paragraphs": [
+        "No intentes compensar meses de sombra colocando el terrario al sol directo de la ventana: el efecto invernadero elevará la temperatura interior por encima de 35 °C y cocerá las hojas en una sola tarde. Sigue en su lugar este ajuste progresivo:"
+      ],
+      "bullets": [
+        "1. Limpia a fondo el exterior y la parte superior del vidrio con un paño de microfibra para maximizar la entrada de luz.",
+        "2. Poda los tallos largos y estirados (etiolados) de color verde apagado para estimular brotes bajos compactos.",
+        "3. Instala una luz LED Full Spectrum (8–15W) a 20–30 cm por encima de la urna con un temporizador de 10 horas diarias.",
+        "4. Tras 14 días sin estrés térmico, ajusta la altura del foco unos centímetros más cerca o amplía a 11–12 horas si los nuevos brotes aún salen pálidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especies rojas y rosas mantienen mejor su color en interiores.",
+    "paragraphs": [
+      "No todas las plantas pigmentadas tienen la misma exigencia lumínica. La Fittonia albivenis (nervadura roja o rosa) y la Begonia rex en variedades compactas conservan muy bien sus vetas con una luz LED moderada de 10W.",
+      "En cambio, especies como Hypoestes phyllostachya (planta lunares), Cryptanthus bivittatus o Alternanthera requieren bastante más intensidad para no perder el tono vivo y tienden a espigarse rápido si no cuentan con un foco dedicado encima de la urna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi fitonia rosa se puso verde justo después de meterla en el terrario?",
+      "answer": "En vivero crecen bajo invernaderos muy luminosos. Al pasar al interior de una vivienda, la caída brusca de lux hace que las hojas nuevas salgan más verdes para adaptarse. Con una lámpara LED cercana de 4000K–6500K volverá a sacar venas rosas intensas."
+    },
+    {
+      "question": "¿Puedo usar el sol directo de la mañana para que las plantas recuperen el rojo?",
+      "answer": "Solo en terrarios abiertos de suculentas. En terrarios cerrados, incluso 45 minutos de sol directo pueden disparar la temperatura interior y quemar el follaje húmedo. Es mucho más seguro usar luz indirecta brillante o LED frío."
+    },
+    {
+      "question": "¿Cuántas horas al día debo encender la luz LED del terrario?",
+      "answer": "Entre 10 y 12 horas diarias constantes mediante un enchufe temporizador. Mantener ciclos regulares de día y noche es fundamental para la fisiología vegetal y evita el estrés por iluminación continua de 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "info-027",
+  "slug": "como-calcular-litros-sustrato-grava-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Cómo Calcular Cuántos Litros de Sustrato, Grava y Arena Necesita tu Terrario",
+  "metaDescription": "Fórmulas geométricas prácticas para cilindros, esferas y prismas con tabla de densidades en gramos conectada a nuestra calculadora.",
+  "primaryKeyword": "calcular cantidad sustrato grava terrario",
+  "secondaryKeywords": [
+    "calcular cantidad sustrato grava terrario guia",
+    "calcular cantidad sustrato grava terrario consejos",
+    "calcular cantidad sustrato grava terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Sybotanica SybaSoil Terrario Tropical 2L",
+    "Arlita Expandida Hidroponía 4-8 mm 5L"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "35% – 90% HR según montaje",
+    "lightRequirement": "Variable según especies",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1554,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la cantidad exacta de sustrato y grava de tu terrario mide el diámetro o largo y ancho interior del cristal en centímetros, multiplícalo por el grosor de cada capa (3 cm de drenaje y 5–7 cm de tierra) y divide el volumen en centímetros cúbicos entre 1.000 para obtener los litros reales. En frascos cilíndricos aplica π × radio² × altura, mientras que en peceras cúbicas basta con largo × ancho × altura de capa.",
+  "comparisonTable": {
+    "caption": "Tabla de conversión de litros a gramos según densidad aparente de los materiales más usados en terrarios.",
+    "headers": [
+      "Material de capa",
+      "Función principal",
+      "Grosor recomendado",
+      "Densidad aproximada (g/L)",
+      "Peso por cada 1 Litro"
+    ],
+    "rows": [
+      [
+        "Arlita (arcilla expandida 4–8 mm)",
+        "Falso fondo de drenaje ligero",
+        "3,0 – 4,5 cm",
+        "350 – 420 g/L",
+        "~385 g"
+      ],
+      [
+        "Grava volcánica o pómice (3–6 mm)",
+        "Drenaje mineral aireado",
+        "2,5 – 4,0 cm",
+        "750 – 900 g/L",
+        "~820 g"
+      ],
+      [
+        "Grava de río o cuarzo lavado",
+        "Drenaje pesado o decoración",
+        "2,5 – 3,5 cm",
+        "1.450 – 1.600 g/L",
+        "~1.520 g"
+      ],
+      [
+        "Arena de sílice fina",
+        "Jardines secos o estratos decorativos",
+        "1,0 – 2,0 cm",
+        "1.500 – 1.650 g/L",
+        "~1.580 g"
+      ],
+      [
+        "Carbón activo granulado",
+        "Filtración química de capa fina",
+        "0,5 – 1,0 cm",
+        "450 – 520 g/L",
+        "~480 g"
+      ],
+      [
+        "Sustrato tropical tipo ABG o SybaSoil",
+        "Capa orgánica de enraizamiento",
+        "5,0 – 8,0 cm",
+        "380 – 480 g/L",
+        "~430 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sybotanica SybaSoil Mezcla para Terrario 2 Litros",
+      "badge": "Sustrato Listo para Usar",
+      "bestFor": "Terrarios cerrados medianos de 3 a 8 litros sin necesidad de mezclar ingredientes sueltos",
+      "dimensionsSpec": "Bolsa de 2 L (~860 g)",
+      "materialSpec": "Fibra de coco, corteza de pino, carbón activo y turba",
+      "ecosystemSpec": "Cerrado tropical húmedo",
+      "lightOrMoistureSpec": "Retención equilibrada sin encharcar",
+      "priceRange": "11 € – 15 € / $13 – $17",
+      "keySpecs": [
+        "Volumen exacto de 2 litros calibrado",
+        "Incluye nutrientes orgánicos de liberación lenta",
+        "Estructura esponjosa resistente a la compactación",
+        "Libre de patógenos y semillas de malas hierbas"
+      ],
+      "pros": [
+        "Permite calcular fácilmente cuántos botes necesitas para urnas medianas",
+        "Textura uniforme que facilita el trasplante con pinzas",
+        "Mantiene el drenaje interno durante años"
+      ],
+      "cons": [
+        "Se queda corto para terrarios grandes de más de 20 litros",
+        "Precio por litro superior a comprar componentes a granel"
+      ],
+      "analysis": "Para terrarios de sobremesa entre 3 y 8 litros, comprar sacos grandes de fibra de coco, corteza y perlita genera un excedente incómodo. SybaSoil viene en bolsas calibradas de 2 litros reales (~430 g/L), suficientes para cubrir la capa orgánica de un tarro hermético de 5 litros con margen para crear pequeñas pendientes. Su granulometría evita que el sustrato se apelmace con la condensación diaria, conservando bolsas de aire para Fittonia, Pilea o helechos.",
+      "queryES": "Sybotanica SybaSoil sustrato terrario 2L",
+      "queryUS": "Sybotanica terrarium soil mix 2L"
+    },
+    {
+      "name": "Arlita Expandida Hidroponía 4-8 mm Saco 5 Litros",
+      "badge": "Drenaje Ligero",
+      "bestFor": "Urnas de vidrio grande o damajuanas donde el peso total del montaje importa",
+      "dimensionsSpec": "Saco de 5 L (~1,9 kg)",
+      "materialSpec": "Arcilla cocida expandida pH neutro",
+      "ecosystemSpec": "Universal (falso fondo)",
+      "lightOrMoistureSpec": "Inerte y porosa",
+      "priceRange": "9 € – 14 € / $11 – $16",
+      "keySpecs": [
+        "Granulometría homogénea de 4 a 8 mm",
+        "Pesa menos de la mitad que la grava de río",
+        "Alta porosidad interna que amortigua excesos de agua",
+        "No altera el pH del agua de condensación"
+      ],
+      "pros": [
+        "Reduce drásticamente el peso del terrario al moverlo",
+        "Color terracota discreto que combina con cortezas",
+        "Fácil de enjuagar antes de introducir en el cristal"
+      ],
+      "cons": [
+        "Flota si se inunda por completo la base del terrario",
+        "Las bolas más grandes dejan huecos amplios si no usas malla"
+      ],
+      "analysis": "En urnas de más de 10 litros, llenar el fondo con grava de cuarzo añade varios kilos de peso innecesario. La arlita fina (4 a 8 mm) pesa solo 385 g/L y ofrece un volumen hueco estable para acumular agua sobrante sin saturar el sustrato superior. Con un saco de 5 litros cubres dos o tres terrarios medianos tras un enjuague rápido.",
+      "queryES": "arlita arcilla expandida 4 8 mm 5 litros",
+      "queryUS": "expanded clay pebbles LECA 4-8mm 5L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formulas-geometricas-segun-recipiente",
+      "heading": "Fórmulas geométricas exactas según la forma de tu recipiente.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar materiales es guiarse por la capacidad total declarada del tarro. Un frasco de 5 litros no necesita 5 litros de tierra: sus capas sólidas ocupan entre un 25 % y un 35 % de la altura interior.",
+        "Expresa todas las medidas en centímetros, calcula drenaje y sustrato por separado y divide entre 1.000 para obtener litros exactos."
+      ],
+      "bullets": [
+        "Cilindro o tarro: (3,1416 × radio² × grosor) / 1.000. Un tarro de 20 cm (radio 10) con 3 cm de grava necesita 0,94 litros.",
+        "Prisma o urna rectangular: (largo × ancho × grosor) / 1.000. Una urna de 30 × 20 cm con 6 cm de sustrato requiere 3,6 litros.",
+        "Esfera o pecera globo: mide el diámetro medio a la altura de la capa y usa la fórmula del cilindro con un 10 % extra si se ensancha.",
+        "Damajuana cónica: mide la base plana y resta un 15 % si el cuello se estrecha rápido hacia arriba."
+      ],
+      "callout": {
+        "label": "Regla práctica rápida",
+        "text": "Para terrarios con relieve inclinado (más altos atrás que delante), usa como grosor de cálculo la altura media entre el frontal y la parte trasera. Así evitarás quedarte corto al modelar la pendiente."
+      }
+    },
+    {
+      "id": "grosor-ideal-por-capa",
+      "heading": "Proporción y altura recomendada de cada estrato.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de multiplicar centímetros, conviene tener claro qué grosor necesita cada estrato para funcionar biológicamente sin robar demasiado espacio aéreo a las plantas. En recipientes muy pequeños de menos de 2 litros, una capa de drenaje de 4 centímetros sería desproporcionada y obligaría a las hojas a tocar la tapa desde el primer día.",
+        "Por el contrario, en urnas altas de más de 30 centímetros, escatimar en la zona radicular provoca que las raíces alcancen la malla separadora en pocas semanas y se queden sin nutrientes ni anclaje estable."
+      ],
+      "bullets": [
+        "Capa de drenaje (grava, pómice o arlita): entre 2 cm en tarros micro (< 2 L) y 4–5 cm en urnas grandes (> 15 L).",
+        "Carbón activo granulado: capa fina continua de 0,5 a 1 cm, equivalente a unos 0,15 – 0,30 litros en frascos medianos.",
+        "Sustrato orgánico: entre 4 cm para especies de raíz superficial (musgos, Fittonia) y 7–8 cm para helechos o ficus bonsai.",
+        "Arena o grava decorativa superficial: 0,5 a 1,5 cm aplicados solo en senderos o bordes visibles, nunca cubriendo todo el musgo."
+      ]
+    },
+    {
+      "id": "diferencia-litros-kilos-densidad",
+      "heading": "Por qué no es lo mismo comprar por litros que por kilos.",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiendas venden la grava volcánica, el cuarzo o la arena por peso en bolsas de 1 o 2 kilogramos, mientras que los sustratos orgánicos y la arlita se etiquetan por volumen en litros. Confundir ambas unidades es la causa principal de compras desequilibradas: un kilo de grava de río apenas ocupa 0,65 litros, mientras que un kilo de arlita supera los 2,5 litros.",
+        "Además, el grado de humedad del paquete altera el peso de los sustratos vegetales. Una bolsa de fibra de coco húmeda pesa casi el doble que el mismo volumen seco, aunque su capacidad para llenar tu terrario sea exactamente la misma."
+      ],
+      "callout": {
+        "label": "Conversión rápida",
+        "text": "Multiplica los litros que necesitas por la densidad aproximada del material (ver tabla superior) y divídelo entre 1.000 para saber cuántos kilos exactos debes añadir al carrito."
+      }
+    },
+    {
+      "id": "margen-seguridad-y-compactacion",
+      "heading": "Factor de compactación y margen de seguridad al mezclar.",
+      "level": 2,
+      "paragraphs": [
+        "Los sustratos esponjosos como el Sphagnum rehidratado, la fibra de coco o la mezcla ABG pierden entre un 12 % y un 18 % de su volumen aparente cuando se humedecen y se asientan suavemente alrededor de las raíces. Si calculas exactamente 2,0 litros rasos para una urna rectangular, tras el primer pulverizado notarás que el nivel baja casi un centímetro.",
+        "Añadir un 15 % extra al cálculo teórico de tu sustrato orgánico compensa este asentamiento natural y te da material de reserva para tapar huecos alrededor del cuello de las plantas o ajustar desniveles con las pinzas largas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar las cantidades para tu próximo montaje.",
+    "paragraphs": [
+      "Mide el diámetro interior del cristal antes de hacer el pedido y apunta los litros por separado de drenaje y sustrato. Si vas a montar un único terrario mediano de entre 3 y 6 litros, te resultará más económico adquirir una bolsa premezclada de 2 litros de sustrato y un saco pequeño de 2 kilos de grava volcánica o 2 litros de arlita que comprar cinco sacos individuales.",
+      "Para proyectos múltiples o urnas de más de 15 litros, compra los componentes base en formatos de 5 a 10 litros y utiliza un vaso medidor de cocina viejo para dosificar las proporciones sin desperdiciar material."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos litros de sustrato lleva un tarro hermético estándar de 5 litros?",
+      "answer": "Un tarro cilíndrico de 5 litros suele tener unos 18 cm de diámetro interior. Necesitarás aproximadamente 0,75 litros de material de drenaje (3 cm), 0,2 litros de carbón activo (0,8 cm) y entre 1,4 y 1,6 litros de sustrato orgánico (5,5 cm contando el margen de asentamiento)."
+    },
+    {
+      "question": "¿La grava lavada húmeda ocupa menos volumen al secarse?",
+      "answer": "No, las piedras minerales como el cuarzo, el pómice o la grava volcánica no cambian de volumen según su humedad. Lo único que varía es su peso en la báscula debido al agua retenida en los poros superficiales, por lo que conviene calcular siempre el drenaje por volumen y no solo por peso."
+    },
+    {
+      "question": "¿Puedo reutilizar el sustrato sobrante en otro terrario más adelante?",
+      "answer": "Sí, siempre que guardes el sustrato seco o ligeramente húmedo en una bolsa con cierre hermético lejos del sol directo. Antes de usarlo meses después, airea la mezcla y comprueba que no haya desarrollado olor a moho o humedad estancada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

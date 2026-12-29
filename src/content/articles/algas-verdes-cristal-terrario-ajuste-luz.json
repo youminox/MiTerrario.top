@@ -1,0 +1,212 @@
+{
+  "id": "info-067",
+  "slug": "algas-verdes-cristal-terrario-ajuste-luz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Por Qué Salen Algas Verdes en el Cristal del Terrario y Cómo Frenarlas",
+  "metaDescription": "Relación directa entre exceso de horas de LED y nutrientes húmedos en el sustrato: reducción de fotoperiodo y limpieza mecánica.",
+  "primaryKeyword": "algas verdes en cristal terrario solucion",
+  "secondaryKeywords": [
+    "algas verdes en cristal terrario solucion guia",
+    "algas verdes en cristal terrario solucion consejos",
+    "algas verdes en cristal terrario solucion terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Hygger Mini Limpiador Magnético Cristal",
+    "TP-Link Tapo P100 Temporizador Wi-Fi"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Húmedo / Wabi-Kusa",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Reducir a 6–7 horas LED / Luz indirecta filtrada",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las algas verdes en el cristal del terrario aparecen cuando se combinan **exceso de luz (más de 10 horas de LED o sol directo)**, humedad constante en las paredes y nutrientes disueltos en el sustrato. Para frenarlas sin dañar las plantas, limpia el vidrio mecánicamente con una esponja o rasqueta suave humedecida en agua destilada, reduce el fotoperiodo a **6–7 horas diarias** y aleja el foco LED unos centímetros.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según la zona donde aparecen algas verdes y ajuste exacto requerido.",
+    "headers": [
+      "Zona Afectada",
+      "Causa Dominante",
+      "Acción Inmediata",
+      "Ajuste Preventivo"
+    ],
+    "rows": [
+      [
+        "Cara superior del cristal cercana al LED",
+        "Exceso de intensidad lumínica o demasiadas horas",
+        "Limpieza con microfibra + agua destilada",
+        "Recortar fotoperiodo a 6–7 h o subir foco 10 cm"
+      ],
+      [
+        "Borde inferior junto al sustrato y grava",
+        "Luz lateral entrando por la línea de tierra húmeda",
+        "Raspado suave con tarjeta plástica o cepillo",
+        "Tapar la franja de luz lateral o reducir riegos"
+      ],
+      [
+        "Cara orientada hacia la ventana",
+        "Radiación solar directa o luz natural intensa",
+        "Limpieza mecánica y giro del recipiente",
+        "Mover el terrario 1–1,5 m hacia el interior"
+      ],
+      [
+        "Sobre rocas y hojas viejas",
+        "Sustrato muy rico en humus o restos en descomposición",
+        "Retirar hojas muertas y cepillar piedra",
+        "Introducir colémbolos y evitar abonos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hygger Mini Limpiador Magnético de Cristal para Nano Urnas",
+      "badge": "Limpieza Sin Desmontar",
+      "bestFor": "Retirar biopelícula verde en urnas cuadradas o cilindros amplios sin meter la mano",
+      "dimensionsSpec": "3,7 × 3,7 × 2,5 cm · imán de neodimio",
+      "materialSpec": "Carcasa ABS + almohadilla rugosa suave no abrasiva",
+      "ecosystemSpec": "Urnas de vidrio plano o curvatura suave de hasta 6 mm de grosor",
+      "lightOrMoistureSpec": "Uso en seco o sobre cristal húmedo por condensación",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Tamaño diminuto que maniobra entre hojas y rocas",
+        "Almohadilla interior que arrastra algas sin rayar el vidrio",
+        "Imán potente que no se suelta fácilmente en cristales de 4–6 mm",
+        "Evita tener que abrir el terrario en exceso para limpiar"
+      ],
+      "pros": [
+        "Permite repasar el cristal en 30 segundos cada mes",
+        "No introduce bacterias externas ni suciedad de los dedos",
+        "Muy útil en urnas altas donde no llega la mano"
+      ],
+      "cons": [
+        "No funciona en botellas muy abombadas con radios de curva cerrados",
+        "Hay que evitar atrapar granos de arena entre el imán y el vidrio"
+      ],
+      "analysis": "Cuando aparece una película verde traslúcida en el frente de una urna geométrica o un tarro recto, limpiar con papel de cocina a través de una boca estrecha suele acabar manchando el musgo o doblando hojas delicadas. Un mini limpiador magnético diseñado para nano-acuarios se desliza por la cara interior guiado desde fuera, desprendiendo las algas verdes antes de que se endurezcan. Eso sí, detente siempre un centímetro por encima de la línea de grava para no atrapar partículas minerales que puedan rayar el cristal.",
+      "queryES": "Hygger mini limpiador magnetico cristal",
+      "queryUS": "Hygger mini magnetic glass cleaner"
+    },
+    {
+      "name": "TP-Link Tapo P100 Enchufe Inteligente Wi-Fi",
+      "badge": "Control de Fotoperiodo",
+      "bestFor": "Limitar automáticamente la luz LED a 6 o 7 horas exactas hasta estabilizar el terrario",
+      "dimensionsSpec": "72 × 51 × 40 mm · Wi-Fi 2.4 GHz",
+      "materialSpec": "Policarbonato ignífugo",
+      "ecosystemSpec": "Cualquier lámpara LED de terrario",
+      "lightOrMoistureSpec": "Programación exacta al minuto desde el móvil",
+      "priceRange": "10 € – 14 € / $12 – $16",
+      "keySpecs": [
+        "Evita descuidos humanos que dejan el LED encendido 14 horas",
+        "Permite bajar de 10 h a 6,5 h diarias en un toque",
+        "Silencioso y compacto para cualquier regleta"
+      ],
+      "pros": [
+        "Corta la causa raíz del crecimiento de algas (exceso de fotoperiodo)",
+        "Muy económico y fácil de configurar",
+        "Mantiene la rutina constante todo el año"
+      ],
+      "cons": [
+        "No atenúa la intensidad de la luz, solo recorta las horas de encendido",
+        "Requiere red Wi-Fi 2.4 GHz"
+      ],
+      "analysis": "Limpiar el cristal una y otra vez sin corregir el reloj de la luz es perder el tiempo: las esporas microscópicas volverán a teñir el vidrio en diez días. Conectar la pantalla LED a un enchufe programable como el Tapo P100 te permite establecer un fotoperiodo estricto de 6 horas y media durante tres semanas mientras el ecosistema consume el exceso de nutrientes iniciales, subiendo después a 8 horas estables sin recaídas.",
+      "queryES": "TP-Link Tapo P100 enchufe inteligente",
+      "queryUS": "TP-Link Tapo smart plug mini"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-algas-en-terrario",
+      "heading": "El triángulo que dispara las algas verdes: luz, agua y nutrientes.",
+      "level": 2,
+      "paragraphs": [
+        "Las algas unicelulares y filamentosas verdes llegan de forma natural con el musgo recolectado, el agua o el propio aire ambiental. Mientras el ecosistema está en equilibrio, pasan completamente desapercibidas porque las plantas superiores y el musgo compiten por los recursos. El brote visible en el cristal estalla cuando sobra energía lumínica.",
+        "En concreto, si una lámpara LED permanece encendida más de 10 horas al día —o si el frasco recibe luz solar directa a través de una ventana—, la película de agua condensada en la cara interna del vidrio se convierte en un caldo de cultivo perfecto. A esto se suma la liberación inicial de nitratos y fosfatos durante los dos primeros meses tras montar un sustrato rico en humus."
+      ]
+    },
+    {
+      "id": "como-ajustar-la-luz-paso-a-paso",
+      "heading": "Protocolo de ajuste de luz para frenarlas en dos semanas.",
+      "level": 2,
+      "paragraphs": [
+        "No apagues la luz por completo durante días, ya que debilitarías el musgo y las fitonias, generando hojas amarillas que empeorarían la carga orgánica. La estrategia efectiva consiste en reducir tanto la duración diaria como la intensidad incidente sobre el cristal.",
+        "Si trabajas con pantalla LED, recorta el fotoperiodo a 6 o 7 horas diarias continuas durante tres semanas y eleva el foco entre 8 y 12 centímetros más arriba, o baja su regulador al 60–70 % de potencia. Si tu terrario vive junto a una ventana, muévelo medio metro hacia el interior de la habitación o coloca una cortina traslúcida que elimine cualquier rayo directo."
+      ],
+      "bullets": [
+        "Fotoperiodo de choque: baja a 6–7 horas/día durante 21 días.",
+        "Distancia del LED: separa la lámpara al menos 15–20 cm de la tapa superior.",
+        "Sin luz nocturna: evita dejar el terrario cerca de lámparas de salón encendidas hasta madrugada."
+      ]
+    },
+    {
+      "id": "limpieza-mecanica-sin-quimicos",
+      "heading": "Limpieza mecánica segura sin usar productos químicos ni lejía.",
+      "level": 2,
+      "paragraphs": [
+        "Nunca utilices limpiacristales comerciales, alcohol en spray ni productos antialgas de acuario dentro de un terrario plantado: los vapores y residuos líquidos matan los briófitos y colémbolos en horas. La eliminación debe ser estrictamente mecánica.",
+        "Para frascos de boca ancha, envuelve una tarjeta de plástico rígida o un palillo de madera en un paño de microfibra limpio humedecido en agua destilada y frota suavemente la mancha verde. En botellas de cuello estrecho, ata una esponja suave (sin estropajo abrasivo que raye el vidrio) al extremo de un alambre flexible o una varilla de bambú y limpia con movimientos ascendentes para no arrastrar tierra hacia arriba."
+      ],
+      "callout": {
+        "label": "Evita rayar el vidrio",
+        "text": "Si limpias la zona pegada al sustrato, nunca bajes la esponja hasta tocar la arena o la grava volcánica; un solo grano de sílice atrapado en el paño dejará un arañazo permanente en el cristal."
+      }
+    },
+    {
+      "id": "algas-en-la-linea-de-sustrato",
+      "heading": "Qué hacer con la franja verde que crece debajo del nivel de tierra.",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común observar manchas verde intenso entre los granos de grava del drenaje y el sustrato húmedo pegados a la pared frontal del tarro. Esto sucede porque la luz ambiental atraviesa el vidrio lateral e ilumina la zona húmeda rica en minerales, algo que en la naturaleza no ocurre bajo tierra.",
+        "No representa ningún peligro para las plantas ni indica pudrición. Si te molesta estéticamente, puedes raspar la franja accesible con una tarjeta plástica fina o colocar el terrario en un rincón donde la luz venga principalmente desde arriba, reduciendo la iluminación lateral sobre el fondo."
+      ]
+    },
+    {
+      "id": "prevencion-a-largo-plazo",
+      "heading": "Hábitos preventivos para mantener el cristal transparente todo el año.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez superada la fase inicial, mantener el vidrio limpio requiere apenas dos precauciones: utilizar agua destilada o de ósmosis para no sumar minerales disueltos ni marcas blancas de cal, y no exceder nunca las 8–9 horas diarias de iluminación LED.",
+        "Además, incluir una pequeña colonia de colémbolos blancos en el montaje ayuda a consumir esporas y biopelículas orgánicas incipientes en la base del cristal, manteniendo el micro-paisaje nítido con un mantenimiento mínimo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas prácticas para mantener el vidrio impoluto.",
+    "paragraphs": [
+      "Si tu terrario es de boca estrecha, invierte en un cepillo de mango largo con cabeza flexible o una varilla limpiacristales de acuariofilia con esponja reemplazable. En urnas cúbicas o cilíndricas rectas, un mini imán limpiador te ahorra abrir la tapa cada mes.",
+      "Complementa la limpieza física con un temporizador digital o enchufe Wi-Fi para tu lámpara LED: controlar con precisión las horas de luz es la única garantía real de que las algas verdes no vuelvan a cubrir el frontal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las algas verdes en el cristal son peligrosas para mis plantas?",
+      "answer": "No son tóxicas para las plantas ni para el musgo. Su único inconveniente es estético —empañan la visión del paisaje— y, si se vuelven muy densas en la tapa superior, bloquean parte de la luz que necesitan los helechos y tapizantes del fondo."
+    },
+    {
+      "question": "¿Puedo usar un producto antialgas de acuario en el agua de riego del terrario?",
+      "answer": "No lo hagas. La mayoría de los algicidas comerciales para acuarios contienen glutaraldehído o sales de cobre que resultan letales para los musgos terrestres (*Leucobryum*, musgo estrella, musgo de bosque) y pueden quemar las raíces de begonias y helechos."
+    },
+    {
+      "question": "¿Cuánto tarda en volver a aparecer el alga si solo limpio el cristal sin bajar la luz?",
+      "answer": "Si no reduces las horas de LED ni apartas el frasco del sol directo, las algas microscópicas que quedan en los poros de la silicona o en los bordes vuelven a formar una película verde visible en apenas 7 a 14 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

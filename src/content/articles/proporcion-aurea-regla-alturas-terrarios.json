@@ -1,0 +1,191 @@
+{
+  "id": "info-024",
+  "slug": "proporcion-aurea-regla-alturas-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Planificar la Proporción y Regla de Alturas en un Terrario",
+  "metaDescription": "Principios visuales para escalonar fondo, plano medio y primer plano en urnas cilíndricas, esféricas y rectangulares.",
+  "primaryKeyword": "regla alturas composicion terrario",
+  "secondaryKeywords": [
+    "regla alturas composicion terrario guia",
+    "regla alturas composicion terrario consejos",
+    "regla alturas composicion terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado, Abierto y Wabi-Kusa)",
+    "humidityRange": "40–90% HR según montaje",
+    "lightRequirement": "Luz indirecta media-alta / LED 4000K-6000K",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1674,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de alturas en la composición de un terrario divide el volumen vertical en tres tercios funcionales: un tercio inferior (25–30 %) para drenaje y sustrato, un tercio medio para especies focales y hardscape, y un tercio superior despejado para el crecimiento aéreo y la circulación de aire. En el plano horizontal, el punto focal se sitúa siguiendo la proporción áurea (aproximadamente al 62 % del ancho) y el sustrato asciende hacia el fondo con una pendiente de 15 a 25 grados para crear profundidad visual.",
+  "comparisonTable": {
+    "caption": "Distribución recomendada de alturas y pendientes según la geometría de la urna.",
+    "headers": [
+      "Geometría de Urna",
+      "Altura Capas Base",
+      "Pendiente del Sustrato",
+      "Altura Máx. Punto Focal",
+      "Espacio Libre Superior"
+    ],
+    "rows": [
+      [
+        "Cilíndrica alta (30 × 15 cm)",
+        "6–8 cm (22–26 %)",
+        "10–15° hacia el fondo",
+        "18–20 cm desde la base",
+        "8–10 cm (mínimo 25 %)"
+      ],
+      [
+        "Esférica / Bol (25 × 22 cm)",
+        "5–6 cm (23–27 %)",
+        "12–18° radial o trasera",
+        "13–15 cm en zona central",
+        "6–7 cm bajo el cuello"
+      ],
+      [
+        "Rectangular panorámica (35 × 20 × 25 cm)",
+        "5–7 cm (20–28 %)",
+        "20–25° de frente a fondo",
+        "16–18 cm en tercio áureo",
+        "6–8 cm bajo la tapa"
+      ],
+      [
+        "Geométrica poliédrica (22 × 22 cm)",
+        "4–5 cm (20–23 %)",
+        "15° hacia esquina trasera",
+        "12–14 cm junto a arista",
+        "5–6 cm hasta apertura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pinzas Largas Acero Inoxidable 27 cm + Espátula Sustrato (Kit Aquascaping)",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Modelar pendientes de sustrato y plantar con precisión en tres planos dentro de urnas estrechas",
+      "dimensionsSpec": "Pinzas rectas 27 cm · Pinzas curvas 27 cm · Espátula plana 32 cm",
+      "materialSpec": "Acero inoxidable quirúrgico anticorrosión con punta estriada",
+      "ecosystemSpec": "Universal para terrarios cerrados, abiertos y wabi-kusa",
+      "lightOrMoistureSpec": "Resistente a humedad constante y ácidos húmicos del sustrato",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Espátula doble hoja para compactar taludes de 15–25° sin manchar el cristal",
+        "Pinzas curvas ideales para insertar musgos y fitonias bajo rocas salientes",
+        "Longitud de 27 a 32 cm apta para urnas de hasta 40 cm de profundidad"
+      ],
+      "pros": [
+        "Permite trabajar en cuellos estrechos sin aplastar el primer plano",
+        "La espátula nivela con exactitud la relación 1:1.618 entre zonas altas y bajas",
+        "No se oxida tras el contacto con sustratos húmedos"
+      ],
+      "cons": [
+        "En mini frascos menores de 12 cm resulta demasiado larga",
+        "Requiere secar tras su uso para evitar manchas de cal"
+      ],
+      "analysis": "Aplicar la proporción áurea y la regla de alturas exige colocar rocas, raíces y plantas pequeñas sin deshacer la pendiente del sustrato. Un set de pinzas largas curvas junto con una espátula ancha de aquascaping marca la diferencia entre un montaje plano y una escena con profundidad real. La hoja ancha de la espátula permite empujar la mezcla orgánica hacia la parte trasera formando un talud estable de 20 grados, mientras el extremo estrecho define senderos de grava en el primer plano. Por su parte, las pinzas curvas de 27 cm facilitan anclar esquejes de Ficus pumila o musgo Leucobryum glaucum en las grietas del plano medio sin tocar las paredes de vidrio.",
+      "queryES": "kit herramientas aquascaping pinzas largas espatula terrario",
+      "queryUS": "aquascaping tools kit long tweezers substrate spatula terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-los-tercios-verticales",
+      "heading": "La regla de los tercios verticales: base, escena y dosel libre.",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al montar un terrario es llenar la urna hasta la mitad con grava y sustrato o, por el contrario, elegir plantas tan altas que tocan la tapa desde el primer día. En paisajismo en miniatura, la altura interior total se divide en tres franjas claras: el tercio inferior (entre el 25 % y el 30 % de la altura) alberga la capa de drenaje, la malla geotextil, el carbón activado y el sustrato nutritivo. Esta proporción garantiza reserva hídrica suficiente sin robar protagonismo visual al paisaje.",
+        "El tercio medio concentra la estructura mineral o leñosa (roca dragón, pizarra o raíz spider wood) y el grueso de la vegetación focal. Finalmente, el tercio superior debe permanecer despejado en el momento de la plantación. Ese margen aéreo actúa como cámara de condensación en terrarios cerrados y evita que las hojas queden pegadas al vidrio húmedo, donde desarrollarían podredumbre por contacto."
+      ],
+      "bullets": [
+        "Urnas bajas de menos de 18 cm: reduce la capa base al 20–22 % usando grava volcánica fina (3–5 mm) para no ahogar el espacio foliar.",
+        "Urnas altas de más de 35 cm: puedes elevar el sustrato trasero hasta el 35 % de la altura para dar soporte a raíces verticales.",
+        "Deja siempre al menos 5 a 8 cm entre la copa de la planta más alta y el cierre superior."
+      ],
+      "callout": {
+        "label": "Regla rápida de proporción",
+        "text": "Si tu frasco mide 24 cm de alto, destina 6 cm a drenaje y sustrato, 10–11 cm al volumen de rocas y plantas principales, y reserva 7–8 cm libres arriba para crecimiento y transpiración."
+      }
+    },
+    {
+      "id": "proporcion-aurea-en-terrarios",
+      "heading": "Cómo aplicar la proporción áurea (1:1.618) al punto focal.",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano percibe como más natural cualquier composición cuyo elemento principal no esté clavado exactamente en el centro geométrico. La proporción áurea (aproximadamente 61,8 % frente a 38,2 %, muy cercana a la regla fotográfica de los tercios) dicta dónde situar la roca dominante o el tronco principal. Si miras tu urna de frente y divides el ancho en ocho partes iguales, el punto focal ideal cae entre la tercera y la quinta línea, ligeramente desplazado a izquierda o derecha.",
+        "En urnas cilíndricas que se contemplan desde un único frente, conviene colocar la pieza de hardscape más alta en ese punto áureo trasero y acompañarla con una pieza secundaria más baja en el tercio opuesto. Así se genera una diagonal visual dinámica que guía la mirada desde el primer plano luminoso hacia la zona elevada del fondo, multiplicando la sensación de escala."
+      ]
+    },
+    {
+      "id": "escalonamiento-en-tres-planos",
+      "heading": "Escalonamiento en tres planos: primer plano, plano medio y fondo.",
+      "level": 2,
+      "paragraphs": [
+        "Para que un terrario de 20 centímetros parezca un fragmento de bosque profundo, cada especie debe ocupar un estrato definido según su porte adulto y velocidad de crecimiento. El primer plano se sitúa junto al vidrio frontal, con sustrato más bajo y plantas tapizantes de menos de 4 cm de altura como musgo cojín (Leucobryum glaucum), Soleirolia soleirolii o Selaginella apoda. Nunca coloques especies de hoja grande delante, ya que bloquearán la vista del interior.",
+        "El plano medio actúa como transición entre la tapizante y el fondo. Aquí encajan fitonias de vena fina, peperomias compactas o pequeños helechos como Nephrolepis exaltata 'Duffii', alcanzando entre 6 y 12 cm. El fondo se reserva para especies verticales o trepadoras lentas —como Asparagus plumosus, Begonia rex mini o Ficus pumila guiado sobre una raíz— que aprovechan la mayor altura disponible en la parte posterior del talud."
+      ],
+      "bullets": [
+        "Primer plano (2–4 cm): musgos vivos, gravilla decorativa, Hydrocotyle tripartita.",
+        "Plano medio (6–12 cm): Fittonia albivenis mini, Peperomia caperata, Pilea depressa.",
+        "Fondo (12–22 cm): Syngonium podophyllum 'Pixie', helecho botón (Pellaea rotundifolia), Biophytum sensitivum."
+      ]
+    },
+    {
+      "id": "pendiente-del-sustrato-y-angulos-de-vision",
+      "heading": "La pendiente del sustrato: el secreto de la profundidad.",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo completamente plano aplasta la perspectiva, porque todas las plantas compiten a la misma cota y las traseras quedan ocultas tras las delanteras. Al construir una pendiente ascendente desde el cristal frontal hacia el fondo —con una inclinación de entre 15 y 25 grados—, expones toda la superficie plantada al espectador y mejoras, de paso, el escurrimiento natural del agua hacia la capa inferior de drenaje.",
+        "En urnas con visión de 360 grados, como boles esféricos de centro de mesa, la pendiente no debe ser frontal-trasera sino cónica o en isla central: el punto más alto se ubica ligeramente descentrado hacia el núcleo del bol y desciende de forma suave hacia todo el perímetro del vidrio."
+      ]
+    },
+    {
+      "id": "errores-comunes-de-escala",
+      "heading": "Errores de escala que arruinan la armonía del montaje.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso respetando la regla de alturas, la composición pierde realismo si el tamaño de las hojas o el grano de la grava no guardan relación con el diámetro de la urna. En recipientes de menos de 20 cm, usar cortezas gruesas de pino o rocas de más de 10 cm devora la escala y hace que el terrario parezca un simple macetero.",
+        "Asimismo, mezclar más de tres texturas vegetales distintas en espacios reducidos genera ruido visual. Es preferible repetir dos grupos de musgo y una sola planta focal con buen contraste de color que saturar cada centímetro de sustrato sin dejar zonas de respiro mineral."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta al elegir plantas y recipientes según tu altura disponible.",
+    "paragraphs": [
+      "Antes de comprar plantas o urnas, mide la altura útil interior restando el grosor del tapón o corcho y la altura de la capa de drenaje. Si tu urna tiene una boca estrecha, prioriza especies de crecimiento lento y porte rastrero, ya que podar un tallo leñoso en el fondo de un botellón resulta incómodo y altera el diseño original.",
+      "Recuerda también que la luz influye directamente en las alturas: bajo una iluminación insuficiente, las fitonias y pileas sufren etiolación (estiramiento anormal de los entrenudos) y rompen en pocas semanas la proporción planificada. Ubica el terrario junto a una ventana luminosa sin sol directo o apoya con una lámpara LED de espectro completo de 4000K a 6000K para mantener los entrenudos compactos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura máxima que debe alcanzar una planta dentro de un terrario cerrado?",
+      "answer": "La planta más alta del fondo no debería superar el 70–75 % de la altura interior libre por encima del sustrato. Dejar entre 5 y 8 cm de espacio hasta la tapa evita que las hojas toquen el vidrio condensado, reduciendo el riesgo de hongos y pudrición foliar."
+    },
+    {
+      "question": "¿Cómo evito que la pendiente de sustrato se desmorone con el tiempo?",
+      "answer": "Ancla la transición entre la zona baja y la alta usando rocas planas o raíces enterradas parcialmente a modo de terrazas de contención. También ayuda humedecer ligeramente el sustrato antes de compactarlo con una espátula y cubrir el talud con musgo vivo que fije la superficie con sus rizoides."
+    },
+    {
+      "question": "¿Sirve la proporción áurea para terrarios esféricos o de gota?",
+      "answer": "Sí, aunque se adapta a la simetría curva de la esfera. En lugar de desplazar la escena hacia atrás, se crea un montículo descentrado (aproximadamente al 60 % del diámetro) con una roca vertical y se rodea con musgo y plantas bajas hacia los bordes para aprovechar la curvatura del vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

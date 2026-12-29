@@ -1,0 +1,268 @@
+{
+  "id": "tx-008",
+  "slug": "terrarios-biorb-air-oase-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Terrarios biOrb AIR (Oase): Gama Completa, Repuestos y Comparativa",
+  "metaDescription": "Todo sobre los terrarios automatizados biOrb AIR de Oase: diferencias entre AIR 30 y AIR 60, cartuchos de carbón, HumidiMist y mantenimiento.",
+  "primaryKeyword": "terrarios biorb air oase",
+  "secondaryKeywords": [
+    "terrarios biorb air oase amazon",
+    "terrarios biorb air oase precio",
+    "terrarios biorb air oase opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "biOrb AIR 60",
+    "biOrb AIR 30",
+    "biOrb HumidiMist Refill",
+    "biOrb Carbon Filter Cartridges"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Automatizado Tropical",
+    "humidityRange": "75–90% HR regulada por nebulizador",
+    "lightRequirement": "LED integrado ciclo 24h (amanecer/anochecer)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "11 min de lectura",
+  "wordCount": 2188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los terrarios biOrb AIR de Oase son esferas acrílicas automatizadas que controlan luz LED, ventilación suave y nebulización ultrasónica en un solo equipo. El biOrb AIR 60 (60 litros) destaca para composiciones tropicales amplias con helechos, fitonias y orquídeas miniatura, mientras que el biOrb AIR 30 (30 litros) encaja mejor en escritorios y estanterías. Su funcionamiento depende de usar agua purificada HumidiMist y sustituir el cartucho de carbón cada tres meses.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama biOrb AIR de Oase y sus consumibles originales en Amazon.",
+    "headers": [
+      "Modelo / Repuesto",
+      "Capacidad / Formato",
+      "Sistema Activo",
+      "Uso Principal",
+      "Precio Aprox."
+    ],
+    "rows": [
+      [
+        "biOrb AIR 60",
+        "60 litros · Ø 50 cm",
+        "LED + nebulizador + ventilador",
+        "Terrario principal salón / oficina",
+        "420 € – 490 €"
+      ],
+      [
+        "biOrb AIR 30",
+        "30 litros · Ø 40 cm",
+        "LED + nebulizador + ventilador",
+        "Escritorio o rincón con poca luz",
+        "290 € – 350 €"
+      ],
+      [
+        "biOrb HumidiMist",
+        "Botella 500 ml / Pack",
+        "Agua desmineralizada estéril",
+        "Evitar cal en membrana ultrasónica",
+        "12 € – 18 €"
+      ],
+      [
+        "biOrb Cartucho Carbón",
+        "Pack 2–3 unidades",
+        "Filtración aire y control olor",
+        "Renovación trimestral de tapa",
+        "18 € – 26 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "biOrb AIR 60 Terrario Automatizado Oase",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Salones, despachos amplios y colecciones de helechos o musgos exigentes",
+      "dimensionsSpec": "50 × 50 × 56 cm · 60 L",
+      "materialSpec": "Acrílico óptico de alta transparencia",
+      "ecosystemSpec": "Cerrado tropical automatizado",
+      "lightOrMoistureSpec": "6 LEDs blanco frío + nebulizador 75% HR",
+      "priceRange": "420 € – 490 € / $449 – $520",
+      "keySpecs": [
+        "Volumen interno de 60 litros con base de capilaridad",
+        "Ciclo lumínico automático de 24 horas con amanecer y atardecer",
+        "Depósito superior de 1.1 litros para nebulización ultrasónica",
+        "Ventilación silenciosa con filtro de carbón activado reemplazable"
+      ],
+      "pros": [
+        "Mantiene especies delicadas sin pulverización manual diaria",
+        "Permite plantar en altura con troncos y piedras volcánicas",
+        "Acrílico más ligero y resistente a golpes que el vidrio soplado"
+      ],
+      "cons": [
+        "Inversión inicial elevada frente a urnas convencionales",
+        "El acrílico requiere paños de microfibra suaves para no rayarse"
+      ],
+      "analysis": "El biOrb AIR 60 es el buque insignia de Oase para jardinería de interior automatizada. Su principal ventaja frente a un tarro hermético tradicional es la estabilidad del microclima: un sensor interno regula la frecuencia del nebulizador ultrasónico situado en la tapa superior para evitar tanto la sequedad como el encharcamiento foliar. El flujo de aire continuo, suave y filtrado por carbón activado, reduce drásticamente la aparición de moho gris o podredumbre en hojas densas como las de Fittonia, Selaginella o helechos Nephrolepis. En la base integra una bandeja de capilaridad con fibras absorbentes que distribuyen la humedad hacia el sustrato de coco incluido, evitando bolsas de agua estancada. Si buscas montar un paisaje de escala media con raíces de azalea, musgo almohadilla y varias texturas vegetales en un rincón sin ventana cercana, los 60 litros ofrecen margen real para que las plantas crezcan meses antes de necesitar poda.",
+      "queryES": "biOrb AIR 60 terrario Oase",
+      "queryUS": "biOrb AIR 60 automated terrarium Oase"
+    },
+    {
+      "name": "biOrb AIR 30 Terrario Automatizado Oase",
+      "badge": "Mejor Formato Compacto",
+      "bestFor": "Escritorios, mesitas auxiliares y pisos con espacio reducido",
+      "dimensionsSpec": "40 × 40 × 46 cm · 30 L",
+      "materialSpec": "Acrílico óptico + tapa técnica LED",
+      "ecosystemSpec": "Cerrado tropical compacto",
+      "lightOrMoistureSpec": "LED ciclo 24h + nebulizador integrado",
+      "priceRange": "290 € – 350 € / $310 – $380",
+      "keySpecs": [
+        "Esfera de 30 litros con huella reducida de 40 cm",
+        "Misma tecnología de nebulización y ventilación que el AIR 60",
+        "Disponible en acabados blanco, gris y negro mate",
+        "Consumo eléctrico bajo de 24V mediante transformador"
+      ],
+      "pros": [
+        "Cabe sin problemas en estanterías resistentes o mesas de trabajo",
+        "Excelente transmisión lumínica en toda la altura de la esfera",
+        "Incluye fibra de coco y esterilla capilar en el kit inicial"
+      ],
+      "cons": [
+        "Boca de acceso algo justa para manipular rocas grandes",
+        "Las plantas de crecimiento rápido alcanzan la tapa en pocas semanas"
+      ],
+      "analysis": "El biOrb AIR 30 traslada la ingeniería del modelo mayor a un formato mucho más manejable para habitaciones pequeñas. Aunque reduce el volumen a la mitad, conserva exactamente el mismo concepto técnico: iluminación LED superior programada para simular un ciclo solar completo, ventilador de baja sonoridad y depósito de agua en la corona para generar niebla fina. Donde más se nota la diferencia práctica es en la selección botánica. En 30 litros conviene apostar por especies de porte bajo y crecimiento contenido, como Ficus pumila quercifolia, Peperomia emarginella, musgo Leucobryum glaucum o pequeñas begonia rex mini. Al tener menor distancia entre el sustrato y el módulo LED, la intensidad lumínica útil que llega al fondo es proporcionalmente mayor, lo que intensifica los tonos rojizos y plateados de hojas variegadas sin necesidad de luz solar natural.",
+      "queryES": "biOrb AIR 30 terrario Oase",
+      "queryUS": "biOrb AIR 30 automated terrarium Oase"
+    },
+    {
+      "name": "biOrb HumidiMist Refill Agua Purificada",
+      "badge": "Consumible Esencial",
+      "bestFor": "Proteger el transductor ultrasónico de depósitos de cal",
+      "dimensionsSpec": "500 ml / Pack múltiple",
+      "materialSpec": "Agua desmineralizada con electrolitos controlados",
+      "ecosystemSpec": "Mantenimiento biOrb AIR",
+      "lightOrMoistureSpec": "Conductividad calibrada para sensor",
+      "priceRange": "12 € – 18 € / $14 – $22",
+      "keySpecs": [
+        "Libre de calcio, magnesio y cloro",
+        "Formulada para la sensibilidad del flotador y transductor biOrb",
+        "Evita velos blancos sobre las hojas y el acrílico",
+        "Tapón dosificador limpio para rellenar la corona superior"
+      ],
+      "pros": [
+        "Prolonga la vida útil del módulo nebulizador",
+        "Mantiene el acrílico transparente sin marcas minerales",
+        "Segura para musgos vivos sensibles a las sales"
+      ],
+      "cons": [
+        "Coste recurrente por mililitro superior al agua destilada genérica",
+        "En climas muy secos el depósito se consume más rápido"
+      ],
+      "analysis": "Muchos usuarios de biOrb AIR cometen el error de rellenar el depósito superior con agua del grifo o incluso con agua de ósmosis demasiado pura que el sensor de nivel no detecta bien. Oase comercializa HumidiMist específicamente para resolver ambos problemas: carece de carbonatos que calcifican la membrana piezoeléctrica del nebulizador y, a la vez, mantiene la conductividad mínima necesaria para que la electrónica lea el nivel de llenado con precisión. Además, al nebulizar agua sin sales disueltas, las hojas de las plantas y las paredes curvas de la esfera permanecen libres de ese polvo blanco mate que arruina la estética de los terrarios cerrados. Si optas por usar agua destilada comercial en su lugar, es fundamental vigilar que el indicador LED de depósito vacío no parpadee en falso.",
+      "queryES": "biOrb HumidiMist agua terrario",
+      "queryUS": "biOrb HumidiMist refill Oase"
+    },
+    {
+      "name": "biOrb AIR Cartuchos de Filtro de Carbón",
+      "badge": "Mantenimiento Trimestral",
+      "bestFor": "Renovación del sistema de aireación cada 90 días",
+      "dimensionsSpec": "Pack de 2 o 3 cartuchos",
+      "materialSpec": "Carcasa plástica con carbón activado granulado",
+      "ecosystemSpec": "Filtración de aire en tapa",
+      "lightOrMoistureSpec": "Intercambio gaseoso limpio",
+      "priceRange": "18 € – 26 € / $20 – $28",
+      "keySpecs": [
+        "Encaje directo en la bahía de ventilación del biOrb AIR",
+        "Neutraliza olores orgánicos propios de la descomposición vegetal",
+        "Retiene partículas de polvo en suspensión antes de entrar",
+        "Sustitución rápida en menos de un minuto sin herramientas"
+      ],
+      "pros": [
+        "Previene el estancamiento olfativo del sustrato húmedo",
+        "Protege el ventilador interno frente a suciedad ambiental",
+        "Formato original con sellado exacto sin fugas"
+      ],
+      "cons": [
+        "Requiere compra periódica cada tres meses",
+        "No sustituye la limpieza manual de hojas caídas"
+      ],
+      "analysis": "A diferencia de un filtro de acuario que trabaja sumergido, el cartucho de carbón de los terrarios biOrb AIR purifica el aire que el pequeño ventilador introduce y hace circular dentro de la esfera. Con el paso de las semanas, la humedad constante y los compuestos volátiles de la turba o el musgo saturan los microporos del carbón. Cuando esto ocurre, el terrario puede empezar a oler ligeramente a tierra húmeda cerrada al abrir la tapa y aumenta el riesgo de esporas ambientales. Cambiar el cartucho cada 90 días devuelve al sistema su capacidad de renovación limpia y asegura que la corriente de aire siga siendo uniforme sobre el dosel vegetal.",
+      "queryES": "biOrb AIR cartucho filtro carbon",
+      "queryUS": "biOrb AIR carbon filter cartridge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-ecosistema-biorb-air",
+      "heading": "Cómo funciona la tecnología de los terrarios biOrb AIR.",
+      "level": 2,
+      "paragraphs": [
+        "La marca Oase diseñó la línea biOrb AIR para eliminar las dos causas habituales de fracaso en un terrario interior: la falta de luz adecuada en pisos poco luminosos y el exceso de condensación estancada. En lugar de sellar un recipiente de vidrio y depender únicamente de una ventana, la tapa superior concentra tres sistemas sincronizados: un anillo LED de espectro frío orientado al crecimiento foliar, un ventilador de flujo laminar y un nebulizador ultrasónico alimentado por gravedad.",
+        "La clave botánica reside en la base capilar. Debajo de la fibra de coco estéril suministrada por la marca se coloca una esterilla sintética en contacto con un pequeño reservorio inferior. Cuando el nebulizador genera niebla y el exceso condensa, el agua sobrante desciende hacia esa reserva y vuelve a subir por capilaridad de forma homogénea, manteniendo las raíces oxigenadas y evitando que la parte inferior del sustrato se pudra."
+      ],
+      "bullets": [
+        "Ciclo automático de 24 horas: simulación progresiva de amanecer, mediodía y noche para respetar el descanso metabólico de las plantas.",
+        "Control higrométrico activo: el sistema evita picos del 100% de saturación permanente gracias a micropulsos de ventilación.",
+        "Aislamiento térmico suave: el acrílico grueso reduce las variaciones bruscas de temperatura frente al vidrio fino."
+      ]
+    },
+    {
+      "id": "diferencias-reales-biorb-air-30-vs-air-60",
+      "heading": "Diferencias prácticas entre biOrb AIR 30 y biOrb AIR 60.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel ambos modelos comparten arquitectura, la experiencia de plantado y mantenimiento cambia bastante entre 30 y 60 litros. El biOrb AIR 60 ofrece una boca superior mucho más cómoda para introducir dos manos o pinzas largas de paisajismo, lo que facilita anclar raíces de madera o crear desniveles pronunciados en la parte trasera.",
+        "En el biOrb AIR 30, la curvatura de la esfera magnifica visualmente las hojas pequeñas, pero reduce el margen vertical antes de que un helecho o una fitonia vigorosa toque el difusor de niebla. Por eso el modelo de 30 litros brilla con musgos tapizantes, microorquídeas y peperomias rastreras, mientras que el de 60 litros admite ejemplares de porte medio como Calathea makoyana joven o Begonia maculata podada."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Nunca llenes el sustrato por encima del primer tercio inferior de la esfera en ninguno de los dos modelos; dejar dos tercios libres garantiza que la niebla se disperse antes de chocar con las hojas superiores."
+      }
+    },
+    {
+      "id": "mantenimiento-y-repuestos-necesarios",
+      "heading": "Mantenimiento real, agua recomendada y recambios.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario automatizado no significa cero mantenimiento, sino mantenimiento predecible. Cada dos o tres semanas conviene rellenar el depósito superior con agua purificada HumidiMist o agua destilada apta para el sensor, limpiar con un paño suave la lente transparente de los LEDs para no perder lúmenes y retirar las hojas amarillas antes de que caigan sobre el musgo.",
+        "Cada tres meses toca sustituir el cartucho de carbón situado en la corona. Si vives en una zona de aguas duras y alguna vez utilizaste agua corriente por error, notarás una película blanquecina sobre el disco piezoeléctrico del nebulizador; en ese caso, desenchufa la tapa y limpia suavemente el disco con un bastoncillo humedecido en agua destilada tibia sin presionar en exceso."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-montar-biorb-air",
+      "heading": "Errores frecuentes al montar un biOrb AIR por primera vez.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común consiste en usar tierra universal de macetas en lugar del sustrato de fibra de coco estéril o una mezcla aireada con corteza de pino y perlita. La tierra convencional aporta huevos de mosquita del sustrato y demasiados nutrientes solubles, lo que dispara algas verdes sobre el acrílico bajo la luz constante del LED.",
+        "También es habitual apretar demasiado las plantas contra la pared curva. Las hojas que permanecen pegadas al acrílico húmedo durante días tienden a macerarse. Deja siempre entre dos y tres centímetros de separación respecto al perímetro interior para que la corriente de aire del ventilador envuelva todo el follaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu biOrb AIR según el espacio y presupuesto.",
+    "paragraphs": [
+      "Antes de decidirte entre el biOrb AIR 30 y el biOrb AIR 60, mide con cinta métrica el mueble donde lo colocarás y ten en cuenta el peso final una vez hidratado el sustrato. El AIR 30 ronda los 7 u 8 kilos en marcha y cabe en una librería robusta o mesa de despacho; el AIR 60 supera fácilmente los 14 kilos y exige una consola o pedestal estable cerca de una toma de corriente.",
+      "Valora también el tipo de proyecto botánico que quieres mantener. Si te atrae el paisajismo con piedras Ohko, troncos ramificados y varios niveles de vegetación tropical, el AIR 60 amortiza su diferencia de precio desde el primer día gracias a su diámetro interior. Si prefieres un punto focal minimalista con musgo almohadilla, fitonias rojas y una sola pieza de roca, el AIR 30 ofrece exactamente la misma automatización en un formato más discreto. En ambos casos, añade desde el primer pedido un pack de cartuchos de carbón y líquido HumidiMist para cubrir el primer trimestre sin imprevistos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto ruido hace el ventilador de un terrario biOrb AIR?",
+      "answer": "El ventilador del biOrb AIR emite un zumbido muy suave, comparable al de un ordenador portátil en reposo (alrededor de 25 a 28 dB). En un salón o despacho pasa prácticamente inadvertido, aunque en un dormitorio completamente silencioso puede percibirse si eres muy sensible al ruido nocturno."
+    },
+    {
+      "question": "¿Puedo usar tierra normal o abono líquido dentro de un biOrb AIR?",
+      "answer": "No es recomendable utilizar tierra universal ni fertilizantes líquidos concentrados. La fibra de coco lavada o una mezcla específica para terrarios cerrada evita la aparición de plagas, malos olores y crecimiento descontrolado que obligaría a podar cada pocos días."
+    },
+    {
+      "question": "¿Es obligatorio comprar el agua HumidiMist de Oase?",
+      "answer": "HumidiMist garantiza que el sensor de nivel detecte el agua y evita la cal en el nebulizador. Algunas aguas destiladas o de ósmosis tienen una conductividad tan baja que el sensor electrónico marca depósito vacío; por eso el líquido oficial sigue siendo la opción más fiable."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

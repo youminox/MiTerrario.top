@@ -1,0 +1,187 @@
+{
+  "id": "info-021",
+  "slug": "como-desinfectar-esterilizar-cristal-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Desinfectar y Esterilizar un Recipiente antes de Montar un Terrario",
+  "metaDescription": "Protocolo limpio con vinagre blanco, alcohol isopropílico o jabón neutro para eliminar esporas de hongos y residuos químicos.",
+  "primaryKeyword": "como limpiar esterilizar frasco terrario",
+  "secondaryKeywords": [
+    "como limpiar esterilizar frasco terrario guia",
+    "como limpiar esterilizar frasco terrario consejos",
+    "como limpiar esterilizar frasco terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Alcohol Isopropílico 99% Pulverizador",
+    "Cepillo Limpiador Botellas Cuello Largo"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "Preparación previa en seco",
+    "lightRequirement": "Secado al aire libre",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar y esterilizar un frasco de terrario sin dejar residuos tóxicos para plantas ni microfauna, lava primero con agua templada y jabón neutro sin perfume, elimina la cal con vinagre blanco de limpieza diluido al 50% y realiza una desinfección final con alcohol isopropílico al 70% aplicado con paño de microfibra sin pelusa. Deja evaporar completamente durante 30 minutos antes de introducir el drenaje.",
+  "comparisonTable": {
+    "caption": "Comparativa de agentes limpiadores seguros y prohibidos para cristal de terrarios.",
+    "headers": [
+      "Producto",
+      "Uso recomendado",
+      "Elimina esporas / grasa",
+      "Requiere aclarado",
+      "Seguridad botánica"
+    ],
+    "rows": [
+      [
+        "Jabón neutro sin perfume",
+        "Lavado inicial de polvo y grasa",
+        "Grasa y suciedad física",
+        "Sí, abundante agua",
+        "Alta si se aclara bien"
+      ],
+      [
+        "Vinagre blanco de limpieza",
+        "Desincrustar cal y marcas de agua",
+        "Cal y bacterias leves",
+        "Sí, con agua destilada",
+        "Alta tras aclarado"
+      ],
+      [
+        "Alcohol isopropílico 70%",
+        "Esterilización final sin marcas",
+        "Esporas, hongos y huellas",
+        "No (se evapora al 100%)",
+        "Máxima tras secado"
+      ],
+      [
+        "Lejía doméstica diluida",
+        "Solo frascos reciclados con moho negro",
+        "Esporas resistentes",
+        "Triple aclarado obligatorio",
+        "Media (riesgo si queda olor)"
+      ],
+      [
+        "Limpiacristales con amoniaco",
+        "No usar nunca en terrarios",
+        "Grasa superficial",
+        "No recomendado",
+        "Nula (tóxico en cierre hermético)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alcohol Isopropílico 99% Pulverizador",
+      "badge": "Esterilización Sin Residuos",
+      "bestFor": "Desinfectar urnas recicladas y dejar el vidrio sin velos antes de plantar",
+      "dimensionsSpec": "Botella de 500 ml o 1 litro (diluible al 70%)",
+      "materialSpec": "Isopropanol de alta pureza sin aditivos aromáticos",
+      "ecosystemSpec": "Universal para vidrio, pinzas y tapas",
+      "lightOrMoistureSpec": "Evaporación completa en 15–30 min",
+      "priceRange": "9 € – 14 € / $10 – $16",
+      "keySpecs": [
+        "No deja película química ni perfumes tras evaporarse",
+        "Desinfecta tanto paredes interiores como tijeras y pinzas",
+        "Elimina huellas dactilares y aceites de manipulación",
+        "Seguro para juntas de silicona neutra y soldaduras de estaño"
+      ],
+      "pros": [
+        "Evita el velo blanco que deja el agua del grifo al secar",
+        "Sirve también para esterilizar herramientas antes de cada poda",
+        "Rinde decenas de montajes con un solo envase"
+      ],
+      "cons": [
+        "Debe aplicarse en habitación ventilada",
+        "No debe tocar nunca plantas vivas ni musgos"
+      ],
+      "analysis": "En terrarios herméticos, cualquier resto de detergente perfumado o limpiacristales comercial queda atrapado en el ciclo de evaporación y acaba quemando las hojas tiernas de helechos y fitonias. El alcohol isopropílico puro —rebajado al 70% con agua destilada para prolongar unos segundos el tiempo de contacto sobre la pared— destruye esporas latentes de hongos y se volatiliza por completo sin dejar trazas. Además, permite desinfectar el filo de las tijeras y pinzas largas justo antes de manipular el sustrato.",
+      "queryES": "alcohol isopropilico limpieza 500 ml",
+      "queryUS": "isopropyl alcohol 70 spray bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-agua-grifo",
+      "heading": "Por qué enjuagar con agua del grifo no es suficiente antes de plantar.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos montajes recién terminados desarrollan una película blanquecina en las paredes o brotes repentinos de moho verde en la primera semana por un fallo previo al sustrato: usar un frasco nuevo o reciclado tras un simple enjuague rápido. Los recipientes recién salidos de fábrica conservan desmoldantes de silicona y polvo de almacén, mientras que los botes de cocina reciclados retienen aceites invisibles y esporas.",
+        "Además, si el último aclarado se hace con agua del grifo rica en carbonatos, al evaporarse deja microcristales de cal pegados al vidrio. Cuando el terrario entra en ciclo de condensación, esas marcas actúan como imán para algas verdes y empañan la transparencia óptica de la urna."
+      ],
+      "bullets": [
+        "Los aceites de conservas o velas recicladas inhiben la adherencia del musgo a las paredes.",
+        "Las esporas latentes en tapas de corcho rebrotan en cuanto la humedad supera el 80%.",
+        "Los limpiacristales azules dejan amoniaco volátil letal para musgos y colémbolos."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-esterilizacion",
+      "heading": "Protocolo en cuatro pasos para dejar la urna estéril y transparente.",
+      "level": 2,
+      "paragraphs": [
+        "El orden de limpieza importa para no arrastrar grasa ni rayar el vidrio. Empieza siempre por un lavado mecánico con agua tibia y unas gotas de lavavajillas neutro sin aromas cítricos ni suavizantes. Usa una esponja suave que no raye o un cepillo flexible de mango largo si trabajas con una damajuana de boca estrecha.",
+        "Tras aclarar hasta que no quede espuma, aplica vinagre blanco si el recipiente tenía cercos antiguos de cal, deja actuar 10 minutos y vuelve a aclarar con agua destilada. Por último, pulveriza alcohol isopropílico al 70% por toda la cara interna, pasa un paño de microfibra limpio para pulir y deja la urna boca arriba durante media hora para que se disipen los vapores."
+      ],
+      "bullets": [
+        "Paso 1: Agua tibia + jabón neutro con cepillo suave para retirar polvo y grasas.",
+        "Paso 2: Baño breve con vinagre blanco al 50% solo si hay incrustaciones minerales.",
+        "Paso 3: Aclarado final con agua destilada o de ósmosis para evitar marcas de cal.",
+        "Paso 4: Pulverizado con alcohol isopropílico y secado completo al aire."
+      ],
+      "callout": {
+        "label": "Truco para damajuanas",
+        "text": "Si tu mano no cabe por la boca del frasco, envuelve un imán limpiacristales fino con microfibra humedecida en alcohol o usa un limpiador magnético de acuario."
+      }
+    },
+    {
+      "id": "como-limpiar-tapas-corcho-madera-metal",
+      "heading": "Cómo desinfectar tapas de corcho, bambú y juntas metálicas sin dañarlas.",
+      "level": 2,
+      "paragraphs": [
+        "La tapa es el punto más olvidado y el origen de la mayoría de contaminaciones fúngicas. El corcho natural y la madera de bambú son materiales porosos que absorben humedad constantemente; nunca los sumerjas en jabón ni uses lejía, ya que absorberían químicos difíciles de extraer y se hincharían perdiendo el ajuste.",
+        "Para esterilizar una tapa de corcho natural o madera, cepíllala en seco con un cepillo de cerdas suaves, rocía ligeramente la cara inferior con alcohol isopropílico y déjala secar al sol indirecto durante dos horas. En tapas metálicas o marcos soldados con estaño de terrarios geométricos, limpia únicamente con paño humedecido en alcohol y seca de inmediato para prevenir oxidación en las bisagras."
+      ]
+    },
+    {
+      "id": "desinfeccion-frascos-reciclados-velas",
+      "heading": "Casos especiales: tarros de velas aromáticas y botellas con moho previo.",
+      "level": 2,
+      "paragraphs": [
+        "Reutilizar vasos de velas grandes es habitual en montajes abiertos o semiabiertos, pero la parafina y las fragancias sintéticas se adhieren con fuerza al vidrio. Para retirar los restos, congela el tarro dos horas para que la cera sólida salte de una pieza con una espátula de plástico, y luego lava con agua muy caliente y jabón neutro hasta que desaparezca cualquier olor.",
+        "Si recuperas un terrario antiguo que sufrió pudrición severa o moho negro, aplica una solución muy diluida de lejía sin perfume (1 parte de lejía por 20 de agua) durante 15 minutos, aclara cinco veces con agua corriente, realiza un baño final con agua destilada y termina con alcohol isopropílico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter el frasco de cristal en el lavavajillas para esterilizarlo?",
+      "answer": "Solo si después realizas un aclarado manual con agua destilada. Los detergentes y abrillantadores de lavavajillas dejan una película tensioactiva y aromas artificiales en el vidrio que pueden dañar hojas sensibles cuando el terrario se cierra."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar tras usar alcohol isopropílico antes de poner el sustrato?",
+      "answer": "Espera entre 20 y 30 minutos con el recipiente destapado en una zona ventilada. Cuando no percibas ningún olor al acercar la nariz a la boca del frasco, el alcohol se habrá evaporado por completo y será seguro plantar."
+    },
+    {
+      "question": "¿Sirve el vinagre de manzana en lugar del vinagre blanco de limpieza?",
+      "answer": "No es recomendable. El vinagre de manzana contiene azúcares y compuestos orgánicos residuales que, si no se aclaran con extremo cuidado, pueden alimentar bacterias y hongos dentro del microclima húmedo. Usa siempre vinagre blanco destilado o de limpieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

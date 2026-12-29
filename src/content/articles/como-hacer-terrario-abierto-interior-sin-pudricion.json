@@ -1,0 +1,179 @@
+{
+  "id": "info-002",
+  "slug": "como-hacer-terrario-abierto-interior-sin-pudricion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Hacer un Terrario Abierto para Interiores sin Pudrir Raíces",
+  "metaDescription": "Aprende a montar un terrario abierto ventilado para suculentas y cactus usando sustrato mineral drenante y control exacto de riego.",
+  "primaryKeyword": "como hacer un terrario abierto interior",
+  "secondaryKeywords": [
+    "como hacer un terrario abierto interior guia",
+    "como hacer un terrario abierto interior consejos",
+    "como hacer un terrario abierto interior terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto Ventilado (Suculentas, Cactus y Tillandsias)",
+    "humidityRange": "30% – 50% HR",
+    "lightRequirement": "Luz brillante intensa (4–6 h de claridad diaria)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1305,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un terrario abierto de interior sin pudrir raíces debes usar un recipiente de boca ancha sin tapa, crear una base drenante de grava o pómice de al menos 3 centímetros y emplear un sustrato mineral pobre en turba (con un 60% de piedra volcánica, arena gruesa o perlita). El secreto está en regar solo con jeringa o pipeta junto al tallo cuando el sustrato esté seco al 100%, evitando encharcar el fondo sin agujero.",
+  "comparisonTable": {
+    "caption": "Proporción exacta de capas y materiales para montar un terrario abierto sin drenaje inferior.",
+    "headers": [
+      "Capa (de abajo a arriba)",
+      "Material recomendado",
+      "Grosor ideal",
+      "Función principal"
+    ],
+    "rows": [
+      [
+        "1. Falso fondo drenante",
+        "Grava volcánica, pómice o arlita fina",
+        "3 – 4 cm",
+        "Aloja el exceso de agua lejos de las raíces"
+      ],
+      [
+        "2. Filtro separador",
+        "Carbón activado grueso (sin malla obligatoria)",
+        "0,5 – 1 cm",
+        "Absorbe olores y frena bacterias anaerobias"
+      ],
+      [
+        "3. Sustrato mineral",
+        "60% pómice/akadama/perlita + 40% tierra cactus",
+        "4 – 6 cm",
+        "Ancla la planta y seca en menos de 48 horas"
+      ],
+      [
+        "4. Cobertura superior",
+        "Arena de sílice gruesa o gravilla decorativa",
+        "0,5 – 1 cm",
+        "Evita que el cuello de la roseta toque tierra húmeda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Sustrato Mineral para Cactus y Suculentas",
+      "badge": "Sustrato Antiencharcamiento",
+      "bestFor": "Terrarios abiertos de vidrio sin agujero de drenaje donde una tierra universal normal pudriría las raíces",
+      "dimensionsSpec": "Bolsa de 2,5 a 5 litros · Grano 2–6 mm",
+      "materialSpec": "Piedra pómez, lava volcánica, zeolita y humus ligero",
+      "ecosystemSpec": "Terrario abierto árido / semiárido",
+      "lightOrMoistureSpec": "Secado rápido · Baja retención hídrica",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Estructura granular porosa que oxigena las raíces incluso en cristal cerrado por abajo",
+        "Reduce drásticamente la proliferación de mosquita del mantillo",
+        "No se apelmaza tras varios ciclos de riego"
+      ],
+      "pros": [
+        "Listo para usar sin tener que comprar cuatro sacos de áridos por separado",
+        "Color mineral natural muy limpio contra las paredes de vidrio"
+      ],
+      "cons": [
+        "Peso superior al de la turba ligera si el terrario va en estantería colgante",
+        "Obliga a regar con algo más de frecuencia en pleno verano"
+      ],
+      "analysis": "El fallo número uno en terrarios abiertos de suculentas es rellenarlos con sustrato universal de supermercado o turba negra. Como el vidrio no tiene orificio de salida en la base, la turba actúa como una esponja saturada durante semanas y asfixia las raíces finas de Echeveria o Haworthia. Una mezcla predominantemente mineral como SYBASoil deja bolsas de aire entre cada grano volcánico y drena la humedad sobrante hacia el falso fondo en segundos.",
+      "queryES": "SYBASoil sustrato cactus suculentas mineral",
+      "queryUS": "coarse gritty succulent cactus potting mix volcanic pumice"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pudren-suculentas-en-cristal",
+      "heading": "Por qué el cristal sin agujero pudre las plantas si fallas en el diseño.",
+      "level": 2,
+      "paragraphs": [
+        "Un recipiente de vidrio carece de orificios de desagüe y no transpira por las paredes como una maceta de barro cocido. Si viertes agua como harías en una maceta convencional, el líquido se acumula en el fondo y sube por capilaridad hasta mantener empapado el cuello de la planta.",
+        "Además, los jarrones de boca muy estrecha atrapan aire húmedo alrededor de las hojas carnosas. Para que un terrario abierto funcione en interiores durante años, la abertura superior debe ser igual o más ancha que la parte más ancha del cuerpo del recipiente, permitiendo que la evaporación escape libremente."
+      ],
+      "bullets": [
+        "Descarta botellas altas o copas profundas de abertura angosta si vas a plantar suculentas.",
+        "Elige cuencos bajos, peceras tipo bowl o terrarios geométricos de metal y vidrio con apertura lateral."
+      ]
+    },
+    {
+      "id": "eleccion-de-plantas-para-terrario-abierto",
+      "heading": "Especies resistentes que toleran bien los recipientes abiertos.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las crasas crecen igual de bien dentro de casa. Las Echeveria de roseta compacta necesitan mucha claridad junto a una ventana orientada al sur o al este para no estirarse (etiolarse) buscando luz. En habitaciones con claridad media pero sin sol directo fuerte, géneros como Haworthia, Gasteria o Crassula mantienen mucho mejor su forma compacta.",
+        "También puedes montar un terrario abierto sin tierra tradicional combinando arena de sílice seca, piedras de río y plantas de aire (Tillandsia), o elegir especies semi-húmedas como Peperomia y Pilea glauca si el recipiente es hondo y quieres regar un poco más a menudo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-montaje-terrario-abierto",
+      "heading": "Montaje paso a paso para garantizar un drenaje limpio.",
+      "level": 2,
+      "paragraphs": [
+        "Limpia el vidrio con alcohol isopropílico o vinagre blanco y sécalo por completo antes de empezar. Extiende primero una capa nivelada de 3 a 4 centímetros de grava volcánica o pómice de grano medio; esta cámara inferior será el seguro de vida frente a cualquier descuido con el riego.",
+        "Sobre la grava añade medio centímetro de carbón activado granulado para evitar malos olores si alguna vez cae agua hasta el fondo. A continuación vierte de 4 a 6 centímetros de sustrato mineral seco, haz hoyos con una cuchara e introduce las plantas con las raíces limpias de turba antigua. Remata con una capa fina de gravilla decorativa alrededor de los tallos para que las hojas inferiores no toquen el sustrato húmedo tras regar."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Espera entre 4 y 6 días después de plantar antes de dar el primer riego; así das tiempo a que cicatricen las pequeñas heridas de las raíces manipuladas y evitas infecciones fúngicas."
+      }
+    },
+    {
+      "id": "como-regar-sin-encharcar-el-fondo",
+      "heading": "Técnica de riego controlado con jeringa o frasco aplicador.",
+      "level": 2,
+      "paragraphs": [
+        "Olvida la regadera de pico ancho y el pulverizador foliar en terrarios abiertos de suculentas. Pulverizar agua sobre las rosetas deja gotas atrapadas en el centro de crecimiento y favorece la podredumbre negra en pocos días.",
+        "Utiliza una botella aplicadora de boquilla fina (como las de laboratorio) o una jeringa de 20 ml para depositar el agua directamente en la base del tallo, siempre en dosis pequeñas de 15 a 30 ml por planta cada 10 o 14 días en primavera-verano, y cada 3 o 4 semanas en invierno. Observa a través del cristal lateral: el agua nunca debe llegar a llenar la capa de grava inferior."
+      ]
+    },
+    {
+      "id": "ubicacion-luz-y-ventilacion-en-casa",
+      "heading": "Dónde colocar el terrario para evitar quemaduras por efecto lupa.",
+      "level": 2,
+      "paragraphs": [
+        "Las suculentas piden mucha luz, pero el vidrio curvo puede concentrar los rayos solares del mediodía y recalentar el interior por encima de los 45 °C. Sitúa tu terrario abierto a menos de un metro de una ventana luminosa con luz filtrada por visillo o sol suave de primera hora de la mañana.",
+        "Gira el recipiente un cuarto de vuelta cada semana para que todas las plantas reciban claridad uniforme y crezcan rectas en lugar de inclinarse hacia el cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué recipiente y materiales elegir para tu primer terrario abierto.",
+    "paragraphs": [
+      "Si buscas estabilidad térmica y facilidad para plantar con las manos, los cuencos de vidrio grueso de al menos 20 cm de diámetro y los terrarios geométricos poligonales con cara frontal abierta son los más cómodos. Evita los cristales finos de menos de 2 mm porque se agrietan con facilidad al presionar las piedras del drenaje.",
+      "Invierte siempre en un saco de sustrato mineral específico y una botella aplicadora de cuello curvo: juntos cuestan menos que reponer tres plantas podridas y convierten el mantenimiento en una tarea de treinta segundos cada dos semanas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner musgo vivo junto con suculentas en un terrario abierto?",
+      "answer": "No es buena idea. El musgo vivo necesita humedad ambiental constante y pulverizaciones frecuentes para mantenerse verde, exactamente lo contrario que las suculentas y cactus, cuyas raíces se pudren en un entorno húmedo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se riega un terrario abierto de interior?",
+      "answer": "Por término medio cada 10 a 15 días en meses cálidos y cada 25 a 30 días en invierno. Antes de añadir agua, comprueba a través del cristal que el sustrato está completamente seco y toca ligeramente una hoja inferior: si sigue firme y turgente, aún no necesita riego."
+    },
+    {
+      "question": "¿Qué hago si veo agua acumulada en el fondo de grava?",
+      "answer": "Coloca el terrario en un lugar cálido y bien ventilado sin sol directo y deja de regar por completo hasta que esa reserva se evapore. Si el nivel supera el centímetro, inclina con cuidado el recipiente sujetando el sustrato o absorbe el sobrante introduciendo una tira de papel absorbente por un lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

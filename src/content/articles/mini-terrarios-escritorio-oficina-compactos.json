@@ -1,0 +1,266 @@
+{
+  "id": "tx-031",
+  "slug": "mini-terrarios-escritorio-oficina-compactos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Mejores Mini Terrarios de Escritorio Compactos (Menos de 15 cm)",
+  "metaDescription": "Recipientes compactos de sobremesa ideales para teletrabajo y oficinas: opciones con base LED, tapas de corcho y bajo mantenimiento.",
+  "primaryKeyword": "mini terrarios escritorio oficina",
+  "secondaryKeywords": [
+    "mini terrarios escritorio oficina amazon",
+    "mini terrarios escritorio oficina precio",
+    "mini terrarios escritorio oficina opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "Mkono Pack 3 Mini Terrarios",
+    "Nano Frasco Corcho LED 12cm",
+    "biOrb AIR 30"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Abierto Compacto",
+    "humidityRange": "40–85% HR según modelo",
+    "lightRequirement": "Luz indirecta o LED integrado",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 2021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para escritorios con poco espacio (menos de 15 cm de huella) y luz artificial de oficina, la opción más práctica es un nano frasco con tapa de corcho e iluminación LED USB integrada en la tapa, ya que resuelve la falta de ventana y retiene la humedad semanas enteras. Si tienes buena luz junto al monitor y prefieres suculentas sin riego frecuente, un set geométrico abierto como el Mkono Pack 3 ofrece máxima versatilidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de mini terrarios compactos y soluciones de sobremesa para oficina.",
+    "headers": [
+      "Modelo",
+      "Dimensiones / Huella",
+      "Tipo de cierre",
+      "Iluminación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Nano Frasco Corcho LED 12cm",
+        "10 × 10 × 12 cm",
+        "Tapón de corcho con LED",
+        "LED integrado USB 5V",
+        "18 € – 26 € / $20 – $29"
+      ],
+      [
+        "Mkono Pack 3 Mini Terrarios",
+        "10 × 10 × 13 cm (cada uno)",
+        "Abierto geométrico",
+        "Requiere luz natural o flexo",
+        "24 € – 32 € / $26 – $35"
+      ],
+      [
+        "NCYP Mini Casa Vidrio 13cm",
+        "13 × 10 × 15 cm",
+        "Puerta batiente ventilada",
+        "Requiere luz indirecta",
+        "22 € – 30 € / $24 – $33"
+      ],
+      [
+        "biOrb AIR 30 (Alternativa Pro)",
+        "40 × 40 × 46,5 cm",
+        "Esfera cerrada automatizada",
+        "LED ciclo solar 24h",
+        "280 € – 340 € / $310 – $370"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nano Frasco Corcho LED 12cm",
+      "badge": "Mejor para Oficinas sin Ventana",
+      "bestFor": "Escritorios interiores con poca luz natural que necesitan un punto focal verde autónomo",
+      "dimensionsSpec": "10 cm diámetro × 12 cm altura · 0,8 L",
+      "materialSpec": "Vidrio borosilicato fino + tapón de corcho natural con módulo LED",
+      "ecosystemSpec": "Cerrado tropical mini (musgo y fitonia)",
+      "lightOrMoistureSpec": "80–90% HR · LED 5000K-6000K",
+      "priceRange": "18 € – 26 € / $20 – $29",
+      "keySpecs": [
+        "Módulo LED empotrado en el corcho con alimentación USB estándar",
+        "Anillo de ventilación regulable para controlar el exceso de condensación",
+        "Vidrio borosilicato ligero de alta transparencia sin distorsión",
+        "Base plana estable que ocupa menos espacio que una taza de café"
+      ],
+      "pros": [
+        "Se conecta directamente al puerto USB del ordenador o regleta de escritorio",
+        "Evita que el musgo pierda color en despachos alejados de la ventana",
+        "Permite regular ligeramente la entrada de aire girando el difusor superior"
+      ],
+      "cons": [
+        "Su capacidad de 0,8 L limita la selección a una sola planta diminuta y musgo",
+        "El cable USB queda visible sobre la mesa si no se oculta tras el monitor"
+      ],
+      "analysis": "El nano frasco con tapa de corcho y LED integrado de 12 cm ataca el mayor problema de los mini terrarios de escritorio en oficinas: la falta de radiación fotosintética bajo fluorescentes de techo. Gracias al diodo LED blanco frío alojado bajo el corcho, el musgo cojín y las mini fitonias mantienen sus nervaduras marcadas sin estirarse ni pudrirse por falta de luz. Al medir solo 10 cm de diámetro, cabe perfectamente entre el soporte del portátil y el teclado. Su pequeño anillo giratorio en la tapa permite disipar el exceso de vaho durante los primeros días tras el montaje, evitando que el cristal se empañe por completo justo frente a ti.",
+      "queryES": "mini terrario cristal tapa corcho luz LED USB",
+      "queryUS": "mini glass terrarium cork lid LED light USB"
+    },
+    {
+      "name": "Mkono Pack 3 Mini Terrarios",
+      "badge": "Mejor para Suculentas y Regalos",
+      "bestFor": "Escritorios luminosos cerca de una ventana que buscan diseño geométrico abierto",
+      "dimensionsSpec": "10 × 10 × 13 cm (aprox. por pieza)",
+      "materialSpec": "Vidrio sodocálcico cortado + soldadura de estaño negra",
+      "ecosystemSpec": "Abierto árido (haworthias, tillandsias)",
+      "lightOrMoistureSpec": "35–50% HR · Luz brillante indirecta",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Pack de tres figuras geométricas compactas de menos de 14 cm",
+        "Abertura frontal amplia para regar con pipeta y podar sin dificultad",
+        "Estructura metálica en negro mate que combina con setups modernos",
+        "Ligero y fácil de mover para limpiar la mesa"
+      ],
+      "pros": [
+        "Permite repartir los tres recipientes por el despacho o regalar dos",
+        "Ventilación total que impide el moho en climas de oficina con calefacción",
+        "Excelente precio por unidad al venir en lote de tres"
+      ],
+      "cons": [
+        "No es hermético en la base: requiere regar con muy poca agua o sellar juntas con silicona",
+        "No apto para helechos o musgos tropicales que exigen humedad constante"
+      ],
+      "analysis": "El Mkono Pack 3 Mini Terrarios es la referencia habitual cuando se busca decorar un escritorio amplio sin recurrir a frascos redondos tradicionales. Cada poliedro mide en torno a 10 o 13 centímetros, por lo que no invade la zona de trabajo ni bloquea la vista de las pantallas. Al tratarse de recipientes abiertos con soldaduras de estaño, funcionan de maravilla con plantas aéreas (Tillandsia ionantha) o pequeñas suculentas de crecimiento lento como Haworthia cooperi. Eso sí, conviene colocar una capa de carbón y arena gruesa en el fondo y regar exclusivamente con pulverizador o jeringa para que no filtre agua por las uniones inferiores sobre la madera de la mesa.",
+      "queryES": "Mkono pack 3 mini terrarios geometricos cristal",
+      "queryUS": "Mkono set of 3 mini geometric glass terrarium"
+    },
+    {
+      "name": "NCYP Mini Casa Vidrio 13cm",
+      "badge": "Más Versátil en Sobremesa",
+      "bestFor": "Plantas semi-tropicales que agradecen humedad media y acceso frontal cómodo",
+      "dimensionsSpec": "13 × 10 × 15 cm · 1,6 L",
+      "materialSpec": "Vidrio transparente + marco de latón soldado con puerta abatible",
+      "ecosystemSpec": "Semicerrado (fitonias, peperomias enanas)",
+      "lightOrMoistureSpec": "60–75% HR · Luz indirecta media",
+      "priceRange": "22 € – 30 € / $24 – $33",
+      "keySpecs": [
+        "Puerta frontal abatible con pestillo sencillo para mantenimiento rápido",
+        "Huella rectangular compacta de apenas 13 × 10 cm",
+        "Techo inclinado que aporta mayor altura útil en el centro",
+        "Compatible con grava volcánica y sustrato tropical ligero"
+      ],
+      "pros": [
+        "Acceso frontal comodísimo sin tener que meter la mano por una boca estrecha",
+        "Mantiene un equilibrio intermedio entre urna cerrada y maceta abierta",
+        "Estética arquitectónica muy cuidada sobre estanterías y escritorios"
+      ],
+      "cons": [
+        "Las rendijas de la puerta dejan escapar humedad, exigiendo pulverización semanal",
+        "Las juntas inferiores no son estancas para encharcamientos"
+      ],
+      "analysis": "Para quienes encuentran demasiado pequeños los frascos cilíndricos de 10 cm pero no quieren pasar de los 15 cm de anchura en su mesa, la mini casa de vidrio NCYP de 13 cm ofrece un formato rectangular muy aprovechable. Su techo a dos aguas permite plantar especies de porte ligeramente vertical en el centro, mientras que la puerta frontal facilita retirar hojas secas con unas pinzas en segundos. Al no ser completamente hermética, reduce el riesgo de sobrecalentamiento si entra un rayo de sol puntual por la ventana de la oficina, aunque te pedirá pulverizar un par de veces por semana con agua destilada.",
+      "queryES": "NCYP mini terrario casa cristal puerta 13cm",
+      "queryUS": "NCYP mini glass house terrarium swing lid"
+    },
+    {
+      "name": "biOrb AIR 30",
+      "badge": "Opción Automatizada (Formato Superior)",
+      "bestFor": "Despachos ejecutivos o mesas auxiliares con presupuesto alto y cero tiempo de cuidado",
+      "dimensionsSpec": "40 × 40 × 46,5 cm · 30 L",
+      "materialSpec": "Acrílico óptico de alta resistencia + base técnica con depósito",
+      "ecosystemSpec": "Cerrado tropical automatizado",
+      "lightOrMoistureSpec": "Humidificador ultrasónico + LED 24h",
+      "priceRange": "280 € – 340 € / $310 – $370",
+      "keySpecs": [
+        "Ciclo solar automático de 24 horas con amanecer y atardecer",
+        "Nebulizador oculto que mantiene la humedad sin pulverizar a mano",
+        "Ventilador silencioso con filtro de carbón activo para evitar olores",
+        "Acrílico irrompible y más ligero que el vidrio equivalente"
+      ],
+      "pros": [
+        "Autonomía real durante meses rellenando solo el depósito de agua destilada",
+        "Permite cultivar especies exigentes imposibles en un frasco de 12 cm",
+        "Cero mantenimiento diario en la oficina"
+      ],
+      "cons": [
+        "Supera ampliamente los 15 cm de formato mini (requiere mesa auxiliar o esquina amplia)",
+        "Precio diez veces superior al de los mini terrarios manuales"
+      ],
+      "analysis": "Aunque el biOrb AIR 30 excede la barrera de los 15 centímetros y está pensado para una esquina amplia del escritorio o una mesa auxiliar de despacho, merece figurar como referencia si buscas automatización total en la oficina. A diferencia de los frascos compactos donde dependes de la luz de la habitación o de un USB básico, este sistema incorpora humidificador ultrasónico, ventilación filtrada y ciclo lumínico de 24 horas. Es la única opción comercial en Amazon que garantiza la supervivencia de orquídeas miniatura y helechos delicados en oficinas con aire acondicionado constante sin que tengas que abrir la tapa cada semana.",
+      "queryES": "biOrb AIR 30 terrario automatizado",
+      "queryUS": "biOrb AIR 30 automated terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problemas-oficina-terrarios",
+      "heading": "Por qué una oficina es un entorno exigente para un mini terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Los despachos y habitaciones de teletrabajo combinan dos factores hostiles para las plantas pequeñas: aire muy seco por el uso continuo de calefacción o aire acondicionado, e iluminación artificial situada en el techo a más de un metro y medio de la mesa.",
+        "En un recipiente de menos de 15 cm, el volumen de sustrato es tan reducido (apenas 2 o 3 centímetros de espesor) que cualquier error de temperatura o deshidratación se multiplica rápido. Por eso los modelos cerrados con tapa de corcho o los sistemas con LED cercano en la propia tapa superan en supervivencia a los cuencos abiertos cuando no hay una ventana al lado."
+      ],
+      "bullets": [
+        "Evita colocar el mini terrario junto a la salida de ventilación del portátil: el aire caliente seca el musgo en horas.",
+        "Si tu escritorio recibe sol directo de tarde, descarta los frascos cerrados herméticos o el vidrio actuará como lupa."
+      ]
+    },
+    {
+      "id": "tipos-cierre-escritorio",
+      "heading": "Tapa de corcho, LED USB o geométrico abierto: qué elegir según tu mesa.",
+      "level": 2,
+      "paragraphs": [
+        "La elección del formato depende directamente de dónde esté ubicado tu monitor respecto a la luz natural. Si trabajas en una habitación interior o con persianas bajadas para evitar reflejos en la pantalla, un frasco con LED integrado de 5V es prácticamente obligatorio para que la planta haga la fotosíntesis.",
+        "En cambio, si tu mesa está pegada a un ventanal luminoso sin sol directo abrasador, los poliedros geométricos abiertos o las casitas con puerta abatible aportan textura arquitectónica sin riesgo de condensación excesiva que tape la vista del interior."
+      ]
+    },
+    {
+      "id": "plantas-ideales-menos-15-cm",
+      "heading": "Especies que no desbordan un recipiente compacto en tres meses.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en recipientes menores de 15 cm es plantar especies de crecimiento rápido que golpean el techo en seis semanas. En formatos nano, el crecimiento lento es una ventaja estratégica que reduce las podas al mínimo.",
+        "Para frascos cerrados de escritorio, la combinación más estable es una cama de musgo Leucobryum glaucum (musgo bola) acompañada de un único esqueje de Fittonia mini o Ficus pumila quercifolia (ficus hoja de roble enano). En modelos geométricos abiertos, las Tillandsia aeranthos o Haworthia retusa toleran semanas sin atención."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "En terrarios menores de 15 cm utiliza carbón activado granulado fino (1-3 mm) y no pongas bolas grandes de arcilla expandida, ya que te robarían la mitad de la altura útil para las raíces."
+      }
+    },
+    {
+      "id": "mantenimiento-limpieza-mesa",
+      "heading": "Cuidados rápidos en la mesa de trabajo sin ensuciar.",
+      "level": 2,
+      "paragraphs": [
+        "Nadie quiere agua derramada ni restos de tierra junto al teclado o los documentos. Por eso, en recipientes compactos conviene sustituir la regadera tradicional por una pipeta graduada de plástico o un pulverizador de niebla fina.",
+        "Un frasco cerrado de 12 cm bien estabilizado apenas necesita 5 mililitros de agua destilada cada dos o tres meses. Si optas por modelos soldados con estaño, coloca debajo un posavasos de corcho o fieltro para proteger la madera del escritorio frente a posibles microfiltraciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu mini terrario de escritorio.",
+    "paragraphs": [
+      "Mide primero el hueco libre real junto a tu pantalla y comprueba cuántas horas de luz indirecta llegan a ese punto exacto. Si el lugar es oscuro, prioriza un frasco con LED integrado en el corcho y temporizador USB; te evitarás tener que mover la planta cada fin de semana.",
+      "Verifica también el diámetro de la boca superior: aunque el recipiente mida 12 cm de alto, si la abertura mide menos de 6 cm necesitarás pinzas largas para colocar el musgo sin frustrarte. Los modelos con tapa ancha o puerta frontal abatible son siempre más cómodos para principiantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La luz de la pantalla del ordenador sirve para un mini terrario?",
+      "answer": "No. La luz emitida por un monitor o un flexo cálido estándar no tiene el espectro ni la intensidad PAR necesarios para sostener la fotosíntesis. Si tu escritorio está lejos de una ventana, necesitarás un frasco con LED integrado de espectro blanco neutro/frío (4000K–6000K) encendido entre 8 y 10 horas diarias."
+    },
+    {
+      "question": "¿Los mini terrarios con tapa de corcho generan mosquitos o mal olor en la oficina?",
+      "answer": "No, siempre que uses sustrato específico con carbón activado y no encharques el fondo. El tapón de corcho sella el olor a tierra húmeda y evita la entrada de mosquitos de sustrato (sciaridae) desde el exterior."
+    },
+    {
+      "question": "¿Cuánto dura un mini terrario de menos de 15 cm?",
+      "answer": "Con especies de crecimiento lento como musgo cojín, fitonias enanas o peperomias compactas, un mini terrario cerrado puede mantenerse sano entre 2 y 5 años con solo un par de podas anuales para evitar que las hojas presionen el vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

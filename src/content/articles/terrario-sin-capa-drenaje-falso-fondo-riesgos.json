@@ -1,0 +1,203 @@
+{
+  "id": "info-030",
+  "slug": "terrario-sin-capa-drenaje-falso-fondo-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Qué Pasa si Montas un Terrario sin Falso Fondo de Drenaje",
+  "metaDescription": "Cómo aparece la anoxia radicular, por qué se pudre la base y en qué micro-montajes experimentales puede sustituirse con precaución.",
+  "primaryKeyword": "terrario sin capa de drenaje falso fondo",
+  "secondaryKeywords": [
+    "terrario sin capa de drenaje falso fondo guia",
+    "terrario sin capa de drenaje falso fondo consejos",
+    "terrario sin capa de drenaje falso fondo terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Malla Geotextil Separadora Terrarios 50x50 cm",
+    "Grava Volcánica Negra Natural 3-6 mm 2kg"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "40% – 90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un terrario cerrado o abierto sin capa de drenaje ni falso fondo provoca que el agua sobrante se acumule directamente en la zona de las raíces, desplazando el oxígeno del sustrato. En pocas semanas aparece la anoxia radicular, proliferan bacterias anaeróbicas con olor a huevo podrido y los tallos se reblandecen desde la base hasta colapsar toda la planta.",
+  "comparisonTable": {
+    "caption": "Evolución comparativa de un terrario con falso fondo frente a uno montado directamente con tierra sobre el cristal.",
+    "headers": [
+      "Parámetro técnico",
+      "Con falso fondo + malla separadora",
+      "Sin capa de drenaje (solo sustrato)",
+      "Consecuencia en las plantas"
+    ],
+    "rows": [
+      [
+        "Gestión del agua sobrante",
+        "Se almacena abajo sin tocar raíces",
+        "Satura los centímetros inferiores del suelo",
+        "Asfixia progresiva del sistema radicular"
+      ],
+      [
+        "Oxigenación del sustrato",
+        "Alta; aire circula entre grava y tierra",
+        "Nula en la base tras el segundo riego",
+        "Aparición de bacterias anaeróbicas y mal olor"
+      ],
+      [
+        "Margen de error al regar",
+        "Amplio (tolera excesos moderados)",
+        "Cero; cualquier mililitro extra encharca",
+        "Pudrición blanda en Fittonias y helechos"
+      ],
+      [
+        "Estabilidad a largo plazo",
+        "Años de ciclo cerrado equilibrado",
+        "Colapso frecuente entre 1 y 4 meses",
+        "Necesidad de desmontar y replantar todo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Grava Volcánica Negra Natural 3-6 mm Bolsa 2 kg",
+      "badge": "Drenaje Inerte",
+      "bestFor": "Crear un falso fondo estable y estético en tarros herméticos y urnas de cristal",
+      "dimensionsSpec": "Bolsa 2 kg (~2,4 litros)",
+      "materialSpec": "Roca basáltica volcánica triturada y tamizada",
+      "ecosystemSpec": "Universal (cerrado y abierto)",
+      "lightOrMoistureSpec": "Alta rugosidad y drenaje rápido",
+      "priceRange": "9 € – 13 € / $10 – $15",
+      "keySpecs": [
+        "Grano calibrado de 3 a 6 mm ideal para frascos",
+        "No altera el pH ni endurece el agua",
+        "Color oscuro elegante tras el vidrio",
+        "Peso suficiente para anclar raíces sin flotar"
+      ],
+      "pros": [
+        "Más discreta visualmente que la grava blanca o arlita naranja",
+        "Sus microporos albergan bacterias beneficiosas",
+        "Fácil de nivelar con cuchara o pincel"
+      ],
+      "cons": [
+        "Requiere un enjuague previo para quitar el polvo oscuro",
+        "Más pesada que la arcilla expandida en urnas grandes"
+      ],
+      "analysis": "La grava volcánica negra de grano fino crea un falso fondo estable sin romper la estética natural. Sus aristas irregulares forman cámaras de aire donde el agua excedente reposa sin tocar las raíces. Su calibre de 3 a 6 mm permite hacer capas de apenas 2,5 cm en frascos pequeños sin desperdiciar altura útil.",
+      "queryES": "grava volcanica negra 3 6 mm 2kg terrario",
+      "queryUS": "black lava rock 3-6mm terrarium drainage"
+    },
+    {
+      "name": "Malla Geotextil Separadora para Terrarios 50x50 cm",
+      "badge": "Barrera Esencial",
+      "bestFor": "Impedir que el sustrato caiga entre la grava y anule la función del falso fondo",
+      "dimensionsSpec": "Lámina recortable 50 × 50 cm",
+      "materialSpec": "Fibra sintética no tejida permeable",
+      "ecosystemSpec": "Cerrado y paludarios",
+      "lightOrMoistureSpec": "Paso libre de agua, retiene sólidos",
+      "priceRange": "6 € – 9 € / $7 – $10",
+      "keySpecs": [
+        "No se pudre con humedad permanente del 90 %",
+        "Fácil de cortar con tijeras a la forma del tarro",
+        "Deja pasar el agua por gravedad sin encharcar",
+        "Color negro o gris discreto en el borde"
+      ],
+      "pros": [
+        "Evita que el falso fondo se colmate con tierra en semanas",
+        "Una lámina alcanza para 4 o 5 frascos medianos",
+        "Más flexible que las rejillas rígidas en tarros curvos"
+      ],
+      "cons": [
+        "Si se dobla hacia arriba en exceso puede verse por el cristal",
+        "Conviene recortarla 2 mm más pequeña que el diámetro interno"
+      ],
+      "analysis": "Poner grava sin malla separadora equivale casi a no tener drenaje: al pulverizar, las partículas finas de tierra bajan entre las piedras y forman un tapón compacto. Esta malla geotextil fina deja descender el agua excedente pero sostiene el sustrato en su sitio durante años.",
+      "queryES": "malla geotextil drenaje terrario separadora",
+      "queryUS": "terrarium substrate mesh barrier cloth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anoxia-radicular-que-es",
+      "heading": "Qué es la anoxia radicular y por qué ocurre en frascos sin drenaje.",
+      "level": 2,
+      "paragraphs": [
+        "Las raíces respiran oxígeno a través de los espacios de aire del sustrato. En una maceta tradicional, el agua sobrante escapa por abajo y arrastra aire fresco.",
+        "Un terrario de vidrio carece de agujeros. Sin una cámara mineral debajo, el agua excedente satura los últimos centímetros de tierra, desplaza el oxígeno (anoxia) y pudre el cuello de la planta."
+      ]
+    },
+    {
+      "id": "sintomas-aviso-temprano",
+      "heading": "Señales tempranas de que el fondo de tu terrario se está pudriendo.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un montaje carece de falso fondo, el deterioro empieza en silencio bajo la superficie antes de reflejarse en las hojas. Detectar estas señales a tiempo te permite rescatar las plantas antes de perderlas por completo:"
+      ],
+      "bullets": [
+        "Tierra completamente negra y brillante en los últimos dos centímetros pegados al vidrio, con aspecto de barro líquido.",
+        "Olor agrio, pantanoso o similar al azufre al abrir la tapa para ventilar.",
+        "Hojas inferiores de Fittonia o Peperomia que se vuelven translúcidas, blandas y se desprenden al menor roce.",
+        "Burbujas diminutas visibles contra el cristal inferior, síntoma inequívoco de fermentación anaeróbica."
+      ],
+      "callout": {
+        "label": "Rescate de urgencia",
+        "text": "Si notas olor pantanoso en un terrario sin drenaje, extrae las plantas con cuidado, lava las raíces negras con agua limpia, corta las partes blandas y vuelve a montar el recipiente añadiendo 3 cm de grava y malla."
+      }
+    },
+    {
+      "id": "micro-montajes-excepciones",
+      "heading": "¿Existe algún caso donde pueda prescindirse del falso fondo?",
+      "level": 2,
+      "paragraphs": [
+        "Solo en micro-montajes experimentales muy específicos —como mini frascos de menos de 300 ml que alojan únicamente musgo sin plantas vasculares, o estilos Wabi-Kusa de bola de sustrato expuesta sobre un plato— se puede omitir la capa tradicional de grava. Incluso en esos casos, el sustrato se sustituye por arcillas volcánicas granuladas tipo Akadama o Fluval Stratum que, por sí mismas, no se convierten en barro.",
+        "También existen jardines de suculentas en cuencos muy bajos y anchos donde algunos aficionados prescinden de la grava si el sustrato es 85 % mineral y riegan con jeringuilla mililitro a mililitro. Para cualquier terrario cerrado clásico con plantas tropicales, omitir el falso fondo sigue siendo una receta segura para el fracaso."
+      ]
+    },
+    {
+      "id": "como-hacer-falso-fondo-sin-gastar",
+      "heading": "Alternativas económicas y ligeras para el drenaje.",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas materiales exóticos para construir un falso fondo funcional. Además de la grava volcánica y la arlita, la piedra pómez de jardinería o la grava de cuarzo de acuario lavada cumplen perfectamente su cometido. Si te preocupa que la capa de piedras se vea demasiado gruesa en un tarro bajo, aplica un truco visual clásico: coloca una capa de drenaje más alta en el centro y rebájala suavemente pegada al vidrio frontal rellenando el borde con musgo o sustrato oscuro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Componentes mínimos para un drenaje infalible.",
+    "paragraphs": [
+      "Asegúrate de combinar siempre un árido mineral de granulometría media (entre 3 y 8 milímetros) con una barrera física permeable. Evita usar arena fina como capa de drenaje: sus granos se compactan tanto como el barro y retienen el agua por capilaridad en lugar de liberarla.",
+      "Recorta la malla separadora ligeramente más pequeña que el contorno interior del cristal para que quede oculta a la vista y empuja los bordes suavemente con una espátula antes de añadir el carbón y el sustrato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las conchas marinas o piedras de playa para hacer el falso fondo?",
+      "answer": "No son recomendables en terrarios tropicales ácidos. Las conchas contienen carbonato cálcico que eleva el pH con el tiempo y puede quemar musgos sensibles; además, si provienen de la playa sin desalar, liberan sales tóxicas para las raíces."
+    },
+    {
+      "question": "¿Puedo usar papel de cocina en lugar de malla geotextil?",
+      "answer": "No, el papel o el cartón se deshacen en pocas semanas con la humedad constante del terrario cerrado, dejando pasar la tierra hacia la grava y generando moho en la base. Usa siempre malla de fibra sintética, tul de poliéster o mosquitera plástica fina."
+    },
+    {
+      "question": "¿Qué hago si veo agua acumulada en el fondo de mi capa de drenaje?",
+      "answer": "Un poco de agua visible en la base de la grava (menos de medio centímetro) es normal y demuestra que el falso fondo está cumpliendo su función. Si el nivel sube hasta tocar la malla y el sustrato, deja la tapa abierta un par de días o absorbe el exceso con una jeringuilla y un tubo fino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

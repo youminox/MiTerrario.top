@@ -1,0 +1,183 @@
+{
+  "id": "info-008",
+  "slug": "como-impermeabilizar-terrario-geometrico-soldado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Impermeabilizar un Terrario Geométrico Soldado con Silicona Neutra",
+  "metaDescription": "Paso a paso para sellar las aristas inferiores de una urna geométrica de estaño sin dañar las plantas ni dejar olores ácidos.",
+  "primaryKeyword": "impermeabilizar terrario geometrico silicona",
+  "secondaryKeywords": [
+    "impermeabilizar terrario geometrico silicona guia",
+    "impermeabilizar terrario geometrico silicona consejos",
+    "impermeabilizar terrario geometrico silicona terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Soudal Silirub AQ Silicona Neutra Transparente",
+    "Olive Silicona Acuarios Transparente 300 ml"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto / Semicerrado Geométrico",
+    "humidityRange": "35–75% HR",
+    "lightRequirement": "Según especies plantadas",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para impermeabilizar un terrario geométrico soldado sin oxidar el estaño ni intoxicar las plantas, aplica silicona neutra (preferiblemente apta para acuarios y libre de fungicidas) por todas las aristas interiores de la base y hasta 4 cm de altura. Limpia antes el vidrio con alcohol isopropílico, alisa el cordón con el dedo humedecido en agua jabonosa y deja curar 24 a 48 horas antes de añadir grava o sustrato.",
+  "comparisonTable": {
+    "caption": "Comparativa de tipos de sellador para urnas geométricas con soldadura de estaño o cobre.",
+    "headers": [
+      "Tipo de sellador",
+      "Olor / Curado",
+      "Compatibilidad con metal",
+      "Seguridad botánica",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Silicona neutra (oxima/alcoxi)",
+        "Casi inodora · 24–48 h",
+        "No corroe estaño ni cobre",
+        "Alta (si es sin antimoho)",
+        "Opción ideal para geométricos"
+      ],
+      [
+        "Silicona acética de acuario",
+        "Fuerte olor a vinagre",
+        "Puede manchar pátina oscura",
+        "Muy alta tras curado",
+        "Válida solo en vidrio puro"
+      ],
+      [
+        "Silicona sanitaria antimoho",
+        "Variado",
+        "Riesgo de reacción en cobre",
+        "Baja (libera biocidas)",
+        "Prohibida en terrarios"
+      ],
+      [
+        "Cola termofusible",
+        "Sin disolventes",
+        "Adherencia débil en vidrio",
+        "Media",
+        "Se despega con humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soudal Silirub AQ Silicona Transparente",
+      "badge": "Sellador seguro para vidrio",
+      "bestFor": "Impermeabilizar juntas interiores de terrarios geométricos y urnas de cristal",
+      "dimensionsSpec": "Cartucho estándar 300 ml / tubo 80 ml",
+      "materialSpec": "Elastómero de silicona 100% libre de disolventes",
+      "ecosystemSpec": "Geométrico abierto, semicerrado y paludarios",
+      "lightOrMoistureSpec": "Resistente a inmersión continua y radiación UV",
+      "priceRange": "9 € – 15 € / $11 – $17",
+      "keySpecs": [
+        "Fórmula libre de fungicidas y biocidas tóxicos",
+        "Acabado transparente de alta elasticidad permanente",
+        "Adherencia firme sobre vidrio limpio sin imprimación",
+        "Resiste humedad constante sin amarillear"
+      ],
+      "pros": [
+        "No libera sustancias nocivas para musgos ni raíces sensibles",
+        "Permite cordones finos y discretos en aristas de 45 grados",
+        "Curado fiable en 24–48 horas a temperatura ambiente"
+      ],
+      "cons": [
+        "Requiere pistola aplicadora en formato cartucho de 300 ml",
+        "El vidrio debe estar completamente desengrasado antes de aplicar"
+      ],
+      "analysis": "La mayoría de terrarios geométricos de estilo Tiffany se fabrican uniendo piezas de vidrio con cinta de cobre y soldadura de estaño pensadas para decoración en seco, no para retener agua. Sellar las juntas inferiores con una silicona específica libre de fungicidas como Soudal Silirub AQ evita filtraciones sobre muebles de madera sin introducir químicos antimoho que dañarían las raíces de helechos, fitonias o musgo.",
+      "queryES": "Soudal Silirub AQ silicona transparente acuario",
+      "queryUS": "aquarium safe neutral cure silicone sealant clear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-gotean-terrarios-geometricos",
+      "heading": "Por qué los terrarios geométricos soldados nunca son estancos de fábrica.",
+      "level": 2,
+      "paragraphs": [
+        "Las urnas geométricas de poliedros, casas o diamantes se ensamblan artesanalmente con técnica de vitral: cada cristal se envuelve en cinta de cobre adhesiva y se suelda por el exterior con aleación de estaño. Aunque las uniones parezcan continuas a simple vista, por la cara interior quedan microfisuras capilares entre los cantos del vidrio.",
+        "Si colocas grava húmeda o riegas directamente sobre una base sin sellar, el agua atraviesa esas rendijas en cuestión de minutos y mancha la superficie donde reposa el terrario. Además, la humedad atrapada bajo la cinta de cobre puede oxidar el metal y despegar la pátina negra con el paso de los meses."
+      ],
+      "callout": {
+        "label": "Advertencia clave",
+        "text": "Nunca uses silicona de baño con etiqueta 'antimoho': los fungicidas que incorpora se filtran al agua de drenaje y queman las raíces y el musgo."
+      }
+    },
+    {
+      "id": "eleccion-silicona-neutra-vs-acetica",
+      "heading": "Silicona neutra frente a acética: cuál elegir para proteger la soldadura.",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar un sellador seguro para plantas en Amazon o ferreterías, encontrarás dos grandes familias: siliconas acéticas (que huelen intensamente a vinagre al curar) y siliconas neutras (de curado alcoxi u oxima, casi sin olor). La silicona acética es excelente sobre vidrio desnudo en acuarios, pero el ácido acético que libera durante las primeras horas puede atacar la pátina química oscura o el cobre expuesto en las juntas de un geométrico.",
+        "Por ese motivo, para urnas con perfilería metálica o soldadura de estaño conviene priorizar silicona neutra transparente sin fungicidas ni aditivos sanitarios, o bien aplicar una silicona de acuario únicamente sobre el vidrio evitando rebosar hacia la soldadura exterior."
+      ]
+    },
+    {
+      "id": "preparacion-y-desengrasado-del-cristal",
+      "heading": "Preparación y desengrasado del vidrio antes de aplicar el cordón.",
+      "level": 2,
+      "paragraphs": [
+        "La silicona no se adhiere de forma duradera sobre polvo, restos de flux de soldadura ni grasa de los dedos. Antes de abrir el tubo, limpia todas las aristas interiores de la base y los primeros cinco centímetros de las paredes con un paño sin pelusa humedecido en alcohol isopropílico o acetona pura.",
+        "Si quieres conseguir líneas rectas impecables en un terrario abierto muy visible, coloca tiras de cinta de carrocero paralelas a unos 4 milímetros a cada lado de la esquina interior. Así el exceso de sellador quedará sobre la cinta y podrás retirarla justo después de alisar el cordón."
+      ],
+      "bullets": [
+        "Verifica que no queden restos de cera o aceite protector sobre la soldadura interna.",
+        "Seca el vidrio por completo durante 10 minutos tras pasar el alcohol.",
+        "Corta la boquilla del aplicador en bisel de 45° con un orificio estrecho de 3 mm."
+      ]
+    },
+    {
+      "id": "aplicacion-alisado-y-prueba-estanqueidad",
+      "heading": "Aplicación paso a paso, alisado limpio y prueba de estanqueidad.",
+      "level": 2,
+      "paragraphs": [
+        "Aplica un cordón continuo y sin burbujas recorriendo todo el perímetro del fondo y subiendo por las aristas verticales inferiores hasta unos 4 o 5 centímetros de altura, cubriendo con margen el nivel que ocuparán la grava de drenaje y el sustrato. No te detengas en las esquinas donde convergen tres cristales; asegúrate de solapar bien cada unión.",
+        "Inmediatamente después, antes de que forme piel (tienes unos 5 minutos), pulveriza una gota mínima de agua con unas gotas de lavavajillas sobre tu dedo o una espátula de goma redondeada y deslízalo con presión suave para presionar la silicona contra el vértice. Deja curar en un lugar ventilado entre 24 y 48 horas completas. Pasado ese tiempo, llena la base con 2 cm de agua sobre un papel de cocina seco durante dos horas para confirmar que no existe ni una microfuga antes de montar las plantas."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-capa-drenaje-geometrico",
+      "heading": "Cómo proteger el sellado al añadir rocas volcánicas o grava.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez superada la prueba de estanqueidad, vacía el agua y seca el interior. Al colocar la primera capa de piedra volcánica, arlita o grava decorativa, deposita las piedras con suavidad con la mano o una cuchara en lugar de volcar la bolsa directamente desde arriba: los cantos afilados de la grava podrían rasgar el cordón recién curado.",
+        "Si vas a plantar suculentas o cactus en un terrario geométrico abierto, recuerda que impermeabilizar la base no convierte el recipiente en una maceta con agujero de drenaje: riega siempre con jeringuilla o pulverizador dosificado para que el agua nunca supere la mitad de la capa de piedras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar silicona caliente de pistola para sellar un terrario geométrico?",
+      "answer": "No es recomendable. La silicona termofusible se endurece demasiado rápido sin adherirse químicamente al vidrio liso; con los cambios de temperatura y la humedad del sustrato acaba despegándose en láminas en pocas semanas."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar tras aplicar la silicona antes de plantar?",
+      "answer": "Debes esperar al menos 24 horas para cordones finos de 3 mm, y preferiblemente 48 horas completas si el ambiente es frío o húmedo. Solo cuando desaparezca por completo cualquier olor residual y el cordón esté elástico al tacto será seguro introducir musgo y plantas."
+    },
+    {
+      "question": "¿Se puede impermeabilizar un terrario geométrico con resina epoxi?",
+      "answer": "Sí, algunas personas aplican una capa fina de resina epoxi transparente de colada en el fondo, pero resulta más rígida y compleja de nivelar que la silicona neutra. Si el cristal sufre pequeñas dilataciones térmicas, la silicona elástica absorbe mejor la tensión sin agrietarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

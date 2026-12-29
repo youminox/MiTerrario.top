@@ -1,0 +1,166 @@
+{
+  "id": "info-061",
+  "slug": "curvatura-suciedad-vidrio-perdida-luz-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Afectan la Curvatura y el Vaho del Vidrio a la Luz Interior",
+  "metaDescription": "Porcentaje de luz reflejada en esferas y damajuanas, y cómo compensarlo con limpieza interior y colocación cenital.",
+  "primaryKeyword": "perdida de luz por vidrio curvo terrario",
+  "secondaryKeywords": [
+    "perdida de luz por vidrio curvo terrario guia",
+    "perdida de luz por vidrio curvo terrario consejos",
+    "perdida de luz por vidrio curvo terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Esferas, Botellas y Urnas)",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "LED 4000K–6000K cenital",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un vidrio plano limpio transmite cerca del 90–92% de la luz útil, pero en terrarios curvos (esferas, bomboneras y damajuanas) la reflexión oblicua, el vaho de condensación y las microalgas pueden reducir la luz que llega a las plantas entre un 25% y un 45%. Para compensarlo, sitúa la fuente LED en posición cenital y mantén limpia la cúpula superior.",
+  "comparisonTable": {
+    "caption": "Pérdida estimada de transmisión lumínica según la geometría y estado del vidrio del terrario.",
+    "headers": [
+      "Estado y tipo de recipiente",
+      "Transmisión útil aproximada",
+      "Causa principal de pérdida",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Urna de vidrio plano extra-claro limpia",
+        "90% – 92%",
+        "Reflexión superficial mínima (Fresnel)",
+        "Limpieza mensual con paño de microfibra"
+      ],
+      [
+        "Frasco cilíndrico con condensación fina",
+        "72% – 80%",
+        "Dispersión difusa en microgotas de agua",
+        "Iluminación cenital desde la tapa superior"
+      ],
+      [
+        "Esfera o damajuana con vidrio verdoso grueso",
+        "65% – 75%",
+        "Ángulo de incidencia curvo + absorción de hierro",
+        "Aumentar potencia LED un 20–30% o acercar foco"
+      ],
+      [
+        "Vidrio curvo con película de cal y algas verdes",
+        "50% – 62%",
+        "Bloqueo directo de longitudes azul y roja",
+        "Limpiar con esponja telescópica y agua destilada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Base de Bambú con Lámpara LED Integrada (5W–9W)",
+      "badge": "Solución Cenital Compacta",
+      "bestFor": "Esferas, frascos y botellas medianas en estanterías con poca luz natural",
+      "dimensionsSpec": "Base 15–18 cm · Brazo regulable hasta 32 cm",
+      "materialSpec": "Bambú tratado + LED espectro completo 5000K–6000K",
+      "ecosystemSpec": "Cerrado tropical, Wabi-Kusa y mini helechos",
+      "lightOrMoistureSpec": "Luz cenital uniforme · Temporizador integrado",
+      "priceRange": "28 € – 42 € / $30 – $45",
+      "keySpecs": [
+        "Brazo superior que dirige la luz verticalmente hacia la boca",
+        "Base de bambú estable para frascos redondos",
+        "Espectro blanco neutro agradable para el salón",
+        "Reduce los reflejos laterales en vidrios curvos"
+      ],
+      "pros": [
+        "Iluminación cenital que atraviesa la tapa de vidrio en ángulo recto",
+        "Evita que las plantas se tuerzan buscando la ventana",
+        "Estética cálida lista para escritorio"
+      ],
+      "cons": [
+        "La altura fija limita su uso en damajuanas de más de 35 cm",
+        "En recipientes muy estrechos la base puede sobrar por los lados"
+      ],
+      "analysis": "Colocar una lámpara de escritorio lateral junto a un terrario esférico hace que gran parte de la luz rebote en la curvatura del cristal antes de entrar. El diseño cenital de la base Hiro Aquatics resuelve este problema óptico enviando el haz LED de arriba abajo, atravesando la zona superior en ángulo casi perpendicular y llegando con mucha mayor eficiencia hasta el tapiz de musgo del fondo.",
+      "queryES": "hiro aquatics base bambu lampara led terrario",
+      "queryUS": "hiro aquatics bamboo led light terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-vidrio-curvo-reflexion-fresnel",
+      "heading": "La física del vidrio curvo: por qué rebota más luz de la que parece.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un rayo de luz incide perpendicularmente sobre un vidrio doméstico limpio, alrededor del 8% se refleja entre ambas caras y más del 90% entra en el recipiente. Sin embargo, conforme el ángulo de incidencia se vuelve más oblicuo —algo inevitable en los bordes de una esfera, una bombilla o una damajuana—, la reflectancia aumenta de forma exponencial.",
+        "Esto significa que si iluminas un terrario redondo desde un lateral (como ocurre junto a una ventana), casi toda la luz que toca los tercios izquierdo y derecho de la curvatura rebota hacia fuera o se dispersa hacia el suelo. El centro del terrario recibe iluminación suficiente, pero las esquinas inferiores quedan en penumbra y las plantas crecen estiradas y débiles."
+      ]
+    },
+    {
+      "id": "efecto-lupa-y-calentamiento-por-sol-directo",
+      "heading": "El doble filo del vaho y el vidrio verdoso frente al sol directo.",
+      "level": 2,
+      "paragraphs": [
+        "La condensación interior actúa como una cortina translúcida de miles de microgotas esféricas. Aunque suaviza la luz y protege a los musgos de quemaduras puntuales bajo un LED intenso, una capa de vaho permanente durante todo el día reduce la radiación fotosintéticamente activa (PAR) útil en torno a un 15–20%.",
+        "A ello se suma el color del propio vidrio. Las garrafas recicladas de tono verde o azulado contienen óxido de hierro en su composición, un elemento que absorbe precisamente parte de la luz roja y azul que necesitan los cloroplastos. Si además colocas una esfera llena de vaho al sol directo pensando en «compensar» esa pérdida, la radiación infrarroja atraviesa el vidrio y dispara la temperatura interior por encima de 40 °C en minutos."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "En un terrario cerrado sano, el vidrio debe empañarse ligeramente al amanecer y al atardecer, pero permanecer despejado durante las horas centrales de luz para permitir la fotosíntesis sin pérdidas."
+      }
+    },
+    {
+      "id": "impacto-biopelicula-cal-y-algas",
+      "heading": "Cal, polvo y microalgas: los ladrones silenciosos de lúmenes.",
+      "level": 2,
+      "paragraphs": [
+        "En terrarios con más de seis meses de vida es habitual que se forme una fina película casi invisible sobre la pared interior: restos minerales si alguna vez se pulverizó con agua dura, polvo arrastrado al montar el sustrato y colonias microscópicas de algas verdes favorecidas por la humedad constante.",
+        "Aunque a simple vista el cristal parezca solo «un poco turbio», esa película puede restar otro 15% a 25% de intensidad lumínica real. Limpiar la cara interna con una esponja limpia humedecida en agua destilada —y la cara externa con paño de microfibra seco— devuelve de inmediato el vigor a musgos y *Fittonia* sin tocar el foco."
+      ],
+      "bullets": [
+        "Evita limpiacristales químicos con amoniaco incluso por fuera si la tapa tiene holgura.",
+        "En botellas estrechas, usa un imán limpiador mini de acuario o una esponja telescópica.",
+        "Si aparecen algas recurrentes en una sola cara, gira el terrario o reduce el fotoperiodo LED de 10 a 8 horas."
+      ]
+    },
+    {
+      "id": "como-colocar-luz-led-en-recipientes-curvos",
+      "heading": "Cómo posicionar la luz LED para compensar la curvatura.",
+      "level": 2,
+      "paragraphs": [
+        "La estrategia más eficaz para cualquier recipiente curvo es la iluminación cenital (justo encima de la tapa o boca del terrario). Al colocar un foco LED de espectro completo (4000K–6000K) a unos 15–25 cm por encima de la parte superior, la luz entra por la zona más plana de la tapa o por la boca abierta, minimizando los rebotes laterales.",
+        "En damajuanas de vidrio verdoso o frascos con tapas de corcho opacas, donde la luz solo puede entrar por los hombros de vidrio, compensa acercando un poco más la luminaria LED (manteniendo siempre la pared del vidrio tibia, nunca caliente al tacto) y rotando el recipiente 90 grados cada semana para que todas las plantas reciban un crecimiento simétrico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una tapa de corcho reduce mucha luz dentro de un terrario?",
+      "answer": "Sí. Una tapa de corcho o madera opaca bloquea el 100% de la luz cenital directa, obligando a que toda la iluminación entre de forma oblicua por las paredes laterales. En frascos con corcho conviene usar luz lateral brillante o sustituir el corcho por una tapa de vidrio transparente si el terrario está en una zona sombría."
+    },
+    {
+      "question": "¿Es mejor un vidrio extra-claro que un frasco verde reciclado para plantas exigentes?",
+      "answer": "Sí. El vidrio extra-claro (bajo en hierro) transmite hasta un 91–92% de la luz sin distorsión cromática, mientras que el vidrio verde reciclado puede perder entre un 15% y un 25% adicional y filtra parte del espectro rojo útil para la fotosíntesis."
+    },
+    {
+      "question": "¿Cómo sé si mi terrario curvo está recibiendo poca luz por culpa del vidrio?",
+      "answer": "Las señales más claras son tallos alargados y pálidos que se inclinan hacia un lado (ahilamiento), pérdida de color en hojas rojas o rosas de *Fittonia*, y musgos que crecen muy espigados en lugar de formar un colchón compacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

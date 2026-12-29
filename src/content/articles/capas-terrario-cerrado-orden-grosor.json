@@ -1,0 +1,211 @@
+{
+  "id": "info-026",
+  "slug": "capas-terrario-cerrado-orden-grosor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Las 5 Capas de un Terrario Cerrado: Orden Exacto y Grosor Ideal",
+  "metaDescription": "Explicación milimétrica del falso fondo, malla separadora, carbón activado, barrera de musgo y sustrato tropical para un ecosistema estable.",
+  "primaryKeyword": "capas de un terrario cerrado orden grosor",
+  "secondaryKeywords": [
+    "capas de un terrario cerrado orden grosor guia",
+    "capas de un terrario cerrado orden grosor consejos",
+    "capas de un terrario cerrado orden grosor terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical (Estratificación Técnica)",
+    "humidityRange": "75% – 90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El orden exacto de abajo hacia arriba en un terrario cerrado consta de cinco capas funcionales: 1) falso fondo drenante (3–5 cm de arlita o grava volcánica), 2) malla separadora transpirable, 3) carbón activado granulado (0,5–1 cm), 4) barrera fina de musgo sphagnum hidratado (1 cm) y 5) sustrato tropical aireado (5–8 cm). En conjunto, todas las capas deben ocupar entre un cuarto y un tercio de la altura total del recipiente.",
+  "comparisonTable": {
+    "caption": "Orden exacto, materiales y grosor recomendado según el tamaño del terrario cerrado.",
+    "headers": [
+      "Orden (abajo → arriba)",
+      "Material ideal",
+      "Grosor frasco 2–4 L",
+      "Grosor urna 5–15 L",
+      "Función crítica"
+    ],
+    "rows": [
+      [
+        "1. Falso fondo",
+        "Arlita, grava volcánica o leca",
+        "2,5 – 3 cm",
+        "4 – 5 cm",
+        "Reserva el agua sobrante sin ahogar raíces"
+      ],
+      [
+        "2. Malla separadora",
+        "Malla fibra de vidrio o geotextil",
+        "1 lámina fina",
+        "1 lámina fina",
+        "Impide que la tierra caiga al drenaje"
+      ],
+      [
+        "3. Carbón activado",
+        "Carbón activo hortícola (2–5 mm)",
+        "0,5 cm",
+        "1 cm",
+        "Adsorbe toxinas y evita malos olores"
+      ],
+      [
+        "4. Barrera de musgo",
+        "Musgo Sphagnum seco rehidratado",
+        "0,5 – 1 cm",
+        "1 – 1,5 cm",
+        "Retiene humedad limpia y frena finos"
+      ],
+      [
+        "5. Sustrato tropical",
+        "Mezcla ABG (fibra coco, corteza, humus, perlita)",
+        "4 – 5 cm",
+        "6 – 8 cm",
+        "Nutre, airea y da anclaje radicular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Sustrato Especial para Terrarios Tropicales (Mezcla ABG)",
+      "badge": "Sustrato Listo y Aireado",
+      "bestFor": "La capa superior de plantación en terrarios cerrados que necesitan durar años sin compactarse",
+      "dimensionsSpec": "Bolsas de 2,5 L / 5 L / 10 L",
+      "materialSpec": "Fibra de coco, corteza de pino, musgo sphagnum, carbón y perlita",
+      "ecosystemSpec": "Cerrado tropical húmedo",
+      "lightOrMoistureSpec": "Retención equilibrada con drenaje rápido",
+      "priceRange": "13 € – 22 € / $15 – $25",
+      "keySpecs": [
+        "Fórmula inspirada en el estándar del Jardín Botánico de Atlanta (ABG)",
+        "No se convierte en barro compacto tras meses de humedad al 85%",
+        "pH ligeramente ácido ideal para fittonias, helechos y musgos"
+      ],
+      "pros": [
+        "Ahorra comprar cinco componentes por separado para un solo terrario",
+        "Aireación óptima que previene la podredumbre radicular"
+      ],
+      "cons": [
+        "Conviene seguir colocando debajo falso fondo, malla y carbón activado"
+      ],
+      "analysis": "La quinta capa —el sustrato donde viven las raíces— suele ser la que falla cuando se usa tierra universal barata cargada de turba fina. En cuestión de meses esa tierra se apelmaza, expulsa el oxígeno y pudre las raíces. Una mezcla estructurada tipo ABG como SYBASoil combina corteza triturada y fibra gruesa para mantener microporos de aire permanentes incluso bajo humedad constante.",
+      "queryES": "SYBASoil sustrato terrario tropical ABG",
+      "queryUS": "ABG Mix Tropical Terrarium Substrate Blend"
+    },
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum de Nueva Zelanda",
+      "badge": "Mejor Barrera Hídrica",
+      "bestFor": "Crear la capa número 4 entre el carbón y el sustrato, y acolchar raíces de helechos o epífitas",
+      "dimensionsSpec": "Bloque prensado 100 g – 150 g (rinde varios litros)",
+      "materialSpec": "Musgo Sphagnum cristatum deshidratado limpio",
+      "ecosystemSpec": "Cerrado tropical y paludario",
+      "lightOrMoistureSpec": "Retiene hasta 20 veces su peso en agua",
+      "priceRange": "14 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Hebra larga y limpia libre de ramas gruesas y tierra",
+        "Propiedades antisépticas naturales que frenan hongos patógenos",
+        "Mantiene la humedad ascendente sin encharcar el sustrato superior"
+      ],
+      "pros": [
+        "Calidad muy superior al musgo seco genérico de floristería",
+        "Un solo paquete compacto alcanza para montar entre 4 y 6 terrarios medianos"
+      ],
+      "cons": [
+        "Debe hidratarse 10 minutos en agua destilada y escurrirse bien antes de colocarlo"
+      ],
+      "analysis": "La cuarta capa de musgo sphagnum actúa como puente inteligente entre el depósito inferior y las raíces. Al usar fibra larga de alta pureza como Besgrow Spagmoss, creas una esponja limpia que amortigua los excesos de riego y libera humedad gradualmente hacia el sustrato sin descomponerse rápido.",
+      "queryES": "Besgrow Spagmoss Musgo Sphagnum",
+      "queryUS": "Besgrow Spagmoss New Zealand Sphagnum Moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capa-1-falso-fondo-drenante",
+      "heading": "Capa 1: el falso fondo drenante (3 a 5 cm).",
+      "level": 2,
+      "paragraphs": [
+        "Como un recipiente de vidrio no tiene desagüe inferior, necesita una cámara física donde pueda descansar cualquier exceso de agua sin tocar las raíces. La arcilla expandida (arlita) de grano fino o la grava volcánica porosa son los materiales más eficientes porque dejan grandes huecos de aire entre cada bola o piedra.",
+        "En frascos pequeños de 2 a 4 litros bastan 2,5 o 3 centímetros; en urnas grandes de 10 litros conviene subir a 4 o 5 centímetros. Procura enjuagar la grava con agua antes de meterla para eliminar el polvo mineral que enturbiaría el fondo."
+      ]
+    },
+    {
+      "id": "capa-2-malla-separadora",
+      "heading": "Capa 2: la malla separadora entre drenaje y tierra.",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente omite este paso por prisa, pero sin malla separadora las partículas finas del sustrato se filtran poco a poco entre la grava con cada ciclo de condensación hasta colmatar el falso fondo. Una vez mezclado el barro con las piedras, el drenaje deja de funcionar.",
+        "Recorta un trozo de malla mosquitera sintética (fibra de vidrio o plástico, nunca metálica que se oxide) o tela geotextil fina del tamaño exacto del recipiente. Debe quedar apoyada de forma continua sobre la grava, cubriendo los bordes contra el cristal."
+      ]
+    },
+    {
+      "id": "capa-3-carbon-activado",
+      "heading": "Capa 3: carbón activado granulado (0,5 a 1 cm).",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activado no es leña de barbacoa triturada: es carbón tratado térmicamente para abrir millones de microporos capaces de atrapar compuestos orgánicos volátiles, toxinas y bacterias causantes de mal olor. En un ecosistema cerrado sin corriente de aire, actúa como filtro químico silencioso.",
+        "Extiende una capa uniforme de medio centímetro a un centímetro justo encima de la malla. Si quieres que no se vea una franja negra en el cristal frontal, puedes separarlo medio centímetro del borde y rellenar ese contorno fino con sustrato o arena."
+      ]
+    },
+    {
+      "id": "capa-4-barrera-musgo-sphagnum",
+      "heading": "Capa 4: barrera de musgo sphagnum hidratado (1 cm).",
+      "level": 2,
+      "paragraphs": [
+        "Esta capa opcional marca la diferencia entre un terrario que dura un año y uno que se mantiene impecable cinco años. Al colocar un colchón fino de musgo sphagnum húmedo y bien escurrido sobre el carbón, creas una segunda barrera física que retiene el polvo del sustrato y regula la humedad que sube desde el drenaje.",
+        "Además, el sphagnum posee un pH ligeramente ácido y compuestos naturales que dificultan el desarrollo de mohos agresivos en la zona profunda del suelo."
+      ],
+      "callout": {
+        "label": "Proporción visual",
+        "text": "Vigila la altura total de las capas: si el conjunto supera un tercio de la altura del frasco, las plantas quedarán demasiado pegadas a la tapa y tendrán poco espacio vertical para crecer."
+      }
+    },
+    {
+      "id": "capa-5-sustrato-tropical-aireado",
+      "heading": "Capa 5: sustrato tropical aireado para raíces sanas (5 a 8 cm).",
+      "level": 2,
+      "paragraphs": [
+        "La capa superior es el hogar de las raíces y de la microfauna beneficiosa. Debe ser esponjosa, ligera y rica en estructura fibrosa para no apelmazarse jamás. Una buena mezcla contiene fibra de coco, corteza de pino fina, un porcentaje moderado de humus de lombriz y perlita o pómice.",
+        "En lugar de dejar el sustrato plano como una mesa, puedes darle una ligera pendiente ascendente hacia la parte trasera del recipiente: además de crear profundidad visual, permite plantar especies algo más altas atrás y musgo tapizante en la zona frontal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular las cantidades exactas sin desperdiciar material.",
+    "paragraphs": [
+      "Para un frasco estándar de 5 litros (unos 20 cm de diámetro), necesitarás aproximadamente medio litro de arlita o grava volcánica, un cuadrado de 22 × 22 cm de malla, unos 150 gramos de carbón activado, un puñado de musgo sphagnum hidratado y entre 1 y 1,2 litros de sustrato tropical.",
+      "Si es tu primer montaje, comprar un kit de sustratos ya dosificado o bolsas pequeñas de mezcla ABG y Spagmoss evita almacenar sacos enormes en casa y asegura que todas las capas estén libres de fertilizantes químicos dañinos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar carbón vegetal de barbacoa en lugar de carbón activado?",
+      "answer": "No es lo mismo. Aunque el carbón vegetal sin acelerantes químicos aporta algo de aireación, carece de la microporosidad del carbón activado hortícola y su capacidad para filtrar toxinas y malos olores es muy inferior."
+    },
+    {
+      "question": "¿Qué pasa si me salto la malla separadora y pongo solo musgo?",
+      "answer": "El musgo sphagnum ayuda a retener tierra durante unos meses, pero con el tiempo puede descomponerse parcialmente y dejar caer finos al drenaje. La malla sintética no se degrada nunca y garantiza la separación permanente."
+    },
+    {
+      "question": "¿Se puede usar tierra universal de macetas para la quinta capa?",
+      "answer": "No es recomendable en terrarios cerrados. La tierra universal suele llevar abonos minerales fuertes que queman el musgo vivo y turba fina que se apelmaza con la humedad constante, asfixiando las raíces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

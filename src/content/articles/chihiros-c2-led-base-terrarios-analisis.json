@@ -1,0 +1,267 @@
+{
+  "id": "tx-071",
+  "slug": "chihiros-c2-led-base-terrarios-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-led",
+  "title": "Chihiros C II LED con Base para Terrarios y Wabi-Kusa: Análisis",
+  "metaDescription": "Análisis técnico de la Chihiros C II (White y RGB) con app My Chihiros: intensidad regulable, renderizado de verdes y rojos y relación calidad-precio.",
+  "primaryKeyword": "chihiros c2 led terrarios wabi kusa",
+  "secondaryKeywords": [
+    "chihiros c2 led terrarios wabi kusa amazon",
+    "chihiros c2 led terrarios wabi kusa precio",
+    "chihiros c2 led terrarios wabi kusa opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "Chihiros C II LED",
+    "ONF Flat Nano+ LED",
+    "Hiro Aquatics Bamboo Base LED 9W"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Wabi-Kusa y Cerrado Tropical",
+    "humidityRange": "Universal (40–95% HR)",
+    "lightRequirement": "LED 16W / 20W · App Bluetooth",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "11 min de lectura",
+  "wordCount": 2206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Chihiros C II LED (disponible en versión White de 16W y RGB de 20W, con opción de base de aluminio para tarros y wabi-kusa) ofrece la mejor relación prestaciones-precio del mercado para iluminar terrarios de escritorio. Su controlador Bluetooth integrado permite programar amanecer, atardecer y fotoperiodo exacto desde la app My Chihiros sin temporizadores externos, manteniendo un espectro limpio que evita la etiolación en musgos, fittonias y helechos.",
+  "comparisonTable": {
+    "caption": "Comparativa de pantallas LED de escritorio para terrarios cerrados y wabi-kusa.",
+    "headers": [
+      "Modelo LED",
+      "Potencia y flujo",
+      "Control y temporizador",
+      "Montaje en terrario",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Chihiros C II LED (White / RGB)",
+        "16W (1580 lm) / 20W (1580 lm RGB)",
+        "App My Chihiros Bluetooth (dimmer + rampas)",
+        "Pinza o Base Chihiros C2 regulable en altura",
+        "59 € – 95 € / $65 – $105"
+      ],
+      [
+        "ONF Flat Nano+ LED",
+        "15W (1300 lm)",
+        "App ONF Bluetooth + botón táctil",
+        "Stand metálico giratorio integrado (versión Stand)",
+        "115 € – 145 € / $120 – $155"
+      ],
+      [
+        "Hiro Aquatics Bamboo Base LED 9W",
+        "9W (850 lm)",
+        "Interruptor en cable (sin app ni rampa)",
+        "Base de bambú incluida con mástil telescópico",
+        "35 € – 48 € / $34 – $46"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chihiros C II LED",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Quienes buscan una luminaria potente, regulable desde el móvil y adaptable tanto a urnas sin marco como a frascos redondos usando su base.",
+      "dimensionsSpec": "Cabezal 24 × 12 cm · Mástil regulable en base opcional hasta 40 cm de altura",
+      "materialSpec": "Aleación de aluminio anodizado negro con disipación pasiva silenciosa",
+      "ecosystemSpec": "Wabi-Kusa, terrarios cerrados tropicales y suculentas en interior",
+      "lightOrMoistureSpec": "16W White (8000K) o 20W RGB 3-en-1 · 1580 lúmenes",
+      "priceRange": "59 € – 95 € / $65 – $105",
+      "keySpecs": [
+        "Controlador Bluetooth integrado en el cable sin módulos externos voluminosos",
+        "Programación automática de fotoperiodo con amanecer y atardecer graduales",
+        "Cabezal orientable 360 grados para centrar el haz sobre frascos o boles",
+        "Compatible con la base metálica Chihiros C II Magnetic/Stand para tarros cerrados"
+      ],
+      "pros": [
+        "Potencia sobrada para mantener compactas Fittonia, Begonia y suculentas al 60–80%",
+        "App My Chihiros estable que guarda el horario incluso si se va la luz brevemente",
+        "La versión RGB resalta espectaculares tonos rojos en fittonias rosas y begonias"
+      ],
+      "cons": [
+        "La base metálica para terrarios redondos suele venderse por separado del modelo estándar",
+        "A máxima potencia (100%) la carcasa de aluminio se calienta bastante al tacto"
+      ],
+      "analysis": "La Chihiros C II resuelve el mayor problema de las lámparas económicas para terrarios: la falta de regulación fina y de temporizador fiable. En un terrario cerrado de cristal, aplicar demasiada luz sin control dispara las algas verdes en el vidrio y quema el musgo; aplicar poca luz provoca tallos largos y débiles. Con la C II puedes ajustar la intensidad exacta entre el 1% y el 100% desde el teléfono hasta encontrar el punto dulce de tu rincón. La versión White (16W, 60 LEDs blancos) entrega una luz nítida y brillante ideal para musgos y helechos verdes, mientras que la versión C II RGB (20W, 40 LEDs RGB 3-en-1) permite equilibrar canales rojo, verde y azul para que las hojas de Fittonia, Alternanthera o Neoregelia luzcan saturadas y naturales. Montada sobre la base oficial de acero con alfombrilla impermeable, queda como una pieza de diseño en cualquier escritorio.",
+      "queryES": "Chihiros C II LED base terrario",
+      "queryUS": "Chihiros C2 LED light base"
+    },
+    {
+      "name": "ONF Flat Nano+ LED",
+      "badge": "Alternativa Premium",
+      "bestFor": "Escritorios minimalistas donde prima el diseño industrial en aluminio mate y un espectro cálido-neutro muy natural.",
+      "dimensionsSpec": "23 × 14 × 21 cm (versión Stand) · Base integrada",
+      "materialSpec": "Aluminio mecanizado acabado negro mate o plata",
+      "ecosystemSpec": "Terrarios cerrados de diseño y boles wabi-kusa",
+      "lightOrMoistureSpec": "15W · 7000K Full Spectrum · 1300 lúmenes",
+      "priceRange": "115 € – 145 € / $120 – $155",
+      "keySpecs": [
+        "Brazo basculante que facilita el acceso para podar y pulverizar",
+        "Espectro Full Spectrum 7000K con excelente reproducción cromática",
+        "Temporizador Bluetooth integrado en la versión Flat Nano+",
+        "Base pesada integrada de fábrica sin necesidad de accesorios extra"
+      ],
+      "pros": [
+        "Acabado estético superior y brazo abatible muy cómodo para mantenimiento",
+        "Luz muy agradable a la vista en salones y dormitorios",
+        "Calidad de construcción robusta con baja degradación de diodos"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que la Chihiros C II con base",
+        "Menor capacidad de personalización de canales de color que la C II RGB"
+      ],
+      "analysis": "La ONF Flat Nano+ es la competidora directa de gama alta frente a la Chihiros C II. Su mayor baza es la ergonomía: el cabezal gira suavemente hacia un lado cuando necesitas abrir el tarro para podar o limpiar el cristal, y su tono de color de 7000K resulta menos frío que el de la C II White estándar. Sin embargo, cuesta bastante más dinero entregando un flujo luminoso ligeramente inferior (1300 lm frente a 1580 lm). Si el presupuesto no es un límite y buscas una pieza de diseño todo-en-uno, ONF cumple con nota; pero en pura relación potencia-control-precio, Chihiros C II se lleva la victoria.",
+      "queryES": "ONF Flat Nano Plus LED stand",
+      "queryUS": "ONF Flat Nano Plus LED Stand"
+    },
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 9W",
+      "badge": "Opción Económica Lista para Usar",
+      "bestFor": "Tarros pequeños de 1 a 3 litros con musgos y plantas de baja exigencia lumínica que no requieren control por app.",
+      "dimensionsSpec": "Base de bambú de 20 × 20 cm · Mástil telescópico hasta 35 cm",
+      "materialSpec": "Bambú tratado resistente a salpicaduras + cabezal LED de aluminio",
+      "ecosystemSpec": "Terrarios cerrados pequeños de musgo y fittonias",
+      "lightOrMoistureSpec": "9W · 6000K Full Spectrum · 850 lúmenes",
+      "priceRange": "35 € – 48 € / $34 – $46",
+      "keySpecs": [
+        "Incluye la base de bambú en el precio sin compras adicionales",
+        "Mástil regulable en altura con cabezal giratorio de 360 grados",
+        "Consumo eléctrico muy reducido (9W)",
+        "Diseño cálido de madera natural que encaja en decoración doméstica"
+      ],
+      "pros": [
+        "Precio cerrado muy competitivo con soporte incluido",
+        "Intensidad suave ideal para evitar algas en frascos pequeños",
+        "Fácil de instalar en dos minutos sin configurar aplicaciones móviles"
+      ],
+      "cons": [
+        "Sin dimmer ni temporizador integrado; requiere enchufe programador aparte",
+        "Se queda corta de potencia si quieres cultivar suculentas o tapizantes exigentes"
+      ],
+      "analysis": "La lámpara de Hiro Aquatics con base de bambú es una solución honesta para quien monta su primer terrario de musgo y no quiere gastar cerca de 90 euros entre pantalla y soporte. Sus 9W a 6000K bastan para iluminar un frasco hermético de hasta 22 cm de diámetro con helechos, fittonias y musgo bola. Frente a la Chihiros C II, pierde claramente en potencia bruta, disipación térmica, fidelidad de color en rojos y automatización, ya que tendrás que añadir un enchufe temporizador de pared para mantener un fotoperiodo estable de 8 a 10 horas.",
+      "queryES": "Hiro Aquatics Bamboo LED terrario",
+      "queryUS": "Hiro Aquatics Bamboo LED terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-c2-white-frente-a-c2-rgb",
+      "heading": "Chihiros C II White vs. C II RGB: cuál conviene según tus plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar la Chihiros C II en Amazon verás dos versiones principales que comparten chasis y sistema de fijación, pero ofrecen experiencias visuales muy distintas. La Chihiros C II White monta 60 diodos blancos de alta eficiencia (16W, ~8000K) y está pensada para maximizar el brillo percibido en montajes dominados por musgos, helechos y follaje verde intenso. Su luz es limpia y potente, perfecta si el terrario está en una habitación algo oscura.",
+        "La Chihiros C II RGB, en cambio, utiliza 40 diodos RGB 3-en-1 de 20W. Aunque el flujo total en lúmenes es similar (~1580 lm), la posibilidad de ajustar por separado los canales rojo, verde y azul desde la app My Chihiros transforma por completo la lectura visual del terrario. Los nervios rosados de una Fittonia, las hojas cobrizas de una Begonia o los tonos granate de una Pilea involucrata ganan una profundidad imposible de lograr con LEDs blancos estándar."
+      ],
+      "bullets": [
+        "Elige C II White (16W) si tu terrario es 100% musgo y helechos verdes y buscas ahorrar unos 15–20 €.",
+        "Elige C II RGB (20W) si incluyes plantas con tonos rojos, rosados o morados, o si quieres calibrar una luz más cálida de salón.",
+        "En ambos casos, recuerda comprobar si el anuncio incluye la base metálica de sobremesa o solo la pinza para cristal."
+      ]
+    },
+    {
+      "id": "uso-con-la-base-y-control-bluetooth",
+      "heading": "Rendimiento de la base metálica y programación en My Chihiros.",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de pantallas LED de acuariofilia se sujetan con una pinza lateral al borde del vidrio, algo inviable en un frasco hermético con tapa de corcho o en un jarrón de boca estrecha. La base oficial de Chihiros (C II Base) resuelve esto con una plataforma metálica pesada de 20 × 24 cm aproximadamente, equipada con un mástil vertical regulable y un soporte superior donde encaja el brazo de la lámpara.",
+        "Una vez conectada a la corriente, la app My Chihiros (disponible en iOS y Android) enlaza por Bluetooth en segundos sin necesidad de Wi-Fi ni registros complejos. Puedes crear un ciclo diario con rampa de amanecer de 30 minutos hasta alcanzar el 65% de potencia, mantenerlo 8 horas y programar un atardecer gradual. Este encendido progresivo evita cambios bruscos de temperatura dentro del cristal cerrado y reduce el estrés en la microfauna."
+      ],
+      "table": {
+        "caption": "Ajustes orientativos de potencia y fotoperiodo con Chihiros C II en terrarios.",
+        "headers": [
+          "Tipo de terrario",
+          "Altura del foco sobre el cristal",
+          "Potencia recomendada",
+          "Fotoperiodo diario"
+        ],
+        "rows": [
+          [
+            "Mossarium cerrado (solo musgos)",
+            "15 – 20 cm sobre la tapa",
+            "40% – 55%",
+            "8 horas"
+          ],
+          [
+            "Cerrado tropical (Fittonia, helechos)",
+            "15 – 20 cm sobre la tapa",
+            "55% – 75%",
+            "8 – 9 horas"
+          ],
+          [
+            "Wabi-Kusa abierto (tallos emergidos)",
+            "12 – 18 cm sobre las hojas",
+            "70% – 90%",
+            "9 – 10 horas"
+          ],
+          [
+            "Terrario abierto de suculentas",
+            "10 – 15 cm sobre la roseta",
+            "85% – 100%",
+            "10 – 12 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calor-al-tacto-y-seguridad-en-cristal-cerrado",
+      "heading": "Gestión térmica, reflejos en vidrio y durabilidad a largo plazo.",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa superior de aluminio actúa como disipador pasivo sin ventiladores, lo que garantiza silencio absoluto en dormitorios o despachos. Al 60% de potencia —el rango más habitual para terrarios cerrados— la lámpara apenas se entibia y no proyecta calor radiante peligroso hacia la tapa de vidrio. Si la subes al 95–100% durante diez horas seguidas para suculentas, el aluminio alcanza unos 45–50 °C al tacto, algo normal en disipadores pasivos pero que conviene respetar dejando al menos 10 cm libres respecto a la tapa.",
+        "Otro detalle importante en recipientes cerrados es la condensación. Como el cristal superior suele tener gotitas de agua por la mañana, colocar el cabezal a unos 15 cm por encima de la tapa permite que la luz atraviese el vidrio de forma uniforme sin crear un efecto lupa localizado sobre una única hoja."
+      ],
+      "callout": {
+        "label": "Consejo de calibración",
+        "text": "Empieza siempre las dos primeras semanas al 45–50% de potencia durante 7 horas diarias. Si ves que las plantas se estiran buscando luz, sube un 10% cada semana hasta estabilizar el crecimiento."
+      }
+    },
+    {
+      "id": "instalacion-limpia-en-escritorios-y-estanterias",
+      "heading": "Instalación limpia, gestión de cables y altura óptima en estanterías.",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles que más se agradecen al colocar la Chihiros C II en un salón o despacho es la longitud y flexibilidad del cable entre la fuente de alimentación, el controlador Bluetooth y el mástil. Si vas a situar el terrario dentro de una estantería con balda superior, comprueba antes la altura libre: con el cabezal montado en el mástil de la base oficial, el conjunto necesita entre 32 y 42 cm de altura vertical para que la luz cubra el diámetro completo de un frasco de 20 cm sin quedar pegada al cristal.",
+        "Para lograr un acabado ordenado sin cables colgando a la vista, guía el cable por la parte trasera del mástil vertical usando una pequeña brida de velcro negra. Evita tapar la fuente de alimentación bajo telas o dentro de huecos cerrados sin ventilación para alargar la vida útil del transformador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprar la Chihiros C II correcta en Amazon sin equivocarte de kit.",
+    "paragraphs": [
+      "Al revisar las opciones de compra en Amazon España o Amazon USA, presta mucha atención al título y las fotografías del listado. Chihiros vende por un lado la lámpara C II estándar (que trae únicamente la pinza para cristales de hasta 8 mm de grosor) y por otro la base metálica independiente o el paquete combinado 'C II + Base'. Si tu terrario es un frasco hermético, una campana de cristal o un bol curvo sin borde recto, necesitarás obligatoriamente la base de sobremesa.",
+      "También conviene medir el diámetro de tu recipiente antes de pedir. La plataforma de la base mide unos 20 cm de fondo útil sobre la alfombrilla; recipientes con base de hasta 22 cm apoyan con total estabilidad, mientras que damajuanas muy anchas de 30 cm pueden quedar ligeramente fuera de la plataforma aunque sigan recibiendo luz si apoyas la base justo detrás del cristal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Chihiros C II incluye la base metálica para terrarios en la caja?",
+      "answer": "No siempre. La versión estándar viene únicamente con pinza de sujeción para bordes de vidrio rectos (como urnas cúbicas). Para usarla sobre frascos cerrados o boles redondeados debes seleccionar el pack que incluye la 'Chihiros C II Base' o adquirir la base por separado."
+    },
+    {
+      "question": "¿La app My Chihiros necesita conexión Wi-Fi para mantener el horario?",
+      "answer": "No necesita Wi-Fi. La programación se envía por Bluetooth desde tu móvil y queda guardada en la memoria interna del controlador del cable. Solo necesitarás volver a abrir la app si quieres cambiar la hora o si se produce un corte eléctrico prolongado."
+    },
+    {
+      "question": "¿Es demasiada potencia una Chihiros C II para un terrario pequeño de 2 litros?",
+      "answer": "No es excesiva gracias a su regulador digital integrado. Aunque a máxima potencia sería demasiado intensa para un frasco de 2 litros, puedes limitarla fácilmente al 35% o 45% desde la aplicación, logrando un consumo mínimo, cero calentamiento y un crecimiento compacto sin algas."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "info-003",
+  "slug": "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Terrario Cerrado, Abierto, Paludario y Wabi-Kusa: Diferencias Clave",
+  "metaDescription": "Comparamos humedad, mantenimiento, tipo de plantas y coste entre los cuatro formatos principales de jardines en vidrio de interior.",
+  "primaryKeyword": "diferencias terrario cerrado abierto paludario wabi kusa",
+  "secondaryKeywords": [
+    "diferencias terrario cerrado abierto paludario wabi kusa guia",
+    "diferencias terrario cerrado abierto paludario wabi kusa consejos",
+    "diferencias terrario cerrado abierto paludario wabi kusa terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Comparativa de los 4 Ecosistemas Botánicos",
+    "humidityRange": "30% HR (Abierto) hasta 95% HR (Cerrado/Paludario)",
+    "lightRequirement": "Desde luz indirecta media hasta LED 6500K",
+    "difficulty": "Principiante a Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre los cuatro formatos está en el cierre del recipiente y la presencia de agua libre: el terrario cerrado recicla su propia humedad (75–90% HR) casi sin riego; el abierto ventila al aire de la sala (30–50% HR) para suculentas; el paludario combina zona acuática y terrestre con bomba de agua; y el Wabi-Kusa cultiva plantas palustres en una bola de sustrato sumergida parcialmente en un plato abierto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los cuatro formatos de jardines botánicos en vidrio para interiores.",
+    "headers": [
+      "Formato",
+      "Humedad ambiental",
+      "Frecuencia de riego",
+      "Plantas compatibles",
+      "Coste y complejidad"
+    ],
+    "rows": [
+      [
+        "Terrario Cerrado",
+        "75% – 90% HR",
+        "1–4 veces al año",
+        "Fittonia, musgos, helechos, ficus pumila",
+        "Bajo · Principiante"
+      ],
+      [
+        "Terrario Abierto",
+        "30% – 50% HR",
+        "Cada 10–20 días",
+        "Suculentas, cactus, Tillandsias",
+        "Bajo · Principiante"
+      ],
+      [
+        "Paludario Botánico",
+        "80% – 95% HR",
+        "Relleno semanal de evaporación",
+        "Anubias, Bucephalandra, musgos, helechos",
+        "Medio-Alto · Intermedio"
+      ],
+      [
+        "Wabi-Kusa",
+        "55% – 75% HR (con cúpula más)",
+        "Relleno cada 2–4 días + pulverización",
+        "Plantas de acuario emergidas (Rotala, Hydrocotyle)",
+        "Medio · Intermedio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chihiros C2 LED RGB / C2 Blanco para Nano Terrarios y Wabi-Kusa",
+      "badge": "Iluminación Versátil de Escritorio",
+      "bestFor": "Iluminar platos Wabi-Kusa, nano paludarios y terrarios cerrados alejados de ventanas",
+      "dimensionsSpec": "Brazo ajustable · Base opcional de aluminio",
+      "materialSpec": "Aluminio anodizado con LED de espectro completo",
+      "ecosystemSpec": "Wabi-Kusa, Paludario y Terrario Cerrado",
+      "lightOrMoistureSpec": "Regulable por Bluetooth · 1580 lm",
+      "priceRange": "55 € – 89 € / $59 – $95",
+      "keySpecs": [
+        "Control de intensidad y temporizador desde el móvil",
+        "Espectro optimizado para resaltar verdes, rojos y floración emergida",
+        "Disipación pasiva silenciosa sin ventiladores"
+      ],
+      "pros": [
+        "Permite colocar un Wabi-Kusa o terrario en cualquier mesa sin luz natural",
+        "Estética minimalista muy limpia en escritorios"
+      ],
+      "cons": [
+        "Precio superior al de una bombilla LED doméstica básica",
+        "En terrarios cerrados hay que regular la potencia al 40–60% para no sobrecalentar"
+      ],
+      "analysis": "Mientras un terrario abierto o cerrado puede vivir cerca de una ventana luminosa, formatos exigentes como el Wabi-Kusa o un paludario con plantas epífitas agradecen una fuente LED dedicada con fotoperiodo estable de 8 horas diarias. La serie Chihiros C2 destaca por su brazo regulable y control por aplicación, evitando el estiramiento de los tallos emergidos y realzando el color natural del musgo.",
+      "queryES": "Chihiros C2 LED Acuario Wabi Kusa",
+      "queryUS": "Chihiros C2 LED Light Nano Terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "terrario-cerrado-ecosistema-autonomo",
+      "heading": "Terrario cerrado: el bosque autosuficiente de bajo mantenimiento.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cerrado utiliza un recipiente de vidrio con tapa de corcho, cristal o metal que sella el intercambio de aire con la habitación. La humedad transpirada por las hojas se condensa en las paredes frías y vuelve a caer en gotas hacia el sustrato, creando un ciclo continuo.",
+        "Es la opción más agradecida para personas que viajan a menudo o quieren olvidarse del riego semanal. Requiere un falso fondo de drenaje, carbón activado y plantas tropicales de porte pequeño que amen el bochorno constante, como Fittonia, Selaginella, Ficus pumila y musgo bola."
+      ]
+    },
+    {
+      "id": "terrario-abierto-diseno-seco-luminoso",
+      "heading": "Terrario abierto: escultura vegetal para lugares muy luminosos.",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de tapa, el terrario abierto comparte exactamente la misma humedad seca del salón (entre el 30% y el 50% HR). Está pensado para especies que se pudrirían en un frasco tapado: suculentas, cactus enanos, haworthias y plantas aéreas.",
+        "Su montaje prescinde de musgos vivos y exige un sustrato muy mineral para compensar la falta de agujero inferior. A cambio, soporta mucha más claridad junto a ventanas soleadas sin riesgo de recalentamiento interno."
+      ]
+    },
+    {
+      "id": "paludario-botanico-agua-y-tierra",
+      "heading": "Paludario botánico: la fusión entre acuario plantado y selva emergida.",
+      "level": 2,
+      "paragraphs": [
+        "Un paludario reproduce la orilla de un arroyo o cascada tropical: tiene una zona inferior con agua filtrada (donde crecen Anubias o criptocorinas sumergidas) y una parte superior emergida con rocas, troncos y plantas húmedas.",
+        "A diferencia de un terrario cerrado sencillo, el paludario suele incorporar una pequeña bomba sumergible silenciosa, cristal frontal abierto o semicerrado y una lámpara LED potente. Su mantenimiento incluye reponer el agua evaporada semanalmente y limpiar el cristal de cal."
+      ],
+      "callout": {
+        "label": "Diferencia práctica",
+        "text": "En un terrario cerrado el agua está oculta en el drenaje y nunca debe verse charco; en un paludario el agua visible en movimiento es la protagonista del paisaje."
+      }
+    },
+    {
+      "id": "wabi-kusa-arte-japones-emergido",
+      "heading": "Wabi-Kusa: bolas de sustrato vivo en platos poco profundos.",
+      "level": 2,
+      "paragraphs": [
+        "Popularizado por la escuela japonesa de paisajismo acuático ADA, el Wabi-Kusa consiste en moldear a mano una esfera de sustrato nutritivo envuelta en musgo y plantar en ella especies acuáticas cultivadas en forma emergida, como Hydrocotyle tripartita, Rotala o Alternanthera.",
+        "La bola se coloca sobre un plato de vidrio poco profundo con apenas uno o dos centímetros de agua en la base, que asciende por capilaridad. Al estar al aire libre (o bajo una campana ventilada al principio), exige pulverizar las hojas a diario o usar una cúpula de vidrio durante las primeras semanas de adaptación."
+      ]
+    },
+    {
+      "id": "como-elegir-formato-segun-tu-rutina",
+      "heading": "Cuál elegir según tu tiempo libre, luz disponible y presupuesto.",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el menor mantenimiento posible y tienes una habitación con luz indirecta suave, elige el terrario cerrado. Si tu mesa está pegada a una ventana con sol brillante y prefieres tonos plateados y geométricos, apuesta por un terrario abierto de suculentas.",
+        "Si disfrutas cuidando tus plantas casi a diario, podando tallos y ajustando la luz LED como parte de un hobby relajante, tanto el Wabi-Kusa como el mini paludario ofrecen una riqueza botánica muy superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Errores comunes al mezclar conceptos entre estos cuatro ecosistemas.",
+    "paragraphs": [
+      "El fallo más habitual al empezar es aplicar las reglas de un formato a otro distinto: por ejemplo, plantar suculentas en un frasco cerrado con musgo o intentar mantener un Wabi-Kusa a cuatro metros de la ventana sin luz artificial. Antes de comprar el recipiente, define qué plantas te gustan y adapta el cristal a sus necesidades de humedad y ventilación.",
+      "Ten en cuenta también el presupuesto oculto: un terrario cerrado o abierto básico queda completo por 30 € a 50 € incluyendo frasco, sustrato y plantas, mientras que un paludario o Wabi-Kusa bien iluminado requiere sumar lámpara LED de espectro completo y agua blanda o de ósmosis para evitar marcas blancas de cal en el vidrio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los cuatro formatos requiere menos mantenimiento al mes?",
+      "answer": "El terrario cerrado hermético es el que menos trabajo da: una vez equilibrado durante el primer mes, puede pasar de tres a seis meses sin necesitar ni una gota de agua, limitándose a podas puntuales cada dos o tres meses."
+    },
+    {
+      "question": "¿Se puede convertir un terrario cerrado en un Wabi-Kusa?",
+      "answer": "Un plato Wabi-Kusa abierto puede cubrirse con una campana de cristal para facilitar la transición inicial de las plantas acuáticas a la vida aérea, pero un frasco alto de cuello estrecho no sirve como Wabi-Kusa porque dificulta la poda frecuente y la evaporación controlada."
+    },
+    {
+      "question": "¿Un paludario de interior necesita filtro o bomba obligatoriamente?",
+      "answer": "En nano paludarios estrictamente botánicos con poca agua puede bastar cambiar parte del agua cada diez días, pero instalar una microbomba de 3 a 5 vatios evita el estancamiento, oxigena el agua y permite crear pequeños hilos de cascada que mantienen húmedo el musgo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

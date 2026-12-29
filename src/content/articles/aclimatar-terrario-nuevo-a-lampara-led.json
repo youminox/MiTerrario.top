@@ -1,0 +1,202 @@
+{
+  "id": "info-065",
+  "slug": "aclimatar-terrario-nuevo-a-lampara-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Aclimatar un Terrario Recién Comprado a una Luz LED Nueva",
+  "metaDescription": "Plan gradual de 14 días subiendo horas o intensidad con dimmer para evitar manchas blanquecinas y estrés fotooxidativo.",
+  "primaryKeyword": "aclimatar plantas terrario luz led nueva",
+  "secondaryKeywords": [
+    "aclimatar plantas terrario luz led nueva guia",
+    "aclimatar plantas terrario luz led nueva consejos",
+    "aclimatar plantas terrario luz led nueva terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ONF Flat Nano+ LED Regulable",
+    "Hiro Aquatics Base Madera LED 9W"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado Tropical / Wabi-Kusa / Abierto)",
+    "humidityRange": "Vigilar condensación por calor LED",
+    "lightRequirement": "Progresiva de 4h a 9h diarias (4000K–6500K)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aclimatar un terrario recién comprado o montado a una lámpara LED nueva sin quemar las hojas, aplica un protocolo gradual de 14 días: comienza con 4 horas diarias al 30–40% de potencia (o elevando el foco a 35–40 cm) durante los primeros cuatro días, sube a 6 horas y 60% entre los días 5 y 9, y alcanza el régimen definitivo de 8 a 9 horas al 80–100% a partir del día 10, vigilando que no aparezca blanqueamiento foliar ni condensación excesiva.",
+  "comparisonTable": {
+    "caption": "Calendario de aclimatación de 14 días para evitar estrés fotooxidativo bajo iluminación LED.",
+    "headers": [
+      "Fase",
+      "Días",
+      "Fotoperiodo diario",
+      "Potencia dimmer",
+      "Altura si no hay dimmer"
+    ],
+    "rows": [
+      [
+        "Fase 1: Adaptación inicial",
+        "Días 1–4",
+        "4 horas continuas",
+        "30% – 40%",
+        "35 – 40 cm sobre el cristal"
+      ],
+      [
+        "Fase 2: Transición media",
+        "Días 5–9",
+        "6 horas continuas",
+        "60% – 70%",
+        "25 – 30 cm sobre el cristal"
+      ],
+      [
+        "Fase 3: Consolidación",
+        "Días 10–14",
+        "8 horas continuas",
+        "80% – 90%",
+        "18 – 22 cm sobre el cristal"
+      ],
+      [
+        "Régimen estable",
+        "Día 15 en adelante",
+        "8–9 horas (máx. 10h)",
+        "80% – 100% según especie",
+        "15 – 20 cm (distancia final)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ONF Flat Nano+ Lámpara LED Regulable con App y Dimmer",
+      "badge": "Mejor Control Dimmer",
+      "bestFor": "Aclimatación milimétrica con rampa progresiva y memoria de intensidad",
+      "dimensionsSpec": "Brazo ajustable · 15W · 1300 lm · 7000K",
+      "materialSpec": "Aluminio anodizado disipador de calor",
+      "ecosystemSpec": "Terrario cerrado, Wabi-Kusa y nano urnas",
+      "lightOrMoistureSpec": "Dimmer 4 niveles + control Bluetooth horario",
+      "priceRange": "89 € – 115 € / $95 – $125",
+      "keySpecs": [
+        "Atenuación progresiva por porcentajes y temporizador integrado",
+        "Simulación de amanecer y atardecer suave de 30 minutos",
+        "Espectro ColorFull optimizado para musgos y follaje rojo",
+        "Brazo extensible que permite variar la altura fácilmente"
+      ],
+      "pros": [
+        "Elimina el choque lumínico gracias a su rampa automática de encendido",
+        "Disipación térmica excelente que no recalienta la tapa del frasco",
+        "Reproducción cromática fiel sin tintes morados artificiales"
+      ],
+      "cons": [
+        "Inversión elevada frente a focos básicos de pinza",
+        "Potencia sobrada para tarros muy pequeños si no se atenúa"
+      ],
+      "analysis": "La ONF Flat Nano+ facilita enormemente la aclimatación de plantas recién llegadas de vivero o trasplantadas. Su aplicación móvil permite programar el fotoperiodo exacto y limitar la potencia máxima al 40% durante la primera semana, subiendo de forma progresiva sin necesidad de mover físicamente la lámpara ni comprar enchufes temporizadores aparte. Además, su encendido gradual evita que las hojas reciban de golpe el pico de fotones al abrirse el ciclo diario.",
+      "queryES": "ONF Flat Nano Plus LED acuario terrario",
+      "queryUS": "ONF Flat Nano Plus LED light"
+    },
+    {
+      "name": "Hiro Aquatics Base de Bambú con Lámpara LED 9W",
+      "badge": "Formato Todo en Uno",
+      "bestFor": "Terrarios cerrados en frasco de hasta 25 cm de diámetro en escritorio o estantería",
+      "dimensionsSpec": "Base 20 × 20 cm · Cuello ajustable hasta 38 cm",
+      "materialSpec": "Bambú natural sellado + aluminio",
+      "ecosystemSpec": "Terrario cerrado en tarro de cristal",
+      "lightOrMoistureSpec": "9W · 6000K espectro completo · 750 lm",
+      "priceRange": "36 € – 49 € / $39 – $52",
+      "keySpecs": [
+        "Poste telescópico giratorio 360° para regular la distancia al frasco",
+        "Luz blanca natural de 6000K sin parpadeo",
+        "Base de bambú estable donde asienta el recipiente de vidrio",
+        "Enchufe compatible con temporizador horario estándar"
+      ],
+      "pros": [
+        "Permite subir el foco a 38 cm durante los primeros días de aclimatación",
+        "Estética cálida de madera ideal para salón o despacho",
+        "Consumo eléctrico mínimo y baja emisión de calor hacia abajo"
+      ],
+      "cons": [
+        "No incluye dimmer electrónico de serie en la versión estándar",
+        "El tamaño de la base limita el diámetro máximo del tarro"
+      ],
+      "analysis": "Cuando compras una lámpara sin regulador electrónico de intensidad como la Hiro Aquatics de 9W, la forma más segura de dosificar los lux durante la aclimatación es jugar con la altura del brazo telescópico y un temporizador de enchufe. Como la intensidad lumínica disminuye con el cuadrado de la distancia, elevar el cabezal LED de 15 cm a 35 cm reduce aproximadamente a la mitad la radiación efectiva que reciben las hojas superiores de Fittonia y musgo, evitando quemaduras sin gastar más.",
+      "queryES": "Hiro Aquatics lampara LED bambu terrario",
+      "queryUS": "Hiro Aquatics bamboo LED lamp terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-queman-plantas-con-led-nueva",
+      "heading": "Qué es el estrés fotooxidativo y por qué ocurre en terrarios nuevos.",
+      "level": 2,
+      "paragraphs": [
+        "Muchas plantas de terrario llegan a casa tras pasar días en cajas oscuras de envío o cultivadas en invernaderos bajo malla de sombreo difusa. En ese estado, sus hojas han acumulado clorofila adaptada a captar poca luz. Si al recibir el terrario lo colocas de golpe durante 10 o 12 horas bajo una lámpara LED potente a 15 cm de distancia, los cloroplastos reciben más fotones de los que pueden procesar bioquímicamente.",
+        "El exceso de energía genera radicales libres que destruyen la clorofila y provocan manchas blanquecinas, bordes secos tostados o puntas amarillas en el musgo. Este daño, conocido como fotooxidación o fotoinhibición, debilita la planta justo cuando intenta recuperarse del estrés del transporte o del trasplante."
+      ]
+    },
+    {
+      "id": "plan-14-dias-con-dimmer-o-altura",
+      "heading": "Cómo aplicar el plan de 14 días tengas o no regulador dimmer.",
+      "level": 2,
+      "paragraphs": [
+        "Si tu lámpara LED incorpora dimmer, el proceso es muy cómodo: fija la altura definitiva del foco desde el primer día y programa un temporizador en 4 horas al 35% de potencia durante los días 1 a 4. En los días 5 a 9 sube a 6 horas y 65% de intensidad, y entre los días 10 y 14 pasa a 8 horas al 85%. A partir de la tercera semana ya puedes dejar el régimen estable según las especies del terrario.",
+        "Si tu foco solo tiene interruptor de encendido y apagado, utiliza la distancia física y el tiempo. Coloca la lámpara a 35–40 cm sobre la tapa del terrario durante 4 horas los primeros cuatro días, bájala a 25 cm con 6 horas la segunda semana, y desciéndela a su altura final de 15–20 cm a partir del día 10. Si no puedes elevar el foco, coloca temporalmente una hoja de papel vegetal translúcido sobre la tapa del frasco durante la primera semana para filtrar parte de la luz."
+      ],
+      "callout": {
+        "label": "Señal de alerta temprana",
+        "text": "Si las hojas superiores de Fittonia o Peperomia empiezan a doblarse hacia abajo como intentando esconderse de la luz o pierden color en las venas, reduce inmediatamente un 20% la intensidad o resta dos horas al temporizador durante cinco días más."
+      }
+    },
+    {
+      "id": "efecto-lupa-y-condensacion-por-calor",
+      "heading": "Control de temperatura interna y condensación bajo focos LED.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los diodos LED emiten mucho menos calor infrarrojo que las bombillas halógenas antiguas, un foco de 10 a 15 W colocado a menos de 10 cm de un terrario cerrado de cristal sí eleva entre 2 °C y 4 °C la temperatura del aire interior. Ese calentamiento acelera la evaporación del sustrato y puede empañar por completo las paredes durante las horas de luz.",
+        "Deja siempre un espacio mínimo de ventilación exterior de 12 a 15 cm entre el disipador de aluminio de la lámpara y la tapa de corcho o vidrio. Si notas gotas gruesas y vapor opaco constante al encender la luz, aumenta la distancia del LED o ventila el terrario 15 minutos cada mañana durante la fase de ajuste."
+      ]
+    },
+    {
+      "id": "prevencion-algas-verdes-primeras-semanas",
+      "heading": "Cómo evitar la explosión de algas verdes en el sustrato y el vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "En terrarios recién montados existe un exceso temporal de nutrientes disueltos y esporas microscópicas en la capa húmeda. Encender una lámpara LED 12 horas desde el primer día es la receta segura para que aparezca una película verde viscosa de algas sobre la grava blanca o la cara interna del cristal.",
+        "Mantener el fotoperiodo corto (4 a 6 horas) durante las dos primeras semanas da tiempo a que las plantas vasculares y el musgo activen sus raíces y compitan por los nutrientes antes de que las algas tomen ventaja."
+      ],
+      "bullets": [
+        "Usa siempre un enchufe temporizador mecánico o digital: la regularidad horaria evita estrés metabólico.",
+        "No superes nunca las 9 o 10 horas diarias en terrarios cerrados de musgo y helechos.",
+        "Apaga el LED por completo por la noche para respetar la fase oscura de respiración vegetal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se recuperan las hojas que ya se han vuelto blancas o quemadas por exceso de LED?",
+      "answer": "Las manchas blanquecinas o secas por quemadura fotooxidativa son tejido muerto y no vuelven a ponerse verdes. Recorta únicamente las hojas muy dañadas con tijeras limpias cuando la planta emita brotes nuevos sanos tras reducir la intensidad lumínica."
+    },
+    {
+      "question": "¿Qué temperatura de color (Kelvin) es mejor para aclimatar un terrario cerrado?",
+      "answer": "El rango óptimo para terrarios de interior oscila entre 4000K (blanco neutro cálido) y 6500K (luz día). Evita focos por encima de 8000K o luces rosas/moradas muy intensas, que resultan más agresivas para musgos de sombra y distorsionan los colores naturales."
+    },
+    {
+      "question": "¿Puedo combinar luz natural de ventana con la lámpara LED durante la aclimatación?",
+      "answer": "Sí, siempre que no incida sol directo sobre el cristal. Ten en cuenta la luz ambiental de la habitación al calcular el régimen final: si el terrario ya recibe bastante claridad natural cerca de una ventana, 6 o 7 horas de apoyo LED al 70% suelen ser suficientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

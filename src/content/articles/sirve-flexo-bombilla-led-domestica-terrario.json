@@ -1,0 +1,182 @@
+{
+  "id": "info-060",
+  "slug": "sirve-flexo-bombilla-led-domestica-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "¿Sirve una Lámpara Flexo Normal con Bombilla LED Doméstica?",
+  "metaDescription": "Cuándo basta una bombilla LED estándar 4000K-6500K de alto CRI en terrarios pequeños y cuándo compensa una bombilla de cultivo.",
+  "primaryKeyword": "sirve bombilla led normal para terrario",
+  "secondaryKeywords": [
+    "sirve bombilla led normal para terrario guia",
+    "sirve bombilla led normal para terrario consejos",
+    "sirve bombilla led normal para terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla LED Cultivo 15W E27",
+    "Philips LED E27 6500K Luz Fría"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "40–90% HR",
+    "lightRequirement": "LED 4000K–6500K · CRI >85",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, una lámpara flexo normal con bombilla LED doméstica sirve perfectamente para iluminar terrarios pequeños de musgos, helechos y fitonias, siempre que elijas una temperatura de color entre 4000K y 6500K, al menos 800–1100 lúmenes reales y un índice CRI superior a 80. Solo necesitarás pasar a una bombilla específica de cultivo cuando el terrario sea muy alto (>35 cm), esté en una habitación sin luz natural o albergue suculentas exigentes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre bombilla LED doméstica estándar y bombilla LED de cultivo sobre un flexo.",
+    "headers": [
+      "Parámetro técnico",
+      "LED Doméstica (4000K–6500K)",
+      "LED Cultivo Full Spectrum (E27)",
+      "Impacto en el terrario"
+    ],
+    "rows": [
+      [
+        "Potencia habitual",
+        "8 W – 13 W",
+        "10 W – 15 W",
+        "Consumo eléctrico mínimo en ambos casos"
+      ],
+      [
+        "Ángulo de apertura",
+        "180° – 240° (luz muy dispersa)",
+        "60° – 120° (haz concentrado)",
+        "La de cultivo aprovecha más fotones dentro del frasco"
+      ],
+      [
+        "Espectro fotosintético (PAR)",
+        "Bueno en azul/verde; menor rojo profundo",
+        "Pico optimizado en azul y rojo 660 nm",
+        "Clave para colores vivos y evitar etiolación"
+      ],
+      [
+        "Disipación de calor",
+        "Plástico/aluminio; se calienta si está cerrada",
+        "Cuerpo cerámico con ventilación activa/pasiva",
+        "Menos riesgo de sobrecalentar el vidrio superior"
+      ],
+      [
+        "Precio aproximado",
+        "4 € – 8 €",
+        "16 € – 24 €",
+        "La doméstica gana en economía para tarros bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED de Cultivo 15W E27 Full Spectrum 4000K",
+      "badge": "Salto de Calidad Recomendado",
+      "bestFor": "Flexos de escritorio que iluminan terrarios altos o especies que pierden color",
+      "dimensionsSpec": "12.5 × 7.5 cm · Casquillo estándar E27",
+      "materialSpec": "Cuerpo cerámico aislante con lente óptica de 60°",
+      "ecosystemSpec": "Cerrado tropical, helechos, fitonias y suculentas",
+      "lightOrMoistureSpec": "4000K blanco natural · 1500 lúmenes · PPFD alto",
+      "priceRange": "17 € – 23 € / $18 – $25",
+      "keySpecs": [
+        "Casquillo E27 compatible con casi cualquier flexo doméstico",
+        "Luz blanca natural de 4000K sin tonos morados artificiales",
+        "Lente óptica secundaria que concentra el haz sobre la urna",
+        "Disipación cerámica sin ventiladores ruidosos"
+      ],
+      "pros": [
+        "Mantiene tonos rojos y rosados intensos en fitonias y begonias",
+        "Evita que las plantas se estiren en habitaciones sin ventana",
+        "Consume apenas 15 W reales (céntimos al mes)"
+      ],
+      "cons": [
+        "Pesa algo más que una bombilla de plástico; requiere flexo firme",
+        "Debe colocarse a mínimo 25–30 cm para no quemar hojas cercanas a la tapa"
+      ],
+      "analysis": "Si ya tienes un flexo con casquillo E27 metálico y notas que tu bombilla doméstica no basta para que las fitonias conserven sus nervios contrastados, cambiar únicamente la bombilla por la SANSI 15W transforma el rendimiento sin comprar una luminaria nueva. Al emitir luz blanca neutra de 4000K con un índice de reproducción cromática cercano a 95, el terrario luce natural en el salón mientras las plantas reciben un flujo fotosintético muy superior al de un foco convencional.",
+      "queryES": "SANSI bombilla LED cultivo 15W E27",
+      "queryUS": "SANSI 15W LED grow light bulb E27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-bombilla-led-domestica",
+      "heading": "Qué debe cumplir una bombilla LED doméstica para hacer fotosíntesis.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas no distinguen si un fotón proviene de una bombilla etiquetada como 'grow light' o de un foco doméstico de supermercado; responden a la longitud de onda y a la intensidad lumínica (PPFD) que llega a sus hojas. Por ese motivo, muchas bombillas LED modernas de espectro blanco frío o neutro permiten mantener sanos musgos, helechos y plantas de sombra tropical.",
+        "El error más habitual consiste en usar bombillas cálidas de 2700K con difusor opaco muy tenue (400 lúmenes). Esa luz resulta agradable para leer, pero es demasiado pobre en banda azul y provoca que los tallos se estiren débiles hacia arriba."
+      ],
+      "bullets": [
+        "Temperatura de color: busca 4000K (blanco neutro) o 6500K (luz día).",
+        "Flujo luminoso: entre 800 y 1200 lúmenes reales (aprox. 9–13 W LED).",
+        "Índice CRI: igual o superior a 80 para ver los verdes y rojos naturales."
+      ]
+    },
+    {
+      "id": "distancia-y-angulo-en-el-flexo",
+      "heading": "El problema de la dispersión y la distancia en lámparas flexo.",
+      "level": 2,
+      "paragraphs": [
+        "Una bombilla doméstica estándar está diseñada para iluminar una habitación entera con un ángulo de apertura de 200 grados o más. Cuando la colocas en un flexo sobre un frasco de cristal, gran parte de la luz se escapa hacia los lados de la mesa en lugar de atravesar la tapa.",
+        "Para compensarlo, orienta la pantalla metálica del flexo verticalmente sobre el terrario a una distancia de entre 15 y 25 centímetros. Si la pantalla es cerrada y reflectante, actuará como campana concentradora y aumentará notablemente la luz útil sin generar calor excesivo en el cristal."
+      ],
+      "callout": {
+        "label": "Prueba rápida con el móvil",
+        "text": "Instala una app gratuita de luxómetro en tu teléfono y mídelo justo junto a la tapa del terrario: entre 2500 y 5000 lux es el rango ideal para la mayoría de terrarios cerrados tropicales."
+      }
+    },
+    {
+      "id": "cuando-no-basta-led-normal",
+      "heading": "Cuándo conviene saltar a una bombilla LED de cultivo específica.",
+      "level": 2,
+      "paragraphs": [
+        "La bombilla doméstica muestra sus límites en tres situaciones concretas: urnas verticales de más de 35 centímetros donde la luz pierde fuerza al llegar al suelo, espacios totalmente ciegos sin ventanas cercanas, y terrarios abiertos con suculentas o plantas de follaje rojo que exigen alta radiación.",
+        "En esos casos, una bombilla de cultivo E27 con óptica concentradora de 60 grados dirige casi el 100 % de los fotones hacia el interior del recipiente y aporta picos de rojo profundo (660 nm) que compactan el crecimiento."
+      ]
+    },
+    {
+      "id": "temporizador-y-seguridad-electrica",
+      "heading": "Fotoperiodo automático y precauciones térmicas con el vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si usas una bombilla doméstica como una de cultivo, el éxito depende de la regularidad. Conecta el flexo a un enchufe temporizador económico programado a 9 o 10 horas diarias. Encender y apagar la luz a mano en horarios erráticos estresa el ritmo circadiano de las plantas.",
+        "Comprueba también tras las primeras dos horas de encendido que la tapa de vidrio no supera los 28 °C al tacto. Aunque el LED emite menos calor que una halógena, la base de la bombilla disipa temperatura y podría disparar la condensación interna si toca el recipiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la bombilla correcta según tu flexo y tipo de urna.",
+    "paragraphs": [
+      "Antes de comprar nada, verifica dos datos en tu lámpara flexo: el tipo de casquillo (normalmente E27 grande o E14 pequeño) y la potencia máxima admitida por el portalámparas, que suele rondar los 40 W o 60 W, margen más que sobrado para cualquier LED de 10–15 W.",
+      "Si tu terrario mide menos de 25 centímetros de alto y recibe algo de claridad ambiental de una ventana, una buena bombilla LED doméstica de 6500K y 1000 lúmenes cumplirá con solvencia. Si buscas máximo vigor y color en un rincón oscuro, invierte directamente en una bombilla de cultivo cerámica de 10 a 15 W."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una bombilla LED blanca de 6500K quema las plantas del terrario?",
+      "answer": "No las quema si respetas una distancia mínima de 15 a 20 centímetros respecto al vidrio. El daño suele producirse cuando la bombilla queda pegada a la tapa y el calor del casquillo eleva la temperatura interna como un efecto lupa."
+    },
+    {
+      "question": "¿Sirven las bombillas LED de luz cálida (2700K–3000K) para terrarios?",
+      "answer": "Son poco recomendables como única fuente de luz. Aunque emiten algo de espectro rojo, carecen de suficiente banda azul para mantener compactos los tallos, provocando plantas pálidas y estiradas, además de dar un aspecto amarillento al musgo."
+    },
+    {
+      "question": "¿Cuántos vatios necesita un flexo para un terrario de 5 litros?",
+      "answer": "En tecnología LED doméstica, entre 9 W y 12 W (unos 800 a 1100 lúmenes reales) son suficientes para iluminar un frasco de 5 litros colocado a unos 20 centímetros de distancia durante 9 horas al día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

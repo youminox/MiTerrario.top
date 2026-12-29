@@ -1,0 +1,202 @@
+{
+  "id": "info-072",
+  "slug": "estacionalidad-luminica-reubicar-terrarios-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Estacionalidad Lumínica: Cómo Ajustar tus Terrarios en Invierno y Verano",
+  "metaDescription": "Cuando baja el ángulo solar en invierno y cambia la duración del día: cuándo acercar a la ventana o sumar apoyo LED.",
+  "primaryKeyword": "cuidados luz terrario invierno verano",
+  "secondaryKeywords": [
+    "cuidados luz terrario invierno verano guia",
+    "cuidados luz terrario invierno verano consejos",
+    "cuidados luz terrario invierno verano terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Hiro Aquatics Bamboo Base LED 9W",
+    "Dr.meter LX1330B Luxómetro Digital"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "45–90% HR según especie",
+    "lightRequirement": "1500–3500 lux indirectos constantes",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En invierno debes acercar tus terrarios entre 30 y 60 cm hacia la ventana (o añadir apoyo LED de 8–10 horas) porque el ángulo solar desciende y las horas de luz se reducen casi a la mitad. En verano ocurre lo contrario: el sol alto calienta el vidrio rápido, por lo que conviene retirar los frascos cerrados del alféizar y filtrarlos con cortina traslúcida.",
+  "comparisonTable": {
+    "caption": "Ajustes estacionales recomendados de distancia, fotoperiodo y temperatura para terrarios de interior.",
+    "headers": [
+      "Estación",
+      "Ángulo y fuerza solar",
+      "Distancia ideal a ventana sur/este",
+      "Apoyo LED recomendado",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Invierno",
+        "Sol bajo, radiación débil (7–9 h)",
+        "40 – 90 cm (luz filtrada)",
+        "8 – 10 h diarias (5000–6500K)",
+        "Etiolación, musgo marrón y pudrición fría"
+      ],
+      [
+        "Primavera",
+        "Ascenso rápido de intensidad (12–13 h)",
+        "80 – 130 cm",
+        "6 – 8 h solo en días nublados",
+        "Condensación excesiva por cambios bruscos"
+      ],
+      [
+        "Verano",
+        "Sol alto intenso (14–15 h)",
+        "130 – 200 cm o tras visillo",
+        "No necesario junto a ventana",
+        "Efecto lupa térmico >32 °C en frasco cerrado"
+      ],
+      [
+        "Otoño",
+        "Descenso progresivo de horas (10–11 h)",
+        "60 – 110 cm",
+        "Activar temporizador 7–8 h en octubre",
+        "Estancamiento repentino de crecimiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Nano Bamboo Base LED 9W",
+      "badge": "Apoyo Invernal Estable",
+      "bestFor": "Compensar la caída de horas de sol en salones poco luminosos durante otoño e invierno",
+      "dimensionsSpec": "Base 21 × 21 cm · Altura mástil 36 cm",
+      "materialSpec": "Bambú sellado + cabezal aluminio 9W",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "6000K Full Spectrum · ~800 lm",
+      "priceRange": "42 € – 58 € / $39 – $49",
+      "keySpecs": [
+        "Flujo constante independiente del clima exterior",
+        "Espectro blanco limpio sin tinte púrpura",
+        "Cuello orientable sobre frascos de hasta 18 cm",
+        "Bajo calentamiento frontal sobre la tapa"
+      ],
+      "pros": [
+        "Mantiene el musgo verde intenso en diciembre y enero",
+        "Evita mover urnas pesadas por toda la casa",
+        "Estética integrada en estanterías"
+      ],
+      "cons": [
+        "Requiere enchufe temporizador externo",
+        "No apta para urnas anchas de más de 20 cm"
+      ],
+      "analysis": "Si tu terrario vive en una mesa auxiliar a más de un metro de la ventana, notarás que entre noviembre y febrero las fitonias alargan sus entrenudos y el musgo pierde densidad. Añadir una peana LED dedicada como la Hiro Aquatics durante los meses fríos resuelve el déficit sin obligarte a reubicar frascos pesados junto a ventanas frías o radiadores.",
+      "queryES": "Hiro Aquatics Bamboo Base LED 9W terrario",
+      "queryUS": "Hiro Aquatics Nano Bamboo Base LED 9W"
+    },
+    {
+      "name": "Dr.meter LX1330B Luxómetro Digital Portátil",
+      "badge": "Medición Exacta",
+      "bestFor": "Comprobar los lux reales en distintos rincones del salón según la época del año",
+      "dimensionsSpec": "14.9 × 7.1 × 4.1 cm · Sensor separado",
+      "materialSpec": "Plástico ABS con sensor fotodiodo de silicio",
+      "ecosystemSpec": "Universal para cualquier terrario",
+      "lightOrMoistureSpec": "Rango 0 – 200,000 lux",
+      "priceRange": "28 € – 36 € / $29 – $38",
+      "keySpecs": [
+        "Sonda con cable extensible para medir dentro de estanterías",
+        "Lectura instantánea en lux o foot-candles",
+        "Retención de valor máximo (Data Hold)",
+        "Funciona con pila de 9V estándar"
+      ],
+      "pros": [
+        "Elimina las suposiciones al cambiar el frasco de sitio",
+        "Detecta zonas engañosas que parecen claras pero dan <400 lux",
+        "Útil para calibrar la altura de lámparas LED"
+      ],
+      "cons": [
+        "No mide espectro PAR específico, solo iluminancia visible",
+        "Un poco voluminoso si solo tienes un terrario"
+      ],
+      "analysis": "El ojo humano se adapta tan rápido a la penumbra que una estantería a dos metros de la ventana parece iluminada en diciembre cuando en realidad apenas recibe 300 lux, una cifra insuficiente para sostener la fotosíntesis. Un luxómetro sencillo permite fijar el punto exacto donde el terrario recibe entre 1,500 y 3,000 lux sin riesgo de sol directo.",
+      "queryES": "Dr.meter LX1330B luxometro digital plantas",
+      "queryUS": "Dr.meter LX1330B digital illuminance light meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambio-angulo-solar-e-impacto-en-vidrio",
+      "heading": "Cómo cambia el ángulo solar entre invierno y verano dentro de casa.",
+      "level": 2,
+      "paragraphs": [
+        "La intensidad lumínica que entra por una ventana no varía solo por las nubes; cambia drásticamente por la inclinación del eje terrestre. En invierno, el sol describe un arco bajo sobre el horizonte y sus rayos penetran más profundos en la habitación, pero con mucha menos energía por metro cuadrado y durante apenas 8 o 9 horas en latitudes medias.",
+        "En verano ocurre el fenómeno inverso: el sol sube casi vertical a mediodía, por lo que apenas entra en habitaciones orientadas al sur con voladizo, mientras que en ventanas orientadas al este o al oeste golpea el cristal de lleno durante horas con una carga térmica capaz de superar los 35 °C dentro de un tarro hermético."
+      ],
+      "bullets": [
+        "Ventana Sur: máxima luz suave en invierno; en verano requiere alejar el terrario o usar visillo.",
+        "Ventana Este/Oeste: sol rasante intenso en verano por la mañana o tarde; riesgo alto de quemadura foliar.",
+        "Ventana Norte: luz estable todo el año, pero insuficiente en invierno sin apoyo LED."
+      ]
+    },
+    {
+      "id": "senales-de-que-tu-terrario-pide-reubicacion",
+      "heading": "Señales tempranas de que tu terrario necesita cambio de sitio.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas de interior no mienten: cuando la luz invernal cae por debajo del umbral de compensación, los tallos de fitonias, pileas y peperomias comienzan a estirarse hacia la ventana buscando fotones (etiolación), perdiendo su porte compacto y mostrando hojas nuevas más pequeñas y pálidas.",
+        "Al mismo tiempo, notarás que la condensación matutina desaparece o se vuelve irregular y que el sustrato tarda semanas en secarse ligeramente en terrarios abiertos. Sin luz suficiente, las raíces apenas absorben agua y el riesgo de podredumbre gris (Botrytis) se dispara si el ambiente está húmedo."
+      ],
+      "callout": {
+        "label": "Regla térmica invernal",
+        "text": "Si acercas un terrario cerrado a la ventana en enero, deja al menos 15 cm respecto al cristal frío y asegúrate de que no haya un radiador encendido justo debajo que reseque el aire o cueza las raíces desde la base."
+      }
+    },
+    {
+      "id": "cuando-sumar-led-en-lugar-de-mover-la-urna",
+      "heading": "Cuándo conviene sumar luz LED en vez de mover el terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Mover una urna de vidrio pesada de 10 o 15 litros dos veces al año conlleva riesgo de golpes, desprendimiento de rocas o desajuste del paisaje interno. Si el lugar habitual del terrario es una estantería o mesa de centro estable, la solución más limpia consiste en mantenerlo ahí todo el año y programar una luz LED Full Spectrum solo durante otoño e invierno.",
+        "Con un temporizador configurado a 8 o 9 horas diarias entre octubre y marzo, compensas el acortamiento del día sin alterar la temperatura del vidrio ni exponer las plantas a corrientes frías de ventana. Al llegar abril, puedes apagar la lámpara o reducirla a 4 horas si la luz natural vuelve a ser abundante."
+      ]
+    },
+    {
+      "id": "proteger-terrarios-cerrados-del-calor-estival",
+      "heading": "Cómo proteger terrarios cerrados del golpe de calor en verano.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario hermético funciona exactamente igual que un invernadero en miniatura. Bastan 25 minutos de sol directo de julio a través de una ventana sin filtro para que la temperatura interior supere los 38 °C, cocinando los musgos y colapsando las hojas de helechos en cuestión de horas.",
+        "Cuando empiece el calor fuerte, retira los recipientes al menos un metro hacia el interior de la estancia o instala un estor traslúcido blanco que difumine la radiación directa. También es buen momento para girar la urna un cuarto de vuelta cada semana y vigilar que las lámparas LED no añadan calor extra durante las horas centrales de la tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner el terrario en el alféizar de la ventana en invierno?",
+      "answer": "Solo si la ventana tiene buen aislamiento térmico (doble acristalamiento) y no recibe sol directo fuerte al mediodía. En cristales simples antiguos, el frío nocturno pega directamente contra la pared del frasco y provoca condensación excesiva y estrés térmico en plantas tropicales como fitonias o calatheas."
+    },
+    {
+      "question": "¿Debo reducir el riego en invierno en un terrario cerrado o abierto?",
+      "answer": "En un terrario cerrado casi no necesitarás añadir agua en invierno porque la evaporación es mínima; vigila solo que no haya exceso de agua estancada en el drenaje. En terrarios abiertos de suculentas o plantas de aire, reduce la frecuencia de riego a la mitad respecto al verano."
+    },
+    {
+      "question": "¿Cuántos lux necesita un terrario tropical de interior todo el año?",
+      "answer": "La franja óptima para musgos, helechos y fitonias se sitúa entre 1,500 y 3,500 lux mantenidos durante 8 a 10 horas al día. Por debajo de 800 lux las plantas sobreviven un tiempo pero se debilitan; por encima de 6,000 lux directos aparecen algas en el vidrio y quemaduras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

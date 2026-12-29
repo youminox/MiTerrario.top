@@ -1,0 +1,180 @@
+{
+  "id": "info-114",
+  "slug": "cochinilla-algodonosa-terrario-eliminacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Cochinilla Algodonosa dentro de un Terrario: Detección y Eliminación",
+  "metaDescription": "Retirada mecánica quirúrgica con pincel y alcohol isopropílico puntual sin contaminar la microfauna del suelo.",
+  "primaryKeyword": "cochinilla algodonosa en terrario",
+  "secondaryKeywords": [
+    "cochinilla algodonosa en terrario guia",
+    "cochinilla algodonosa en terrario consejos",
+    "cochinilla algodonosa en terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Alcohol Isopropílico 70% Spray",
+    "Pinzas Largas Punta Fina Acero"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "40–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar la cochinilla algodonosa dentro de un terrario sin dañar la microfauna ni intoxicar las raíces, aplica un tratamiento mecánico quirúrgico: humedece un bastoncillo o pincel fino en alcohol isopropílico al 70 % y toca directamente cada insecto y sus masas algodonosas hasta disolver su capa cérea. Repite la inspección cada 4 o 5 días durante tres semanas para cortar el ciclo de ninfas recién eclosionadas, evitando pulverizar insecticidas químicos en el recinto cerrado.",
+  "comparisonTable": {
+    "caption": "Diferencia visual entre cochinilla algodonosa y moho blanco saprófito, y métodos de control seguros.",
+    "headers": [
+      "Indicador de diagnóstico",
+      "Cochinilla algodonosa",
+      "Moho blanco saprófito",
+      "Riesgo para la planta",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Ubicación habitual",
+        "Axilas de hojas, envés, tallos y raíces",
+        "Madera nueva, sustrato húmedo y musgo",
+        "Chupa savia y debilita brotes tiernos",
+        "Inspeccionar con linterna cada axila foliar"
+      ],
+      [
+        "Textura y forma",
+        "Cuerpo ovalado segmentado bajo pelusa",
+        "Filamentos finos tipo telaraña o pelusa plana",
+        "Atrae hormigas y genera negrilla pegajosa",
+        "Retirada puntual con alcohol al 70 %"
+      ],
+      [
+        "Reacción al alcohol",
+        "La cera se disuelve y el insecto se torna marrón",
+        "Se colapsa pero reaparece si no hay aireación",
+        "Nula si no gotea sobre hojas muy tiernas",
+        "Usar pincel largo o hisopo casi escurrido"
+      ],
+      [
+        "Impacto en colémbolos",
+        "Ninguno si se aplica solo sobre la hoja",
+        "Los colémbolos se comen el moho natural",
+        "Insecticidas líquidos matan toda la microfauna",
+        "Prohibido rociar piretroides en terrarios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alcohol Isopropílico 70% + Kit Bastoncillos/Pincel de Precisión",
+      "badge": "Tratamiento Quirúrgico",
+      "bestFor": "Disolver la cubierta cerosa de la cochinilla algodonosa sin dejar residuos tóxicos",
+      "dimensionsSpec": "Botella 500 ml / 1L · Pureza 70 % ideal",
+      "materialSpec": "Isopropanol diluido al 70 % (evaporación controlada)",
+      "ecosystemSpec": "Cerrado tropical / Abierto suculentas",
+      "lightOrMoistureSpec": "Se evapora en segundos tras contacto puntual",
+      "priceRange": "8 € – 14 € / $9 – $15",
+      "keySpecs": [
+        "La concentración al 70 % penetra mejor la cera que el alcohol de 99 %",
+        "Se evapora por completo sin acumular sales en el sustrato",
+        "Seguro para colémbolos y cochinillas isópodas si no cae al suelo"
+      ],
+      "pros": [
+        "Efecto letal inmediato por contacto sobre adultos y ninfas",
+        "No deja película grasa sobre los estomas de helechos o fitonias",
+        "Bajo coste y larga duración en botiquín de jardinería"
+      ],
+      "cons": [
+        "Puede quemar brotes muy tiernos de musgo si gotea en exceso",
+        "No elimina huevos ocultos bajo la tierra en una sola pasada"
+      ],
+      "analysis": "En un terrario cerrado o semicerrado nunca debes pulverizar insecticidas sistémicos ni aerosoles de jardín: los vapores quedan atrapados bajo la tapa, queman el follaje sensible y aniquilan a los colémbolos encargados de mantener a raya los hongos. El alcohol isopropílico al 70 % es la herramienta más limpia para actuar de forma quirúrgica. A diferencia del alcohol de 96 % o 99 %, que se evapora demasiado rápido antes de atravesar el escudo algodonoso del insecto, el 70 % mantiene unos segundos extra de contacto líquido que disuelven la cera protectora y deshidratan la plaga al instante. Aplicado con un pincel largo de punta fina o un hisopo atado a una varilla, te permite llegar al fondo de urnas estrechas sin tocar el sustrato.",
+      "queryES": "alcohol isopropilico 70 porciento bote",
+      "queryUS": "70 percent isopropyl alcohol bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-distinguir-cochinilla-de-moho-blanco",
+      "heading": "Cómo distinguir la cochinilla algodonosa del moho blanco inofensivo.",
+      "level": 2,
+      "paragraphs": [
+        "Al ver manchas blancas con aspecto de algodón dentro de un frasco húmedo, es fácil confundir una plaga de cochinilla (*Pseudococcidae*) con un brote de moho saprófito tras el montaje. La pista definitiva está en el lugar donde aparece: el moho coloniza materia muerta como troncos recién humedecidos, hojas caídas o la superficie de la tierra, mientras que la cochinilla algodonosa vive pegada a tejido vegetal vivo.",
+        "Si observas de cerca con la linterna del móvil o una lupa pequeña, verás que las cochinillas forman pequeños grumos blancos ovalados en las axilas donde nace cada hoja, en el nervio central del envés o justo en la base del tallo. Además, suelen dejar una sustancia brillante y pegajosa llamada melaza sobre las hojas inferiores."
+      ],
+      "bullets": [
+        "El moho tiene aspecto de telaraña difusa y desaparece si lo tocas con un palillo húmedo.",
+        "La cochinilla presenta un cuerpo rosado o grisáceo oculto bajo filamentos cerosos densos.",
+        "Si ves gotitas pegajosas en las hojas de una fitonia o ficus, busca cochinillas encima."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-sin-quimicos",
+      "heading": "Protocolo paso a paso de retirada mecánica con alcohol.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, destapa el terrario y llévalo a una zona bien iluminada para localizar hasta el último foco oculto entre el musgo y los recovecos de las rocas. Moja la punta de un bastoncillo de algodón o de un pincel sintético largo en alcohol isopropílico al 70 % y escúrrelo contra el borde del vasito para que no chorree.",
+        "Presiona suavemente cada insecto y cada saco algodonoso de huevos hasta que veas que el blanco se vuelve translúcido y el cuerpo cambia a un tono marrón oscuro. Si el ejemplar está en una urna profunda, sujeta el bastoncillo con unas pinzas largas de aquascaping o átalo a un palillo de bambú. Tras limpiar las hojas afectadas, retira las piezas de algodón usadas fuera de la habitación y deja el terrario destapado treinta minutos para que se disipen los vapores de alcohol."
+      ],
+      "callout": {
+        "label": "Precaución con plantas sensibles",
+        "text": "En helechos de fronda muy fina, peperomias aterciopeladas y musgos vivos, evita que el alcohol toque tejido sano. Retira primero la plaga en seco con la punta de una pinza y pasa el pincel apenas húmedo solo sobre el punto exacto."
+      }
+    },
+    {
+      "id": "por-que-no-usar-jabon-potasico-ni-neem-en-exceso",
+      "heading": "Por qué evitar pulverizaciones masivas de jabón potásico o insecticidas.",
+      "level": 2,
+      "paragraphs": [
+        "En macetas de salón el jabón potásico y el aceite de neem son grandes aliados, pero dentro de un terrario cerrado presentan dos inconvenientes serios. Primero, la mezcla jabonosa cae sobre el musgo vivo y lo quema con rapidez al obstruir sus células de absorción superficial. Segundo, el aceite de neem deja una película oleosa persistente en las hojas y en la cara interior del cristal que no se lava con la lluvia.",
+        "Además, cualquier tratamiento pulverizado acaba filtrándose al sustrato y reduce drásticamente la población de colémbolos e isópodos beneficiosos. Si la plaga es tan severa que ha invadido todo el cuello radicular de una planta, resulta mucho más seguro extraer esa planta concreta con pinzas, tratarla y aislarla en cuarentena fuera del terrario durante cuatro semanas."
+      ]
+    },
+    {
+      "id": "revisiones-de-seguimiento-y-prevencion",
+      "heading": "Calendario de seguimiento para evitar rebrotes desde el sustrato.",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al combatir la cochinilla algodonosa es dar el problema por resuelto tras la primera limpieza. Las hembras depositan cientos de huevos microscópicos protegidos en masa cerosa que pueden quedar escondidos entre escamas de corteza o en las raíces superficiales, eclosionando entre siete y catorce días después.",
+        "Programa una revisión visual cada cinco días durante tres semanas consecutivas hasta completar dos ciclos sin avistamientos nuevos. Para prevenir futuras entradas, inspecciona siempre cada planta nueva bajo la lupa, lava suavemente sus raíces antes de introducirla en el terrario y mantén una cuarentena de quince días en un recipiente aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios esenciales para detectar y limpiar plagas en urnas estrechas.",
+    "paragraphs": [
+      "Tener a mano un bote pequeño de alcohol isopropílico al 70 % y unas pinzas largas de punta fina te permite actuar en los primeros minutos en que detectas un foco, antes de que la colonia se extienda a las raíces.",
+      "Completa tu kit de mantenimiento con una lupa de bolsillo o un buen foco LED orientable para revisar el envés de las hojas de ficus, fitonias y helechos una vez al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los colémbolos del terrario se comen la cochinilla algodonosa?",
+      "answer": "No. Los colémbolos se alimentan de hongos, esporas y materia vegetal en descomposición, pero no depredan insectos chupadores de savia vivos como la cochinilla algodonosa. Tendrás que retirarla manualmente con alcohol."
+    },
+    {
+      "question": "¿Puedo usar alcohol etílico de farmacia de 96° si no tengo isopropílico?",
+      "answer": "Sí, en caso de urgencia puedes diluirlo con un poco de agua destilada (aproximadamente 3 partes de alcohol por 1 de agua) para acercarlo al 70 % y evitar que se evapore demasiado rápido o reseque en exceso el tallo."
+    },
+    {
+      "question": "¿Qué hago si encuentro cochinilla algodonosa en las raíces?",
+      "answer": "Si detectas cochinilla radicular contra el cristal, extrae la planta afectada con todo su cepellón, lava las raíces bajo un chorro suave de agua tibia para eliminar la tierra vieja y sumerge brevemente el sistema radicular limpio en una solución muy suave de agua con unas gotas de jabón neutro antes de replantar en sustrato nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

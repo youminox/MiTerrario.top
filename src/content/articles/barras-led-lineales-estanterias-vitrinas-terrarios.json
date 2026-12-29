@@ -1,0 +1,267 @@
+{
+  "id": "tx-084",
+  "slug": "barras-led-lineales-estanterias-vitrinas-terrarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "iluminacion-led",
+  "title": "Mejores Barras LED Ultrafinas para Estanterías y Vitrinas de Terrarios",
+  "metaDescription": "Comparamos barras lineales de 30 a 90 cm resistentes a la humedad y con luz blanca natural para colecciones de terrarios en vitrinas.",
+  "primaryKeyword": "barras led estanterias vitrinas plantas",
+  "secondaryKeywords": [
+    "barras led estanterias vitrinas plantas amazon",
+    "barras led estanterias vitrinas plantas precio",
+    "barras led estanterias vitrinas plantas opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "Barrina T5 Grow Lights",
+    "Barrina T8",
+    "Tiras LED Full Spectrum IP65"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Estanterías y Vitrinas)",
+    "humidityRange": "40–85% HR ambiental",
+    "lightRequirement": "LED 4000K–6500K Full Spectrum",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iluminar colecciones de terrarios en estanterías o vitrinas cerradas, las mejores opciones son las barras lineales ultrafinas con espectro blanco natural (4000K–5500K) y bajo perfil térmico. Las Barrina T5 destacan por su facilidad de montaje en baldas cortas y su luz agradable para el salón, mientras que las barras Barrina T8 o las tiras LED IP65 selladas ofrecen mayor intensidad o resistencia frente a humedad elevada en vitrinas cerradas.",
+  "comparisonTable": {
+    "caption": "Comparativa de barras y tiras LED lineales para estanterías y vitrinas de terrarios.",
+    "headers": [
+      "Modelo",
+      "Longitud y perfil",
+      "Potencia / Flujo",
+      "Temperatura color",
+      "Resistencia humedad"
+    ],
+    "rows": [
+      [
+        "Barrina T5 Grow Lights (Pack 4/8)",
+        "30 cm o 60 cm · Ultrafina",
+        "5W / 10W por barra",
+        "5000K Blanco luz día / Amarillo cálido",
+        "Estándar interior (IP20)"
+      ],
+      [
+        "Barrina T8 LED Grow Light",
+        "60 cm o 120 cm · Media",
+        "24W / 42W por barra",
+        "5000K Full Spectrum",
+        "Carcasa aluminio cerrada (IP40)"
+      ],
+      [
+        "Tira LED Full Spectrum IP65 (5000K)",
+        "Recortable 50–300 cm · Plana",
+        "12–14 W/m",
+        "4000K–6000K Blanco neutro",
+        "Sellado silicona IP65 antihumedad"
+      ],
+      [
+        "Mosthink / Dommia Barra LED Temporizador",
+        "33 cm o 40 cm · Slim",
+        "10W – 20W (pack 2)",
+        "4000K Blanco cálido natural",
+        "Interior estándar con cable USB/AC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Barrina T5 LED Grow Lights (Pack 4 u 8 Barras Enlazables)",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Estanterías de salón tipo IKEA Kallax o baldas de madera con varios terrarios medianos",
+      "dimensionsSpec": "30 cm (1 ft) o 60 cm (2 ft) · Grosor 2,2 cm",
+      "materialSpec": "Cuerpo de aluminio + difusor de policarbonato",
+      "ecosystemSpec": "Terrarios cerrados tropicales, helechos, musgos y fitonias",
+      "lightOrMoistureSpec": "5000K blanco natural / 5W–10W por barra · CRI > 85",
+      "priceRange": "32 € – 49 € / $29 – $45",
+      "keySpecs": [
+        "Sistema enlazable en cadena (daisy-chain) hasta 16 barras con un solo enchufe",
+        "Incluye clips metálicos, bridas y cinta doble cara de montaje",
+        "Espectro blanco natural sin tono morado artificial en la habitación",
+        "Baja emisión térmica segura a 15–25 cm de la tapa del terrario"
+      ],
+      "pros": [
+        "Estética discreta y luz muy natural para salones y despachos",
+        "Instalación en diez minutos sin conocimientos eléctricos",
+        "Intensidad equilibrada que no quema musgos ni genera exceso de algas"
+      ],
+      "cons": [
+        "No incluye temporizador integrado (requiere enchufe programador externo)",
+        "Grado IP20: evitar pulverizar agua directamente sobre los conectores"
+      ],
+      "analysis": "Las Barrina T5 son el estándar de facto entre coleccionistas de terrarios y plantas de interior en estanterías domésticas. Su mayor virtud es el equilibrio entre intensidad útil (PPFD moderado a 20–30 cm) y confort visual: en lugar de teñir el salón de luz magenta, proyectan un blanco limpio de 5000K (o 3500K en su versión cálida) que realza los verdes del musgo y las nervaduras rojas de las *Fittonia*. Además, al poder encadenarse entre baldas mediante los cables puente incluidos, te permiten iluminar cuatro estantes completos ocupando un único enchufe con temporizador. Son especialmente recomendables para distancias cortas entre la balda superior y la boca del recipiente.",
+      "queryES": "Barrina T5 LED grow light blanco 30cm 60cm",
+      "queryUS": "Barrina T5 grow lights 1ft 2ft white"
+    },
+    {
+      "name": "Barrina T8 LED Grow Light Full Spectrum",
+      "badge": "Mayor Potencia",
+      "bestFor": "Vitrinas altas, urnas profundas de más de 40 cm y colecciones mixtas con suculentas",
+      "dimensionsSpec": "60 cm (2 ft) o 120 cm (4 ft) · Perfil 3,5 cm",
+      "materialSpec": "Disipador de aluminio estriado + reflector integrado",
+      "ecosystemSpec": "Terrarios abiertos de suculentas, vitrinas altas y paludarios",
+      "lightOrMoistureSpec": "5000K Full Spectrum · 24W (60 cm) / 42W (120 cm)",
+      "priceRange": "45 € – 69 € / $44 – $65",
+      "keySpecs": [
+        "Flujo lumínico elevado capaz de penetrar capas densas de vegetación",
+        "Reflector direccional en V que concentra la luz hacia abajo",
+        "Vida útil estimada superior a 50.000 horas",
+        "Conectores robustos enlazables con interruptores independientes"
+      ],
+      "pros": [
+        "Evita la etiolación en suculentas dentro de terrarios abiertos",
+        "Cubre estantes anchos con una sola barra en lugar de dos T5",
+        "Excelente disipación térmica del cuerpo de aluminio"
+      ],
+      "cons": [
+        "Demasiado intensa si se coloca a menos de 15 cm de musgos delicados",
+        "Perfil ligeramente más voluminoso que las T5"
+      ],
+      "analysis": "Cuando tu colección combina terrarios cerrados en las baldas inferiores con urnas abiertas de suculentas o vitrinas de gran altura (50 a 70 cm entre estantes), las T5 pueden quedarse cortas de penetración. Ahí es donde brillan las Barrina T8. Con el doble de potencia por metro lineal y un reflector integrado que evita deslumbrar hacia el frente del mueble, entregan suficiente densidad fotónica para mantener compactas especies exigentes. En terrarios cerrados de musgo bajo barras T8, conviene mantener al menos 35–45 cm de distancia vertical o interponer una lámina de vidrio esmerilado para que la radiación no recaliente el interior.",
+      "queryES": "Barrina T8 LED grow light 60cm",
+      "queryUS": "Barrina T8 grow lights 2ft 4ft"
+    },
+    {
+      "name": "Tira LED Full Spectrum IP65 Impermeable (5000K / 4000K)",
+      "badge": "Mejor para Vitrinas Húmedas",
+      "bestFor": "Vitrinas cerradas tipo IKEA Milsbo/Rudsta con alta humedad ambiental o pulverización frecuente",
+      "dimensionsSpec": "Rollo 1 a 3 metros (recortable cada 5–10 cm) · Grosor 4 mm",
+      "materialSpec": "PCB flexible recubierto en silicona óptica IP65",
+      "ecosystemSpec": "Vitrinas cerradas tropicales, orquidearios y urnas húmedas",
+      "lightOrMoistureSpec": "4000K–5000K · Sellado IP65 contra condensación",
+      "priceRange": "18 € – 29 € / $19 – $32",
+      "keySpecs": [
+        "Recubrimiento de silicona IP65 que protege los diodos de la humedad",
+        "Adhesivo trasero 3M reforzado adaptable a perfiles metálicos o cristal",
+        "Corte a medida para ajustar al centímetro cada balda",
+        "Ángulo de apertura de 120° para iluminación homogénea sin sombras"
+      ],
+      "pros": [
+        "Prácticamente invisible una vez pegada bajo el marco de la vitrina",
+        "Segura frente a salpicaduras y condensación en vitrinas selladas",
+        "Permite cubrir esquinas y estantes irregulares"
+      ],
+      "cons": [
+        "El adhesivo puede despegarse con calor si no se coloca en perfil de aluminio",
+        "Menor potencia concentrada que una barra rígida T8"
+      ],
+      "analysis": "Si has adaptado una vitrina metálica con puertas de cristal para alojar varios terrarios abiertos, wabi-kusa y plantas tropicales al 75 % de humedad ambiental, la seguridad eléctrica frente a la condensación es prioritaria. Una tira LED Full Spectrum con certificación IP65 ofrece un perfil casi nulo de apenas 4 mm y resiste sin sulfatarse en ambientes húmedos. Para maximizar su vida útil y evitar que el pegamento ceda con los meses, el truco profesional consiste en adherirla dentro de un perfil delgado de aluminio con difusor traslúcido, lo que además mejora la estética y disipa el calor de los chips LED.",
+      "queryES": "tira led full spectrum plantas IP65",
+      "queryUS": "full spectrum LED strip light plants IP65 waterproof"
+    },
+    {
+      "name": "Dommia / Mosthink Barra LED Slim con Temporizador (Pack 2)",
+      "badge": "Mejor Todo-en-Uno",
+      "bestFor": "Estanterías pequeñas de 1 o 2 baldas sin espacio para regletas ni programadores externos",
+      "dimensionsSpec": "33 cm o 40 cm · Grosor 1,4 cm",
+      "materialSpec": "Aleación de aluminio anodizado ultrafino",
+      "ecosystemSpec": "Terrarios cerrados pequeños y medianos en escritorio o librería",
+      "lightOrMoistureSpec": "4000K blanco cálido natural · Atenuable + Timer 4/8/12h",
+      "priceRange": "22 € – 32 € / $20 – $29",
+      "keySpecs": [
+        "Temporizador cíclico integrado de 4, 8 o 12 horas diarias",
+        "Regulador de intensidad (dimmer) en 4 niveles para adaptar a musgos",
+        "Incluye adaptador de corriente, tornillos y cinta 3M",
+        "Perfil plano elegante que pasa desapercibido en muebles de madera"
+      ],
+      "pros": [
+        "No requiere comprar enchufe temporizador aparte",
+        "El dimmer permite bajar la luz si notas algas en el cristal",
+        "Tono 4000K muy cálido y acogedor para dormitorios o salas de estar"
+      ],
+      "cons": [
+        "Longitud fija más corta (máximo ~40 cm por barra)",
+        "Si hay un corte de luz hay que rearmar el temporizador manual"
+      ],
+      "analysis": "Para quienes tienen dos o tres terrarios en una librería del salón y no quieren lidiar con cables enlazados ni programadores enchufables voluminosos, las barras slim con controlador en línea como Dommia o Mosthink ofrecen la solución más limpia. Su función más útil en terrarios cerrados es el regulador de brillo por pasos: permite empezar al 50 % durante la primera semana de aclimatación de los musgos y subir al 75 % o 100 % cuando el ecosistema esté asentado. Su espectro de 4000K evita el aspecto clínico de oficina y mantiene un crecimiento compacto y sano en plantas de sombra media.",
+      "queryES": "barra led plantas estanteria temporizador 4000K",
+      "queryUS": "Dommia LED grow light strip timer under cabinet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "espectro-kelvin-cri-en-estanterias",
+      "heading": "Qué temperatura de color y CRI elegir para ver los colores reales.",
+      "level": 2,
+      "paragraphs": [
+        "Durante años se comercializaron barras rosas y moradas bajo la idea de que las plantas solo aprovechan picos rojos y azules. Sin embargo, en terrarios decorativos situados en el salón o el despacho, esa luz distorsiona por completo la estética del musgo y resulta cansada para la vista. Los diodos LED blancos de espectro completo modernos cubren perfectamente la banda fotosintética (400–700 nm) mientras reproducen los colores naturales del follaje.",
+        "El rango óptimo para terrarios de interior se sitúa entre 4000K (blanco cálido natural) y 5500K (blanco luz día), siempre buscando un índice de reproducción cromática (CRI) superior a 85. Por encima de 6500K la luz tiende a un tono azulado frío que resalta más las manchas de cal o las algas en el cristal."
+      ],
+      "bullets": [
+        "4000K–4500K: ideal para muebles de madera en salones y tonos cálidos acogedores.",
+        "5000K–5500K: el estándar más fiel para fotografía y vitrinas modernas de metal.",
+        "Evita tiras RGB baratas: no entregan flujo PAR real aunque brillen mucho."
+      ]
+    },
+    {
+      "id": "distancia-balda-y-control-termico",
+      "heading": "Distancia entre la barra LED y el terrario para evitar recalentamiento.",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en estanterías bajas es pegar una barra potente a menos de 10 cm de la tapa de vidrio de un terrario cerrado. Aunque el LED sea mucho más frío que una bombilla halógena, la parte trasera del disipador alcanza entre 40 y 50 °C y la radiación concentrada eleva la temperatura interna del frasco por efecto invernadero.",
+        "Para barras de 5 a 10W como las T5 o modelos slim, deja una separación de entre 15 y 30 cm desde la lente hasta el sustrato superior del terrario. Si utilizas barras T8 de alta potencia, aumenta esa distancia a 35–50 cm o colócalas ligeramente desplazadas hacia el frente de la balda para iluminar en ángulo sin concentrar calor sobre la tapa."
+      ],
+      "callout": {
+        "label": "Truco de montaje",
+        "text": "Si tu estantería tiene poca altura libre, elige barras atenuables o usa un solo tubo T5 por balda en lugar de dos en paralelo."
+      }
+    },
+    {
+      "id": "proteccion-ip-vitrinas-cerradas",
+      "heading": "Seguridad eléctrica: cuándo necesitas certificación IP65.",
+      "level": 2,
+      "paragraphs": [
+        "En una estantería abierta de dormitorio o salón, la humedad ambiental rara vez supera el 60 %, por lo que unas barras estándar IP20 funcionan durante años sin incidentes. La situación cambia por completo dentro de vitrinas cerradas donde conviven terrarios abiertos, macetas de musgo o humidificadores ultrasónicos.",
+        "Cuando la humedad relativa de la vitrina supera el 75 % de forma sostenida, se produce condensación en las superficies metálicas y dentro de los conectores descubiertos. En ese escenario, opta siempre por tiras o barras selladas con grado IP65 o superior, y sella cualquier empalme de cable con tubo termorretráctil fuera de la cámara húmeda."
+      ]
+    },
+    {
+      "id": "fotoperiodo-y-gestion-cables",
+      "heading": "Fotoperiodo recomendado y gestión limpia de cables y temporizadores.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas de terrario tropical (helechos, *Fittonia*, *Peperomia*, musgos) prosperan con un fotoperiodo constante de entre 8 y 10 horas diarias. Superar las 12 horas en estanterías con poca ventilación rara vez acelera el crecimiento y suele disparar la aparición de algas verdes en la cara interna del vidrio.",
+        "Para mantener una estética limpia, fija las barras en la parte delantera inferior de cada balda superior mirando ligeramente hacia atrás o en vertical, ocultando el cuerpo tras el canto del estante. Pasa los cables de enlace por la esquina trasera mediante grapas adhesivas y conecta todo a un único enchufe inteligente o temporizador mecánico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular cuántas barras necesitas según el ancho de tu estantería.",
+    "paragraphs": [
+      "Mide siempre la longitud útil interior de tus baldas antes de comprar. Una barra de 30 cm cubre con soltura un módulo estándar de 33×33 cm (como las estanterías cúbicas tipo Kallax), mientras que una balda de 80 cm de ancho funciona mucho mejor con una barra de 60 cm centrada o dos barras de 30 cm enlazadas que con un modelo largo que no quepa entre los laterales.",
+      "En cuanto a densidad lumínica, para terrarios cerrados de musgo y plantas de sombra basta una sola barra T5 por cada 35 cm de profundidad de balda. Solo necesitarás duplicar barras en paralelo o dar el salto a modelos T8 si la estantería supera los 45 cm de fondo o si cultivas terrarios abiertos con suculentas y cactus miniatura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las barras LED de cocina normales sirven para hacer crecer plantas de terrario?",
+      "answer": "Algunas tiras LED de cocina de alta potencia en 4000K–5000K pueden mantener musgos y plantas de sombra muy baja, pero muchas regletas domésticas baratas tienen un flujo lumínico insuficiente y un espectro pobre en longitudes de onda útiles. Es preferible elegir barras específicas 'full spectrum' para plantas con CRI alto."
+    },
+    {
+      "question": "¿Cuántas horas al día debo dejar encendidas las barras en una vitrina?",
+      "answer": "Para terrarios cerrados tropicales el rango ideal es de 8 a 10 horas continuas al día usando un temporizador. Si notas que las puntas del musgo se ponen amarillas o aparece alga verde en el cristal, reduce el fotoperiodo a 7 horas o baja la intensidad si tu barra tiene regulador."
+    },
+    {
+      "question": "¿Se pueden pegar las barras LED directamente debajo de una balda de cristal?",
+      "answer": "Sí, pero ten en cuenta que la cinta adhesiva 3M estándar soporta bien barras ligeras tipo T5 o tiras IP65 si limpias antes el vidrio con alcohol. Para barras T8 más pesadas o ambientes cálidos, es más seguro usar sus clips metálicos fijados con cinta de montaje extrafuerte o perfiles atornillados."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

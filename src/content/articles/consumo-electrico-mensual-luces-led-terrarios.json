@@ -1,0 +1,215 @@
+{
+  "id": "info-062",
+  "slug": "consumo-electrico-mensual-luces-led-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Consumo Eléctrico Real de Iluminar 1 a 5 Terrarios con LED al Mes",
+  "metaDescription": "Cálculo en kWh y euros/dólares de lámparas de 7W, 15W y barras de 20W encendidas 10 horas diarias todo el año.",
+  "primaryKeyword": "cuanto gasta luz led plantas al mes",
+  "secondaryKeywords": [
+    "cuanto gasta luz led plantas al mes guia",
+    "cuanto gasta luz led plantas al mes consejos",
+    "cuanto gasta luz led plantas al mes terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "HIRO Aquatics Bamboo Base LED 7W",
+    "SANSI Bombilla LED Cultivo 15W"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa",
+    "humidityRange": "Universal",
+    "lightRequirement": "LED 7W–20W · 10 h/día",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Iluminar un terrario con una lámpara LED de 7W durante 10 horas al día consume apenas 2,1 kWh al mes, lo que equivale a unos 0,32 € en España o $0.34 en EE. UU. Incluso manteniendo una estantería completa con 5 terrarios bajo dos barras LED de 20W (40W totales), el gasto mensual ronda los 12 kWh, es decir, entre 1,80 € y $2.00 al mes en la factura eléctrica.",
+  "comparisonTable": {
+    "caption": "Gasto mensual estimado (30 días × 10 horas/día) según potencia LED y número de terrarios.",
+    "headers": [
+      "Configuración LED",
+      "Consumo diario (Wh)",
+      "Consumo mensual (kWh)",
+      "Coste España (~0,15 €/kWh)",
+      "Coste EE. UU. (~$0.16/kWh)"
+    ],
+    "rows": [
+      [
+        "1 foco LED base bambú (7W)",
+        "70 Wh",
+        "2,1 kWh",
+        "0,32 € / mes",
+        "$0.34 / mes"
+      ],
+      [
+        "1 bombilla cultivo E27 (15W)",
+        "150 Wh",
+        "4,5 kWh",
+        "0,68 € / mes",
+        "$0.72 / mes"
+      ],
+      [
+        "1 barra estantería T5/T8 (20W)",
+        "200 Wh",
+        "6,0 kWh",
+        "0,90 € / mes",
+        "$0.96 / mes"
+      ],
+      [
+        "3 terrarios con focos 7W (21W total)",
+        "210 Wh",
+        "6,3 kWh",
+        "0,95 € / mes",
+        "$1.01 / mes"
+      ],
+      [
+        "5 terrarios bajo 2 barras 20W (40W)",
+        "400 Wh",
+        "12,0 kWh",
+        "1,80 € / mes",
+        "$1.92 / mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HIRO Aquatics Bamboo Base LED 7W (Full Spectrum)",
+      "badge": "Mínimo Consumo Real",
+      "bestFor": "Iluminar 1 frasco o damajuana individual en escritorio o mesilla sin apenas impacto eléctrico",
+      "dimensionsSpec": "Base 14 × 14 cm · Foco LED 7W",
+      "materialSpec": "Bambú natural + cuerpo aluminio disipador",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "7W · 6000K Full Spectrum · Temporizador USB",
+      "priceRange": "32 € – 42 € / $34 – $45",
+      "keySpecs": [
+        "Consumo real medido de 7W (2,1 kWh al mes a 10h/día)",
+        "Temporizador integrado de 8, 10 o 12 horas",
+        "Cabezal giratorio 360° para centrar el haz en frascos estrechos",
+        "Alimentación USB 5V de baja tensión segura"
+      ],
+      "pros": [
+        "Gasto anual inferior a 4 € en electricidad",
+        "No recalienta el interior del cristal gracias a su disipador superior",
+        "Estética limpia sin cables colgando por la pared"
+      ],
+      "cons": [
+        "Cubre un único terrario de hasta 22 cm de diámetro",
+        "Requiere adaptador USB de pared de al menos 2A"
+      ],
+      "analysis": "Para quien duda de si tener una luz encendida diez horas diarias disparará la factura, la base HIRO Aquatics de 7W demuestra lo eficiente que es el LED moderno de espectro completo. Su consumo equivale a menos de dos cargas completas de teléfono móvil al día, pero entrega un flujo luminoso concentrado suficiente para mantener musgo verde y Fittonias compactas en cualquier rincón sin ventanas.",
+      "queryES": "HIRO Aquatics base bambu LED 7W terrario",
+      "queryUS": "HIRO Aquatics bamboo LED grow light 7W"
+    },
+    {
+      "name": "SANSI Bombilla LED de Cultivo 15W E27 Full Spectrum",
+      "badge": "Alta Eficiencia PPFD",
+      "bestFor": "Iluminar 2 o 3 terrarios medianos agrupados bajo una lámpara de pinza o flexo",
+      "dimensionsSpec": "Casquillo E27 · 15W reales",
+      "materialSpec": "Cerámica disipadora patentada + policarbonato",
+      "ecosystemSpec": "Universal (cerrados, abiertos, suculentas)",
+      "lightOrMoistureSpec": "15W · 4000K luz natural · CRI >95",
+      "priceRange": "18 € – 24 € / $19 – $26",
+      "keySpecs": [
+        "15W reales que rinden como un halógeno de 150W",
+        "4,5 kWh al mes con fotoperiodo de 10 horas",
+        "Ángulo de apertura de 60° para concentrar luz en varios frascos",
+        "Sin ventiladores ruidosos gracias al cuerpo cerámico"
+      ],
+      "pros": [
+        "Un solo punto de luz cubre varios recipientes a 40 cm de altura",
+        "Tono 4000K cálido-neutro agradable a la vista en el salón",
+        "Vida útil estimada de 25.000 horas (casi 7 años a 10h/día)"
+      ],
+      "cons": [
+        "La carcasa cerámica alcanza temperatura tibia al tacto",
+        "Necesita portalámparas E27 aparte"
+      ],
+      "analysis": "La bombilla SANSI de 15W es una de las opciones más eficientes del mercado doméstico porque transforma casi toda la energía consumida en radiación fotosintéticamente activa (PAR) sin desperdiciar vatios en calor infrarrojo. Colocada a 35–45 cm sobre un grupo de tres frascos, reduce el coste a unos 0,23 € por terrario al mes.",
+      "queryES": "SANSI bombilla LED cultivo 15W E27",
+      "queryUS": "SANSI 15W LED grow light bulb E27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-calcular-kwh-terrario",
+      "heading": "Fórmula exacta para calcular cuánto gasta tu lámpara cada mes.",
+      "level": 2,
+      "paragraphs": [
+        "Calcular el coste eléctrico real de cualquier foco LED para plantas requiere solo tres datos: la potencia real en vatios (W), las horas diarias de encendido y el precio del kilovatio-hora (kWh) de tu tarifa eléctrica. La fórmula es: (Vatios × Horas diarias × 30 días) ÷ 1.000 = kWh mensuales.",
+        "Por ejemplo, si utilizas una lámpara de 15W durante 10 horas cada día, multiplicas 15 × 10 × 30 = 4.500 Wh. Al dividir entre 1.000 obtienes 4,5 kWh al mes. Multiplicado por una tarifa media de 0,15 €/kWh (o $0.16/kWh en Norteamérica), el resultado es 0,68 € o $0.72 al mes."
+      ],
+      "bullets": [
+        "Vatios reales vs equivalentes: fíjate siempre en el consumo real (ej. 10W o 15W), nunca en el texto comercial 'equivale a 100W'.",
+        "Horas recomendadas: la mayoría de terrarios tropicales cerrados requieren entre 8 y 10 horas diarias, nunca 24 horas."
+      ]
+    },
+    {
+      "id": "comparativa-1-a-5-terrarios",
+      "heading": "Escenarios reales: de un frasco de escritorio a una estantería con 5 terrarios.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas de tener un único terrario a coleccionar cuatro o cinco en una estantería metálica o de madera, cambiar de varios focos individuales a barras LED lineales reduce tanto el cableado como el consumo por recipiente. Dos barras de 10W conectadas en cadena (20W en total) iluminan cómodamente una balda de 80 cm donde caben cuatro frascos de tamaño estándar.",
+        "En ese escenario de 20W totales durante 10 horas al día, el consumo mensual asciende a 6 kWh, menos de 1 euro al mes. Incluso si doblas el montaje con dos baldas iluminadas (40W totales para 5 o 6 terrarios grandes), gastarás unos 12 kWh mensuales, una cifra inferior al consumo en espera (standby) de un televisor antiguo y un router."
+      ]
+    },
+    {
+      "id": "consumo-temporizadores-fuentes",
+      "heading": "El consumo oculto de temporizadores wifi y adaptadores USB.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el LED consume muy poco, los accesorios de control añaden un pequeño gasto fijo. Un enchufe inteligente wifi consume entre 0,5W y 1W las 24 horas del día solo para mantener la conexión inalámbrica, lo que suma unos 0,5 kWh adicionales al mes. Un temporizador mecánico clásico de rueda consume aproximadamente 0,5W de forma continua.",
+        "Además, los adaptadores de corriente alterna a continua (220V/110V a 5V o 12V) tienen una eficiencia de conversión de entre el 80 % y el 88 %. Esto significa que un foco de 7W puede demandar unos 8W reales desde el enchufe de la pared, aumentando el cálculo teórico en apenas 0,04 € al mes."
+      ],
+      "callout": {
+        "label": "Ahorro sin esfuerzo",
+        "text": "Si ya tienes varios terrarios, agrupa todas las barras o focos en una sola regleta controlada por un único temporizador inteligente en lugar de usar cinco enchufes wifi distintos."
+      }
+    },
+    {
+      "id": "errores-que-suben-factura",
+      "heading": "Errores de fotoperiodo que disparan el gasto sin beneficiar a las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Dejar las luces encendidas 14 o 16 horas al día no acelera el crecimiento sano de un terrario cerrado; al contrario, estresa al musgo, provoca que las hojas de Fittonia se ricen hacia abajo y dispara la proliferación de algas verdes en las paredes interiores del frasco. Limitar el fotoperiodo a 8–10 horas reduce un 30 % el consumo eléctrico y mantiene el cristal limpio.",
+        "También es un error colocar la lámpara demasiado alta (a más de 60 cm del frasco) y compensarlo comprando un foco de 40W o 50W. Acercar un LED de 10W a 20–25 cm del vidrio entrega la misma intensidad útil (PPFD) a las hojas consumiendo cuatro veces menos electricidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la potencia justa para no desperdiciar vatios.",
+    "paragraphs": [
+      "Para un único frasco o urna de hasta 25 cm de ancho, un foco de 5W a 8W colocado a 15–20 cm de la tapa es más que suficiente. Si tienes dos o tres recipientes juntos en una mesa, una bombilla dirigida de 12W a 15W cubre el conjunto con un gasto inferior a 70 céntimos mensuales.",
+      "Si montas una estantería dedicada a la colección, opta por barras LED T5 de 10W o 20W con enlace en cadena y temporizador único. Verifica siempre que el fabricante especifique el consumo real en vatios (W) y no solo una equivalencia comercial inflada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta tener una luz LED de 10W encendida 10 horas al día todo el año?",
+      "answer": "Consume 3 kWh al mes y 36,5 kWh al año. Con un precio medio de 0,15 €/kWh en España o $0.16/kWh en Estados Unidos, el coste anual completo asciende a unos 5,48 € o $5.84 en total, menos de medio euro al mes."
+    },
+    {
+      "question": "¿Es peligroso dejar las luces LED del terrario encendidas cuando salgo de viaje?",
+      "answer": "Siempre que uses un temporizador automático fiable y una lámpara LED certificada con buena disipación de calor (como aluminio o cerámica), es seguro. Nunca las dejes encendidas 24 horas seguidas; programa un ciclo de 8 a 10 horas diarias para respetar el descanso nocturno de las plantas."
+    },
+    {
+      "question": "¿Consumen más las luces LED de espectro completo (Full Spectrum) que las blancas normales?",
+      "answer": "No, a igualdad de vatios consumen exactamente lo mismo. La diferencia está en la proporción de longitudes de onda azules y rojas que emiten los diodos para optimizar la fotosíntesis, no en la demanda eléctrica del enchufe."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

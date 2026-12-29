@@ -1,0 +1,158 @@
+{
+  "id": "info-013",
+  "slug": "como-montar-terrario-colgante-aerium-seguro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Montar un Terrario Colgante (Aerium) Ligero y Seguro",
+  "metaDescription": "Límite de peso para ganchos de techo, sustratos ultraligeros y selección de Tillandsias para globos de vidrio suspendidos.",
+  "primaryKeyword": "como montar terrario colgante aerium",
+  "secondaryKeywords": [
+    "como montar terrario colgante aerium guia",
+    "como montar terrario colgante aerium consejos",
+    "como montar terrario colgante aerium terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "NCYP Globos Vidrio Colgantes",
+    "Pack Tillandsias Ionantha Naturales"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto / Aerium",
+    "humidityRange": "40–60% HR",
+    "lightRequirement": "Luz indirecta brillante (1500–3000 lux)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un terrario colgante (aerium) seguro debes mantener el peso total por debajo de 600–900 gramos en globos medianos de 12–16 cm. Sustituye la grava pesada por piedra pómez o arlita expandida, utiliza fibras de coco o musgo seco ligero y elige plantas aéreas (*Tillandsia*) o mini suculentas de raíz poco profunda. Fija siempre el gancho en techo con taco de expansión adecuado o cuélgalo de escuadras de pared ancladas a ladrillo.",
+  "comparisonTable": {
+    "caption": "Límites recomendados de peso y materiales según el diámetro del globo de vidrio colgante.",
+    "headers": ["Diámetro del globo", "Peso máximo total seguro", "Relleno recomendado", "Plantas ideales", "Tipo de anclaje"],
+    "rows": [
+      ["8 – 10 cm (Mini)", "250 – 350 g", "Arena fina ligera + musgo seco", "1 Tillandsia ionantha", "Cuerda yute + gancho roscado"],
+      ["12 – 15 cm (Estándar)", "500 – 850 g", "Arlita pequeña + fibra coco", "2–3 Tillandsias o Haworthia", "Taco pladur paraguas o ladrillo"],
+      ["18 – 22 cm (Grande)", "1.0 – 1.4 kg", "Pómez + corteza + carbón", "Mini helecho ligero o Ficus", "Taco metálico expansión + cable acero"]
+    ]
+  },
+  "products": [
+    {
+      "name": "NCYP Globos Vidrio Colgantes",
+      "badge": "Cristal Borosilicato Ligero",
+      "bestFor": "Crear composiciones aéreas con mínimo peso muerto en el techo",
+      "dimensionsSpec": "12 cm diámetro · Abertura frontal de 6.5 cm",
+      "materialSpec": "Vidrio borosilicato soplado ligero (aprox. 110 g vacío)",
+      "ecosystemSpec": "Abierto aéreo para Tillandsias y micro-suculentas",
+      "lightOrMoistureSpec": "Ventilación frontal continua",
+      "priceRange": "18 € – 26 € / $19 – $28",
+      "keySpecs": [
+        "Orificio superior integrado para pasar cuerda o hilo de nailon",
+        "Dos perforaciones laterales opcionales para ventilación extra",
+        "Fondo plano que también permite apoyarlo en mesa",
+        "Cristal fino transparente de alta luminosidad"
+      ],
+      "pros": [
+        "Muy liviano frente a recipientes de vidrio reciclado grueso",
+        "Boca frontal cómoda para colocar plantas con pinzas",
+        "Pack habitual de 2 a 4 unidades para composiciones en cascada"
+      ],
+      "cons": [
+        "El vidrio borosilicato fino requiere manejo cuidadoso al colgar",
+        "No incluye ganchos metálicos de techo de alta carga"
+      ],
+      "analysis": "Los globos colgantes de borosilicato de NCYP reducen drásticamente el peso base del conjunto gracias a unas paredes finas pero uniformes. Al pesar poco más de cien gramos en vacío, dejan margen suficiente para añadir grava volcánica ligera y plantas sin forzar los anclajes del techo ni deformar cordeles decorativos. Su abertura frontal amplia facilita extraer las *Tillandsias* cada semana para darles su baño de hidratación sin desmontar el sistema.",
+      "queryES": "NCYP globo vidrio colgante terrario",
+      "queryUS": "NCYP hanging glass terrarium globe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-peso-anclaje-techo",
+      "heading": "Cálculo de peso y anclaje seguro en techo o pared.",
+      "level": 2,
+      "paragraphs": [
+        "El primer error al colgar un terrario es subestimar cuánto pesa un recipiente lleno de grava húmeda. Un globo de 15 cm relleno con piedras de río tradicionales y tierra mojada supera con facilidad los dos kilos, una carga peligrosa si se cuelga de un gancho adhesivo o de un taco simple en falso techo de pladur.",
+        "Para garantizar seguridad total, pesa el conjunto completo en una báscula de cocina antes de colgarlo. En techos de escayola o pladur, utiliza exclusivamente tacos de vuelco o tipo paraguas metálicos; en techos de hormigón o escuadras de pared de ladrillo, emplea tacos de expansión de 6 mm. Descarta siempre los ganchos adhesivos de plástico para recipientes de vidrio."
+      ],
+      "bullets": [
+        "Hilo de pesca grueso (0.60 mm) o cable de acero fino trenzado ofrecen mayor resistencia que el yute fino, que se degrada con la humedad.",
+        "Deja al menos 30 cm de distancia respecto a la ventana para evitar golpes si hay corrientes de aire."
+      ]
+    },
+    {
+      "id": "sustratos-ultraligeros-aerium",
+      "heading": "Sustratos ultraligeros que reducen la carga a la mitad.",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener el peso bajo control sin renunciar a la estética natural, sustituye los áridos densos por materiales porosos llenos de aire interno. La arcilla expandida (arlita) de calibre pequeño, la piedra pómez volcánica y el musgo preservado seco pesan menos de un tercio que la grava de cuarzo o la arena de río.",
+        "Si el diseño lleva plantas sin suelo como *Tillandsia*, ni siquiera necesitas capa húmeda: basta con una cama decorativa de 2 cm de gravilla volcánica ligera o corteza de pino seca, sobre la que asientas la planta."
+      ]
+    },
+    {
+      "id": "plantas-ideales-terrario-suspendido",
+      "heading": "Selección de plantas ideales para globos suspendidos.",
+      "level": 2,
+      "paragraphs": [
+        "Las reinas indiscutibles del aerium son las *Tillandsias* (claveles de aire), como *Tillandsia ionantha*, *T. brachycaulos* o *T. caput-medusae*. Absorben humedad y nutrientes por sus tricomas foliares y no necesitan tierra, lo que mantiene el globo ultraligero y limpio durante años.",
+        "Si prefieres un diseño con sustrato, opta por mini suculentas de crecimiento lento como *Haworthia fasciata* o *Gasteria* enanas, plantadas sobre una mezcla muy mineral (80% pómez y akadama, 20% sustrato). Evita helechos grandes o plantas colgantes de rápido crecimiento que desequilibran el centro de gravedad del globo."
+      ],
+      "callout": {
+        "label": "Seguridad con mascotas y niños",
+        "text": "Sitúa los terrarios colgantes a una altura superior a 1.75 m o en rincones fuera de zonas de paso para evitar impactos accidentales con la cabeza o saltos de gatos."
+      }
+    },
+    {
+      "id": "riego-y-mantenimiento-sin-descolgar",
+      "heading": "Riego limpio y mantenimiento sin riesgo de caída.",
+      "level": 2,
+      "paragraphs": [
+        "Nunca riegues un globo colgante directamente por encima de muebles de madera o enchufes si el recipiente tiene orificios de ventilación en la base. En el caso de las *Tillandsias*, la mejor técnica consiste en sacarlas con unas pinzas una vez por semana, sumergirlas 20 minutos en agua filtrada o de lluvia y dejarlas escurrir boca abajo sobre una toalla durante una hora antes de devolverlas al cristal.",
+        "Para globos con mini suculentas, utiliza un frasco con boquilla curva (piseta) y aplica apenas 10 a 15 ml de agua en la base de la planta cada dos o tres semanas, comprobando antes que el sustrato esté completamente seco."
+      ]
+    },
+    {
+      "id": "luz-efecto-lupa-ventanas",
+      "heading": "Ubicación lumínica y prevención del efecto lupa.",
+      "level": 2,
+      "paragraphs": [
+        "Al estar suspendido frente a una ventana, el globo de vidrio recibe luz más intensa que un terrario apoyado en una estantería interior. Colócalo donde reciba luz brillante indirecta o sol suave de primera hora de la mañana, evitando el sol directo de mediodía en orientaciones sur y oeste.",
+        "El vidrio curvo concentra el calor en el interior y puede deshidratar una *Tillandsia* o quemar una *Haworthia* en pocas horas. Si notas que las puntas de las hojas se vuelven marrones y quebradizas, retira el terrario 40 cm hacia el interior de la habitación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de colgar tu primer aerium.",
+    "paragraphs": [
+      "Elige globos de borosilicato ligero con boca frontal suficientemente ancha para que quepa tu mano o unas pinzas largas con comodidad. Revisa que el anillo superior de vidrio no tenga microfisuras ni bordes cortantes que puedan rozar y cortar la cuerda con el paso del tiempo.",
+      "Si vas a colgar varios globos a distintas alturas formando un rincón botánico, utiliza un anclaje independiente por cada esfera o una barra metálica fijada a la pared con dos escuadras resistentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso soporta un gancho adhesivo para colgar un terrario?",
+      "answer": "No se recomienda usar ganchos adhesivos para ningún terrario de vidrio, aunque el fabricante prometa soportar 2 o 3 kilos. La humedad ambiental, los cambios de temperatura cerca de la ventana y el peso constante terminan despegando el adhesivo con riesgo de rotura del cristal."
+    },
+    {
+      "question": "¿Puedo montar un terrario cerrado húmedo en un globo colgante?",
+      "answer": "Es poco práctico y arriesgado: el sustrato húmedo, la capa de drenaje y el agua multiplican el peso del globo, y la condensación constante complica la limpieza mientras cuelga. Para diseños colgantes funcionan mucho mejor los formatos abiertos con Tillandsias o mini suculentas."
+    },
+    {
+      "question": "¿Cada cuánto hay que revisar la cuerda del terrario colgante?",
+      "answer": "Conviene inspeccionar el cordel y el nudo superior cada seis meses, especialmente si usas fibras naturales como yute o algodón cerca de ventanas soleadas. Si notas desgaste o deshilachado, sustitúyelo por hilo de nailon transparente o cable metálico fino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

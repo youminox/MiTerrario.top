@@ -1,0 +1,267 @@
+{
+  "id": "tx-011",
+  "slug": "terrarios-syndicate-home-garden-cloche-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Syndicate Home & Garden: Cúpulas Cloche y Tarros para Terrarios",
+  "metaDescription": "Guía de compra de recipientes Syndicate Home & Garden: cúpulas de cristal soplado, tarros apotecarios y kits decorativos para interior.",
+  "primaryKeyword": "terrarios syndicate home garden",
+  "secondaryKeywords": [
+    "terrarios syndicate home garden amazon",
+    "terrarios syndicate home garden precio",
+    "terrarios syndicate home garden opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "Syndicate Glass Cloche Dome",
+    "Syndicate Apothecary Jar Terrarium",
+    "Syndicate Slanted Bowl"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Semiabierto / Abierto",
+    "humidityRange": "40–90% HR según modelo",
+    "lightRequirement": "Luz indirecta media-alta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1994,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Syndicate Home & Garden destaca en Amazon por ofrecer recipientes de vidrio grueso y cristal transparente sin tintes verdosos, con un catálogo centrado en cúpulas cloche con base de madera, tarros apotecarios con tapa y cuencos inclinados para suculentas. Frente a los terrarios geométricos soldados con riesgo de fugas en las juntas, sus piezas de una sola pieza de vidrio evitan filtraciones de agua y simplifican el mantenimiento en salones y escritorios.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales recipientes de Syndicate Home & Garden en Amazon.",
+    "headers": [
+      "Modelo",
+      "Formato y cierre",
+      "Capacidad / Tamaño",
+      "Tipo de ecosistema",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Syndicate Glass Cloche Dome",
+        "Cúpula desmontable sobre plato",
+        "18 × 28 cm (~5 L)",
+        "Semiabierto / Alta humedad",
+        "32 € – 46 € / $28 – $40"
+      ],
+      [
+        "Syndicate Apothecary Jar",
+        "Tarro clásico con tapa de vidrio",
+        "15 × 25 cm (~3.5 L)",
+        "Cerrado tropical",
+        "28 € – 39 € / $24 – $35"
+      ],
+      [
+        "Syndicate Slanted Bowl",
+        "Cuenco boca inclinada abierta",
+        "18 × 16 cm (~3 L)",
+        "Abierto (suculentas y cactus)",
+        "22 € – 32 € / $19 – $28"
+      ],
+      [
+        "Syndicate Cylinder Glass Vase",
+        "Cilindro alto sin tapa",
+        "15 × 30 cm (~5 L)",
+        "Semiabierto / Plantas verticales",
+        "24 € – 35 € / $21 – $30"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Syndicate Home & Garden Glass Cloche Dome",
+      "badge": "Favorito Decorativo",
+      "bestFor": "Exhibir helechos miniatura, *Fittonia*, musgos y composiciones accesibles desde 360°",
+      "dimensionsSpec": "18 cm diámetro × 28 cm alto · Base de madera o vidrio",
+      "materialSpec": "Vidrio transparente soplado + base de acacia/madera tratada",
+      "ecosystemSpec": "Semiabierto / Húmedo controlado",
+      "lightOrMoistureSpec": "Humedad 70–85 % HR (ajuste levantando campana)",
+      "priceRange": "32 € – 46 € / $28 – $40",
+      "keySpecs": [
+        "Campana extraíble que facilita la poda y limpieza sin pinzas largas",
+        "Vidrio de alta claridad óptica sin distorsión en el cuerpo central",
+        "Pomo superior ergonómico para levantar la cúpula con seguridad",
+        "Compatible con maceta baja o plato de drenaje interior"
+      ],
+      "pros": [
+        "Acceso total de 360 grados al levantar la campana para plantar",
+        "Estética botánica clásica de gabinete de curiosidades",
+        "Ventilación instantánea si aparece exceso de condensación"
+      ],
+      "cons": [
+        "La base de madera requiere un plato interior para no hincharse con el riego",
+        "No es hermética como un tarro con goma: pierde humedad algo más rápido"
+      ],
+      "analysis": "La cúpula cloche de Syndicate Home & Garden resuelve el mayor quebradero de cabeza de los principiantes: trabajar a través de la boca estrecha de una botella. Al levantarse por completo la campana de vidrio, puedes diseñar las capas de drenaje, esculpir pendientes de sustrato y colocar musgos o piedras directamente con las manos antes de cerrar el conjunto. En uso prolongado, conviene colocar un platillo bajo de cerámica o vidrio dentro de la base de madera para aislar la humedad del riego. Como el encaje entre cúpula y base no es estanco, mantiene una microventilación natural que reduce la aparición de moho blanco, aunque exigirá una pulverización suave cada tres o cuatro semanas.",
+      "queryES": "Syndicate Home Garden cupula cristal cloche terrario",
+      "queryUS": "Syndicate Home Garden glass cloche dome terrarium"
+    },
+    {
+      "name": "Syndicate Home & Garden Apothecary Jar Terrarium",
+      "badge": "Mejor para Terrario Eterno",
+      "bestFor": "Terrarios cerrados de larga duración con *Ficus pumila*, *Pilea* y musgo cojín",
+      "dimensionsSpec": "15 cm diámetro × 25 cm alto (~3.5 L)",
+      "materialSpec": "Vidrio grueso moldeado + tapa superior de cristal con pomo",
+      "ecosystemSpec": "Cerrado tropical",
+      "lightOrMoistureSpec": "Humedad 80–95 % HR estable",
+      "priceRange": "28 € – 39 € / $24 – $35",
+      "keySpecs": [
+        "Boca ancha de unos 11–12 cm que admite mano o herramientas estándar",
+        "Tapa de vidrio pesado que encaja por gravedad reteniendo el vapor",
+        "Base plana sólida estable sobre estanterías estrechas",
+        "Paredes rectas en la zona media con mínima distorsión visual"
+      ],
+      "pros": [
+        "Permite observar todas las capas de sustrato, carbón y grava con nitidez",
+        "Mantiene el ciclo cerrado de agua durante meses sin apenas riegos",
+        "Tapa transparente que deja pasar la luz vertical de lámparas LED"
+      ],
+      "cons": [
+        "El vidrio moldeado puede presentar ligeras ondas en el cuello superior",
+        "Sin junta de silicona, una pequeña fracción de vapor escapa cada mes"
+      ],
+      "analysis": "El tarro apotecario de Syndicate Home & Garden ofrece el equilibrio ideal entre capacidad interna y elegancia atemporal. A diferencia de los frascos de cocina con tapas metálicas que terminan oxidándose por la condensación continua, su tapa íntegramente de vidrio es inmune a la corrosión y no proyecta sombras molestas sobre el follaje cuando colocas una lámpara LED encima. Su boca ancha facilita la inserción de rocas medianas y la poda periódica, mientras que la altura útil de 25 cm deja margen suficiente para que un *Ficus* o un helecho pequeño crezcan durante más de un año antes de tocar el techo.",
+      "queryES": "Syndicate Apothecary Jar terrario cristal tapa",
+      "queryUS": "Syndicate Home Garden apothecary jar terrarium"
+    },
+    {
+      "name": "Syndicate Home & Garden Slanted Bowl",
+      "badge": "Ideal Suculentas",
+      "bestFor": "Terrarios abiertos secos con *Haworthia*, *Echeveria* miniatura y gravas decorativas",
+      "dimensionsSpec": "18 cm diámetro × 16 cm alto · Abertura diagonal",
+      "materialSpec": "Vidrio grueso transparente de una pieza",
+      "ecosystemSpec": "Abierto árido / Plantas de aire (*Tillandsia*)",
+      "lightOrMoistureSpec": "Humedad 35–55 % HR · Ventilación directa",
+      "priceRange": "22 € – 32 € / $19 – $28",
+      "keySpecs": [
+        "Corte diagonal frontal que dirige el paisaje hacia el espectador",
+        "Abertura amplia que disipa rápidamente el exceso de humedad",
+        "Borde pulido liso seguro al tacto durante el trasplante",
+        "Base redondeada estable sobre mesas de centro"
+      ],
+      "pros": [
+        "Evita el efecto invernadero que pudre las suculentas en tarros cerrados",
+        "Muy fácil de regar con pipeta o jeringa justo en la base de cada roseta",
+        "Excelente relación calidad-precio como pieza decorativa de escritorio"
+      ],
+      "cons": [
+        "No apto para musgos vivos ni plantas tropicales de selva húmeda",
+        "Sin agujero de drenaje en el fondo: exige control estricto del riego"
+      ],
+      "analysis": "La gran mayoría de usuarios que intentan cultivar suculentas dentro de una bola de cristal cerrada fracasan por exceso de humedad estancada. El cuenco inclinado (Slanted Bowl) de Syndicate Home & Garden está diseñado precisamente para resolver esa incompatibilidad: su abertura oblicua garantiza una renovación constante del aire y expone las rosetas de *Haworthia* o *Crassula* en un ángulo frontal muy fotogénico. Al carecer de orificio de drenaje, resulta obligatorio incluir una capa de 3 cm de grava volcánica o pómice en el fondo y aplicar riegos muy medidos con pipeta solo cuando el sustrato arenoso esté completamente seco.",
+      "queryES": "Syndicate Slanted Bowl terrario cristal suculentas",
+      "queryUS": "Syndicate Home Garden slanted glass bowl terrarium"
+    },
+    {
+      "name": "Syndicate Home & Garden Cylinder Glass Terrarium",
+      "badge": "Formato Vertical",
+      "bestFor": "Composiciones verticales con *Tillandsia*, *Peperomia* o helechos altos",
+      "dimensionsSpec": "15 cm diámetro × 30 cm alto",
+      "materialSpec": "Vidrio cilíndrico de pared recta",
+      "ecosystemSpec": "Semiabierto / Microclima protegido",
+      "lightOrMoistureSpec": "Humedad 55–75 % HR en la mitad inferior",
+      "priceRange": "24 € – 35 € / $21 – $30",
+      "keySpecs": [
+        "Paredes verticales rectas sin curvatura óptica",
+        "Altura de 30 cm que genera un gradiente natural de humedad",
+        "Compatible con tapas acrílicas o de corcho adquiridas aparte",
+        "Fácil limpieza interior con paño de microfibra y pinzas"
+      ],
+      "pros": [
+        "Cero distorsión visual al mirar las plantas desde cualquier ángulo",
+        "Ocupa muy poca superficie en estanterías o mesitas estrechas",
+        "Permite crear columnas de roca o troncos ramificados en vertical"
+      ],
+      "cons": [
+        "No incluye tapa de serie en la versión estándar",
+        "La profundidad de 30 cm exige pinzas de al menos 25–27 cm"
+      ],
+      "analysis": "El cilindro alto de Syndicate Home & Garden aprovecha la altura para crear un microclima estratificado sin necesidad de tapa hermética: el tercio inferior conserva mayor humedad relativa alrededor del musgo o sustrato, mientras la parte superior permanece más aireada para tallos erguidos. Es una opción muy versátil para convertirlo en terrario cerrado simplemente añadiendo un disco de metacrilato transparente o corcho a medida.",
+      "queryES": "Syndicate Cylinder Glass terrario cilindro",
+      "queryUS": "Syndicate Home Garden cylinder glass terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-marca-syndicate-home-garden",
+      "heading": "Qué ofrece Syndicate Home & Garden frente a otras marcas de cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Syndicate Sales, matriz estadounidense de la línea Syndicate Home & Garden, lleva décadas fabricando cristalería técnica para floristerías profesionales y decoración botánica. A diferencia de los jarrones económicos de bazar fabricados con vidrio reciclado muy fino y tonalidad verdosa, sus recipientes emplean vidrio sódico-cálcico de alta transparencia y espesor homogéneo.",
+        "En la práctica diaria de un terrario, esa calidad se traduce en dos ventajas tangibles: mayor resistencia térmica ante cambios moderados de temperatura ambiente y una visión nítida de los detalles diminutos del musgo y las raíces sin aberraciones ópticas severas."
+      ],
+      "bullets": [
+        "Vidrio de una sola pieza libre de juntas metálicas que puedan oxidarse o filtrar agua.",
+        "Bases gruesas y bien asentadas que reducen el riesgo de vuelco accidental.",
+        "Disponibilidad habitual en Amazon Estados Unidos y tiendas especializadas de importación."
+      ]
+    },
+    {
+      "id": "cloche-vs-tarro-apotecario",
+      "heading": "Cúpula Cloche frente a tarro apotecario: diferencias de microclima.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos comparten una estética clásica muy similar, su comportamiento higrométrico es distinto. El tarro apotecario funciona como un recipiente continuo con una única abertura superior sellada por la tapa de vidrio; la evaporación asciende, condensa en el domo y resbala por las paredes de vuelta al sustrato casi sin pérdidas.",
+        "La cúpula cloche, en cambio, descansa sobre una base plana con una holgura milimétrica alrededor de todo el perímetro inferior. Esa ligera rendija permite un intercambio gaseoso lento y constante: evita la asfixia radicular en especies sensibles al estancamiento como *Begonia* rex miniatura, pero requiere revisar la humedad del musgo cada dos o tres semanas."
+      ],
+      "callout": {
+        "label": "Protección de bases de madera",
+        "text": "Si eliges un modelo Cloche con plato de madera natural, no plantes directamente sobre la madera ni dejes que la grava húmeda la toque. Utiliza siempre un cuenco de vidrio o cerámica oculto bajo la cúpula para contener el sustrato y el drenaje."
+      }
+    },
+    {
+      "id": "vidrio-soplado-vs-terrarios-soldados",
+      "heading": "Por qué evitar terrarios geométricos soldados si buscas un ecosistema húmedo.",
+      "level": 2,
+      "paragraphs": [
+        "Resulta tentador comparar los recipientes de vidrio continuo de Syndicate con las casas o poliedros geométricos de cristal unidos con soldadura de estaño. Sin embargo, los terrarios geométricos con marco metálico rara vez son estancos en la base: al cabo de unos meses de riegos, el agua acaba filtrándose por las esquinas inferiores y manchando el mueble.",
+        "Los tarros apotecarios, cilindros y cuencos de Syndicate Home & Garden son impermeables por definición al estar moldeados o soplados en una sola pieza. Puedes añadir tranquilamente una capa de drenaje de arlita o grava volcánica húmeda sin preocuparte por fugas ni corrosión del plomo o estaño."
+      ]
+    },
+    {
+      "id": "como-mantener-cristal-sin-cal",
+      "heading": "Mantenimiento del vidrio y prevención de cercos blancos.",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo estético número uno de cualquier cúpula o tarro transparente es la película blanquecina de carbonato cálcico que deja el agua del grifo al evaporarse. En vidrio de alta claridad como el de Syndicate, esas marcas opacan el paisaje en menos de un mes.",
+        "La solución preventiva es sencilla: utiliza exclusivamente agua destilada o de ósmosis inversa tanto en el montaje inicial como en los riegos de mantenimiento. Si ya han aparecido manchas minerales en el interior, humedece un bastoncillo o paño de microfibra sujeto con pinzas en un poco de vinagre blanco, frota la zona seca por encima del sustrato y aclara con un segundo paño humedecido en agua destilada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo de Syndicate Home & Garden elegir según tus plantas.",
+    "paragraphs": [
+      "Si tu objetivo es montar un terrario cerrado de bajo mantenimiento con musgos, *Fittonia*, *Ficus pumila* o *Pilea*, decántate por el Syndicate Apothecary Jar o por una versión de cúpula Cloche con recipiente interior estanco. Ambos mantienen la humedad ambiental necesaria para que los briófitos se mantengan verdes sin riegos semanales.",
+      "Si prefieres especies de clima seco como *Echeveria*, *Haworthia* o composiciones minimalistas con *Tillandsia* sobre arena decorativa, descarta los tarros con tapa y opta directamente por el Syndicate Slanted Bowl. Su amplia abertura frontal asegura la ventilación que las crasas necesitan para no pudrirse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los terrarios Syndicate Home & Garden incluyen plantas o sustrato?",
+      "answer": "La mayoría de modelos vendidos bajo la marca Syndicate Home & Garden en Amazon incluyen únicamente el recipiente de cristal (y la base de madera en las versiones cloche), aunque existen packs puntuales con grava o musgo preservado. Revisa siempre la descripción de cada anuncio antes de comprar."
+    },
+    {
+      "question": "¿Se puede usar la cúpula Syndicate Glass Cloche como terrario cerrado sin regar?",
+      "answer": "Funciona como terrario semiabierto o de alta humedad, pero al no tener junta hermética en la base pierde algo de vapor por el perímetro inferior. Conviene pulverizar ligeramente con agua destilada cada 3 o 4 semanas para reponer la humedad evaporada."
+    },
+    {
+      "question": "¿Qué herramientas necesito para plantar dentro del tarro apotecario Syndicate?",
+      "answer": "Gracias a su boca ancha puedes empezar colocando el drenaje y el sustrato con una cuchara o embudo de papel, y usar unas pinzas largas de 25–27 cm junto con una espátula niveladora para asentar las plantas pequeñas y el musgo en las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "tx-056",
+  "slug": "arcilla-expandida-leca-arlita-drenaje-terrarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sustratos-y-kits",
+  "title": "Mejor Arcilla Expandida (LECA / Arlita) de Grano Fino para Terrarios",
+  "metaDescription": "Comparativa de bolas de arcilla expandida de 4 a 8 mm en Amazon: ligereza para urnas grandes, capilaridad y consejos de lavado.",
+  "primaryKeyword": "arcilla expandida leca arlita terrarios",
+  "secondaryKeywords": [
+    "arcilla expandida leca arlita terrarios amazon",
+    "arcilla expandida leca arlita terrarios precio",
+    "arcilla expandida leca arlita terrarios opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "Zoo Med HydroBalls",
+    "Arlita Expandida 4-8mm 5L",
+    "SYBASoil Arcilla Expandida",
+    "Compo Bio Granulado Arcilla Expandida"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Paludario",
+    "humidityRange": "Capa drenaje 75–95% HR",
+    "lightRequirement": "Base inerte bajo sustrato",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 2023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor arcilla expandida (LECA o arlita) para la capa de drenaje de un terrario es la de granulometría fina entre 4 y 8 milímetros, previamente cribada y lavada para eliminar el polvo cerámico. Opciones como SYBASoil LECA o la arlita fina de 4–8 mm evitan desperdiciar altura en frascos pequeños y ofrecen gran capacidad de drenaje sin sobrecargar el peso del cristal, a diferencia de las bolas gruesas de jardín de 16 mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de marcas y granulometrías de arcilla expandida (LECA) disponibles en Amazon.",
+    "headers": [
+      "Producto / Marca",
+      "Tamaño de grano",
+      "Formato habitual",
+      "Limpieza previa",
+      "Terrario recomendado"
+    ],
+    "rows": [
+      [
+        "SYBASoil Arcilla Expandida (LECA)",
+        "4 – 8 mm",
+        "2,5 L / 5 L",
+        "Pre-tamizada (poco polvo)",
+        "Frascos 2L a urnas 20L"
+      ],
+      [
+        "Zoo Med HydroBalls",
+        "6 – 12 mm",
+        "2,25 kg (~4 L)",
+        "Requiere enjuague medio",
+        "Urnas medianas y grandes (>8L)"
+      ],
+      [
+        "Arlita Expandida Fina 4–8 mm",
+        "4 – 8 mm",
+        "5 L / 10 L",
+        "Requiere lavado abundante",
+        "Todo tipo de terrarios cerrados"
+      ],
+      [
+        "Compo Bio Granulado de Arcilla",
+        "8 – 16 mm",
+        "5 L / 10 L",
+        "Polvo moderado",
+        "Urnas muy altas o macetas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Arcilla Expandida (LECA) de Grano Fino",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Terrarios cerrados de 2 a 15 litros donde importa aprovechar cada centímetro vertical",
+      "dimensionsSpec": "Granulometría 4–8 mm · Bolsas de 2,5 L o 5 L",
+      "materialSpec": "Arcilla natural cocida a alta temperatura, pH neutro, sin fertilizantes",
+      "ecosystemSpec": "Terrarios cerrados tropicales, Wabi-Kusa y semihidroponía",
+      "lightOrMoistureSpec": "Alta porosidad interna con rápida evacuación de agua libre",
+      "priceRange": "11 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Tamaño homogéneo de 4 a 8 mm ideal para capas de 2,5 a 4 cm",
+        "Bolsas con cierre reutilizable y muy bajo porcentaje de bolas rotas",
+        "Libre de abonos añadidos que puedan quemar raíces de musgo",
+        "Peso ultraligero que reduce la tensión en bases de cristal fino"
+      ],
+      "pros": [
+        "Estética mucho más proporcionada en frascos pequeños que la arlita de obra",
+        "Apenas trae polvo fino en el fondo de la bolsa",
+        "Excelente relación volumen-precio para varios proyectos"
+      ],
+      "cons": [
+        "Aun siendo limpia, conviene darle un aclarado rápido antes de usar",
+        "En urnas de más de 40 litros resulta más caro por litro que sacos agrícolas"
+      ],
+      "analysis": "La mayoría de aficionados que compran arcilla expandida en centros de bricolaje se encuentran con bolas gigantes de 12 a 18 milímetros pensadas para aligerar hormigón o cubrir macetas exteriores. En un frasco de 3 o 5 litros, dos bolas apiladas ya ocupan 3 centímetros y dejan huecos enormes por donde se cuela el sustrato. La LECA de grano fino de SYBASoil (4–8 mm) soluciona ese problema de escala: permite construir un falso fondo compacto y nivelado de apenas 2,5 cm de grosor, manteniendo la ligereza característica de la arcilla cocida y una capilaridad equilibrada.",
+      "queryES": "SYBASoil arcilla expandida LECA",
+      "queryUS": "SYBASoil LECA expanded clay pebbles"
+    },
+    {
+      "name": "Zoo Med HydroBalls Arcilla Expandida para Terrarios",
+      "badge": "Clásico Especializado",
+      "bestFor": "Urnas panorámicas y terrarios altos de 10 a 40 litros",
+      "dimensionsSpec": "Granulometría 6–12 mm · Saco de 2,25 kg",
+      "materialSpec": "Arcilla expandida porosa de alta resistencia mecánica",
+      "ecosystemSpec": "Terrarios tropicales húmedos y sistemas con falso fondo profundo",
+      "lightOrMoistureSpec": "Elevada capacidad de reserva hídrica por capilaridad",
+      "priceRange": "16 € – 24 € / $14 – $22",
+      "keySpecs": [
+        "Bolas esféricas muy uniformes que facilitan el flujo de agua en la base",
+        "Resistencia superior al aplastamiento bajo rocas pesadas",
+        "Material 100% inerte que no altera el pH del sustrato superior",
+        "Muy fácil de conseguir tanto en Europa como en América"
+      ],
+      "pros": [
+        "No se deshace con el paso de los años en inmersión permanente",
+        "Crea una cámara de aire amplia para evitar pudrición radicular",
+        "Ideal para combinar con malla geotextil separadora"
+      ],
+      "cons": [
+        "Grano algo grueso para tarros diminutos de menos de 2 litros",
+        "Trae bastante polvo rojizo de fábrica si no se lava bien en cubo"
+      ],
+      "analysis": "Zoo Med HydroBalls es uno de los drenajes más veteranos del mercado para terrarios plantados. Sus bolas tienden a ser ligeramente mayores (6 a 12 mm) que la arlita extrafina, lo cual supone una ventaja clara en urnas grandes de 15 a 40 litros donde necesitas una capa de drenaje de 5 centímetros sin que el montaje pese 20 kilos. Bajo piedras de hardscape pesadas, las HydroBalls mantienen su estructura sin fragmentarse, aunque es imprescindible lavarlas en un cubo antes de verterlas para que el agua estancada en el fondo del cristal se vea limpia.",
+      "queryES": "Zoo Med HydroBalls",
+      "queryUS": "Zoo Med HydroBalls clay substrate"
+    },
+    {
+      "name": "Arlita Expandida Fina 4–8 mm Genérica (Saco 5L)",
+      "badge": "Más Económica por Litro",
+      "bestFor": "Quienes montan varios terrarios seguidos y quieren máximo ahorro",
+      "dimensionsSpec": "Granulometría 4–8 mm · Saco de 5 litros",
+      "materialSpec": "Arcilla expandida triturada y expandida en horno rotatorio",
+      "ecosystemSpec": "Terrarios cerrados, drenaje de macetas y propagación",
+      "lightOrMoistureSpec": "Muy ligera y porosa; conviene tamizar restos muy finos",
+      "priceRange": "9 € – 14 € / $11 – $16",
+      "keySpecs": [
+        "Granulometría fina compatible con frascos desde 1,5 litros",
+        "Precio por litro muy competitivo frente a marcas de nicho",
+        "Algunas bolas partidas aumentan la superficie de anclaje microbiano",
+        "Fácil de verter con embudo por bocas estrechas de damajuanas"
+      ],
+      "pros": [
+        "Excelente rendimiento si realizas múltiples montajes o talleres",
+        "Su peso es un 65% menor que el de la grava de río o sílice",
+        "Fácil de encontrar en packs de 5 y 10 litros"
+      ],
+      "cons": [
+        "Contiene más polvo fino y piezas irregulares que requieren lavado",
+        "Algunas partículas muy ligeras pueden flotar si encharcas en exceso el fondo"
+      ],
+      "analysis": "Si montas varios terrarios al año o trabajas con damajuanas grandes de 10 o 15 litros, comprar un saco de arlita expandida calibrada a 4–8 mm te ahorrará dinero sin sacrificar eficacia botánica. A nivel químico es exactamente el mismo material cerámico inerte que las marcas especializadas. Su único peaje es dedicar cinco minutos extra a enjuagarla bajo el grifo en un colador hasta que el agua salga transparente y retirar las escasas bolitas que floten o estén rotas en polvo.",
+      "queryES": "arlita expandida 4 8 mm 5 litros",
+      "queryUS": "small expanded clay pebbles 4-8mm 5L"
+    },
+    {
+      "name": "Compo Bio Granulado de Arcilla Expandida",
+      "badge": "Fácil de Encontrar",
+      "bestFor": "Urnas altas de gran volumen donde se busca una marca de jardinería contrastada",
+      "dimensionsSpec": "Granulometría 8–16 mm · Saco de 5 L o 10 L",
+      "materialSpec": "Arcilla pura expandida certificada para cultivo ecológico",
+      "ecosystemSpec": "Terrarios altos (>35 cm) y grandes jardineras de cristal",
+      "lightOrMoistureSpec": "Drenaje rápido con baja retención superficial",
+      "priceRange": "10 € – 16 € / $14 – $20",
+      "keySpecs": [
+        "Certificación libre de contaminantes químicos y metales pesados",
+        "Bolas redondeadas de color terracota homogéneo",
+        "Gran resistencia estructural para sustratos profundos",
+        "Disponible en formatos de 5 y 10 litros con entrega rápida"
+      ],
+      "pros": [
+        "Marca muy fiable y constante en calidad de cocción",
+        "Ideal para urnas altas donde una capa de 5 cm luce proporcionada",
+        "No se degrada ni compacta con el paso del tiempo"
+      ],
+      "cons": [
+        "Demasiado gruesa (8–16 mm) para tarros pequeños de menos de 5 litros",
+        "Deja huecos amplios que exigen colocar malla geotextil obligatoria encima"
+      ],
+      "analysis": "Compo Bio ofrece una arcilla expandida muy limpia y resistente pensada originalmente para hidroponía y drenaje de plantas de interior. En terrarios grandes —como urnas cúbicas de 30×30 cm o botellas tipo damajuana de 15 litros— su calibre de 8–16 mm funciona muy bien y aporta una textura rústica atractiva en el falso fondo. Sin embargo, evita usarla en tarros pequeños de escritorio porque ocupará demasiado espacio visual y dificultará la nivelación del paisaje.",
+      "queryES": "Compo Bio granulado arcilla expandida",
+      "queryUS": "expanded clay pebbles LECA 8-16mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-leca-frente-a-grava",
+      "heading": "Por qué usar arcilla expandida (LECA) frente a grava de río o piedra volcánica.",
+      "level": 2,
+      "paragraphs": [
+        "La función de la capa de drenaje (falso fondo) en un terrario cerrado es almacenar el exceso de agua por gravedad lejos de las raíces para evitar la pudrición, al tiempo que permite que esa humedad vuelva a evaporarse lentamente hacia las hojas. Tanto la grava de sílice como la piedra volcánica cumplen esta función, pero presentan una diferencia física enorme frente a la arcilla expandida: el peso.",
+        "Mientras que 2 litros de grava de cuarzo pesan alrededor de 3,2 kilos, 2 litros de LECA pesan apenas 700 gramos. En urnas de vidrio fino, terrarios grandes sobre baldas flotantes o montajes pensados para regalar y transportar, ese ahorro del 75% de peso reduce drásticamente el riesgo de fisuras en la base y facilita mover el terrario para limpiarlo."
+      ],
+      "bullets": [
+        "Ligereza extrema: ideal para estanterías y urnas de más de 5 litros.",
+        "Capilaridad interna: sus micro-poros liberan humedad de forma más gradual que la grava lisa.",
+        "pH neutro y material estéril: cocida a más de 1,100 °C, no introduce esporas ni semillas."
+      ]
+    },
+    {
+      "id": "importancia-del-calibre-4-a-8-mm",
+      "heading": "La importancia del calibre: por qué elegir 4–8 mm en lugar de bolas gruesas.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario de 3 a 8 litros, la estética de las capas visibles a través del cristal forma parte del diseño. Las bolas industriales de 12 a 18 milímetros rompen la sensación de escala miniatura, hacen que las raíces o el sustrato parezcan desproporcionados y dejan huecos muy grandes entre esferas.",
+        "Trabajar con arlita calibrada entre 4 y 8 milímetros te permite crear una franja de drenaje fina de entre 2,5 y 3,5 centímetros de altura que sostiene el peso del sustrato de forma uniforme. Además, el grano fino se desliza sin atascarse a través de embudos de papel cuando montas botellas de boca estrecha."
+      ],
+      "callout": {
+        "label": "Regla de la malla separadora",
+        "text": "Coloca siempre una malla de fibra de vidrio (mosquitera) o tela geotextil fina entre la LECA y el sustrato orgánico. Sin ella, la tierra se filtrará entre las bolas en pocos riegos y perderás la cámara de drenaje."
+      }
+    },
+    {
+      "id": "como-lavar-y-preparar-la-arlita",
+      "heading": "Cómo lavar y preparar la arcilla expandida antes de montarla en el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Todas las arcillas expandidas generan polvo cerámico fino por el roce durante el transporte. Si viertes la LECA seca directamente desde la bolsa al terrario, ese polvo rojizo o grisáceo se pegará a las paredes húmedas del cristal formando una película opaca muy difícil de limpiar una vez plantado el paisaje.",
+        "Para evitarlo, vuelca la cantidad necesaria en un colador grande o un cubo con agua del grifo y remueve suavemente durante 30 segundos. Escurre el agua turbia y repite el aclarado dos o tres veces hasta que salga casi transparente. Si vas a montar un terrario con musgos muy sensibles a la cal, realiza un último enjuague rápido con agua destilada o de lluvia y deja escurrir la arlita sobre una bandeja antes de colocarla en la urna."
+      ]
+    },
+    {
+      "id": "cantidad-exacta-y-control-de-nivel-de-agua",
+      "heading": "Cuánto grosor poner y cuánta agua debe verse en la capa de drenaje.",
+      "level": 2,
+      "paragraphs": [
+        "Como referencia práctica, dedica entre un 15% y un 20% de la altura total del recipiente a la capa de LECA: unos 2,5 cm en frascos de 2–3 litros, y entre 3,5 y 5 cm en urnas de 5 a 15 litros. Al añadir el primer riego, vigila el nivel del agua en la base: el líquido nunca debe llegar a tocar la malla separadora ni el sustrato oscuro.",
+        "El nivel saludable en un terrario cerrado equilibrado es tener apenas unos milímetros de agua visible en el fondo o simplemente notar las bolas inferiores húmedas y oscuras por capilaridad, manteniendo la mitad superior de la capa de arlita aireada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar arcilla expandida (LECA) para terrarios.",
+    "paragraphs": [
+      "Lee siempre la etiqueta para asegurarte de que se trata de arcilla expandida 100% pura sin fertilizantes ni abonos hidropónicos pre-mezclados (algunos sustratos comerciales para orquídeas o hidroponía incluyen bolitas de abono que liberarían exceso de sales dentro de un terrario cerrado).",
+      "Comprueba también el rango de milímetros en la ficha del producto: evita bolsas que no especifican el calibre, ya que suelen corresponder al tamaño estándar de construcción de 10–20 mm, demasiado basto para tarros decorativos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La arcilla expandida flota cuando riego el terrario?",
+      "answer": "Algunas bolas muy porosas y secas pueden flotar si inundas por completo el fondo del terrario. Sin embargo, en un terrario bien regado el agua solo ocupa la base y el peso del sustrato superior junto con la malla separadora mantienen la LECA firmemente en su sitio."
+    },
+    {
+      "question": "¿Es obligatorio poner carbón activado encima de la arcilla expandida?",
+      "answer": "No es estrictamente obligatorio si el sustrato ya lo incluye, pero añadir una capa fina de 5 mm de carbón activado sobre la malla separadora ayuda a filtrar el agua que desciende hacia la LECA y previene olores a estancamiento con el paso de los años."
+    },
+    {
+      "question": "¿Qué es mejor para drenaje: arlita (LECA) o piedra volcánica?",
+      "answer": "Ambas funcionan de maravilla. Elige LECA si priorizas ligereza para no cargar muebles ni bases de cristal fino, y elige piedra volcánica negra o roja si buscas un acabado estético más natural en los laterales visibles del frasco y mayor estabilidad bajo rocas muy pesadas."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

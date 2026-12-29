@@ -1,0 +1,175 @@
+{
+  "id": "info-054",
+  "slug": "cuantas-horas-encender-luz-led-terrario-fotoperiodo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cuántas Horas al Día Encender la Luz LED de un Terrario (Fotoperiodo)",
+  "metaDescription": "Calendario recomendado de 8 a 11 horas diarias con descanso nocturno obligatorio para la respiración vegetal y evitar algas.",
+  "primaryKeyword": "cuantas horas luz led terrario fotoperiodo",
+  "secondaryKeywords": [
+    "cuantas horas luz led terrario fotoperiodo guia",
+    "cuantas horas luz led terrario fotoperiodo consejos",
+    "cuantas horas luz led terrario fotoperiodo terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Enchufe Inteligente WiFi TP-Link Tapo P100",
+    "Temporizador Digital Programable Enchufe"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "40% – 90% HR",
+    "lightRequirement": "8 – 11 horas continuas / día",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fotoperiodo ideal para la luz LED de un terrario se sitúa entre 8 y 11 horas continuas al día, seguido obligatoriamente de 13 a 16 horas de oscuridad total. Encender la lámpara menos de 6 horas provoca etiolación y declive del musgo, mientras que dejarla encendida más de 12–14 horas o las 24 horas agota a las plantas al impedir su respiración nocturna y dispara la aparición de algas verdes en el vidrio.",
+  "comparisonTable": {
+    "caption": "Duración recomendada del fotoperiodo LED según el tipo de terrario y la fase del montaje.",
+    "headers": [
+      "Tipo de montaje / situación",
+      "Horas de LED al día",
+      "Horario práctico sugerido",
+      "Objetivo biológico"
+    ],
+    "rows": [
+      [
+        "Terrario recién montado (primeras 3 semanas)",
+        "7 – 8 horas",
+        "10:00 a 17:30",
+        "Aclimatación sin estrés y prevención de algas iniciales"
+      ],
+      [
+        "Terrario cerrado tropical consolidado",
+        "9 – 10 horas",
+        "09:00 a 18:30",
+        "Crecimiento estable de musgos, helechos y Fittonias"
+      ],
+      [
+        "Terrario abierto con suculentas / cactus",
+        "10 – 12 horas",
+        "08:30 a 19:30",
+        "Cubrir alta demanda energética de especies heliófilas"
+      ],
+      [
+        "Brote activo de algas en cristal o sustrato",
+        "6 – 7 horas (temporal)",
+        "10:00 a 16:30",
+        "Frenar microalgas mientras las plantas superiores resisten"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo P100 Mini Enchufe Inteligente WiFi",
+      "badge": "Automatización Precisa",
+      "bestFor": "Automatizar el encendido y apagado exacto de cualquier lámpara LED sin temporizador integrado",
+      "dimensionsSpec": "Compacto 51 × 72 × 40 mm",
+      "materialSpec": "Policarbonato ignífugo · WiFi 2,4 GHz",
+      "ecosystemSpec": "Universal (cualquier lámpara LED)",
+      "lightOrMoistureSpec": "Programación horaria por aplicación móvil",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Programación de horarios diarios en menos de 2 minutos",
+        "Tamaño mini que no tapa enchufes adyacentes en regletas",
+        "Guarda la programación en memoria aunque falle internet",
+        "Control manual rápido mediante botón físico lateral"
+      ],
+      "pros": [
+        "Elimina olvidos humanos que provocan días de 16 horas de luz",
+        "Silencioso frente a los temporizadores mecánicos de rueda",
+        "Muy económico y compatible con cualquier marca de foco"
+      ],
+      "cons": [
+        "No regula la intensidad (solo encendido y apagado)",
+        "Requiere red WiFi de 2,4 GHz para la configuración inicial"
+      ],
+      "analysis": "Muchos terrarios con lámparas LED básicas fracasan simplemente por la irregularidad humana: días en que enciendes la luz a las ocho de la mañana y te olvidas de apagarla hasta medianoche, seguidos de fines de semana en que permanece apagada. Con un enchufe inteligente compacto como el TP-Link Tapo P100 aseguras un fotoperiodo exacto de 9 horas todos los días del año, manteniendo un ritmo circadiano predecible que estabiliza el ciclo de condensación del cristal y frena las algas.",
+      "queryES": "TP-Link Tapo P100 enchufe inteligente",
+      "queryUS": "TP-Link Tapo smart plug mini"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-plantas-necesitan-oscuridad",
+      "heading": "Por qué el descanso nocturno es obligatorio para la fisiología vegetal.",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que cuantas más horas esté encendida la luz de cultivo, más rápido crecerá el terrario. En realidad, las plantas realizan la fase luminosa de la fotosíntesis durante el día para capturar energía, pero dependen de la oscuridad nocturna para completar procesos metabólicos esenciales, redistribuir azúcares y regular el cierre de sus estomas.",
+        "Dejar un foco LED encendido 18 o 24 horas seguidas genera estrés oxidativo en las hojas, bloquea la floración en mini especies y rompe el ciclo térmico natural dentro del cristal. El contraste entre el día tibio iluminado y la noche fresca y oscura es precisamente lo que produce la suave condensación matinal típica de un terrario sano."
+      ]
+    },
+    {
+      "id": "calendario-practico-estaciones",
+      "heading": "Cómo ajustar el horario según la estación y la luz de la habitación.",
+      "level": 2,
+      "paragraphs": [
+        "Si tu terrario está en una habitación completamente interior sin ventanas, mantén un horario fijo todo el año entre 9 y 10 horas diarias. Si en cambio recibe algo de claridad ambiental de una ventana cercana, sincroniza el temporizador del LED con las horas diurnas naturales (por ejemplo, de 9:00 a 18:00).",
+        "De este modo evitas que el terrario reciba 10 horas de claridad solar por la ventana y otras 6 horas adicionales de lámpara LED por la noche, lo que sumaría 16 horas reales de luz y dispararía el crecimiento de algas."
+      ],
+      "callout": {
+        "label": "Tip de disfrute visual",
+        "text": "Si trabajas fuera todo el día y solo disfrutas del terrario por la tarde-noche en un rincón oscuro, puedes desplazar el bloque de 9 horas a las 12:00–21:00 siempre que el cristal no reciba luz fuerte antes de mediodía."
+      }
+    },
+    {
+      "id": "siesta-luminica-o-fotoperiodo-continuo",
+      "heading": "¿Conviene dividir las horas de luz (siesta) o mantenerlas seguidas?",
+      "level": 2,
+      "paragraphs": [
+        "En acuarios plantados algunos aficionados aplican una pausa de dos horas a mediodía para recuperar CO2, pero en terrarios terrestres decorativos el intercambio de dióxido de carbono con la cámara de aire es mucho más rápido que en el agua.",
+        "Para plantas de terrario resulta mucho más natural y beneficioso mantener un bloque continuo de 8 a 11 horas sin cortes intermedios. Apagar y encender el LED dos veces al día confunde los ritmos circadianos de hojas como las Calatheas o Fittonias, que abren y cierran su follaje siguiendo un único ciclo diario."
+      ]
+    },
+    {
+      "id": "senales-fotoperiodo-mal-ajustado",
+      "heading": "Señales rápidas de que debes sumar o restar horas de encendido.",
+      "level": 2,
+      "paragraphs": [
+        "Observar la evolución del recipiente durante el primer mes te indicará si tu programación horaria es la correcta:"
+      ],
+      "bullets": [
+        "Sube 1 hora al día (hasta máx. 11 h) si los brotes nuevos se alargan buscando luz o las Fittonias pierden intensidad de color.",
+        "Baja 1 o 2 horas al día (a 7–8 h) si aparece película verde sobre la grava del drenaje, las paredes húmedas o las puntas del musgo se tuestan.",
+        "Mantén el horario fijo si los entrenudos nacen cortos, el musgo forma almohadillas compactas y la condensación aparece solo a primera hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Temporizador integrado vs enchufe programable externo.",
+    "paragraphs": [
+      "Si tu lámpara LED incluye temporizador en el cable con botones preestablecidos de 4, 8 o 12 horas, comprueba si guarda la memoria tras un microcorte eléctrico. Muchos modelos económicos se apagan para siempre si se va la luz un segundo en casa.",
+      "Usar un enchufe inteligente WiFi o un temporizador digital con batería interna de respaldo sobre un foco con interruptor mecánico es la forma más fiable de no dejar tu terrario a oscuras durante unas vacaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar encendida la luz LED del terrario como lámpara de noche?",
+      "answer": "No es recomendable si ya estuvo encendida durante el día. Las plantas necesitan al menos 12 horas de oscuridad continua cada noche para respirar y descansar; usar el LED de madrugada alterará su metabolismo y favorecerá algas."
+    },
+    {
+      "question": "¿Qué hago con el fotoperiodo del terrario si me voy 15 días de vacaciones?",
+      "answer": "Deja el temporizador exactamente con el mismo horario habitual de 8 a 9 horas diarias. Un terrario cerrado equilibrado con temporizador automático aguanta perfectamente varias semanas sin intervención humana."
+    },
+    {
+      "question": "¿Es mejor tener un LED fuerte 6 horas o uno suave 10 horas?",
+      "answer": "Para musgos y plantas tropicales de terrario cerrado es mucho mejor una intensidad moderada durante 9 a 10 horas diarias que un foco muy potente pocas horas, ya que imita mejor la luz difusa constante del sotobosque sin riesgo de quemaduras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

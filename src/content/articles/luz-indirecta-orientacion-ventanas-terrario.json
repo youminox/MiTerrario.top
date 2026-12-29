@@ -1,0 +1,169 @@
+{
+  "id": "info-066",
+  "slug": "luz-indirecta-orientacion-ventanas-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Luz Indirecta Norte, Este, Oeste y Sur: Distancia Ideal a la Ventana",
+  "metaDescription": "Guía por hemisferio y orientación para ubicar terrarios cerrados y abiertos aprovechando el máximo de claridad sin riesgo solar.",
+  "primaryKeyword": "orientacion ventana norte sur este oeste terrario",
+  "secondaryKeywords": [
+    "orientacion ventana norte sur este oeste terrario guia",
+    "orientacion ventana norte sur este oeste terrario consejos",
+    "orientacion ventana norte sur este oeste terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Luxómetro Digital Portátil",
+    "Temporizador Enchufe Digital Programable"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal",
+    "humidityRange": "35–90% HR",
+    "lightRequirement": "1.500 – 4.000 lux indirectos",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La orientación de la ventana determina tanto la intensidad luminosa como el riesgo de efecto lupa dentro del vidrio. En el hemisferio norte, una ventana orientada al norte admite terrarios cerrados a 30–60 cm del cristal sin riesgo térmico, mientras que en orientaciones sur u oeste conviene alejarlos entre 1,5 y 2,5 metros o filtrar con visillo translúcido. En el hemisferio sur la relación norte-sur se invierte exactamente igual.",
+  "comparisonTable": {
+    "caption": "Distancia recomendada según orientación de ventana y tipo de terrario (referencia hemisferio norte; invertir norte/sur en hemisferio sur).",
+    "headers": [
+      "Orientación ventana",
+      "Intensidad solar directa",
+      "Distancia terrario cerrado",
+      "Distancia terrario abierto",
+      "¿Requiere apoyo LED?"
+    ],
+    "rows": [
+      [
+        "Norte (Sur en hem. sur)",
+        "Nula o rasante en verano",
+        "30 – 60 cm del cristal",
+        "Solo con LED de apoyo",
+        "Recomendable en invierno"
+      ],
+      [
+        "Este",
+        "Sol suave de mañana (2–4 h)",
+        "80 – 120 cm o tras visillo",
+        "40 – 70 cm del cristal",
+        "Opcional en meses oscuros"
+      ],
+      [
+        "Oeste",
+        "Sol intenso y cálido de tarde",
+        "150 – 220 cm con cortina",
+        "80 – 120 cm",
+        "No, salvo persiana bajada"
+      ],
+      [
+        "Sur (Norte en hem. sur)",
+        "Radiación alta todo el día",
+        "180 – 250 cm sin sol directo",
+        "60 – 100 cm con aclimatación",
+        "No necesario junto a ventana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dr.meter LX1330B Luxómetro Digital Portátil",
+      "badge": "Herramienta de Precisión",
+      "bestFor": "Medir la luz real en lux junto a cada ventana y evitar zonas demasiado sombrías.",
+      "dimensionsSpec": "Rango 0 – 200.000 lux · Sensor con cable",
+      "materialSpec": "Carcasa ABS + fotodiodo de silicio con filtro",
+      "ecosystemSpec": "Cerrado tropical / Abierto / Wabi-Kusa",
+      "lightOrMoistureSpec": "Lectura instantánea para ajustar entre 1.500 y 4.000 lux",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Sensor separado del cuerpo para medir dentro de estanterías",
+        "Escala precisa desde penumbra interior hasta sol directo",
+        "Botón de retención de lectura para comparar habitaciones",
+        "Funciona con pila estándar de 9V incluida"
+      ],
+      "pros": [
+        "Más fiable que las aplicaciones de móvil con cámara frontal",
+        "Permite saber en segundos si una mesa necesita LED auxiliar",
+        "Útil también para calibrar la altura de lámparas de cultivo"
+      ],
+      "cons": [
+        "Mide iluminancia (lux) y no espectro PAR específico",
+        "Uso puntual una vez ubicadas tus estanterías"
+      ],
+      "analysis": "El ojo humano se adapta con tanta rapidez a los cambios de brillo que una esquina aparentemente luminosa a mediodía puede recibir apenas 400 lux reales, insuficientes para mantener musgo vivo o fittonias compactas. Un luxómetro portátil como el Dr.meter LX1330B elimina las conjeturas: colocas el sensor justo donde irá el frasco a distintas horas del día y compruebas si te mueves en la horquilla óptima de 1.500 a 3.500 lux para terrarios cerrados. Es especialmente práctico en pisos con patios interiores o ventanas orientadas al norte donde la luz cae drásticamente al alejarse un metro del alféizar.",
+      "queryES": "Dr.meter LX1330B luxometro digital",
+      "queryUS": "Dr.meter LX1330B digital illuminance light meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-la-luz-segun-hemisferio",
+      "heading": "Por qué cambia la radiación según orientación y hemisferio.",
+      "level": 2,
+      "paragraphs": [
+        "La trayectoria aparente del sol marca qué ventanas reciben radiación directa y cuáles ofrecen claridad difusa. En España, México, Colombia o cualquier punto del hemisferio norte, la fachada sur acumula el mayor número de horas de sol directo desde media mañana hasta la tarde, mientras que la fachada norte recibe luz ambiental uniforme sin rayos directos.",
+        "En países del hemisferio sur como Argentina, Chile o Uruguay ocurre el fenómeno simétrico: la ventana orientada al norte es la más soleada y calurosa, y la orientada al sur actúa como fuente de luz indirecta fría. Tener clara esta inversión evita colocar un frasco sellado bajo el sol de mediodía por seguir consejos pensados para el otro hemisferio."
+      ]
+    },
+    {
+      "id": "ventanas-norte-y-este-para-terrarios-cerrados",
+      "heading": "Ventanas norte y este: las aliadas naturales del terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Una ventana orientada al norte (en el hemisferio norte) proporciona la luz más segura para ecosistemas húmedos de musgo, helechos enanos y fittonias. Como no inciden rayos directos sobre el vidrio, la temperatura interior del frasco se mantiene estable y no se produce efecto invernadero mortal. Puedes situar el terrario a tan solo 30 o 50 centímetros del cristal.",
+        "La orientación este ofrece un equilibrio muy favorable gracias al sol suave de primeras horas de la mañana, cuando la temperatura ambiente aún es baja. Si el terrario recibe una hora de sol matinal tenue antes de las diez, basta con interponer un visillo blanco o alejarlo un metro para aprovechar la luminosidad sin recalentar el sustrato."
+      ]
+    },
+    {
+      "id": "ventanas-sur-y-oeste-control-del-efecto-lupa",
+      "heading": "Ventanas sur y oeste: cómo evitar el sobrecalentamiento.",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de un terrario cerrado no es la falta de luz, sino veinte minutos de sol directo de tarde atravesando el cristal curvo. La orientación oeste combina el ángulo bajo del sol vespertino con la máxima temperatura diaria de la vivienda, elevando el interior de un frasco sellado por encima de los 38 °C en muy poco tiempo.",
+        "Si tu salón solo dispone de ventanas al sur o al oeste, ubica los terrarios cerrados a un mínimo de 1,5 a 2,5 metros del cristal, preferiblemente en una pared lateral fuera del haz solar directo, o utiliza cortinas translúcidas que difuminen la radiación. Reserva las cercanías del alféizar únicamente para terrarios abiertos de cactus y suculentas."
+      ],
+      "callout": {
+        "label": "Señal térmica de alerta",
+        "text": "Si al tocar el vidrio del terrario notas calor claro o las hojas pegadas al cristal aparecen lacias y oscurecidas, mueve el recipiente de inmediato fuera del alcance del haz solar."
+      }
+    },
+    {
+      "id": "como-saber-si-necesitas-luz-led-auxiliar",
+      "heading": "Cómo saber si la ventana no basta y conviene añadir LED.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso junto a una ventana luminosa, los árboles exteriores, balcones superiores o días nublados de invierno pueden reducir la claridad por debajo del umbral de mantenimiento. Las plantas avisan rápido: los tallos de fittonia o pilea se estiran buscando claridad dejando espacios largos entre nudos, el musgo amarillea desde la base y la condensación diaria casi desaparece.",
+        "Cuando el terrario queda a más de dos metros de una ventana norte o en una estantería interior, compensar con una lámpara LED de espectro completo entre 4000K y 6000K durante 8 a 10 horas diarias estabiliza el crecimiento y evita que las hojas se inclinen hacia un solo lado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos centímetros de distancia hay que dejar respecto a una ventana norte?",
+      "answer": "En el hemisferio norte, una ventana orientada al norte sin obstáculos permite colocar terrarios cerrados entre 30 y 60 centímetros del cristal con total seguridad. A más de 1,5 metros en esa misma habitación, la intensidad suele caer demasiado y muchas plantas empezarán a etiollarse en invierno."
+    },
+    {
+      "question": "¿Un visillo o estor translúcido protege suficiente en una ventana orientada al sur?",
+      "answer": "Un visillo blanco fino reduce la radiación directa entre un 40% y un 60%, pero en verano el calor acumulado junto al cristal sigue siendo elevado. Incluso con estor translúcido, conviene separar un terrario cerrado al menos 80 centímetros de una ventana sur u oeste."
+    },
+    {
+      "question": "¿Qué orientación es mejor si quiero montar un terrario abierto de suculentas?",
+      "answer": "Las suculentas en recipiente abierto agradecen orientaciones sur o este (norte o este en el hemisferio sur), donde reciban entre 3 y 5 horas de claridad muy alta o sol suave filtrado. En una ventana norte pura suelen perder color y alargarse en busca de luz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

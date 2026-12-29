@@ -1,0 +1,262 @@
+{
+  "id": "tx-113",
+  "slug": "govee-h5074-h5100-mini-termohigrometro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "humedad-y-accesorios",
+  "title": "Govee H5074 / H5100 Mini Termohigrómetro Bluetooth: Análisis",
+  "metaDescription": "Evaluamos los sensores compactos Govee dentro de terrarios cerrados: precisión del sensor suizo, gráficas en el móvil y alertas de sequedad.",
+  "primaryKeyword": "govee mini termohigrometro bluetooth terrario",
+  "secondaryKeywords": [
+    "govee mini termohigrometro bluetooth terrario amazon",
+    "govee mini termohigrometro bluetooth terrario precio",
+    "govee mini termohigrometro bluetooth terrario opiniones",
+    "humedad y accesorios interior"
+  ],
+  "amazonBrandsModels": [
+    "Govee H5074 Mini Bluetooth",
+    "Govee H5100 Mini",
+    "ThermoPro TP49 Mini"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical y Universal",
+    "humidityRange": "0–99% HR (±3% precisión)",
+    "lightRequirement": "No aplica (sensor Bluetooth)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "11 min de lectura",
+  "wordCount": 2173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mini termohigrómetros Bluetooth Govee H5074 y Govee H5100 destacan en terrarios cerrados porque permiten consultar temperatura y humedad relativa desde el móvil sin abrir la tapa ni romper el microclima. Ambos integran un sensor digital suizo Sensirion con precisión de ±3% HR y almacenan gráficas históricas de 20 días en memoria interna. El H5074 ofrece formato plano cuadrado sin pantalla y máxima autonomía, mientras que el H5100 resulta aún más diminuto para frascos pequeños.",
+  "comparisonTable": {
+    "caption": "Comparativa de mini termohigrómetros para terrarios de cristal en interiores.",
+    "headers": [
+      "Modelo",
+      "Tamaño",
+      "Conectividad y app",
+      "Precisión declarada",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Govee H5074 Mini Bluetooth",
+        "3,5 × 3,5 × 1,6 cm (sin pantalla)",
+        "Bluetooth 5.0 · App Govee Home (20 días)",
+        "±0,3 °C / ±3% HR (Sensirion)",
+        "14 € – 19 € / $13 – $17"
+      ],
+      [
+        "Govee H5100 Mini (pack / individual)",
+        "2,9 × 2,9 × 2,5 cm (sin pantalla)",
+        "Bluetooth / Gateway Wi-Fi opcional",
+        "±0,3 °C / ±3% HR (Sensirion)",
+        "15 € – 24 € / $14 – $22"
+      ],
+      [
+        "ThermoPro TP49 Mini",
+        "5,5 × 6,6 × 1,5 cm (con pantalla LCD)",
+        "Sin Bluetooth (lectura directa en cristal)",
+        "±1 °C / ±2–3% HR",
+        "10 € – 14 € / $9 – $13"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 Mini Bluetooth",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Terrarios cerrados de 3 a 20 litros donde quieres ocultar el sensor tras una roca o tronco y ver gráficas completas en el móvil.",
+      "dimensionsSpec": "35 × 35 × 16 mm · Pesa 25 g · Pila CR2477 incluida",
+      "materialSpec": "Carcasa ABS blanca compacta con orificio superior para colgar o apoyar",
+      "ecosystemSpec": "Cerrado tropical, semicerrado y vitrinas botánicas",
+      "lightOrMoistureSpec": "Rango 0–99% HR · Memoria interna de 20 días · Bluetooth hasta 60 m",
+      "priceRange": "14 € – 19 € / $13 – $17",
+      "keySpecs": [
+        "Sensor suizo Sensirion SHT30 de respuesta rápida cada 2 segundos",
+        "Sin pantalla LCD: aspecto discreto fácil de esconder detrás de una piedra",
+        "Gráficas por hora, día, semana y año exportables en CSV desde Govee Home",
+        "Alertas push en el móvil cuando la humedad baja del umbral configurado"
+      ],
+      "pros": [
+        "Tamaño diminuto que cabe incluso en bocas estrechas de frascos de 2 litros",
+        "Autonomía de pila CR2477 cercana a un año gracias a la ausencia de pantalla",
+        "Permite detectar picos térmicos peligrosos si entra sol directo por la ventana"
+      ],
+      "cons": [
+        "No es sumergible ni IP67: hay que evitar rociarlo directamente al pulverizar",
+        "Sin el gateway Wi-Fi de Govee solo actualiza las alertas cuando estás en rango Bluetooth"
+      ],
+      "analysis": "El Govee H5074 resuelve un dilema clásico del paisajismo en cristal: los higrómetros tradicionales con pantalla LCD grande estropean la estética natural del terrario y, cuando se empaña el vidrio interior, apenas se leen. Al eliminar la pantalla y confiar toda la lectura a la aplicación Govee Home por Bluetooth, el H5074 queda reducido a una pequeña pastilla cuadrada de 3,5 cm que puedes ocultar detrás de una pizarra o fijar discretamente bajo la tapa. Su sensor Sensirion mide con rapidez real los cambios de humedad relativa cada dos segundos y guarda veinte días de registro interno aunque estés fuera de casa. Cuando te acercas con el teléfono, sincroniza toda la curva térmica y te muestra exactamente a qué hora de la tarde subió la temperatura por encima de 28 °C o cuándo empezó a caer la humedad por debajo del 75%.",
+      "queryES": "Govee H5074 mini termohigrometro bluetooth",
+      "queryUS": "Govee H5074 Bluetooth Hygrometer Thermometer"
+    },
+    {
+      "name": "Govee H5100 Mini",
+      "badge": "Alternativa Ultracompacta",
+      "bestFor": "Quienes tienen varios frascos pequeños o quieren conectar los sensores a un hub Wi-Fi de Govee para consultarlos fuera de casa.",
+      "dimensionsSpec": "29 × 29 × 25 mm · Pila CR2450",
+      "materialSpec": "Carcasa ABS blanca cúbica ultracompacta",
+      "ecosystemSpec": "Terrarios pequeños, propagadores y vitrinas",
+      "lightOrMoistureSpec": "Rango 0–99% HR · Compatible con Gateway H5151",
+      "priceRange": "15 € – 24 € / $14 – $22",
+      "keySpecs": [
+        "Base de apenas 2,9 × 2,9 cm, aún más estrecha que el H5074",
+        "Integración nativa con el ecosistema Govee Wi-Fi Gateway si compras el pack",
+        "Calibración manual de temperatura y humedad desde la app",
+        "Almacenamiento de datos históricos y alertas personalizables"
+      ],
+      "pros": [
+        "Ocupa poquísima superficie útil sobre el sustrato o entre musgos",
+        "Ideal si gestionas tres o cuatro terrarios distintos desde una sola pantalla",
+        "Lectura precisa y estable equivalente al H5074"
+      ],
+      "cons": [
+        "Algo más alto (2,5 cm) y con batería CR2450 de menor duración que la CR2477",
+        "La versión con Gateway Wi-Fi encarece el conjunto si solo vigilas un tarro"
+      ],
+      "analysis": "El Govee H5100 comparte la misma filosofía de sensor invisible sin pantalla que el H5074, pero en un formato cúbico de base más estrecha (2,9 cm frente a 3,5 cm). En la práctica, ambos ofrecen idéntica precisión en temperatura y humedad relativa. La ventaja real del H5100 aparece si compras varios sensores en pack para vigilar una colección de terrarios o una vitrina de plantas tropicales junto con el pequeño puente Wi-Fi de Govee, lo que te permite revisar la humedad mientras estás de viaje. Si solo quieres vigilar un terrario en casa sin complicaciones ni hubs adicionales, el H5074 suele tener mayor autonomía de pila y mejor precio individual.",
+      "queryES": "Govee H5100 mini termohigrometro bluetooth",
+      "queryUS": "Govee H5100 Mini Hygrometer Thermometer"
+    },
+    {
+      "name": "ThermoPro TP49 Mini",
+      "badge": "Alternativa con Pantalla Sin App",
+      "bestFor": "Usuarios que prefieren mirar la cifra de un vistazo directo al cristal sin abrir el móvil ni depender de pilas de botón especiales.",
+      "dimensionsSpec": "55 × 66 × 15 mm · Pila AAA incluida",
+      "materialSpec": "Plástico ABS con soporte abatible e imán trasero",
+      "ecosystemSpec": "Terrarios medianos y grandes o habitaciones de cultivo",
+      "lightOrMoistureSpec": "Lectura instantánea cada 10 s · Sin memoria ni Bluetooth",
+      "priceRange": "10 € – 14 € / $9 – $13",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste fácil de leer desde fuera del cristal",
+        "Funciona con una pila AAA estándar fácil de encontrar en cualquier tienda",
+        "Indicador visual de confort (seco / óptimo / húmedo)",
+        "Precio muy económico sin aplicaciones ni emparejamientos"
+      ],
+      "pros": [
+        "Cero configuración: sacas de la caja y marca al instante",
+        "Pila AAA económica y duradera",
+        "No requiere teléfono móvil ni permisos de ubicación Bluetooth"
+      ],
+      "cons": [
+        "Su tamaño de 6,6 cm rompe la estética natural dentro de frascos pequeños",
+        "No registra picos de calor nocturnos o de tarde si no estás mirando"
+      ],
+      "analysis": "El ThermoPro TP49 es el clásico termohigrómetro digital fiable para quienes huyen de las aplicaciones móviles. Frente a los Govee H5074 y H5100, resulta más barato y utiliza pilas AAA convencionales. Sin embargo, en un terrario decorativo de 3 o 5 litros, colocar una pantalla rectangular blanca o negra de seis centímetros resta protagonismo al paisaje botánico. Además, carece de registro histórico: si tu terrario sufre un pico de 33 °C a las cuatro de la tarde por un rayo de sol estacional y tú llegas a las nueve de la noche viendo 22 °C, el ThermoPro no te avisará de lo ocurrido.",
+      "queryES": "ThermoPro TP49 mini termohigrometro digital",
+      "queryUS": "ThermoPro TP49 Digital Hygrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-sensor-sensirion-en-humedad-alta",
+      "heading": "Precisión en humedades del 80–95% y cómo evitar lecturas falsas.",
+      "level": 2,
+      "paragraphs": [
+        "Los higrómetros analógicos baratos de aguja suelen atascarse o acumular desviaciones de hasta ±15% cuando trabajan de forma continua por encima del 80% de humedad relativa. Los Govee H5074 y H5100 emplean sensores capacitivos digitales suizos (familia Sensirion SHT), diseñados para mantener un margen de error de ±3% HR incluso en entornos tropicales exigentes.",
+        "Ahora bien, ningún sensor electrónico está preparado para recibir agua líquida directamente dentro de su rejilla de ventilación. Si pulverizas agua sobre el Govee al regar el musgo, una gota puede taponar temporalmente la membrana del chip y hacer que marque 99% HR durante horas aunque el aire real esté al 78%. Por eso es fundamental colocarlo en una zona elevada y resguardada, nunca sobre el sustrato empapado ni en la trayectoria directa del pulverizador."
+      ],
+      "bullets": [
+        "Apóyalo sobre una piedra seca plana o cuélgalo bajo la tapa de corcho con una gota de masilla o imán.",
+        "Evita enterrar la base en el musgo húmedo para que la condensación no sature el sensor.",
+        "Si marca 99% fijo tras un riego accidental, sácalo dos horas al aire de la habitación para que seque la membrana."
+      ]
+    },
+    {
+      "id": "interpretar-curvas-de-temperatura-y-humedad",
+      "heading": "Cómo usar las gráficas de Govee Home para calibrar riegos y luz.",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero valor de un termohigrómetro Bluetooth en un terrario cerrado no es saber qué humedad hay en un segundo concreto, sino observar la oscilación diaria entre el día y la noche. Cuando enciendes la luz LED o sube la temperatura de la habitación por la tarde, el aire caliente retiene más vapor y la humedad relativa porcentual desciende ligeramente (por ejemplo, del 92% nocturno al 78% diurno). Esa respiración térmica es completamente normal y saludable.",
+        "Cuando el terrario empieza a quedarse seco de verdad, la curva cambia: la humedad máxima nocturna deja de alcanzar el 88–90% y la mínima diurna cae por debajo del 70%. Si configuras una alerta en Govee Home para que te avise cuando baje del 72% HR o cuando la temperatura supere los 28 °C, tendrás un sistema de prevención temprana antes de que los helechos se marchiten o el musgo se dore."
+      ],
+      "table": {
+        "caption": "Lecturas típicas de un Govee H5074/H5100 según el estado del terrario cerrado.",
+        "headers": [
+          "Lectura en app Govee",
+          "Interpretación botánica",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "78–92% HR · 19–24 °C",
+            "Ciclo día/noche equilibrado",
+            "Ninguna; mantener cerrado sin regar"
+          ],
+          [
+            "95–99% HR constante todo el día",
+            "Exceso de agua o falta de aireación",
+            "Abrir tapa 2–3 horas y secar condensación"
+          ],
+          [
+            "< 70% HR durante el día",
+            "Pérdida de humedad o junta defectuosa",
+            "Pulverizar ligeramente con agua destilada"
+          ],
+          [
+            "> 28–30 °C en picos vespertinos",
+            "Efecto invernadero por sol o LED muy cerca",
+            "Alejar de la ventana o reducir potencia LED"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h5074-frente-a-h5100-cual-comprar",
+      "heading": "Govee H5074 frente a H5100: diferencias reales antes de comprar.",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos utilizan la misma app Govee Home y ofrecen una precisión equivalente. El H5074 es un cuadrado plano de 3,5 cm con un pequeño lazo superior y funciona con pila CR2477, la cual ofrece una autonomía sobresaliente de unos 10 a 12 meses de transmisión continua. Además, suele encontrarse por unidad a muy buen precio en Amazon España y Amazon USA.",
+        "El H5100 es un cubo más pequeño de 2,9 × 2,9 cm que ocupa menos espacio en planta, pero resulta algo más grueso (2,5 cm) y suele venderse en packs múltiples o asociado al Gateway Wi-Fi H5151. Si buscas monitorizar un único terrario de salón con la máxima discreción y duración de batería, el H5074 es la compra más equilibrada. Si planeas equipar varios frascos a la vez o quieres recibir alertas fuera de casa mediante Wi-Fi, el H5100 en pack con puente es la vía más práctica."
+      ],
+      "callout": {
+        "label": "Dato sobre alcance Bluetooth",
+        "text": "El vidrio del terrario apenas atenúa la señal Bluetooth 5.0, pero las paredes gruesas de la vivienda sí reducen el alcance real de 60 metros teóricos a unos 12–18 metros efectivos dentro de casa."
+      }
+    },
+    {
+      "id": "donde-colocar-el-sensor-dentro-del-terrario",
+      "heading": "Dónde esconder el sensor dentro del cristal sin alterar la medición.",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación física del termohigrómetro cambia por completo las cifras que verás en el teléfono. Si lo dejas en la parte trasera pegado al sustrato húmedo, leerá constantemente un 96–99% de humedad que no representa el aire que respiran las hojas superiores. El punto más equilibrado es el tercio medio del terrario, apoyado sobre una roca seca o escondido tras un tronco de madera curada mirando hacia el centro del recipiente.",
+        "En tarros cilíndricos con tapa de corcho o madera, otra opción muy limpia es pegar un pequeño disco metálico adhesivo en la cara interior de la tapa y sujetar el Govee con un imán fino de neodimio. Así queda completamente fuera de la vista frontal, protegido de salpicaduras al regar y fácil de retirar en dos segundos cuando toque cambiar la pila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de compra y calibración inicial al recibir tu sensor Govee.",
+    "paragraphs": [
+      "Antes de introducir el Govee H5074 o H5100 definitivamente en tu terrario, retira la pestaña plástica de la batería, vincula el dispositivo en la app Govee Home y déjalo una hora sobre una mesa junto a otro termómetro de referencia si tienes uno en casa. En la propia aplicación dispones de un ajuste de calibración manual por si quisieras compensar algún grado o punto porcentual.",
+      "Si vas a usarlo en un terrario cerrado muy húmedo, evita colocarlo en la zona más baja del paisaje. Fíjalo cerca del tercio superior o apóyalo sobre una roca decorativa seca; de ese modo el sensor medirá la humedad real del aire que rodea las hojas y evitarás que la condensación directa acorte la vida útil de la electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Govee H5074 o H5100 es resistente al agua dentro de un terrario húmedo?",
+      "answer": "Resiste sin problemas la humedad ambiental alta (80–95% HR) propia de un terrario cerrado, pero no es sumergible ni impermeable a chorros directos. Debes evitar pulverizar agua directamente encima del sensor y no apoyarlo sobre sustrato empapado."
+    },
+    {
+      "question": "¿Cuánto dura la pila del Govee H5074 y se puede cambiar fácilmente?",
+      "answer": "La pila de botón CR2477 incluida en el H5074 dura entre 9 y 12 meses de uso continuo gracias a que el dispositivo no tiene pantalla retroiluminada. Cuando se agote, basta con girar o abrir la tapa trasera con una moneda y sustituirla."
+    },
+    {
+      "question": "¿Puedo ver la humedad del terrario desde el trabajo con el Govee H5074?",
+      "answer": "De serie no, porque el H5074 transmite únicamente por Bluetooth directo hacia tu móvil (alcance de unos 12–18 metros en interiores). Si necesitas lectura remota por Internet desde fuera de casa, debes optar por el Govee H5100 acompañado de su Gateway Wi-Fi o un modelo Wi-Fi dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-condensacion-cristal-terrario",
+    "cada-cuanto-se-riega-terrario-cerrado",
+    "que-agua-usar-regar-terrario-destilada-lluvia",
+    "moho-blanco-algodonoso-terrario-recien-montado"
+  ]
+}

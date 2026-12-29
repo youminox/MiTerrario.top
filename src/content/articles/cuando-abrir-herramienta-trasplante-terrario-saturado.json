@@ -1,0 +1,169 @@
+{
+  "id": "info-089",
+  "slug": "cuando-abrir-herramienta-trasplante-terrario-saturado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Sacar una Planta que Creció Demasiado sin Destrozar el Terrario",
+  "metaDescription": "Extracción cuidadosa del cepellón, recorte de raíces excedentes y sustitución por una especie de crecimiento más lento.",
+  "primaryKeyword": "trasplantar planta grande de terrario",
+  "secondaryKeywords": [
+    "trasplantar planta grande de terrario guia",
+    "trasplantar planta grande de terrario consejos",
+    "trasplantar planta grande de terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Fluval Plant Aquascaping Tool Set",
+    "Kit 5 en 1 Acero Inoxidable 27cm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para extraer una planta que ha crecido demasiado sin desmoronar el paisaje del terrario, humedece ligeramente el sustrato dos horas antes, introduce unas tijeras curvas finas alrededor del tallo principal en un radio de 2 centímetros para cortar las raíces laterales más largas y sujeta la base con pinzas largas tirando con un giro suave hacia arriba. Rellena el hueco con sustrato fresco y sustitúyela por una especie compacta de crecimiento lento.",
+  "comparisonTable": {
+    "caption": "Decisión de intervención según el nivel de saturación y el sistema radicular de la planta.",
+    "headers": [
+      "Especie sobredimensionada",
+      "Tipo de raíz",
+      "Estrategia recomendada",
+      "Herramienta clave",
+      "Riesgo para musgo vecino"
+    ],
+    "rows": [
+      [
+        "Helecho Boston o Esparraguera",
+        "Fibrosa extensa y densa",
+        "Corte perimetral + extracción en bloque",
+        "Tijera curva acero 25–27 cm",
+        "Medio: reasentar bordes tras sacar"
+      ],
+      [
+        "Fittonia o Syngonium vigoroso",
+        "Tallos rastreros con nudos",
+        "Poda drástica o extracción por esquejes",
+        "Tijera recta fina + pinza curva",
+        "Bajo: raíces poco profundas"
+      ],
+      [
+        "Ficus pumila descontrolado",
+        "Raíces adventicias adherentes",
+        "Despegar brotes y cortar cuello basal",
+        "Pinza punta fina + espátula",
+        "Medio: arrastra musgo si se tira fuerte"
+      ],
+      [
+        "Palmera Chamaedorea",
+        "Raíz pivotante profunda",
+        "Descalzar hasta la malla sin tirar",
+        "Espátula estrecha + pinza recta",
+        "Alto si se tira en seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit 5 en 1 Herramientas Acero Inoxidable 27 cm para Terrario",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Realizar podas radiculares limpias y extracciones quirúrgicas en frascos de boca media o estrecha.",
+      "dimensionsSpec": "Longitud 25–27 cm · Estuche incluido",
+      "materialSpec": "Acero inoxidable anticorrosión acabado negro o pulido",
+      "ecosystemSpec": "Cerrado tropical / Abierto / Wabi-Kusa",
+      "lightOrMoistureSpec": "Resistente a humedad constante sin oxidarse tras secado",
+      "priceRange": "14 € – 22 € / $15 – $23",
+      "keySpecs": [
+        "Tijera curva para cortar raíces sin dañar hojas vecinas",
+        "Pinza recta y pinza curva con estrías de agarre seguro",
+        "Espátula doble para nivelar el hueco tras el trasplante",
+        "Longitud suficiente para alcanzar el fondo sin manchar el cristal"
+      ],
+      "pros": [
+        "Permite trabajar con precisión en cuellos de botella de 9 a 12 cm",
+        "Corte limpio que evita desgarros en la malla separadora inferior",
+        "Incluye todas las piezas necesarias para extraer y replantar"
+      ],
+      "cons": [
+        "En recipientes muy altos (>35 cm) puede quedarse justo de alcance",
+        "Conviene secar las bisagras después de cada uso"
+      ],
+      "analysis": "Intentar sacar una planta desarrollada con los dedos o con utensilios domésticos cortos suele terminar en un sustrato removido y musgo enterrado bajo tierra oscura. Un juego de herramientas de 27 centímetros en acero inoxidable aporta exactamente la palanca y el ángulo necesarios para operar dentro del vidrio sin tocar las paredes. La pieza más valiosa durante un trasplante es la tijera curva: permite rodear el cepellón bajo la superficie del musgo y seccionar las raíces horizontales que se han entrelazado con la malla geotextil. Así evitas levantar media capa de sustrato al tirar hacia arriba.",
+      "queryES": "kit herramientas terrario acero inoxidable 27cm",
+      "queryUS": "aquascaping terrarium tool set stainless steel 27cm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-mejor-podar-y-cuando-extraer",
+      "heading": "Cuándo basta una poda y cuándo toca extraer la planta.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar una planta por completo, evalúa si el problema es simplemente de copa aérea o de saturación radicular. Las especies herbáceas como Fittonia, Pilea depressa o Tradescantia responden muy bien a un pinzado severo: si recortas los tallos por encima de un nudo bajo, rebrotan de forma más compacta sin tocar el sustrato.",
+        "La extracción se vuelve obligatoria cuando la planta supera en altura el espacio libre y presiona sus hojas contra la tapa de vidrio —provocando podredumbre por condensación directa—, o cuando se trata de helechos grandes, palmeras de salón o ficus que colonizan toda la luz e impiden vivir al resto del paisaje."
+      ]
+    },
+    {
+      "id": "preparacion-previa-del-sustrato-y-herramientas",
+      "heading": "Preparación previa del sustrato y desinfección de herramientas.",
+      "level": 2,
+      "paragraphs": [
+        "Nunca intentes arrancar una planta con el sustrato completamente seco, porque el cepellón arrastrará bloques enteros de tierra y desgarrará la malla de separación inferior. Dos horas antes de intervenir, pulveriza ligeramente la base del tallo para ablandar la cohesión entre partículas.",
+        "Limpia las hojas de tus tijeras y pinzas con alcohol isopropílico al 70% y déjalas secar al aire antes de introducirlas en el recipiente. Este paso rápido evita introducir esporas de hongos oportunistas en las heridas recién cortadas de las raíces que quedarán dentro del terrario."
+      ],
+      "callout": {
+        "label": "Protege la malla de drenaje",
+        "text": "Si notas resistencia firme al tirar suavemente de la base, detente: probablemente una raíz gruesa ha atravesado la malla geotextil. Corta justo por encima de la malla con tijera curva en lugar de forzar."
+      }
+    },
+    {
+      "id": "paso-a-paso-extraccion-quirurgica-del-cepelon",
+      "heading": "Paso a paso para extraer el cepellón sin destrozar el musgo.",
+      "level": 2,
+      "paragraphs": [
+        "Aparta con delicadeza las almohadillas de musgo cercanas usando la espátula plana para dejar visible el cuello de la planta. A continuación, clava las tijeras curvas en vertical a unos dos centímetros alrededor del tallo y realiza varios cortes en círculo para liberar las raíces laterales.",
+        "Con las pinzas largas sujetando la base firme del tallo —nunca desde las hojas tiernas—, tira hacia arriba con un movimiento lento de balanceo. Si la planta es muy voluminosa para salir por la boca del frasco, recorta primero las ramas exteriores dentro del propio recipiente antes de extraer el cepellón."
+      ]
+    },
+    {
+      "id": "reconstruccion-del-hueco-y-reemplazo-inteligente",
+      "heading": "Cómo rellenar el hueco y elegir una sustituta de porte lento.",
+      "level": 2,
+      "paragraphs": [
+        "Al retirar la planta quedará un cráter en el sustrato. Rellénalo con mezcla fresca y aireada para terrarios (fibra de coco, corteza fina, perlita y carbón) presionando suavemente con la espátula para eliminar bolsas de aire, y recoloca las piezas de musgo desplazadas.",
+        "Para no repetir la misma cirugía en seis meses, sustituye la especie extraída por variedades naturalmente enanas o de crecimiento pausado, como Peperomia prostrata, Fittonia mini, Ficus quercifolia o Begonia prismatocarpa en frascos amplios. Aprovecha la planta retirada para pasarla a una maceta tradicional con sustrato universal y humedad ambiental gradual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo replantar en una maceta normal la planta que saqué del terrario?",
+      "answer": "Sí, pero necesita una aclimatación progresiva de 7 a 10 días. Al salir de un ambiente con 85% de humedad hacia el aire seco del salón, sus hojas pueden deshidratarse rápido; cúbrela los primeros días con una bolsa transparente perforada e irás abriendo ventilación poco a poco."
+    },
+    {
+      "question": "¿Qué hago si al tirar de la planta se ha levantado la malla separadora y se mezcló grava con tierra?",
+      "answer": "Si el desajuste es pequeño en un punto concreto, retira con pinzas los granos de grava sueltos que subieron a la superficie, vuelve a alisar la malla con la espátula y cubre con dos centímetros de sustrato nuevo antes de plantar."
+    },
+    {
+      "question": "¿Es mejor podar las raíces de la misma planta y volver a meterla?",
+      "answer": "En especies de crecimiento muy vigoroso como helechos estándar o syngoniums grandes, recortar raíces solo retrasa el problema unas pocas semanas. Es mucho más estable sustituirla por una especie verdaderamente miniatura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

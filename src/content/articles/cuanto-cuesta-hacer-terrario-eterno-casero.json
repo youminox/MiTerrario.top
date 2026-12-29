@@ -1,0 +1,258 @@
+{
+  "id": "info-025",
+  "slug": "cuanto-cuesta-hacer-terrario-eterno-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cuánto Cuesta Hacer un Terrario Eterno Casero vs Comprarlo Hecho",
+  "metaDescription": "Desglose transparente de costes por recipiente, sustratos, drenaje y plantas en España y Latam frente a urnas ya montadas.",
+  "primaryKeyword": "cuanto cuesta hacer un terrario casero",
+  "secondaryKeywords": [
+    "cuanto cuesta hacer un terrario casero guia",
+    "cuanto cuesta hacer un terrario casero consejos",
+    "cuanto cuesta hacer un terrario casero terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Bormioli Rocco Fido 5L",
+    "Sybasoil Terrarium Mix"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1769,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Montar un terrario eterno casero de tamaño mediano (4 a 5 litros) cuesta entre 28 € y 48 € ($30 a $52 USD) si compras los materiales por separado, o alrededor de 22 € por unidad si armas dos frascos aprovechando las bolsas de sustrato. Comprar el mismo terrario ya montado y estabilizado en una tienda especializada oscila entre 65 € y 140 € ($70 a $150 USD).",
+  "comparisonTable": {
+    "caption": "Desglose comparativo de costes: terrario casero (5L) frente a terrario comprado hecho.",
+    "headers": [
+      "Partida de gasto",
+      "Casero Económico",
+      "Casero Premium",
+      "Comprado Hecho (Tienda)",
+      "Observación clave"
+    ],
+    "rows": [
+      [
+        "Recipiente de vidrio con tapa",
+        "10 € – 15 € / $11 – $16",
+        "22 € – 35 € / $24 – $38",
+        "Incluido en el total",
+        "Frasco hermético vs urna artesanal"
+      ],
+      [
+        "Drenaje + carbón activado",
+        "5 € – 8 € / $6 – $9",
+        "12 € – 16 € / $13 – $18",
+        "Incluido en el total",
+        "Rinde para 3 o 4 proyectos"
+      ],
+      [
+        "Sustrato tropical + musgo",
+        "7 € – 11 € / $8 – $12",
+        "15 € – 20 € / $16 – $22",
+        "Incluido en el total",
+        "La mezcla ya preparada evita hongos"
+      ],
+      [
+        "Plantas mini (2-3 especies)",
+        "8 € – 12 € / $9 – $13",
+        "15 € – 24 € / $16 – $26",
+        "Incluido en el total",
+        "Fittonia, helecho y musgo vivo"
+      ],
+      [
+        "Coste total estimado",
+        "30 € – 46 € / $34 – $50",
+        "64 € – 95 € / $69 – $104",
+        "75 € – 140 € / $80 – $150",
+        "El ahorro casero supera el 50%"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bormioli Rocco Fido 5L",
+      "badge": "Recipiente Más Rentable",
+      "bestFor": "Quienes buscan un frasco hermético amplio y barato para su primer proyecto casero",
+      "dimensionsSpec": "18 × 18 × 28 cm · 5L",
+      "materialSpec": "Vidrio grueso transparente con junta de goma y cierre metálico",
+      "ecosystemSpec": "Cerrado tropical autosuficiente",
+      "lightOrMoistureSpec": "Retiene 80–95% HR sin fugas",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Boca ancha que permite introducir la mano y pinzas cómodamente",
+        "Vidrio templado de alta claridad óptica sin distorsiones graves",
+        "Junta de silicona intercambiable para sellado hermético real",
+        "Capacidad suficiente para 3 plantas tropicales y piedra focal"
+      ],
+      "pros": [
+        "Precio imbatible por litro de capacidad útil",
+        "Mantiene la humedad estable durante meses sin reposición de agua",
+        "Fácil de limpiar y reutilizar si decides rediseñar el paisaje"
+      ],
+      "cons": [
+        "El alambre del cierre metálico resta estética minimalista frente a tapas de corcho",
+        "El grosor del vidrio presenta ligeros reflejos bajo luz frontal intensa"
+      ],
+      "analysis": "El tarro Bormioli Rocco Fido de 5 litros es la base preferida por los aficionados para comprobar cuánto cuesta hacer un terrario casero sin disparar el presupuesto inicial. A diferencia de los jarrones decorativos sin tapa, su junta de goma sella la evaporación casi por completo, logrando el equilibrio hídrico en pocas semanas. Su altura de 28 centímetros ofrece margen vertical suficiente para acomodar 4 cm de grava drenante, 5 cm de sustrato orgánico y plantas de porte medio como helechos enanos o peperomias sin que las hojas toquen el cristal superior.",
+      "queryES": "Bormioli Rocco Fido 5 litros tarro cristal hermetico",
+      "queryUS": "Bormioli Rocco Fido 5L glass jar clamp lid"
+    },
+    {
+      "name": "Sybasoil Terrarium Mix",
+      "badge": "Sustrato Listo para Usar",
+      "bestFor": "Evitar comprar 5 sacos distintos de fibra de coco, humus, carbón y perlita",
+      "dimensionsSpec": "Bolsa de 2,5 L o 5 L",
+      "materialSpec": "Fibra de coco, corteza de pino, carbón activado, piedra pómez y humus",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Aireación alta y retención equilibrada",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Fórmula aireada que evita la compactación por exceso de agua",
+        "Incluye carbón activado integrado para neutralizar malos olores",
+        "Libre de fertilizantes químicos agresivos que queman raíces delicadas",
+        "Una bolsa de 5 L rinde para dos o tres terrarios medianos"
+      ],
+      "pros": [
+        "Ahorra comprar ingredientes sueltos que sobrarían en el trastero",
+        "Reduce drásticamente la aparición de moho blanco en las primeras semanas",
+        "Textura esponjosa ideal para enraizar esquejes de musgo y fitonias"
+      ],
+      "cons": [
+        "El coste por litro es superior al de mezclar sacos grandes de vivero",
+        "No incluye la capa inferior de arcilla expandida o grava volcánica"
+      ],
+      "analysis": "Cuando calculas el presupuesto de un único terrario casero, comprar bolsas de 20 litros de fibra de coco, corteza, perlita y humus dispara la factura por encima de los 50 € y te deja kilos de material acumulado en casa. Sybasoil Terrarium Mix resuelve ese cuello de botella al reunir en un formato de 2,5 o 5 litros la proporción exacta que necesitan las plantas tropicales en recipientes cerrados. Al mantener bolsas de aire microscópicas entre la piedra pómez y la corteza, las raíces respiran incluso con un 85 % de humedad ambiental.",
+      "queryES": "Sybasoil sustrato terrario cerrado mezcla",
+      "queryUS": "terrarium substrate mix charcoal coco coir tropical"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-real-materiales",
+      "heading": "Desglose real de cada componente y dónde está el ahorro.",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia principal entre hacer un terrario eterno en casa y comprarlo terminado radica en el aprovechamiento de los consumibles. Si adquieres grava volcánica, carbón activado y sustrato en paquetes estándar, gastarás unos 38 € en la primera compra, pero te sobrará material suficiente para montar otros dos o tres frascos adicionales.",
+        "En cambio, si solo buscas tener un único ecosistema en el salón sin acumular bolsas, optar por un kit todo en uno o un frasco hermético de cocina con una bolsa pequeña de sustrato preparado mantiene la inversión total por debajo de los 45 €. El recipiente representa entre el 30 % y el 45 % del presupuesto total."
+      ],
+      "bullets": [
+        "Recipiente reciclado o frasco de conservas (2L–5L): 0 € a 15 € según compres nuevo o reutilices.",
+        "Capa de drenaje (arcilla expandida o grava volcánica): 4 € a 8 € por bolsa de 2 a 5 litros.",
+        "Malla separadora sintética o tul de jardinería: 1 € a 3 € (un recorte de 20 × 20 cm basta).",
+        "Plantas en maceta de 5,5 cm (fitonia, helecho, hiedra mini): 2,50 € a 4,50 € por unidad."
+      ]
+    },
+    {
+      "id": "por-que-cuesta-mas-comprarlo-hecho",
+      "heading": "Por qué un terrario comercial cuesta el doble o el triple.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pagas entre 75 € y 140 € por un terrario ya montado en una floristería o estudio botánico, no solo estás abonando el vidrio y las plantas. El precio incluye entre una y dos horas de mano de obra especializada, el periodo de cuarentena y estabilización de dos semanas en el taller para asegurar que no brota moho, y el margen comercial del local.",
+        "Además, los envíos de terrarios montados requieren embalajes especiales o transporte en mano, ya que un vuelco durante la paquetería arruina el sustrato y parte los tallos. Por eso, si disfrutas del proceso manual de colocar las capas y diseñar el relieve con piedras, hacerlo tú mismo ofrece una relación calidad-precio muy superior."
+      ]
+    },
+    {
+      "id": "costes-ocultos-principiante",
+      "heading": "Costes ocultos que conviene tener en cuenta antes de empezar.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos presupuestos optimistas olvidan dos gastos pequeños pero determinantes: el agua adecuada y las herramientas largas. Regar un terrario cerrado con agua del grifo dura deja manchas blancas de cal imposibles de limpiar sobre el cristal interior y altera el pH del musgo. Una garrafa de agua destilada o de ósmosis cuesta menos de 2 € y dura años.",
+        "Si eliges un frasco de cuello estrecho o una damajuana reciclada, necesitarás pinzas de acero de 25 a 30 cm y un embudo largo para no manchar las paredes internas al verter la tierra. Un juego básico de pinzas y pala de acuariofilia cuesta entre 9 € y 14 € y te servirá para todas las podas futuras."
+      ],
+      "callout": {
+        "label": "Truco de presupuesto",
+        "text": "Reutiliza botes grandes de aceitunas o legumbres bien lavados para tus primeros ensayos. Así solo inviertes en sustrato y dos plantas económicas (unos 15 € en total) antes de dar el salto a una urna de diseño."
+      }
+    },
+    {
+      "id": "cuando-compensa-comprar-hecho",
+      "heading": "Cuándo sí merece la pena comprar el terrario terminado.",
+      "level": 2,
+      "paragraphs": [
+        "A pesar del ahorro del formato casero, existen situaciones concretas donde adquirir una pieza montada es la decisión más sensata. Si se trata de un regalo corporativo o de compromiso inmediato, entregar un ecosistema ya enraizado y libre de tierra suelta en las paredes transmite un acabado profesional difícil de igualar en el primer intento.",
+        "También compensa en sistemas tecnificados como urnas con iluminación LED integrada y ventilación automática, donde el fabricante calibra el microclima para especies exigentes como orquídeas miniatura o begonias delicadas."
+      ]
+    },
+    {
+      "id": "tabla-presupuestos-latam-espana",
+      "heading": "Estimación de presupuesto por tamaño de proyecto.",
+      "level": 2,
+      "paragraphs": [
+        "El volumen del cristal multiplica el gasto de forma casi lineal hasta los 10 litros. A partir de ese tamaño, las rocas decorativas (como la roca dragón o madera de raíz) y la variedad de especies elevan más la factura que el propio sustrato."
+      ],
+      "table": {
+        "caption": "Presupuesto orientativo por tamaño de terrario casero.",
+        "headers": [
+          "Tamaño",
+          "Capacidad",
+          "Nº de plantas",
+          "Coste aproximado",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Nano / Escritorio",
+            "0,7 L – 1,5 L",
+            "1 planta + musgo",
+            "15 € – 24 € / $16 – $26",
+            "Regalos y pruebas iniciales"
+          ],
+          [
+            "Mediano estándar",
+            "3 L – 5 L",
+            "2 a 3 plantas + musgo",
+            "28 € – 48 € / $30 – $52",
+            "Equilibrio óptimo precio/diseño"
+          ],
+          [
+            "Grande / Damajuana",
+            "10 L – 16 L",
+            "4 a 6 plantas + rocas",
+            "60 € – 95 € / $65 – $105",
+            "Pieza central de salón"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tu presupuesto sin sacrificar la supervivencia del terrario.",
+    "paragraphs": [
+      "Si quieres mantener el gasto al mínimo sin provocar pudrición en las raíces, nunca recortes en el drenaje ni en el carbón activado. Donde más margen de ahorro existe es en el recipiente y en la multiplicación de plantas: un frasco hermético de cocina ofrece el mismo rendimiento biológico que una campana de cristal de diseño que cuesta cuatro veces más.",
+      "Asimismo, evita comprar plantas adultas grandes para podarlas; busca macetas de tamaño mini (5 a 6 cm de diámetro) en viveros locales. Se adaptan mucho mejor a la humedad cerrada y cuestan una fracción que los ejemplares ornamentales grandes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer un terrario eterno gratis recogiendo musgo y tierra del bosque?",
+      "answer": "Es posible recoger musgo de zonas permitidas y piedras de río bien lavadas, pero no conviene usar tierra de jardín o bosque sin tratar. La tierra exterior suele contener larvas de insectos, semillas de malas hierbas y hongos agresivos que proliferan rápido en un ambiente cerrado y cálido, arruinando las plantas ornamentales en pocas semanas."
+    },
+    {
+      "question": "¿Cuánto cuesta mantener un terrario cerrado al año?",
+      "answer": "El mantenimiento anual de un terrario casero cerrado ronda prácticamente los 0 €. Solo requiere unas gotas de agua destilada cada 3 o 6 meses si notas que desaparece la condensación matutina, y una poda puntual con tijeras limpias cuando alguna hoja toque el cristal."
+    },
+    {
+      "question": "¿Es más barato comprar un kit de terrario o las piezas sueltas?",
+      "answer": "Para un solo terrario pequeño o mediano, un kit completo suele salir igual o ligeramente más barato que comprar bolsas individuales de cada capa, porque incluye las cantidades exactas de grava, carbón y sustrato. Si planeas hacer tres o más terrarios, comprar los sacos por separado reduce el coste por unidad a menos de la mitad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "info-097",
+  "slug": "que-agua-usar-regar-terrario-destilada-lluvia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Qué Agua Usar en un Terrario (Destilada, Lluvia, Ósmosis vs Grifo)",
+  "metaDescription": "Por qué el agua dura deja costras blancas de cal en el vidrio y daña musgos y helechos sensibles al cloro.",
+  "primaryKeyword": "que agua usar para regar un terrario",
+  "secondaryKeywords": [
+    "que agua usar para regar un terrario guia",
+    "que agua usar para regar un terrario consejos",
+    "que agua usar para regar un terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Flairosol Original Pulverizador de Niebla Fina 300 ml"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "40–90% HR según montaje",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regar un terrario debes usar agua destilada, agua de lluvia filtrada o agua de ósmosis inversa con baja mineralización (TDS inferior a 50 ppm). El agua del grifo contiene cal, cloro y sales disueltas que no tienen por dónde drenar en un recipiente cerrado: se acumulan en el sustrato, queman los rizoides del musgo y dejan manchas blancas opacas difíciles de limpiar en el cristal.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de tipos de agua para riego y nebulización en terrarios.",
+    "headers": [
+      "Tipo de agua",
+      "TDS aprox. (ppm)",
+      "Cloro / Cloramina",
+      "Efecto en cristal y musgo",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Agua destilada",
+        "0 – 5 ppm",
+        "Nulo",
+        "Cero manchas de cal; musgo verde vivo",
+        "Ideal (100% segura)"
+      ],
+      [
+        "Agua de ósmosis inversa",
+        "10 – 40 ppm",
+        "Nulo (con filtro carbón)",
+        "Sin incrustaciones; pH neutro-ligero ácido",
+        "Excelente opción diaria"
+      ],
+      [
+        "Agua de lluvia limpia",
+        "15 – 50 ppm",
+        "Nulo",
+        "Aporta micronutrientes mínimos sin cal",
+        "Muy buena si se filtra"
+      ],
+      [
+        "Agua mineral embotellada",
+        "80 – 400 ppm",
+        "Nulo",
+        "Depende del residuo seco; suele dejar cerco",
+        "Solo de mineralización muy débil"
+      ],
+      [
+        "Agua del grifo reposada",
+        "150 – 500+ ppm",
+        "Evapora cloro, no cloramina",
+        "Costras blancas en vidrio y necrosis en musgos",
+        "Evitar en terrarios cerrados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flairosol Original Pulverizador de Niebla Fina 300 ml",
+      "badge": "Recomendado para Riego",
+      "bestFor": "Nebulizar agua destilada o de lluvia sin encharcar el musgo",
+      "dimensionsSpec": "25 × 5.3 cm · 300 ml",
+      "materialSpec": "Plástico PET libre de BPA con boquilla presurizada",
+      "ecosystemSpec": "Terrarios cerrados tropicales y Wabi-Kusa",
+      "lightOrMoistureSpec": "Niebla continua ultrafina de 1.2 segundos por pulsación",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Boquilla de 0.3 mm que atomiza microgotas uniformes",
+        "Pulverización continua incluso inclinando el envase 360°",
+        "Depósito opaco o translúcido de 300 ml fácil de rellenar",
+        "Sin gases propelentes: funciona por precompresión mecánica"
+      ],
+      "pros": [
+        "Evita chorros bruscos que desentierran musgos recién fijados",
+        "Dosifica poca agua por pulsación, reduciendo el riesgo de inundación",
+        "No se obstruye al usar agua destilada o de ósmosis"
+      ],
+      "cons": [
+        "No apto para líquidos con fertilizantes espesos o aceites",
+        "Su capacidad de 300 ml requiere rellenado frecuente si tienes muchos tarros"
+      ],
+      "analysis": "Cuando ya has elegido el agua adecuada, la forma de aplicarla marca la diferencia entre un musgo hidratado y un sustrato encharcado. El Flairosol Original sustituye los pulverizadores de gatillo convencional que lanzan gotas pesadas capaces de aplastar briofitas delicadas o golpear el vidrio dejando escorrentías. Su cámara de precompresión genera una bruma constante de gotículas finas que humedecen la superficie foliar y las paredes internas de manera homogénea. Al utilizarlo exclusivamente con agua destilada o de ósmosis inversa, la boquilla de 0.3 mm se mantiene libre de depósitos calcáreos durante años. Para un terrario cerrado mediano de 3 a 5 litros, bastan dos o tres pulsaciones cortas cuando notes que la condensación matutina ha desaparecido por completo.",
+      "queryES": "Flairosol Original pulverizador niebla fina 300 ml",
+      "queryUS": "Flairosol Original continuous mist spray bottle 10 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-agua-grifo-dana-terrario",
+      "heading": "Por qué el agua del grifo arruina un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "En una maceta tradicional con agujero de drenaje, cada riego arrastra parte de las sales sobrantes hacia el plato inferior. En un terrario de cristal, ese escape no existe: toda el agua que introduces permanece dentro del ciclo cerrado de evaporación y condensación. Al evaporarse el agua pura hacia la tapa y volver a caer, los minerales disueltos como el calcio y el magnesio se quedan atrás, concentrándose progresivamente en la capa superficial del sustrato y en el vidrio.",
+        "A esto se suma el impacto químico sobre las especies más sensibles. Los musgos (Leucobryum, Vesicularia, Hypnum) carecen de raíces verdaderas y absorben humedad directamente por toda su superficie celular. El cloro, las cloraminas y una alcalinidad elevada (pH superior a 7.5) queman sus tejidos en cuestión de semanas, volviendo marrones las puntas. Además, las gotas de agua dura que se secan sobre las paredes interiores dejan cercos blancos opacos que restan transparencia al paisaje."
+      ],
+      "bullets": [
+        "Acumulación irreversible de sales en el sustrato y el falso fondo.",
+        "Aumento progresivo del pH que bloquea la absorción de hierro en helechos y fitonias.",
+        "Manchas calcáreas en el cristal interior difíciles de eliminar sin desmontar."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu ciudad tiene agua blanda (< 60 ppm de TDS), el principal problema sigue siendo el cloro o la cloramina. Dejar reposar el agua 24 horas elimina el cloro libre, pero no elimina la cloramina ni reduce la dureza calcárea."
+      }
+    },
+    {
+      "id": "agua-destilada-vs-osmosis-vs-lluvia",
+      "heading": "Agua destilada, ósmosis inversa y lluvia: diferencias prácticas.",
+      "level": 2,
+      "paragraphs": [
+        "El agua destilada comercial (la misma que se vende para planchas o baterías, siempre sin perfumes ni aditivos) es la opción más accesible y constante. Su conductividad es prácticamente cero, no altera el pH del sustrato ácido que prefieren la mayoría de plantas tropicales de sotobosque y garantiza cristales impecables. No temas que falten nutrientes: el sustrato orgánico (turba rubia, humus, fibra de coco o sustrato activo) aporta los minerales necesarios durante años.",
+        "El agua de ósmosis inversa, muy habitual en hogares con equipo bajo fregadero o en tiendas de acuariofilia, ofrece un rendimiento idéntico si el equipo tiene las membranas en buen estado. Por su parte, el agua de lluvia es gratuita y ligeramente ácida, ideal para musgos y plantas carnívoras pequeñas; conviene recogerla pasados los primeros 10 minutos de aguacero para evitar el polvo del tejado y filtrarla con un filtro de café o malla fina antes de guardarla en garrafas opacas."
+      ],
+      "bullets": [
+        "Comprueba siempre la etiqueta del agua destilada: debe indicar 100% agua destilada o desionizada sin fragancias.",
+        "Evita agua de lluvia recogida en zonas industriales densas o tras semanas sin llover sin desechar el primer flujo.",
+        "No uses agua de deshumidificador si el depósito tiene restos de moho o bobinas metálicas oxidadas sin filtrar."
+      ]
+    },
+    {
+      "id": "agua-hervida-y-agua-embotellada",
+      "heading": "¿Sirve hervir el agua o usar agua mineral embotellada?",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que hervir el agua del grifo la convierte en agua blanda apta para terrarios. En realidad, al hervir el agua se evapora parte del líquido puro y aumenta ligeramente la concentración de sales disueltas en el volumen restante. Solo precipita una fracción de la dureza temporal (bicarbonatos), mientras que la dureza permanente y las sales sódicas permanecen intactas.",
+        "En cuanto al agua mineral embotellada, la viabilidad depende por completo del residuo seco a 180 °C impreso en la etiqueta. Aguas de mineralización muy débil (por debajo de 50 mg/L de residuo seco) pueden sacarte de un apuro puntual sin dañar el montaje. Sin embargo, muchas aguas minerales comerciales superan los 250 mg/L y provocan los mismos cercos calcáreos en el cristal que el agua corriente."
+      ]
+    },
+    {
+      "id": "como-limpiar-manchas-cal-sin-desmontar",
+      "heading": "Cómo quitar manchas de cal del cristal si ya regaste con agua del grifo.",
+      "level": 2,
+      "paragraphs": [
+        "Si heredaste un terrario o cometiste el error de pulverizar con agua corriente durante los primeros meses, verás un velo blanquecino cerca de la línea del sustrato y en las paredes altas. No utilices limpiacristales comerciales ni amoniaco, ya que sus vapores quedan atrapados en el recipiente y resultan letales para la vegetación.",
+        "Humedece un paño de microfibra o una esponja de melamina limpia exclusivamente con agua destilada y frota suavemente las zonas afectadas. Para cercos de cal resistentes en la parte superior del vidrio, puedes aplicar una gota mínima de vinagre blanco diluido al 50% con agua destilada sobre un bastoncillo de algodón, evitando que caiga al sustrato, y aclarar inmediatamente con otro algodón empapado solo en agua destilada."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Una vez establecido un terrario cerrado hermético, apenas necesita riego cada 4 a 8 meses. Gastar una garrafa de 5 litros de agua destilada te durará más de un año."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el agua y el aplicador adecuados para tu montaje.",
+    "paragraphs": [
+      "Si solo tienes uno o dos terrarios pequeños en casa, comprar una garrafa de 5 litros de agua destilada o desionizada en cualquier supermercado es la solución más cómoda y económica. Guárdala en un armario oscuro para evitar la proliferación de algas verdes en el envase. Si mantienes varios terrarios abiertos, Wabi-Kusa o acuarios plantados, instalar un pequeño filtro de ósmosis inversa o aprovechar el agua de lluvia filtrada te ahorrará viajes y envases plásticos.",
+      "Combina siempre el agua blanda con un pulverizador de niebla fina como el Flairosol para dosificar la humedad sin desplazar el sustrato ni compactar el musgo. Para terrarios recién plantados o de suculentas, una pipeta graduada o botella con cánula curva permite dirigir unas gotas exactas a la base de cada planta sin mojar las hojas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua de garrafa de aire acondicionado o secadora para el terrario?",
+      "answer": "El agua condensada de aire acondicionado tiene muy baja mineralización (TDS bajo), pero puede arrastrar polvo, esporas de moho o trazas metálicas de las bandejas del equipo. Si decides usarla como emergencia, fíltrala primero con un filtro de papel y úsala solo en plantas resistentes, nunca si huele a humedad rancia."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que añadir agua a un terrario cerrado?",
+      "answer": "Un terrario cerrado bien sellado recicla su propia humedad y puede pasar entre 3 y 12 meses sin añadir agua. Solo debes pulverizar un poco de agua destilada cuando el cristal permanezca completamente seco tanto por la mañana como al atardecer durante varios días seguidos y el musgo pierda tersura."
+    },
+    {
+      "question": "¿El agua destilada mata las plantas por no tener nutrientes?",
+      "answer": "No. Las plantas de terrario obtienen sus macro y micronutrientes del sustrato orgánico (turba, corteza, humus o suelo nutritivo), no del agua de riego. En entornos cerrados, añadir fertilizantes o aguas muy mineralizadas suele causar quemaduras en raíces y explosiones de algas en el vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

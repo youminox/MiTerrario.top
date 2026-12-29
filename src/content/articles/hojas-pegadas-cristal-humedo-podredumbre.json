@@ -1,0 +1,197 @@
+{
+  "id": "info-107",
+  "slug": "hojas-pegadas-cristal-humedo-podredumbre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Hojas Pegadas al Cristal Húmedo que se Vuelven Negras: Prevención",
+  "metaDescription": "Por qué el agua atrapada entre la hoja y el vidrio desencadena podredumbre bacteriana y cómo podar dejando margen de aire.",
+  "primaryKeyword": "hojas negras pegadas al cristal terrario",
+  "secondaryKeywords": [
+    "hojas negras pegadas al cristal terrario guia",
+    "hojas negras pegadas al cristal terrario consejos",
+    "hojas negras pegadas al cristal terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Tijeras Curvas Aquascaping Acero Inoxidable 25 cm",
+    "Govee H5074 Mini Termohigrómetro Bluetooth"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1363,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una hoja queda pegada al cristal húmedo de un terrario cerrado, la tensión superficial del agua crea una película estanca sin oxígeno entre la epidermis vegetal y el vidrio. Esa humedad permanente bloquea la transpiración de los estomas y favorece la podredumbre bacteriana rápida (manchas negras blandas). La solución es podar cualquier hoja que roce las paredes dejando siempre 2–3 cm de margen de aire.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de hojas oscuras en contacto con el cristal y acción correctiva.",
+    "headers": [
+      "Aspecto de la hoja",
+      "Causa principal",
+      "Velocidad de avance",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Mancha negra blanda y translúcida pegada al vidrio",
+        "Podredumbre bacteriana por agua atrapada y anoxia",
+        "Muy rápida (24–72 horas)",
+        "Cortar la hoja entera desde el peciolo y retirar restos"
+      ],
+      [
+        "Borde marrón seco tocando el cristal iluminado",
+        "Quemadura térmica por sol directo o foco muy pegado",
+        "Media (3–7 días)",
+        "Alejar del sol directo y podar puntas quemadas"
+      ],
+      [
+        "Pelusa blanca sobre hoja negra caída en el sustrato",
+        "Moho saprófito (Botrytis) sobre tejido muerto",
+        "Rápida en ambiente sin aire",
+        "Retirar con pinzas, ventilar 30 min y añadir colémbolos"
+      ],
+      [
+        "Hoja sana simplemente apoyada en cristal seco",
+        "Crecimiento lateral normal hacia la luz",
+        "Riesgo latente al condensar",
+        "Pinzar el brote dejando al menos 2 cm de separación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tijeras Curvas de Podar Acero Inoxidable 25 cm (Punta Fina)",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Cortar hojas pegadas al vidrio y brotes largos en frascos estrechos sin dañar tallos vecinos",
+      "dimensionsSpec": "25 cm de longitud · Hoja curva 5 cm",
+      "materialSpec": "Acero inoxidable quirúrgico anticorrosión",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "Resistente a humedad constante",
+      "priceRange": "10 € – 15 € / $11 – $16",
+      "keySpecs": [
+        "Curvatura diseñada para rodear paredes cilíndricas de frascos",
+        "Corte limpio que evita aplastar los vasos conductores del tallo",
+        "Alcance profundo para llegar a la zona trasera sin meter la mano"
+      ],
+      "pros": [
+        "Evita tirones accidentales que arrancan raíces enteras",
+        "Fácil de desinfectar con alcohol entre cada poda"
+      ],
+      "cons": [
+        "Requiere secarse tras el uso para conservar el filo impecable"
+      ],
+      "analysis": "Arrancar con los dedos una hoja negra pegada al cristal suele desgarrar el nudo del tallo y dejar heridas abiertas por donde entran bacterias. Unas tijeras curvas de 25 cm te permiten hacer un corte limpio rasante en la base del peciolo, incluso en las esquinas curvas de una damajuana, y extraer la hoja muerta con pinzas sin esparcir esporas sobre el musgo.",
+      "queryES": "tijeras curvas aquascaping 25 cm acero inoxidable",
+      "queryUS": "curved aquascaping scissors 25cm stainless steel"
+    },
+    {
+      "name": "Govee H5074 Mini Termohigrómetro Bluetooth para Terrarios",
+      "badge": "Control de Condensación",
+      "bestFor": "Detectar si el exceso de condensación nocturna está empapando las paredes del frasco",
+      "dimensionsSpec": "3,5 × 3,5 × 1,6 cm (ultracompacto)",
+      "materialSpec": "Carcasa ABS con sensor suizo Sensirion",
+      "ecosystemSpec": "Cerrado y semiabierto",
+      "lightOrMoistureSpec": "Lectura precisa hasta 99% HR",
+      "priceRange": "14 € – 18 € / $14 – $17",
+      "keySpecs": [
+        "Tamaño miniatura discreto para esconder tras una roca o tronco",
+        "Gráficas históricas de humedad y temperatura en el móvil",
+        "Alertas de condensación excesiva o bajada térmica"
+      ],
+      "pros": [
+        "Te avisa antes de que el terrario pase días saturado al 99 % HR",
+        "No requiere abrir la tapa para consultar la lectura"
+      ],
+      "cons": [
+        "No debe sumergirse directamente en agua ni recibir chorros directos"
+      ],
+      "analysis": "Cuando un terrario pasa noches al 99 % de humedad por cambios bruscos de temperatura, la condensación en el vidrio se vuelve pesada y atrae por capilaridad a las hojas cercanas. Vigilar la curva diaria con un sensor pequeño como el Govee H5074 ayuda a saber cuándo ventilar dos horas para equilibrar el ciclo.",
+      "queryES": "Govee H5074 mini termohigrometro bluetooth",
+      "queryUS": "Govee H5074 mini hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-agua-atrapada-vidrio",
+      "heading": "La física del problema: por qué el agua atrapada asfixia la hoja.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario cerrado sano, la condensación forma microgotas en el vidrio durante las horas frescas y se evapora suavemente cuando sube la luz. Sin embargo, cuando una hoja de Fittonia, helecho o Begonia crece hasta tocar la pared interior, la tensión superficial del agua atrae la lámina foliar y la sella literalmente contra el cristal húmedo.",
+        "Ese contacto permanente crea una película líquida sin circulación de aire. Los estomas de la hoja quedan sumergidos bajo agua estancada durante 24 horas seguidas, impidiendo el intercambio de gases y debilitando las paredes celulares. En apenas dos o tres días, las bacterias oportunistas presentes de forma natural en el ambiente colonizan el tejido reblandecido y lo convierten en una mancha negra mucilaginosa."
+      ],
+      "bullets": [
+        "Especies más vulnerables: Fittonia, Begonia miniatura, Peperomia de hoja blanda y frondes jóvenes de helecho.",
+        "Especies más resistentes: Ficus pumila y Pilea depressa toleran mejor roces puntuales, aunque también conviene podarlas."
+      ]
+    },
+    {
+      "id": "diferenciar-podredumbre-quemadura-solar",
+      "heading": "Cómo distinguir podredumbre bacteriana de una quemadura térmica.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las hojas oscuras junto al vidrio se deben a bacterias. Si la mancha negra o marrón tiene textura seca, crujiente y aparece únicamente en la cara del frasco orientada hacia una ventana soleada o pegada a una bombilla potente, se trata de una quemadura térmica: el vidrio caliente actúa como lupa o plancha sobre el tejido vegetal.",
+        "En cambio, la podredumbre por cristal húmedo es blanda, oscura, casi translúcida al trasluz y suele desprenderse en jirones al intentar despegarla con unas pinzas. Además, avanza rápidamente hacia el peciolo si no se corta a tiempo, pudiendo contagiar el tallo principal de la planta."
+      ],
+      "callout": {
+        "label": "Regla de higiene",
+        "text": "Después de cortar una hoja negra y blanda, limpia las puntas de las tijeras con un algodón impregnado en alcohol de 70° antes de podar otra planta sana del mismo terrario."
+      }
+    },
+    {
+      "id": "poda-preventiva-margen-aire",
+      "heading": "Técnica de poda preventiva: la regla de los 2 a 3 centímetros.",
+      "level": 2,
+      "paragraphs": [
+        "La prevención definitiva consiste en no esperar a que la planta toque el vidrio. Cada seis u ocho semanas, revisa el perímetro interior del terrario. Si ves que un brote de Fittonia o un fronde de helecho está a menos de 2 centímetros de la pared, pódalo justo por encima de un nudo inferior orientado hacia el centro del paisaje.",
+        "Al pinzar la yema terminal, estimulas a la planta a ramificar hacia los lados internos en lugar de estirarse contra el cristal, logrando un follaje más denso y compacto. Si ya hay hojas pegadas pero aún están verdes y firmes, despégalas suavemente con una espátula o pódalas si su ángulo natural vuelve a empujarlas contra la pared."
+      ]
+    },
+    {
+      "id": "reducir-condensacion-excesiva",
+      "heading": "Cómo ajustar la condensación para que el cristal no chorree.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cerrado bien calibrado debe mostrar una ligera neblina en el cristal por la mañana y despejarse al mediodía, nunca tener goterones gruesos resbalando todo el día. Si tu frasco permanece empapado las 24 horas, las hojas cercanas quedarán pegadas por capilaridad con mucha más facilidad.",
+        "Para corregir el exceso de agua, retira la tapa durante 2 a 4 horas en un momento cálido del día y seca el interior del vidrio con papel absorbente limpio enrollado en unas pinzas. Repite la operación al día siguiente si la condensación sigue cubriendo más del 50 % de la superficie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Diseño del paisaje desde el día uno para evitar el contacto con el vidrio.",
+    "paragraphs": [
+      "El 90 % de los problemas de hojas pegadas se evita durante el montaje inicial dejando un 'anillo de seguridad' libre alrededor del perímetro del frasco. Planta las especies de porte medio y alto hacia el centro o ligeramente desplazadas en diagonal, y reserva el borde exterior para musgo bajo o grava vista.",
+      "Recuerda también que las hojas siempre crecen buscando la luz: si tu terrario recibe claridad solo desde un lateral, gira el frasco 90 grados cada semana para que los tallos crezcan rectos hacia arriba en lugar de inclinarse contra la pared iluminada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo cortar solo la punta negra de la hoja o la hoja entera?",
+      "answer": "Corta la hoja entera desde la base de su peciolo. Recortar solo la mitad negra suele dejar una herida húmeda que vuelve a infectarse en el ambiente cerrado del terrario, mientras que retirar la hoja completa sanea la planta al instante."
+    },
+    {
+      "question": "¿Las hojas negras pegadas al cristal contagian a todo el terrario?",
+      "answer": "No suelen matar al ecosistema entero si actúas en los primeros días, pero si dejas varias hojas pudriéndose sobre el musgo, aumentará la carga de hongos y bacterias y el moho blanco se extenderá a los tallos vecinos."
+    },
+    {
+      "question": "¿Pueden los colémbolos comerse las hojas negras pegadas al vidrio?",
+      "answer": "Los colémbolos ayudan a descomponer restos pequeños caídos en el sustrato y consumen esporas de moho, pero no suelen trepar por paredes verticales de vidrio liso para limpiar hojas grandes pegadas en altura. La poda manual con tijeras sigue siendo necesaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

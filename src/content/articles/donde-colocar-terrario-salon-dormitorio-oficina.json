@@ -1,0 +1,187 @@
+{
+  "id": "info-020",
+  "slug": "donde-colocar-terrario-salon-dormitorio-oficina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Dónde Colocar un Terrario en Casa según Ventanas y Corrientes",
+  "metaDescription": "Mapa práctico de ubicación en salón, recibidor, baño y dormitorio evitando radiadores, aires acondicionados y sol directo.",
+  "primaryKeyword": "donde colocar terrario en casa",
+  "secondaryKeywords": [
+    "donde colocar terrario en casa guia",
+    "donde colocar terrario en casa consejos",
+    "donde colocar terrario en casa terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ThermoPro TP49 Mini Higrómetro",
+    "GooingTop LED Clip Grow Light"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "40–90% HR",
+    "lightRequirement": "Luz indirecta brillante",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor sitio para colocar un terrario en casa es una mesa o estantería a entre 1 y 2,5 metros de una ventana luminosa orientada al este o norte, con luz indirecta abundante y temperatura estable entre 18 °C y 25 °C. Evita siempre el alféizar con sol directo —que provoca efecto horno letal en minutos—, la cercanía a radiadores, salidas de aire acondicionado y corrientes frías de puertas exteriores.",
+  "comparisonTable": {
+    "caption": "Evaluación de estancias del hogar para ubicar un terrario cerrado o abierto según luz y estabilidad térmica.",
+    "headers": [
+      "Estancia de la casa",
+      "Nivel de luz habitual",
+      "Estabilidad térmica",
+      "Apto para terrario",
+      "Recomendación clave"
+    ],
+    "rows": [
+      [
+        "Salón (mesa auxiliar / librería)",
+        "Media-alta si hay ventana cerca",
+        "Alta (lejos de radiadores)",
+        "Excelente",
+        "Colocar a 1,5–2 m de ventana sin sol directo"
+      ],
+      [
+        "Oficina o escritorio",
+        "Variable (frecuente luz artificial)",
+        "Alta",
+        "Muy bueno con apoyo LED",
+        "Añadir foco LED 4000K–6000K de 8–10 h"
+      ],
+      [
+        "Dormitorio",
+        "Media-baja (persianas bajadas)",
+        "Muy estable",
+        "Bueno (si hay claridad diaria)",
+        "Elegir especies de sombra como musgos o fitonias"
+      ],
+      [
+        "Baño con ventana",
+        "Media (vidrio translúcido)",
+        "Picos cálidos de ducha",
+        "Bueno para tropicales",
+        "Evitar baños ciegos sin nada de luz"
+      ],
+      [
+        "Recibidor o pasillo interior",
+        "Muy baja",
+        "Corrientes de puerta",
+        "Solo con foco LED dedicado",
+        "Alejar de la corriente directa de la entrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP49 Mini Termohigrómetro Digital",
+      "badge": "Control de Ubicación",
+      "bestFor": "Comprobar temperatura y luz térmica real antes de elegir sitio definitivo",
+      "dimensionsSpec": "5,5 × 6,6 × 1,5 cm · Pantalla LCD compacta",
+      "materialSpec": "Carcasa ABS con soporte de mesa e imán trasero",
+      "ecosystemSpec": "Universal (Exterior junto al terrario o interior en urnas grandes)",
+      "lightOrMoistureSpec": "Rango -50 °C a 70 °C · Precisión ±1 °C",
+      "priceRange": "9 € – 14 € / $9 – $13",
+      "keySpecs": [
+        "Actualización de lectura cada 10 segundos",
+        "Muestra temperatura ambiente y humedad relativa simultánea",
+        "Tamaño miniatura discreto para colocar junto a la base del frasco"
+      ],
+      "pros": [
+        "Detecta picos de calor ocultos junto a ventanas o radiadores",
+        "Pila AAA incluida de larga duración",
+        "Precio muy económico para monitorizar varias habitaciones"
+      ],
+      "cons": [
+        "No tiene registro histórico por app ni alertas en el móvil",
+        "En interiores con humedad >95 % constante conviene dejarlo fuera junto al cristal"
+      ],
+      "analysis": "Muchas veces creemos que un rincón del salón es fresco hasta que el sol de la tarde roza la estantería durante cuarenta minutos y dispara la temperatura dentro del vidrio. Colocar un mini termohigrómetro como el ThermoPro TP49 justo al lado del terrario durante los primeros cuatro días te da datos objetivos en tiempo real. Si ves que la temperatura ambiente en ese punto supera los 27 °C a media tarde o cae por debajo de 15 °C por la noche junto a un ventanal mal aislado, sabrás al instante que necesitas mover el recipiente un metro hacia el interior de la estancia.",
+      "queryES": "ThermoPro TP49 mini termohigrometro digital",
+      "queryUS": "ThermoPro TP49 digital mini hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peligro-del-sol-directo-y-efecto-invernadero",
+      "heading": "La regla de oro: por qué el sol directo destruye un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un sol suave de invierno atravesando el cristal de una ventana puede ser fatal para un terrario cerrado. Las paredes de vidrio dejan entrar la radiación solar pero retienen el calor en el interior, elevando la temperatura interna entre 10 °C y 15 °C por encima de la habitación en menos de media hora. A más de 32 °C, las hojas tiernas de helechos y musgos literalmente se cuecen.",
+        "La única excepción parcial son los terrarios abiertos de boca muy ancha con suculentas y cactus, que agradecen dos o tres horas de sol suave de mañana (orientación este) siempre que el aire circule con libertad por la abertura superior."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la mano",
+        "text": "Coloca la mano donde quieres poner el terrario a distintas horas del día. Si ves una sombra nítida y recortada proyectada sobre la mesa, ahí da sol directo y no es apto para terrarios cerrados."
+      }
+    },
+    {
+      "id": "salon-y-comedor-distancias-ideales",
+      "heading": "En el salón: distancias seguras respecto a ventanas y radiadores.",
+      "level": 2,
+      "paragraphs": [
+        "El salón suele ser la estancia más agradecida porque combina ventanas amplias con temperaturas estables durante todo el año. La ubicación óptima es una mesa auxiliar, aparador o estantería situada en ángulo perpendicular a la ventana o frente a ella a una distancia de 1,5 a 2,5 metros, donde llegue claridad uniforme sin rayos directos.",
+        "Vigila dos trampas clásicas de los salones modernos: las estanterías colocadas justo encima de un radiador de calefacción y los muebles bajo el chorro de un split de aire acondicionado. El calor ascendente del radiador reseca los terrarios abiertos y provoca condensación excesiva desigual en el lado del vidrio que recibe el foco térmico, favoreciendo hongos."
+      ],
+      "bullets": [
+        "Mantén al menos 1,2 metros de separación respecto a radiadores, estufas o chimeneas.",
+        "Gira el terrario un cuarto de vuelta cada dos semanas para que las plantas crezcan rectas.",
+        "En ventanas orientadas al sur o al oeste, filtra la luz con un visillo blanco translúcido."
+      ]
+    },
+    {
+      "id": "dormitorio-y-oficina-con-poca-luz",
+      "heading": "Dormitorio y oficina: cómo compensar la falta de claridad natural.",
+      "level": 2,
+      "paragraphs": [
+        "En dormitorios es habitual bajar persianas durante el día o tener cortinas gruesas, lo que deja a las plantas en penumbra prolongada. Un terrario cerrado con musgo y fitonias aguanta mejor que una suculenta, pero si recibe menos de 6 horas de claridad indirecta real acabará estirando sus tallos (etiolación) y perdiendo color.",
+        "En oficinas o escritorios interiores alejados de ventanas, la luz fluorescente o LED del techo casi nunca aporta intensidad suficiente a nivel de mesa. La solución más limpia y fiable es instalar un pequeño foco LED de pinza o aro (4000K–6000K) a unos 25 centímetros sobre el recipiente con un temporizador de 8 a 10 horas diarias."
+      ]
+    },
+    {
+      "id": "bano-recibidor-y-corrientes-de-aire",
+      "heading": "Baños y recibidores: cuándo funcionan y cuándo evitarlos.",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que el cuarto de baño es ideal para terrarios tropicales por el vapor de la ducha. Si el baño tiene una ventana con buena luz natural, un terrario abierto o semiabierto con helechos puede prosperar muy bien; pero si es un baño interior sin ventana, las plantas morirán por falta de luz en pocas semanas sin importar cuánta humedad haya en el ambiente.",
+        "Por su parte, los recibidores y pasillos suelen ser zonas oscuras sometidas a corrientes bruscas cada vez que se abre la puerta de la calle en invierno. Si quieres lucir un terrario en la entrada de casa, asegúrate de que sea un modelo cerrado con tapa —que amortigua los cambios de aire— e ilumínalo con un foco LED dedicado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evaluar cualquier rincón de tu casa en dos minutos.",
+    "paragraphs": [
+      "Antes de decidir la ubicación definitiva, observa el recorrido del sol durante un fin de semana completo: un lugar que parece sombreado en invierno puede recibir sol intenso en verano cuando cambia el ángulo solar.",
+      "Apóyate en un mini termohigrómetro económico para verificar que la zona no sufre picos de calor ni descensos nocturnos bruscos, y no dudes en añadir iluminación LED de apoyo si el rincón elegido es decorativo pero oscuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo tener un terrario en una habitación sin ventanas?",
+      "answer": "Sí, pero únicamente si instalas una lámpara LED de espectro completo (4000K–6000K) conectada a un temporizador durante 8 a 10 horas al día. Sin luz natural ni apoyo LED específico, ninguna planta sobrevivirá."
+    },
+    {
+      "question": "¿Es malo colocar un terrario cerca del ordenador o la televisión?",
+      "answer": "No afecta en absoluto siempre que el recipiente no reciba aire caliente directo de la rejilla de ventilación de un ordenador potente o un televisor muy pegado. Deja al menos 20–30 cm de separación respecto a salidas de calor."
+    },
+    {
+      "question": "¿Por qué mi terrario condensa solo en la cara que da a la ventana?",
+      "answer": "Es completamente normal: la cara orientada hacia el vidrio frío de la ventana se enfría ligeramente más que el resto del frasco, haciendo que la humedad interior condense justo en ese lado. Si el exceso molesta, aléjalo un poco de la ventana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

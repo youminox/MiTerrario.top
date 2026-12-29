@@ -1,0 +1,228 @@
+{
+  "id": "info-045",
+  "slug": "ph-sustrato-ideal-helechos-fittonias-musgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Qué pH de Sustrato Necesitan Helechos, Fittonias y Musgos en Terrario",
+  "metaDescription": "Rango óptimo ligeramente ácido (5.5–6.5), cómo evitar que rocas calcáreas alcalinicen el medio y tabla por especies.",
+  "primaryKeyword": "ph sustrato ideal terrario plantas tropicales",
+  "secondaryKeywords": [
+    "ph sustrato ideal terrario plantas tropicales guia",
+    "ph sustrato ideal terrario plantas tropicales consejos",
+    "ph sustrato ideal terrario plantas tropicales terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–92% HR",
+    "lightRequirement": "Luz indirecta media (LED 5000K–6500K)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pH sustrato ideal terrario plantas tropicales como helechos, fittonias y musgos se sitúa entre 5.5 y 6.5 (ligeramente ácido). Este rango maximiza la absorción de hierro, manganeso y fósforo en un volumen de tierra reducido sin drenaje exterior. Si el sustrato sube por encima de 7.0 por el uso de agua dura o rocas calcáreas, aparecen clorosis férrica, puntas quemadas y regresión rápida del tapiz de musgo.",
+  "comparisonTable": {
+    "caption": "Rango de pH óptimo y tolerancia química por especie habitual de terrario cerrado.",
+    "headers": [
+      "Especie o grupo",
+      "pH óptimo",
+      "Límite tolerable",
+      "Síntoma si sube de pH 7.2",
+      "Sustrato base recomendado"
+    ],
+    "rows": [
+      [
+        "Fittonia albivenis (Planta mosaico)",
+        "5.8 – 6.5",
+        "5.3 – 6.8",
+        "Hojas nuevas amarillentas con nervios verdes",
+        "Fibra de coco tamponada + humus + perlita"
+      ],
+      [
+        "Nephrolepis / Adiantum (Helechos)",
+        "5.5 – 6.2",
+        "5.0 – 6.6",
+        "Frentes pálidos y necrosis en los bordes",
+        "Turba rubia o pino compostado + sphagnum"
+      ],
+      [
+        "Leucobryum glaucum (Musgo cojín)",
+        "4.8 – 5.8",
+        "4.5 – 6.2",
+        "Pardeamiento basal y parada de crecimiento",
+        "Capa fina de sphagnum sobre turba ácida"
+      ],
+      [
+        "Ficus pumila (Ficus rastrero)",
+        "5.8 – 6.6",
+        "5.5 – 7.0",
+        "Pérdida de vigor y hojas pequeñas opacas",
+        "Mezcla ABG aireada con corteza de pino"
+      ],
+      [
+        "Peperomia caperata / rotundifolia",
+        "6.0 – 6.5",
+        "5.6 – 6.8",
+        "Bloqueo de micronutrientes y tallos débiles",
+        "Coco lavado + carbón + piedra pómez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Besgrow Spagmoss AAA Musgo Sphagnum de Nueva Zelanda",
+      "badge": "Regulador Natural de Acidez",
+      "bestFor": "Acidificar suavemente capas superiores y sostener musgos y helechos sin compactación.",
+      "dimensionsSpec": "Bloque prensado 100 g · Rinde 8 L hidratado",
+      "materialSpec": "100% Sphagnum cristatum limpio sin aditivos",
+      "ecosystemSpec": "Cerrado tropical y wabi-kusa",
+      "lightOrMoistureSpec": "pH natural 4.8–5.5 · Retención 20x su peso",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "pH naturalmente ácido entre 4.8 y 5.5 sin fertilizantes añadidos",
+        "Fibras largas libres de ramitas y sales disueltas",
+        "Estable estructuralmente durante más de 2 años en ambiente húmedo",
+        "Ideal como capa separadora o mezcla parcial al 20%"
+      ],
+      "pros": [
+        "Estabiliza la acidez del microecosistema frente a riegos puntuales",
+        "No libera taninos oscuros en exceso ni pudre raíces finas",
+        "Favorece la fijación biológica de esporas y rizoides de musgo"
+      ],
+      "cons": [
+        "Precio por litro superior al de la turba rubia estándar",
+        "Requiere hidratación previa con agua destilada o de lluvia"
+      ],
+      "analysis": "Cuando un terrario cerrado comienza a mostrar signos de alcalinización progresiva, incorporar un 15% a 20% de Besgrow Spagmoss picado en la mezcla de plantación o colocar una fina cama bajo el musgo tapizante actúa como tampón ácido natural. A diferencia de los sustratos universales enriquecidos con caliza dolomítica, este musgo neozelandés mantiene un pH cercano a 5.2 de forma constante y presenta una conductividad eléctrica prácticamente nula.",
+      "queryES": "Besgrow Spagmoss musgo sphagnum Nueva Zelanda",
+      "queryUS": "Besgrow Spagmoss New Zealand Sphagnum Moss"
+    },
+    {
+      "name": "Sybasoil Mezcla de Sustrato para Terrarios",
+      "badge": "Mezcla Lista Equilibrada",
+      "bestFor": "Montajes rápidos de fittonias, helechos y peperomias con pH calibrado de fábrica.",
+      "dimensionsSpec": "Bolsa 3 L / 5 L con cierre hermético",
+      "materialSpec": "Fibra de coco tamponada, corteza de pino, carbón y pómez",
+      "ecosystemSpec": "Cerrado tropical de humedad alta",
+      "lightOrMoistureSpec": "pH calibrado 5.8–6.3 · Aireación alta",
+      "priceRange": "15 € – 22 € / $18 – $25",
+      "keySpecs": [
+        "Ingredientes orgánicos libres de turba y sales marinas residuales",
+        "Corteza de pino compostada que aporta acidez sostenida",
+        "Incluye carbón activo granulado para adsorber compuestos fenólicos",
+        "Granulometría media diseñada para evitar encharcamientos"
+      ],
+      "pros": [
+        "Listo para usar sin necesidad de lavar ni tamponar la fibra de coco",
+        "Mantiene el pH estable en la franja 5.8–6.3 durante meses",
+        "Evita la compactación anaeróbica típica de la tierra de maceta"
+      ],
+      "cons": [
+        "No incluye grava de drenaje para el fondo del frasco",
+        "Algo grueso para plantas de raíz capilar extremadamente fina"
+      ],
+      "analysis": "Para quienes prefieren evitar el cálculo y lavado de ingredientes por separado, Sybasoil ofrece una formulación calibrada específicamente para recipientes sin agujero de drenaje. Su combinación de fibra de coco prelavada y corteza de pino mantiene el entorno radicular en torno a pH 6.0, permitiendo que helechos delicados como Adiantum y tapizantes como Ficus pumila absorban hierro de manera eficiente sin riesgo de quemaduras por exceso de fertilizantes.",
+      "queryES": "Sybasoil sustrato terrario tropical",
+      "queryUS": "ABG mix terrarium substrate tropical plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-ph-en-recipiente-cerrado",
+      "heading": "Por qué el pH es más crítico en un terrario que en una maceta.",
+      "level": 2,
+      "paragraphs": [
+        "En una maceta tradicional con orificio de drenaje, cada riego abundante arrastra parte de las sales minerales y reequilibra parcialmente la química del sustrato. En un terrario de vidrio cerrado, en cambio, todo lo que introduces permanece dentro del ciclo interno de evaporación y condensación durante años. No existe lavado por escorrentía, de modo que cualquier desequilibrio químico se acumula de forma silenciosa.",
+        "Las plantas tropicales de sotobosque —como helechos, fittonias, begonias miniatura y musgos briófitos— evolucionaron sobre mantillos forestales ricos en hojarasca ácida y agua de lluvia blanda. Cuando el sustrato supera el umbral de pH 7.0, metales esenciales como el hierro y el manganeso precipitan en formas insolubles que las raíces no pueden asimilar, aunque estén presentes en la mezcla."
+      ],
+      "bullets": [
+        "Entre pH 5.5 y 6.5 todos los macronutrientes y micronutrientes clave permanecen biodisponibles.",
+        "Por debajo de pH 4.8 pueden solubilizarse cantidades excesivas de aluminio y frenar la actividad bacteriana benéfica.",
+        "Por encima de pH 7.2 los helechos desarrollan clorosis férrica en menos de tres semanas."
+      ]
+    },
+    {
+      "id": "enemigos-ocultos-que-alcalinizan-sustrato",
+      "heading": "Tres errores frecuentes que disparan el pH por encima de 7.0.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso partiendo de una mezcla comercial equilibrada, muchos terrarios pierden vitalidad al tercer mes por elementos externos introducidos en el montaje. El culpable número uno es el agua del grifo en zonas de dureza media o alta: el carbonato cálcico disuelto no se evapora cuando el agua condensa en el cristal, sino que queda retenido en el sustrato tras cada reposición.",
+        "El segundo factor habitual reside en el paisajismo mineral. Piedras muy populares en acuariofilia, como la roca Seiryu, las piedras calizas blancas o las conchas decorativas, liberan lentamente carbonatos al entrar en contacto con agua ligeramente ácida y humedad constante. Si deseas usar piedra natural junto a musgos acidófilos, conviene optar por materiales inertes como pizarra, basalto, lava volcánica o roca dragón (Ohko)."
+      ],
+      "callout": {
+        "label": "Prueba rápida del vinagre",
+        "text": "Antes de colocar cualquier piedra desconocida en un terrario tropical, vierte unas gotas de vinagre blanco o ácido cítrico sobre su superficie. Si burbujea o hace efervescencia, contiene carbonato cálcico y elevará el pH de tu sustrato con el tiempo."
+      }
+    },
+    {
+      "id": "ingredientes-que-acidifican-y-tamponan",
+      "heading": "Ingredientes seguros para mantener la acidez estable a largo plazo.",
+      "level": 2,
+      "paragraphs": [
+        "Construir una receta tipo ABG (Atlanta Botanical Garden) es la estrategia más fiable para sostener un pH entre 5.6 y 6.2 sin correcciones químicas artificiales. La corteza de pino finamente triturada y el musgo sphagnum de fibra larga liberan ácidos húmicos suaves a medida que maduran, contrarrestando la tendencia natural de ciertos minerales a subir el pH.",
+        "Conviene prestar especial atención a la fibra de coco económica en bloque. Si procede de plantaciones costeras y no ha sido tamponada y lavada con agua dulce, puede arrastrar cloruro de sodio y presentar un pH errático. Aclararla dos veces con agua destilada antes de mezclarla garantiza una base limpia."
+      ],
+      "bullets": [
+        "Corteza de pino (20–30%): acidifica de forma progresiva y aporta estructura aérea.",
+        "Musgo sphagnum picado (15–20%): retiene humedad limpia con pH en torno a 5.2.",
+        "Fibra de coco tamponada (25–30%): base neutra-ácida (5.8–6.4) que no se compacta.",
+        "Carbón activado vegetal (10%): adsorbe subproductos ácidos excesivos y evita malos olores."
+      ]
+    },
+    {
+      "id": "como-medir-y-corregir-ph-sin-desmontar",
+      "heading": "Cómo medir y corregir el pH sin desmontar todo el frasco.",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar el pH real del medio no basta con clavar un medidor analógico barato de dos varillas en seco, ya que ofrecen lecturas muy imprecisas en sustratos porosos con corteza. El método fiable consiste en tomar una cucharadita de sustrato de la zona media, mezclarla en un vasito con dos cucharadas de agua destilada, remover durante un minuto, dejar decantar diez minutos y medir el líquido sobrenadante con tiras reactivas de rango estrecho (4.5–8.0) o un pH-metro digital calibrado.",
+        "Si detectas una subida hasta 7.2 o superior, nunca añadas vinagre ni zumo de limón al terrario, pues provocarías fermentaciones y moho blanco en cuestión de días. Sustituye todos los riegos futuros por agua destilada o de ósmosis, retira cualquier piedra calcárea visible e incorpora una fina capa superficial de musgo sphagnum hidratado alrededor de los helechos y las fittonias."
+      ]
+    },
+    {
+      "id": "agua-de-riego-y-microbiologia",
+      "heading": "El papel del agua de ósmosis y la microfauna en la estabilidad química.",
+      "level": 2,
+      "paragraphs": [
+        "El agua destilada, de ósmosis inversa o de lluvia filtrada carece de bicarbonatos tamponantes, lo que permite que el sustrato conserve su pH natural sin interferencias minerales. Además, evita las antiestéticas marcas blancas de cal en las paredes internas del vidrio y sobre el follaje aterciopelado de las plantas.",
+        "Por su parte, los colémbolos (pequeños artrópodos detritívoros habituales en terrarios bioactivos) reciclan restos vegetales y evitan acumulaciones de materia en descomposición anaeróbica, un proceso que de lo contrario acidificaría en exceso el fondo del drenaje y generaría gases sulfurosos perjudiciales para las raíces."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar sustrato o componentes para ajustar el pH.",
+    "paragraphs": [
+      "Al adquirir sustratos comerciales o materias primas para tu terrario, revisa siempre la etiqueta en busca de la conductividad eléctrica y el pH declarado. Descarta las tierras universales para geranios o plantas de balcón, ya que suelen incorporar caliza para neutralizar la turba hasta pH 6.8–7.2 y fertilizantes de liberación lenta que queman los musgos al primer mes.",
+      "Si montas un ecosistema específico de musgos cojín y helechos miniatura, prioriza mezclas sin abonos químicos basados en corteza de pino fina, sphagnum de fibra larga y perlita o piedra pómez. Mantener el control desde el primer día con agua blanda y rocas inertes te ahorrará tener que rehacer el paisaje por clorosis."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tierra de jardín o sustrato universal en un terrario de helechos?",
+      "answer": "No es recomendable. La tierra universal suele incluir fertilizantes minerales que queman los musgos y caliza añadida que eleva el pH cerca de 7.0. Además, carece de la aireación necesaria en un recipiente sin drenaje y tiende a compactarse y generar hongos patógenos."
+    },
+    {
+      "question": "¿El carbón activado cambia el pH del sustrato del terrario?",
+      "answer": "El carbón activado vegetal de calidad para horticultura o acuariofilia es prácticamente neutro o muy ligeramente alcalino tras el primer aclarado, pero en una proporción del 5% al 10% no altera de forma significativa el pH ácido de la mezcla ABG si se lava antes con agua blanda."
+    },
+    {
+      "question": "¿Qué hago si mi musgo se vuelve marrón por la base?",
+      "answer": "Primero comprueba si estás pulverizando con agua dura del grifo, ya que el exceso de calcio quema los rizoides del musgo y sube el pH superficial. Cambia a agua destilada, recorta las partes necrosadas y verifica que no haya rocas calcáreas en contacto directo con el tapiz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

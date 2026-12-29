@@ -1,0 +1,239 @@
+{
+  "id": "tx-006",
+  "slug": "biorb-air-30-analisis-compacto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "terrarios-de-vidrio",
+  "title": "biOrb AIR 30: Análisis del Terrario Automatizado de Escritorio",
+  "metaDescription": "Evaluamos el biOrb AIR 30 de 30 litros: microclima automático, iluminación LED programable, nivel de ruido y para quién compensa frente al AIR 60.",
+  "primaryKeyword": "biorb air 30 terrario analisis",
+  "secondaryKeywords": [
+    "biorb air 30 terrario analisis amazon",
+    "biorb air 30 terrario analisis precio",
+    "biorb air 30 terrario analisis opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "biOrb AIR 30",
+    "biOrb AIR 60",
+    "Hiro Aquatics Base Bambú LED"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical Automatizado",
+    "humidityRange": "75% – 90% HR controlada",
+    "lightRequirement": "LED 6000K integrado (ciclo 24h)",
+    "difficulty": "Principiante / Sin mantenimiento diario"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "11 min de lectura",
+  "wordCount": 2262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El biOrb AIR 30 concentra toda la automatización climática del sistema AIR en una esfera compacta de 30 litros pensada para escritorios, mesillas y estanterías de 40 cm de fondo. Su matriz LED de 6000K, el nebulizador ultrasónico y el ventilador con filtro de carbón activo mantienen estables helechos, musgos y mini orquídeas sin luz natural ni riegos semanales. Compensa frente al AIR 60 si buscas formato compacto y menor precio, aunque su altura interior limita plantas de porte alto.",
+  "comparisonTable": {
+    "caption": "Comparativa del biOrb AIR 30 frente a sus dos alternativas directas en terrarios con luz o automatización.",
+    "headers": [
+      "Modelo",
+      "Capacidad y Huella",
+      "Iluminación",
+      "Control de Humedad",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "biOrb AIR 30 (Analizado)",
+        "30 L · Ø 40 × 46,5 cm",
+        "LED 6000K ciclo 24h integrado",
+        "Nebulizador ultrasónico + ventilador",
+        "280 € – 340 € / $310 – $370"
+      ],
+      [
+        "biOrb AIR 60",
+        "60 L · Ø 51,5 × 57,5 cm",
+        "LED 6000K de mayor potencia",
+        "Nebulizador ultrasónico + ventilador",
+        "430 € – 490 € / $470 – $540"
+      ],
+      [
+        "Hiro Aquatics Base Bambú LED",
+        "~4–6 L · Ø 20 × 32 cm (según versión)",
+        "LED 10W 6000K en brazo de bambú",
+        "Manual (tapa acrílica giratoria)",
+        "65 € – 95 € / $70 – $105"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "biOrb AIR 30",
+      "badge": "Modelo Analizado",
+      "bestFor": "Escritorios, despachos interiores sin ventana directa y coleccionistas de mini orquídeas o musgos",
+      "dimensionsSpec": "40 cm diámetro × 46,5 cm altura · 30 litros",
+      "materialSpec": "Esfera de acrílico óptico transparente + base técnica sellada",
+      "ecosystemSpec": "Cerrado tropical automatizado (sustrato capilar de fibra de coco)",
+      "lightOrMoistureSpec": "Humedad 75–90% HR regulada · LED 6000K programable",
+      "priceRange": "280 € – 340 € / $310 – $370",
+      "keySpecs": [
+        "Ciclo solar automático de 24 horas con fase progresiva de amanecer, mediodía y anochecer",
+        "Humidificador ultrasónico oculto en la base con depósito de agua purificada",
+        "Ventilador silencioso de recirculación con cartucho reemplazable de carbón activo",
+        "Tapón superior magnético extraíble para acceso cómodo al interior"
+      ],
+      "pros": [
+        "Cabe en estanterías y mesas de trabajo donde el AIR 60 resulta demasiado voluminoso",
+        "Permite cultivar plantas tropicales exigentes en habitaciones oscuras o interiores",
+        "Consumo eléctrico muy bajo (24V) y funcionamiento discreto apto para dormitorios"
+      ],
+      "cons": [
+        "La esfera es de acrílico, susceptible a microarañazos si se limpia con papel seco",
+        "Menor altura útil que el AIR 60 para troncos verticales o helechos grandes"
+      ],
+      "analysis": "El biOrb AIR 30 resuelve el principal obstáculo del biOrb AIR 60 original: su tamaño. Con 40 cm de diámetro frente a los 51,5 cm de su hermano mayor, pasa de requerir una mesa auxiliar dedicada a encajar con naturalidad sobre un escritorio estándar o una cómoda de salón. A nivel técnico no recorta en lo esencial: mantiene la bandeja capilar inferior que absorbe agua desde la reserva inferior, el bloque de fibra de coco esterilizada que evita compactaciones y la cúpula de acrílico con seis LED blancos de alto índice de reproducción cromática. Durante las primeras semanas de funcionamiento, el sensor higrómetro activa ráfagas breves de niebla fina que cubren el musgo sin encharcar las hojas, mientras el ventilador de 24V mueve suavemente la columna de aire cada pocos minutos para impedir que aparezca botritis o moho blanco. Su único peaje frente a modelos pasivos de vidrio es el coste de adquisición y la necesidad de usar exclusivamente agua destilada o de ósmosis para no obstruir la membrana ultrasónica con cal.",
+      "queryES": "biOrb AIR 30 terrario automatizado",
+      "queryUS": "biOrb AIR 30 automated terrarium"
+    },
+    {
+      "name": "biOrb AIR 60",
+      "badge": "Alternativa Gran Formato",
+      "bestFor": "Salones amplios, paisajes verticales con raíces grandes y colecciones de bromelias miniatura",
+      "dimensionsSpec": "51,5 cm diámetro × 57,5 cm altura · 60 litros",
+      "materialSpec": "Esfera de acrílico óptico + base técnica de mayor capacidad",
+      "ecosystemSpec": "Cerrado tropical automatizado de gran volumen",
+      "lightOrMoistureSpec": "Humedad 75–90% HR regulada · Matriz LED 6000K",
+      "priceRange": "430 € – 490 € / $470 – $540",
+      "keySpecs": [
+        "Doble volumen interior útil (60 L) para composiciones con desniveles altos",
+        "Depósito de agua ampliado con mayor autonomía entre rellenos",
+        "Misma tecnología de microclima automático con ventilación filtrada",
+        "Disponible en acabados blanco, negro o gris según decoración"
+      ],
+      "pros": [
+        "Espacio holgado para que helechos y begonias crezcan durante años sin podas constantes",
+        "Mayor inercia térmica y estabilidad ambiental por su volumen de aire"
+      ],
+      "cons": [
+        "Requiere un mueble ancho (>55 cm) capaz de soportar más de 25 kg montado",
+        "Precio entre 140 € y 160 € superior al modelo de 30 litros"
+      ],
+      "analysis": "Si dudas entre el biOrb AIR 30 y el biOrb AIR 60, la diferencia real no está en la electrónica —ambos regulan luz, aire y humedad con la misma lógica—, sino en la escala botánica que permiten. El AIR 60 duplica el volumen interior y gana 11 centímetros clave de altura, lo que marca la diferencia cuando quieres introducir un tronco ramificado cubierto de musgo de Java o cultivar especies que desarrollan hojas de 12 a 15 cm como Begonia amphioxus o Phalaenopsis miniatura. Además, su diámetro de 51,5 cm ofrece una boca superior más generosa para trabajar con las manos dentro. Eso sí, ocupa casi el doble de superficie visual y exige una inversión notablemente mayor. Solo merece la pena dar el salto al 60 si cuentas con un rincón despejado en el salón y planeas un paisaje complejo; para mesas de trabajo o estanterías, el AIR 30 sigue siendo más proporcionado.",
+      "queryES": "biOrb AIR 60 terrario",
+      "queryUS": "biOrb AIR 60 terrarium"
+    },
+    {
+      "name": "Hiro Aquatics Base Bambú LED",
+      "badge": "Alternativa Económica con LED",
+      "bestFor": "Quienes buscan iluminación LED dedicada para wabi-kusa o musgos sin pagar por nebulización automática",
+      "dimensionsSpec": "20 × 20 × 32 cm aprox. · Recipiente de vidrio borosilicato",
+      "materialSpec": "Vidrio borosilicato + base de bambú y foco LED articulado",
+      "ecosystemSpec": "Cerrado o semicerrado manual con luz LED integrada",
+      "lightOrMoistureSpec": "LED 10W 6000K · Humedad manual por tapa giratoria",
+      "priceRange": "65 € – 95 € / $70 – $105",
+      "keySpecs": [
+        "Foco LED de 10W y 6000K montado sobre brazo de bambú natural",
+        "Recipiente de vidrio borosilicato transparente sin distorsiones ópticas",
+        "Tapa acrílica superior con ranura giratoria para regular la ventilación",
+        "Alimentación USB de bajo consumo compatible con temporizadores externos"
+      ],
+      "pros": [
+        "Cuesta menos de la tercera parte que el biOrb AIR 30",
+        "Vidrio borosilicato auténtico, más resistente a rayaduras que el acrílico"
+      ],
+      "cons": [
+        "No incluye nebulizador ni ventilador; la humedad se ajusta a mano pulverizando",
+        "Capacidad muy inferior (4–6 L), pensada para 2 o 3 plantas pequeñas como máximo"
+      ],
+      "analysis": "Para quienes desean un terrario iluminado sobre el escritorio sin acercarse a los 300 euros del biOrb AIR 30, el conjunto de Hiro Aquatics con base de bambú es una alternativa muy sensata. Sustituye el acrílico por vidrio borosilicato de alta claridad e integra un foco LED de 10W y 6000K capaz de mantener compactos musgos, Bucephalandra emersa y fitonias en rincones sin ventana. Su tapa superior incorpora un dial giratorio que permite abrir o cerrar la salida de vapor según la condensación observada. Evidentemente, aquí no hay sensores ni depósito automático de agua: deberás conectar un enchufe temporizador sencillo para automatizar las 8 horas de luz y pulverizar manualmente cada dos o tres semanas. Si disfrutas de ese pequeño ritual de cuidado y te basta un formato compacto de sobremesa, cumple con nota por menos de cien euros.",
+      "queryES": "Hiro Aquatics terrario LED base bambu",
+      "queryUS": "Hiro Aquatics bamboo LED terrarium jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-materiales-biorb-air-30",
+      "heading": "Diseño, dimensiones y calidad constructiva del biOrb AIR 30.",
+      "level": 2,
+      "paragraphs": [
+        "El biOrb AIR 30 adopta una geometría esférica de 40 cm de diámetro por 46,5 cm de altura, apoyada sobre un pedestal circular que oculta toda la electrónica, el depósito de agua y el conducto de ventilación. A diferencia de los terrarios artesanales de cristal soldado, la cúpula está fabricada en acrílico óptico moldeado de una sola pieza. Este material pesa mucho menos que el vidrio equivalente, resiste golpes accidentales sin astillarse y conserva mejor la temperatura interna frente a corrientes frías de aire acondicionado.",
+        "La contrapartida del acrílico es su dureza superficial: no admite cuchillas metálicas ni paños ásperos. Para retirar algas verdes o restos de savia en la cara interior hay que usar exclusivamente gamuzas de microfibra húmedas o las toallitas específicas de la marca. En la parte superior, una tapa circular se acopla al módulo LED, dejando una abertura suficiente para plantar con pinzas o podar sin desmontar la esfera."
+      ],
+      "callout": {
+        "label": "Detalle técnico clave",
+        "text": "Antes de colocar el biOrb AIR 30 sobre madera natural sin barnizar, comprueba que la superficie esté nivelada: la bomba capilar y el sensor de nivel funcionan de forma óptima únicamente sobre plano horizontal."
+      }
+    },
+    {
+      "id": "sistema-iluminacion-nebulizacion-ventilacion",
+      "heading": "Cómo funcionan su luz LED, el nebulizador y la ventilación filtrada.",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del biOrb AIR 30 reside en la sincronización de tres subsistemas. En primer lugar, su anillo superior de seis diodos LED de 6000K reproduce un ciclo completo de 24 horas: arranca con un encendido gradual de 15 minutos al amanecer, mantiene intensidad plena durante la fase diurna para activar la fotosíntesis y atenúa la luz progresivamente al caer la tarde. No requiere programadores externos ni aplicaciones móviles complejas; basta con enchufarlo a la hora en que desees iniciar la mañana biológica del terrario.",
+        "En segundo lugar, un transductor ultrasónico alojado en la base libera pulsos de niebla ultrafina cuando la humedad relativa desciende del rango objetivo, manteniendo el ambiente entre el 75% y el 90%. Por último, un microventilador impulsa aire a través de un cartucho de carbón activo que elimina olores a tierra húmeda y evita bolsas de aire estancado, reduciendo drásticamente la aparición de hongos filamentosos sobre las hojas."
+      ],
+      "bullets": [
+        "Ciclo lumínico: 24 horas automáticas con simulación progresiva de salida y puesta de sol.",
+        "Humidificación: niebla ultrasónica activada por sensor + mecha capilar en la bandeja inferior.",
+        "Filtración de aire: flujo suave continuo/periódico con cartucho de carbón reemplazable cada 3–6 meses."
+      ]
+    },
+    {
+      "id": "nivel-ruido-consumo-mantenimiento",
+      "heading": "Nivel de ruido real, consumo eléctrico y mantenimiento mensual.",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual antes de colocar el biOrb AIR 30 en un despacho o dormitorio es el ruido del ventilador y del nebulizador. En funcionamiento normal, el flujo de aire emite un susurro muy tenue (por debajo de 25 dBA a medio metro), prácticamente imperceptible durante el día y comparable al zumbido lejano de un ordenador portátil en reposo. Cuando se activa la niebla ultrasónica durante unos segundos, se escucha un leve burbujeo húmedo que cesa enseguida.",
+        "El mantenimiento real se reduce a tres tareas muy concretas: rellenar el depósito inferior cada 2 o 3 semanas usando exclusivamente agua destilada o de ósmosis inversa (el agua dura calcifica la membrana en semanas), sustituir el filtro de carbón activo cada trimestre y recortar las especies de crecimiento más rápido —como Ficus pumila o Fittonia— para que no bloqueen el cono de luz superior."
+      ]
+    },
+    {
+      "id": "plantas-ideales-y-que-evitar",
+      "heading": "Qué plantas prosperan mejor en el biOrb AIR 30 y cuáles evitar.",
+      "level": 2,
+      "paragraphs": [
+        "Al tratarse de un ecosistema cerrado de humedad alta constante y sustrato capilar húmedo, el biOrb AIR 30 brilla con especies epífitas y de sotobosque tropical de porte compacto. Musgos almohadilla, Selaginella kraussiana, Fittonia mini, Peperomia emarginella, Marcgravia sintenisii y helechos enanos encuentran aquí condiciones casi idénticas a la selva nubosa. También funciona de forma notable con orquídeas miniatura montadas sobre corteza de alcornoque, siempre que sus raíces no queden enterradas directamente en fibra empapada.",
+        "Por el contrario, debes descartar por completo suculentas, cactus, crasas, plantas carnívoras de turbera fría que necesiten reposo invernal (como Dionaea o Sarracenia) y especies de porte alto que superen los 25 cm en pocos meses."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-biorb-air-30",
+      "heading": "Veredicto: cuándo compensa comprar el biOrb AIR 30 frente a otras opciones.",
+      "level": 2,
+      "paragraphs": [
+        "El biOrb AIR 30 no es un recipiente económico para probar si te gustan los terrarios; para eso existen tarros herméticos de veinte euros. Es una pequeña cámara climática doméstica pensada para quien valora el diseño limpio, quiere tener un fragmento de selva viva en una habitación interior sin luz solar directa o cultiva miniaturas botánicas sensibles que sufren con el aire seco de la calefacción.",
+        "Frente al biOrb AIR 60, el modelo de 30 litros es la compra más racional para la mayoría de pisos actuales: ocupa menos, cuesta bastante menos y ofrece exactamente la misma automatización de luz, niebla y aire filtrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves antes de instalar tu biOrb AIR 30 en casa.",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra, mide el fondo útil del mueble donde lo vas a ubicar: aunque la base es más estrecha, la esfera alcanza 40 cm de diámetro y conviene dejar al menos 5 cm libres por detrás para el cable de alimentación y la toma de aire. Evita situarlo junto a radiadores o recibiendo sol directo de tarde, ya que el acrílico cerrado acumularía calor por encima de los 30 °C pese a la ventilación.",
+      "Prepara también un bidón de agua destilada de 5 litros desde el primer día. El kit suele incluir el sustrato de coco tratado y la mecha capilar, pero el agua purificada es el consumible que garantizará que la placa nebulizadora siga generando niebla fina durante años sin averías por cal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto consume de electricidad el biOrb AIR 30 al mes?",
+      "answer": "Funciona a bajo voltaje (24V) con un consumo medio muy reducido, en torno a 10–15 W cuando la iluminación LED está al máximo y menos de 2 W en fase nocturna. En uso continuo supone apenas entre 1,5 y 3 euros mensuales en la factura eléctrica según la tarifa."
+    },
+    {
+      "question": "¿Se puede apagar la luz del biOrb AIR 30 por la noche?",
+      "answer": "No hace falta hacerlo manualmente: el propio sistema incorpora un ciclo automático de 24 horas que atenúa y apaga los LED durante la noche. Solo debes conectarlo por primera vez a la hora exacta en que quieras que comience el amanecer cada día."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el biOrb AIR 30 y el biOrb AIR 60?",
+      "answer": "Ambos comparten la misma tecnología de iluminación LED 6000K, nebulización ultrasónica y ventilación con carbón activo. La diferencia está en el tamaño: el AIR 30 mide 40 × 46,5 cm (30 litros) y encaja en escritorios, mientras que el AIR 60 alcanza 51,5 × 57,5 cm (60 litros) para paisajes más altos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

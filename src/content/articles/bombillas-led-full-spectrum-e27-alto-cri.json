@@ -1,0 +1,268 @@
+{
+  "id": "tx-085",
+  "slug": "bombillas-led-full-spectrum-e27-alto-cri",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "iluminacion-led",
+  "title": "Mejores Bombillas LED E27 de Espectro Completo (Alto CRI) para Terrarios",
+  "metaDescription": "Cómo aprovechar tus lámparas de mesa o pie con bombillas de cultivo blanco natural 4000K-5000K de SANSI y GE sin luz morada.",
+  "primaryKeyword": "bombillas led cultivo e27 luz blanca natural",
+  "secondaryKeywords": [
+    "bombillas led cultivo e27 luz blanca natural amazon",
+    "bombillas led cultivo e27 luz blanca natural precio",
+    "bombillas led cultivo e27 luz blanca natural opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla 10W E27",
+    "SANSI Bombilla 15W E27",
+    "GE BR30 Balanced Spectrum",
+    "Soltech Vita Grow Light"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado / Abierto / Wabi-Kusa)",
+    "humidityRange": "Uso exterior sobre la urna (30–90% HR dentro)",
+    "lightRequirement": "4000K–5000K · CRI >90 · Rosca E27",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 1969,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores bombillas LED E27 de espectro completo para iluminar terrarios en casa sin luz morada son la SANSI 10W (para frascos pequeños y medianos de hasta 5–8 litros), la SANSI 15W (para urnas grandes o plantas de luz alta) y la GE BR30 Balanced Spectrum (para luminarias colgantes de salón). Todas ofrecen luz blanca natural entre 4000K y 5000K con un CRI superior a 90 que realza los verdes y rojos reales.",
+  "comparisonTable": {
+    "caption": "Comparativa de bombillas LED E27 de espectro completo blanco natural para terrarios.",
+    "headers": [
+      "Modelo de bombilla",
+      "Potencia real",
+      "Temperatura / CRI",
+      "Distancia recomendada al terrario",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "SANSI 10W E27 Full Spectrum",
+        "10 W (900 lm)",
+        "4000K · CRI ~95",
+        "20 – 35 cm",
+        "Frascos de 2 a 8 litros"
+      ],
+      [
+        "SANSI 15W E27 Full Spectrum",
+        "15 W (1400 lm)",
+        "4000K · CRI ~95",
+        "30 – 50 cm",
+        "Urnas grandes o terrarios abiertos"
+      ],
+      [
+        "GE BR30 Balanced Spectrum",
+        "9 W (810 lm)",
+        "3000K–4000K · CRI 90+",
+        "25 – 40 cm",
+        "Lámparas colgantes de salón"
+      ],
+      [
+        "Soltech Vita Grow Light E27",
+        "20 W (1600 lm)",
+        "3000K cálido · CRI 96+",
+        "40 – 75 cm",
+        "Montajes altos de diseño"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED de Cultivo 10W E27 Espectro Completo",
+      "badge": "Ganadora Calidad-Precio",
+      "bestFor": "Flexos de escritorio y lámparas de mesa sobre terrarios cerrados de 2 a 8 litros",
+      "dimensionsSpec": "Ø 6,5 × 9,5 cm · Casquillo estándar E27 · Peso 125 g",
+      "materialSpec": "Cuerpo cerámico patentado de alta disipación térmica sin ventilador",
+      "ecosystemSpec": "Terrarios cerrados de musgos, Fittonias, Peperomias y helechos",
+      "lightOrMoistureSpec": "10 W · 4000K blanco natural · CRI ~95 · PPFD ~95 µmol/m²/s a 30 cm",
+      "priceRange": "15 € – 22 € / $14 – $20",
+      "keySpecs": [
+        "Disipador cerámico que evacua el calor hacia arriba sin calentar en exceso el frasco",
+        "Espectro continuo 400–780 nm sin tintes rosados ni violetas artificiales",
+        "Lente óptica secundaria de 60° que concentra la luz sobre la urna",
+        "Vida útil estimada de 25.000 horas con funcionamiento silencioso"
+      ],
+      "pros": [
+        "Tamaño compacto que cabe en casi cualquier flexo estándar de casa",
+        "Rendimiento cromático excepcional para disfrutar el color real del musgo",
+        "Consumo eléctrico mínimo (apenas unos céntimos al mes)"
+      ],
+      "cons": [
+        "No es compatible con reguladores de intensidad (dimmers)",
+        "El cuerpo cerámico se calienta al tacto; no debe encerrarse en pantallas herméticas"
+      ],
+      "analysis": "La SANSI de 10W es probablemente la bombilla más equilibrada que existe para convertir cualquier flexo metálico o lámpara articulada en una estación profesional para terrarios. Al utilizar un cuerpo cerámico en lugar de plástico con disipador interno, mantiene los diodos frescos y entrega un flujo fotosintético real muy superior al de una bombilla doméstica de 10W. A 25–30 centímetros por encima de un tarro Bormioli de 5 litros, proporciona la intensidad exacta para que las Fittonias mantengan su color vibrante sin quemar los musgos.",
+      "queryES": "SANSI bombilla cultivo 10W E27",
+      "queryUS": "SANSI 10W grow light bulb E27"
+    },
+    {
+      "name": "SANSI Bombilla LED de Cultivo 15W E27 Espectro Completo",
+      "badge": "Mejor para Urnas Grandes",
+      "bestFor": "Terrarios altos (>35 cm), lámparas de pie y terrarios abiertos con suculentas",
+      "dimensionsSpec": "Ø 8,5 × 12 cm · Casquillo E27 · Peso 210 g",
+      "materialSpec": "Cuerpo cerámico acanalado con lente concentradora de 60°",
+      "ecosystemSpec": "Urnas cerradas grandes (>10L), paludarios y terrarios áridos",
+      "lightOrMoistureSpec": "15 W · 4000K blanco natural · CRI ~95 · Alto PPFD a 40 cm",
+      "priceRange": "19 € – 27 € / $18 – $25",
+      "keySpecs": [
+        "Mayor penetración lumínica para atravesar capas densas de helechos",
+        "Adecuada para colocar a 40–50 cm de altura sin perder eficacia",
+        "Cero parpadeo visible (flicker-free), agradable para fotografía",
+        "Ángulo de haz focalizado para iluminar la urna sin deslumbrar la habitación"
+      ],
+      "pros": [
+        "Suficiente potencia incluso para suculentas compactas en terrarios abiertos",
+        "Excelente reproducción de rojos y púrpuras en plantas nerviosas",
+        "Precio muy ajustado para su rendimiento PPFD"
+      ],
+      "cons": [
+        "Demasiado potente y pesada para flexos de pinza débiles",
+        "Si se acerca a menos de 20 cm de un frasco cerrado puede recalentar el vidrio"
+      ],
+      "analysis": "Cuando pasas de un tarro pequeño a una urna panorámica de 15 o 20 litros, o cuando quieres colgar una lámpara de techo a medio metro de distancia sobre una mesa auxiliar, la versión de 10W puede quedarse corta en el fondo del sustrato. La SANSI de 15W duplica la intensidad efectiva a media distancia, permitiendo que la luz atraviese copas densas hasta llegar al tapiz de musgo inferior. Solo asegúrate de usar un casquillo robusto que soporte sus 210 gramos y respeta una distancia mínima de 30–35 cm en montajes cerrados.",
+      "queryES": "SANSI bombilla cultivo 15W E27",
+      "queryUS": "SANSI 15W grow light bulb E27"
+    },
+    {
+      "name": "GE Lighting BR30 Balanced Spectrum LED E27",
+      "badge": "Luz Más Cálida de Salón",
+      "bestFor": "Lámparas colgantes abiertas en salones donde se busca luz ambiental acogedora",
+      "dimensionsSpec": "Ø 9,5 × 13 cm (formato reflector BR30) · Rosca E27 / E26",
+      "materialSpec": "Carcasa polimérica térmica con difusor amplio",
+      "ecosystemSpec": "Terrarios cerrados de sombra media y plantas tropicales",
+      "lightOrMoistureSpec": "9 W · Blanco neutro-cálido (~3500K–4000K) · CRI >90",
+      "priceRange": "16 € – 25 € / $12 – $18",
+      "keySpecs": [
+        "Formato reflector BR30 que distribuye la luz de forma suave y uniforme",
+        "Tono ligeramente más cálido que las LED de acuario de 6500K",
+        "Espectro equilibrado sin picos morados molestos a la vista",
+        "Muy bajo calentamiento frontal hacia las plantas"
+      ],
+      "pros": [
+        "Se integra perfectamente con la iluminación cálida del salón por la tarde",
+        "Haz amplio que cubre varios terrarios pequeños colocados juntos",
+        "Marca contrastada con excelente estabilidad de color"
+      ],
+      "cons": [
+        "Su diámetro de 9,5 cm no entra en pantallas de flexo estrechas",
+        "Disponibilidad más irregular en Europa frente a Estados Unidos y Latam"
+      ],
+      "analysis": "Muchas bombillas de cultivo dicen ser blancas pero emiten un tono verdoso o azulado frío de laboratorio que desentona en un salón con iluminación cálida. La GE BR30 Balanced Spectrum ofrece un espectro completo con un matiz cálido muy natural, similar al de una bombilla halógena suave pero con la radiación fotosintética real que necesitan las hojas. Es fantástica si tienes dos o tres terrarios agrupados bajo una lámpara colgante tipo campana.",
+      "queryES": "GE BR30 grow light bombilla",
+      "queryUS": "GE BR30 grow light bulb balanced spectrum"
+    },
+    {
+      "name": "Soltech Vita Grow Light E27 (20W)",
+      "badge": "Gama Alta Decorativa",
+      "bestFor": "Proyectos de interiorismo exigentes con focos de techo o rieles decorativos",
+      "dimensionsSpec": "Ø 9,5 × 11,5 cm · Casquillo E27/E26 · Aluminio cepillado",
+      "materialSpec": "Cuerpo de aluminio anodizado con óptica intercambiable",
+      "ecosystemSpec": "Terrarios grandes, paludarios y suculentas en altura",
+      "lightOrMoistureSpec": "20 W · 3000K cálido de museo · CRI 96+",
+      "priceRange": "65 € – 85 € / $65 – $79",
+      "keySpecs": [
+        "Índice de reproducción cromática CRI 96+ de nivel galería",
+        "Incluye lente de haz estrecho y difusor para ajustar la cobertura",
+        "Acabado exterior elegante diseñado para quedar a la vista sin pantalla",
+        "Alta potencia real pensada para colgar a 50–80 cm del terrario"
+      ],
+      "pros": [
+        "Estética impecable sin aspecto de foco industrial",
+        "Ilumina con fidelidad cromática extraordinaria",
+        "Permite situar la fuente de luz muy arriba dejando el terrario despejado"
+      ],
+      "cons": [
+        "Precio entre tres y cuatro veces superior al de SANSI",
+        "Excesiva potencia si se coloca a menos de 35 cm de un terrario cerrado"
+      ],
+      "analysis": "La Soltech Vita juega en la liga del diseño de interiores de gama alta. Si tienes un terrario protagonista en el salón bajo un portalámparas colgante de latón o negro mate donde la bombilla queda completamente a la vista, la Vita aporta una estética limpia en 3000K cálido que ninguna bombilla cerámica económica iguala. Su potencia de 20W obliga a mantenerla alta (mínimo 45–50 cm), lo que a cambio despeja por completo la vista alrededor de tu ecosistema.",
+      "queryES": "Soltech Vita grow light E27",
+      "queryUS": "Soltech Vita grow light bulb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-bombillas-moradas-blurple",
+      "heading": "Por qué evitar las bombillas de cultivo moradas (blurple) en terrarios de interior.",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, las bombillas LED agrícolas combinaban únicamente diodos rojos y azules creando un resplandor magenta artificial muy molesto en casa. Aunque las plantas absorben bien esas longitudes de onda, un terrario es una pieza decorativa viva: bajo luz morada, el musgo verde parece negro y las nervaduras rojas de una Fittonia pierden todo su contraste.",
+        "Las bombillas modernas de espectro completo blanco natural (4000K a 5000K) con alto CRI (>90) integran fósforos avanzados que emiten todo el espectro visible de forma equilibrada. Así obtienes el mismo rendimiento fotosintético para tus plantas mientras disfrutas de colores reales y nítidos en tu escritorio o salón."
+      ],
+      "bullets": [
+        "4000K–4500K: blanco neutro ligeramente cálido, ideal para salones y dormitorios.",
+        "5000K–5500K: blanco luz de día, resalta verdes vibrantes y azules en estudios.",
+        "CRI 90+: garantiza que las hojas no se vean apagadas ni grisáceas."
+      ]
+    },
+    {
+      "id": "diferencia-entre-bombilla-domestica-y-cultivo",
+      "heading": "Diferencia real entre una bombilla E27 doméstica normal y una de cultivo alto CRI.",
+      "level": 2,
+      "paragraphs": [
+        "Es legítimo preguntarse si una bombilla LED estándar de supermercado de 10W sirve igual que una SANSI o GE de cultivo. La respuesta técnica está en el ángulo del haz y el flujo de fotones fotosintéticos (PPFD). Una bombilla doméstica dispersa la luz en 220 grados para iluminar toda la habitación, por lo que apenas un porcentaje pequeño llega verticalmente al interior del frasco.",
+        "Por el contrario, las bombillas específicas de cultivo incorporan ópticas secundarias (entre 45° y 60°) que concentran los fotones directamente sobre el terrario, además de emitir una proporción más rica en rojo profundo (660 nm) que estimula el crecimiento compacto sin ahilamiento (etiolación)."
+      ],
+      "callout": {
+        "label": "Regla de seguridad térmica",
+        "text": "Nunca metas una bombilla LED de cultivo de 10W o 15W dentro de una campana cerrada hermética sin ventilación trasera: el calor acumulado acortará la vida del driver electrónico a pocos meses."
+      }
+    },
+    {
+      "id": "distancia-y-fotoperiodo-correcto",
+      "heading": "A qué distancia colocar el flexo y cuántas horas encenderlo cada día.",
+      "level": 2,
+      "paragraphs": [
+        "La distancia entre la bombilla y la tapa superior del terrario determina tanto la intensidad lumínica como el calentamiento del cristal. Con una bombilla de 10W (como SANSI 10W), la distancia segura habitual se sitúa entre 20 y 35 centímetros por encima de la urna; con 15W, aléjala a 30–50 centímetros.",
+        "Conecta tu lámpara de mesa a un enchufe temporizador digital económico para mantener un fotoperiodo constante de 8 a 10 horas diarias. Si observas que el musgo se vuelve amarillento en las puntas superiores o que aparece mucha condensación caliente en el cristal, sube el brazo del flexo 10 centímetros o reduce el horario a 8 horas."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-lamparas-de-casa",
+      "heading": "Qué flexos y lámparas de casa son compatibles con estas bombillas.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar la bombilla, revisa dos detalles físicos de tu lámpara actual: el tipo de casquillo (debe ser E27 grande estándar, no E14 estrecho ni GU10) y el peso máximo que aguanta el brazo articulado. Muchos flexos baratos de muelle ceden lentamente cuando les pones una bombilla de 200 gramos como la SANSI 15W.",
+        "Asegúrate también de que la pantalla metálica tenga orificios de ventilación en la parte superior y suficiente anchura interior para que la bombilla no toque los bordes metálicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el vataje exacto según el tamaño de tu terrario.",
+    "paragraphs": [
+      "Para la inmensa mayoría de terrarios cerrados de sobremesa (frascos de 2 a 8 litros con Fittonias, musgos y helechos), 10 W de potencia real en espectro completo es el punto óptimo: ilumina en profundidad sin recalentar el vidrio ni disparar algas en las paredes húmedas.",
+      "Reserva las bombillas de 15 W o 20 W exclusivamente para urnas grandes de más de 10 litros, lámparas colgantes situadas a más de 40 cm de altura o terrarios abiertos de suculentas que demandan radiación alta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una bombilla LED de cultivo de 10W calienta demasiado un terrario cerrado?",
+      "answer": "A una distancia de 25 a 30 centímetros el calentamiento sobre el cristal es mínimo (apenas 1 o 2 °C). El calor principal de las bombillas cerámicas como SANSI se disipa hacia atrás y arriba, por lo que no cuece las plantas si respetas la distancia mínima y la pantalla del flexo está ventilada."
+    },
+    {
+      "question": "¿Puedo usar un enchufe inteligente WiFi para automatizar la bombilla E27?",
+      "answer": "Sí, es la mejor forma de automatizarla. Todas las bombillas de espectro completo aquí analizadas funcionan perfectamente con enchufes temporizadores WiFi o mecánicos. Lo que debes evitar son los reguladores de intensidad (dimmers) de rueda, porque estas bombillas no son regulables."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor para un terrario: 4000K o 6500K?",
+      "answer": "Ambas sirven para hacer fotosíntesis, pero 4000K–5000K con alto CRI (>90) resulta mucho más natural y agradable en salones y dormitorios. Los focos de 6500K ofrecen un blanco frío muy brillante tipo acuario que destaca bien en escritorios pero puede verse demasiado azulado de noche."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

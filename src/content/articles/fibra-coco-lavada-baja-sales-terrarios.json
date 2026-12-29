@@ -1,0 +1,267 @@
+{
+  "id": "tx-062",
+  "slug": "fibra-coco-lavada-baja-sales-terrarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sustratos-y-kits",
+  "title": "Mejor Fibra de Coco Lavada Baja en Sales (EC) para Terrarios",
+  "metaDescription": "Por qué debes elegir ladrillos de fibra de coco tamponados y bajos en sodio en Amazon para no quemar musgos ni helechos sensibles.",
+  "primaryKeyword": "fibra de coco lavada terrarios",
+  "secondaryKeywords": [
+    "fibra de coco lavada terrarios amazon",
+    "fibra de coco lavada terrarios precio",
+    "fibra de coco lavada terrarios opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "Fibra de Coco Lavada Tamponada",
+    "Zoo Med Eco Earth",
+    "SYBASoil Fibra Coco"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Mezcla ABG",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Universal según especie",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 2081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor fibra de coco lavada para terrarios de plantas es aquella **tamponada y con baja conductividad eléctrica (EC < 0.5 mS/cm)**, ya que garantiza la ausencia de sales marinas residuales que queman las puntas del musgo y las raíces finas de los helechos. Si preparas tu propia mezcla ABG, la **fibra de coco lavada y tamponada de Canna o UGro** ofrece el control químico más fiable; para montajes rápidos de terrarios tropicales, **Zoo Med Eco Earth** y **SYBASoil Fibra de Coco** destacan por su limpieza y granulometría uniforme.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores fibras de coco lavadas y bajas en sales en Amazon para terrarios vegetales.",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Nivel de Sales / Tamponado",
+      "Textura / Aireación",
+      "Rango de Precio"
+    ],
+    "rows": [
+      [
+        "UGro Coco Pure / Canna Coco",
+        "Ladrillo prensado o saco",
+        "Lavada y tamponada (EC < 0.5)",
+        "Fibras medias muy esponjosas",
+        "10 € – 18 € / $12 – $20"
+      ],
+      [
+        "Zoo Med Eco Earth",
+        "Ladrillo 650 g (rinde ~7–8 L)",
+        "Triple lavado bajo en sodio",
+        "Fina a media, retiene humedad",
+        "8 € – 13 € / $9 – $15"
+      ],
+      [
+        "SYBASoil Fibra de Coco",
+        "Bolsa lista o bloque fino",
+        "Lavada y equilibrada pH 5.8–6.5",
+        "Homogénea, libre de polvo excesivo",
+        "11 € – 16 € / $13 – $19"
+      ],
+      [
+        "Plagron Cocos Premium",
+        "Saco listo para usar",
+        "Tamponada con calcio y magnesio",
+        "Fibra larga muy aireada",
+        "15 € – 22 € / $18 – $26"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGro Coco Pure / Fibra de Coco Lavada y Tamponada",
+      "badge": "Mejor Control de Sales (EC)",
+      "bestFor": "Cultivadores que preparan mezcla ABG casera para musgos y orquídeas joya sensibles",
+      "dimensionsSpec": "Ladrillo de 650 g (rinde ~11 L) / Bloques de 5 kg",
+      "materialSpec": "Fibra de coco 100% lavada en agua dulce y tamponada",
+      "ecosystemSpec": "Cerrado tropical / Mezcla ABG",
+      "lightOrMoistureSpec": "EC < 0.5 mS/cm · pH 5.5–6.5",
+      "priceRange": "10 € – 18 € / $12 – $20",
+      "keySpecs": [
+        "Lavado en agua dulce con baja conductividad eléctrica garantizada",
+        "Tamponada con calcio y magnesio para desplazar el sodio natural",
+        "Libre de patógenos y semillas de malas hierbas",
+        "Estructura fibrosa que no se apelmaza en recipientes cerrados"
+      ],
+      "pros": [
+        "Seguridad total para musgos delicados que odian las sales minerales",
+        "Almacenamiento compacto en seco hasta el momento de hidratar",
+        "Excelente relación volumen-precio por cada litro hidratado"
+      ],
+      "cons": [
+        "Requiere cubo amplio para hidratar el bloque con 3–4 litros de agua",
+        "No incluye perlita ni corteza, es base pura para mezclar"
+      ],
+      "analysis": "Muchas fibras de coco baratas de jardinería proceden de zonas costeras y arrastran altos niveles de sodio y potasio que deshidratan las raíces por ósmosis inversa. Los bloques lavados y tamponados como **UGro Coco Pure** resuelven este problema mediante un doble proceso: lavado con agua dulce de baja EC y estabilización con calcio y magnesio. Al hidratarlo con agua destilada o de ósmosis, obtienes una base esponjosa, limpia y neutra que puedes combinar con corteza de pino, musgo *Sphagnum*, carbón activado y humus para crear una mezcla ABG profesional. Es la compra más inteligente si montas varios terrarios al año o trabajas con especies exigentes como *Macodes petola* o musgos tapizantes.",
+      "queryES": "UGro fibra de coco lavada tamponada",
+      "queryUS": "buffered washed coco coir brick low EC"
+    },
+    {
+      "name": "Zoo Med Eco Earth Fibra de Coco Comprimida",
+      "badge": "Más Popular en Amazon",
+      "bestFor": "Terrarios cerrados de principiantes con fittonias, ficus rastreros y helechos",
+      "dimensionsSpec": "Pack de 1 o 3 ladrillos (rinde ~7–8 L por ladrillo)",
+      "materialSpec": "Fibra de cáscara de coco triturada y lavada",
+      "ecosystemSpec": "Cerrado tropical húmedo",
+      "lightOrMoistureSpec": "Alta retención hídrica sin pudrición rápida",
+      "priceRange": "8 € – 13 € / $9 – $15",
+      "keySpecs": [
+        "Formato compacto fácil de partir en porciones pequeñas",
+        "Libre de fertilizantes añadidos o pesticidas",
+        "Retiene humedad de manera uniforme en capas de 4–6 cm",
+        "Color marrón oscuro natural muy estético tras el cristal"
+      ],
+      "pros": [
+        "Disponibilidad inmediata y precio muy económico por ladrillo",
+        "Fácil de rehidratar en pocos minutos con agua tibia",
+        "Base limpia que sustituye a la turba ácida con menor impacto ambiental"
+      ],
+      "cons": [
+        "Textura algo más fina; conviene mezclarla con corteza o perlita",
+        "Si se usa sola en exceso de humedad puede compactarse tras 18 meses"
+      ],
+      "analysis": "**Zoo Med Eco Earth** se ha convertido en un estándar dentro de los terrarios domésticos gracias a su consistencia predecible y a la ausencia total de abonos químicos. Al venir comprimida en ladrillos manejables, puedes hidratar solo un trozo si estás montando un frasco pequeño de 2 litros, guardando el resto seco en una bolsa hermética. En pruebas de uso prolongado con *Fittonia* y *Selaginella*, responde muy bien siempre que no se utilice como sustrato único: al combinar un 50 % de Eco Earth con corteza de orquídea, algo de *Sphagnum* picado y carbón activado, se logra la aireación necesaria para que las raíces respiren sin pudrirse.",
+      "queryES": "Zoo Med Eco Earth fibra de coco",
+      "queryUS": "Zoo Med Eco Earth coconut fiber"
+    },
+    {
+      "name": "SYBASoil Fibra de Coco para Plantas de Interior y Terrarios",
+      "badge": "Lista para Mezclar",
+      "bestFor": "Quienes buscan una fibra homogénea, sin polvo fino ni pasos previos complejos",
+      "dimensionsSpec": "Bolsa de 5 L / 10 L hidratada o bloque limpio",
+      "materialSpec": "Fibra de coco tratada, lavada y tamizada",
+      "ecosystemSpec": "Cerrado tropical / Plantas de interior",
+      "lightOrMoistureSpec": "pH equilibrado 5.8–6.5 · Baja EC",
+      "priceRange": "11 € – 16 € / $13 – $19",
+      "keySpecs": [
+        "Tamizada para eliminar el exceso de polvo fino que ensucia el cristal",
+        "Baja salinidad verificada apta para raíces sensibles",
+        "Aporta retención hídrica equilibrada a mezclas aireadas",
+        "Envase resellable muy cómodo para apartamentos pequeños"
+      ],
+      "pros": [
+        "No hace falta cubo grande para hidratar bloques duros",
+        "Menor liberación de taninos que las fibras económicas sin lavar",
+        "Textura uniforme que se mezcla rápido con perlita y corteza"
+      ],
+      "cons": [
+        "Precio por litro algo superior al de los ladrillos comprimidos",
+        "Envase más voluminoso para almacenar en casa"
+      ],
+      "analysis": "Si vives en un piso pequeño y no te apetece romper un ladrillo prensado ni esperar a que se deshaga en un cubo, **SYBASoil Fibra de Coco** ofrece comodidad directa. Su principal ventaja técnica frente al coco genérico reside en el tamizado: al retirar gran parte del polvillo ultrafino, el sustrato no forma barro en el fondo ni enturbia la capa de drenaje tras los primeros riegos. Su nivel controlado de sales permite utilizarla directamente como componente principal junto a piedra pómez, corteza de pino y humus de lombriz para crear un entorno esponjoso en el que las raíces colonizan todo el volumen del frasco.",
+      "queryES": "SYBASoil fibra de coco sustrato",
+      "queryUS": "SYBASoil coco coir substrate"
+    },
+    {
+      "name": "Plagron Cocos Premium (Fibra Larga Tamponada)",
+      "badge": "Máxima Aireación",
+      "bestFor": "Terrarios grandes de 10L–15L donde evitar la compactación es prioritario",
+      "dimensionsSpec": "Saco de 50 L (ideal si montas varios terrarios o macetas)",
+      "materialSpec": "Fibra de coco RHP certificada, lavada y tamponada",
+      "ecosystemSpec": "Cerrado tropical / Damajuanas grandes",
+      "lightOrMoistureSpec": "EC 0.06–0.09 mS/cm · pH 6.1–7.4",
+      "priceRange": "15 € – 22 € / $18 – $26",
+      "keySpecs": [
+        "Certificación RHP de calidad hortícola sin patógenos ni sales",
+        "Fibras más largas que crean macro-poros de oxígeno",
+        "Tamponado previo para evitar bloqueos de calcio en las plantas",
+        "Muy estable frente a la descomposición durante años"
+      ],
+      "pros": [
+        "Conductividad extremadamente baja desde el primer uso",
+        "Aireación superior para evitar olores anaeróbicos en garrafas altas",
+        "Rendimiento altísimo si también cuidas plantas de interior en maceta"
+      ],
+      "cons": [
+        "El formato de 50 L ocupa demasiado si solo vas a hacer un tarro",
+        "Necesita mezclarse con humus o compost si buscas aporte nutritivo"
+      ],
+      "analysis": "En damajuanas grandes o terrarios profundos donde el peso del sustrato tiende a aplastar las capas inferiores, la longitud de la fibra marca la diferencia. **Plagron Cocos Premium** cuenta con certificación hortícola RHP, lo que garantiza un lavado industrial riguroso con conductividad bajísima y una proporción generosa de fibras largas frente a polvillo fino. Aunque su saco estándar resulta excesivo para un único frasco de mesa, es la opción predilecta de quienes montan varios terrarios grandes o combinan esta afición con el cultivo de aroides de interior en mezclas aireadas.",
+      "queryES": "Plagron Cocos Premium sustrato",
+      "queryUS": "Plagron Cocos Premium buffered coco"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-conductividad-electrica-ec",
+      "heading": "Por qué la salinidad (EC) de la fibra de coco decide la salud del musgo.",
+      "level": 2,
+      "paragraphs": [
+        "Los cocoteros crecen habitualmente cerca de costas marinas y absorben sodio y cloro en su corteza fibrosa. Cuando esa cáscara se tritura para fabricar ladrillos baratos sin un lavado exhaustivo en agua dulce, las sales quedan atrapadas en el material seco. Al hidratarlo y montar tu terrario, esas sales se disuelven en el agua de condensación y elevan la conductividad eléctrica (EC) del suelo.",
+        "Mientras que una planta de huerto tolera cierta salinidad porque el exceso drena por la maceta tras cada riego, en un terrario cerrado el agua nunca sale del sistema. Las sales se concentran en la superficie, queman las puntas del musgo vivo volviéndolas marrones en pocos días y dañan los pelos absorbentes de helechos y *Peperomia*."
+      ],
+      "bullets": [
+        "Fibra sin lavar (EC > 1.5 mS/cm): riesgo alto de quemadura osmótica en musgos.",
+        "Fibra lavada y tamponada (EC < 0.5 mS/cm): segura desde el primer montaje.",
+        "Agua de hidratación: usa siempre agua destilada, de lluvia o de ósmosis inversa."
+      ],
+      "callout": {
+        "label": "Truco de comprobación",
+        "text": "Si ya compraste un ladrillo genérico y dudas de su limpieza, hidrátalo en un cubo, escúrrelo dentro de un colador o tela fina y vuelve a enjuagarlo con agua destilada antes de mezclarlo."
+      }
+    },
+    {
+      "id": "diferencia-fibra-lavada-vs-tamponada",
+      "heading": "Lavada frente a tamponada: qué significa realmente en la etiqueta.",
+      "level": 2,
+      "paragraphs": [
+        "Lavar la fibra de coco elimina las sales libres que flotan en el agua, pero no siempre retira los iones de sodio y potasio que quedan adheridos químicamente a las partículas de coco. Si solo se lava, con el paso de las semanas la fibra puede liberar potasio en exceso y bloquear la absorción de calcio y magnesio por parte de las plantas.",
+        "El tamponado (*buffering*) consiste en sumergir la fibra lavada en una solución de nitrato de calcio y magnesio para desplazar ese exceso de sodio y potasio antes de envasarla. En terrarios vegetales duraderos, elegir una fibra lavada y tamponada evita hojas deformadas o bordes necróticos sin tener que añadir fertilizantes."
+      ]
+    },
+    {
+      "id": "como-mezclar-fibra-coco-en-sustrato-abg",
+      "heading": "Cómo combinar la fibra de coco para que no se compacte.",
+      "level": 2,
+      "paragraphs": [
+        "Por muy limpia que sea, la fibra de coco pura retiene demasiada agua y carece de estructura gruesa si se utiliza sola en un terrario cerrado. Con el paso de los meses se asienta, pierde aireación y favorece pudriciones en las raíces.",
+        "La fórmula más estable consiste en usar la fibra de coco como un 30 % a 40 % del volumen total de la mezcla, combinándola con un 30 % de corteza de pino fina, un 15 % de musgo *Sphagnum* troceado, un 10 % de carbón activado hortícola y un 5 % a 10 % de humus de lombriz o perlita/pómez. De este modo logras retención hídrica sin sacrificar el oxígeno."
+      ]
+    },
+    {
+      "id": "como-hidratar-un-ladrillo-sin-pasarse-de-agua",
+      "heading": "Cómo hidratar un ladrillo prensado al punto exacto de humedad.",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al preparar un ladrillo de 650 gramos es añadir agua de golpe y obtener una sopa imposible de plantar en el cristal. Coloca el bloque en un cubo amplio y vierte primero 2 litros de agua destilada tibia; deja que absorba durante 10 minutos y desmenuza el bloque con las manos.",
+        "Añade agua poco a poco solo hasta que el sustrato quede suelto y esponjoso. La prueba definitiva es apretar un puñado con fuerza: debe mantener la forma sin soltar un chorro de agua entre los dedos, apenas una o dos gotas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la fibra de coco adecuada según el tamaño de tu terrario.",
+    "paragraphs": [
+      "Si solo vas a montar uno o dos terrarios pequeños de escritorio, los ladrillos compactos de **Zoo Med Eco Earth** o un bloque de **UGro Coco Pure** son la opción más cómoda: ocupan el tamaño de un libro en el armario y puedes partir la esquina que necesites con un cuchillo de sierra.",
+      "Si planeas preparar varios litros de mezcla ABG para damajuanas grandes o prefieres evitar el paso de hidratar bloques, decántate por bolsas ya tamizadas y tamponadas como **SYBASoil** o **Plagron Cocos Premium**. Asegúrate siempre de que el envase especifique ausencia de fertilizantes NPK añadidos para no disparar el crecimiento de algas verdes en el vidrio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar fibra de coco de bazar o jardinería barata en un terrario?",
+      "answer": "No es recomendable sin lavarla antes varias veces. Muchas fibras económicas contienen altos niveles de sodio y polvo muy fino que queman el musgo vivo y compactan el sustrato en pocos meses. Es preferible usar coco lavado y tamponado de baja EC."
+    },
+    {
+      "question": "¿La fibra de coco tiene nutrientes para las plantas del terrario?",
+      "answer": "No, la fibra de coco es un soporte prácticamente inerte que aporta retención de humedad y esponjosidad, pero casi cero nutrientes. Por eso conviene mezclarla con un 5–10 % de humus de lombriz o algo de hojarasca triturada en terrarios bioactivos."
+    },
+    {
+      "question": "¿Cuánto dura la fibra de coco dentro de un terrario cerrado sin pudrirse?",
+      "answer": "Al contener mucha lignina, la fibra de coco tarda entre 2 y 4 años en descomponerse si está bien aireada con corteza de pino o grava volcánica. Si se mantiene encharcada sin drenaje inferior, se degradará y compactará mucho antes."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

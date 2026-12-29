@@ -1,0 +1,185 @@
+{
+  "id": "info-037",
+  "slug": "fibra-de-coco-vs-turba-rubia-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Fibra de Coco vs Turba Rubia en Terrarios: pH, Sostenibilidad y Aireación",
+  "metaDescription": "Análisis técnico de retención hídrica, rehidratación cuando se seca y durabilidad estructural en ecosistemas cerrados.",
+  "primaryKeyword": "fibra de coco vs turba rubia terrario",
+  "secondaryKeywords": [
+    "fibra de coco vs turba rubia terrario guia",
+    "fibra de coco vs turba rubia terrario consejos",
+    "fibra de coco vs turba rubia terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Zoo Med Eco Earth Fibra de Coco",
+    "Floragard Turba Rubia Sphagnum"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Universal",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fibra de coco es más sostenible, ofrece un pH neutro (5.5–6.5) y resiste mejor la compactación durante años en terrarios cerrados, aunque si se seca por completo cuesta más rehidratarla. La turba rubia aporta un pH ácido (3.5–4.5) ideal para helechos y plantas carnívoras, retiene más agua por volumen, pero su extracción destruye turberas milenarias y se degrada en barro en 18–24 meses.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre fibra de coco y turba rubia para sustratos de terrario.",
+    "headers": [
+      "Parámetro",
+      "Fibra de Coco (Coco Peat / Coir)",
+      "Turba Rubia (Sphagnum Peat Moss)",
+      "Impacto en el terrario"
+    ],
+    "rows": [
+      [
+        "Rango de pH",
+        "5.5 – 6.5 (ligeramente ácido/neutro)",
+        "3.5 – 4.5 (fuertemente ácido)",
+        "La fibra admite más especies; la turba favorece helechos y musgos"
+      ],
+      [
+        "Retención hídrica",
+        "7–9 veces su peso en seco",
+        "10–15 veces su peso en seco",
+        "La turba almacena más reserva; el coco drena más rápido"
+      ],
+      [
+        "Rehidratación tras secado",
+        "Lenta (tiende a volverse hidrófoba)",
+        "Muy lenta (repele el agua al secarse)",
+        "Ambos requieren remojo previo con agua tibia"
+      ],
+      [
+        "Durabilidad estructural",
+        "3–5 años sin apelmazarse",
+        "18–24 meses antes de compactarse",
+        "El coco mantiene la oxigenación radicular a largo plazo"
+      ],
+      [
+        "Sostenibilidad ambiental",
+        "Alta (subproducto agrícola renovable)",
+        "Baja (extracción de turberas no renovables)",
+        "La fibra de coco reduce la huella de carbono"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zoo Med Eco Earth Sustrato de Fibra de Coco",
+      "badge": "Estándar en Terrarios",
+      "bestFor": "Bases de mezcla ABG y terrarios cerrados tropicales de larga duración",
+      "dimensionsSpec": "Bloque prensado 650 g (rinde ~7–8 L)",
+      "materialSpec": "100% fibra de cáscara de coco lavada",
+      "ecosystemSpec": "Cerrado tropical y húmedo",
+      "lightOrMoistureSpec": "Retención equilibrada 70–90% HR",
+      "priceRange": "7 € – 11 € / $8 – $12",
+      "keySpecs": [
+        "pH estable entre 5.8 y 6.4",
+        "Libre de fertilizantes químicos añadidos",
+        "Alta resistencia a la descomposición fúngica",
+        "Formato compacto fácil de almacenar"
+      ],
+      "pros": [
+        "No se convierte en lodo tras dos años de humedad constante",
+        "Permite el paso de oxígeno hacia raíces finas de Fittonia y Ficus",
+        "Precio muy económico por litro hidratado"
+      ],
+      "cons": [
+        "Requiere hidratación previa con agua templada y escurrido manual",
+        "Puede contener restos mínimos de sales si no es marca lavada"
+      ],
+      "analysis": "Eco Earth de Zoo Med es la referencia más fiable cuando necesitas fibra de coco limpia para montar terrarios de plantas. A diferencia de los ladrillos genéricos de jardinería exterior, pasa por un proceso de lavado que reduce la conductividad eléctrica y el exceso de sodio, evitando quemaduras en raíces sensibles de helechos o musgos vivos. Su granulometría media combina polvo fino retenedor con hebras cortas que crean microbolsas de aire.",
+      "queryES": "Zoo Med Eco Earth fibra de coco bloque",
+      "queryUS": "Zoo Med Eco Earth compressed coconut fiber"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-ph-sales",
+      "heading": "Diferencia química: pH natural, tamponado y conductividad.",
+      "level": 2,
+      "paragraphs": [
+        "El primer criterio técnico para elegir entre fibra de coco y turba rubia es la acidez del medio. La turba rubia procede de la descomposición lenta de musgo Sphagnum en ambientes anegados y fríos, lo que genera un pH muy ácido situado entre 3.5 y 4.5. Esa acidez natural inhibe parte de las bacterias patógenas y beneficia a plantas acidófilas como los helechos delicados, las begonia miniatura o especies de turbera.",
+        "La fibra de coco, en cambio, se obtiene del mesocarpo triturado de la cáscara del coco y presenta un pH casi neutro, normalmente entre 5.5 y 6.5. Este rango coincide con la franja óptima de absorción de nutrientes para la mayoría de plantas tropicales de terrario como Fittonia, Pilea depressa, Peperomia o Ficus pumila. Sin embargo, el coco sin lavar de baja calidad puede contener cloruro de sodio y potasio residuales; conviene verificar siempre que el fabricante indique bajo contenido en sales o realizar un enjuague previo con agua destilada."
+      ],
+      "bullets": [
+        "Turba rubia: pH 3.5–4.5, capacidad de intercambio catiónico (CIC) elevada pero sensible al agotamiento.",
+        "Fibra de coco: pH 5.5–6.5, aporta potasio natural pero puede bloquear calcio y magnesio si no se mezcla con corteza o humus."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Si usas fibra de coco de bloque económico de vivero, hidrátala con agua tibia y mide el agua de escurrido: si supera los 500 ppm en un medidor TDS, enjuágala una segunda vez antes de plantarla."
+      }
+    },
+    {
+      "id": "retencion-agua-hidrofobicidad",
+      "heading": "Retención de agua y el problema de la rehidratación tras el secado.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la turba rubia como la fibra de coco comparten un comportamiento traicionero: cuando pierden toda su humedad, ambos materiales se vuelven hidrófobos. Si un terrario abierto o semiabierto pasa semanas sin riego y el sustrato se seca por completo, el agua que viertas encima resbalará hacia la capa de drenaje sin empapar la zona radicular.",
+        "En pruebas prácticas dentro de frascos de vidrio, la turba rubia absorbe hasta un 30 % más de agua que la fibra de coco por unidad de volumen, actuando como una esponja densa. No obstante, una vez seca cuesta mucho más recuperarla. La fibra de coco, gracias a sus fibras más largas, permite que el agua penetre algo mejor si se aplica mediante pulverización progresiva o baño de inmersión templado durante 20 minutos antes del montaje."
+      ],
+      "bullets": [
+        "Nunca montes un terrario con el sustrato completamente seco esperando regarlo al final.",
+        "Hidrata la fibra o la turba en un bol aparte hasta que al apretar un puñado suelte solo una o dos gotas."
+      ]
+    },
+    {
+      "id": "durabilidad-aireacion-cerrados",
+      "heading": "Durabilidad estructural y aireación en terrarios cerrados.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cerrado bien equilibrado puede funcionar durante tres, cinco o incluso diez años sin cambiar el sustrato. Bajo humedad constante del 80–90 %, la estructura física del medio determina si las raíces respiran o se asfixian. La turba rubia está formada por materia orgánica parcialmente descompuesta que continúa degradándose lentamente; al cabo de 18 a 24 meses pierde sus poros grandes y se transforma en una masa oscura y pastosa.",
+        "La fibra de coco contiene un alto porcentaje de lignina, un polímero vegetal muy resistente al ataque microbiano. Por ello mantiene su volumen, esponjosidad y canales de aire durante años sin apelmazarse. En mezclas tipo ABG (Atlanta Botanical Garden), sustituir total o parcialmente la turba por fibra de coco combinada con corteza de pino, musgo Sphagnum picado y carbón activado garantiza un sustrato longevo y sin olores anaeróbicos."
+      ]
+    },
+    {
+      "id": "sostenibilidad-cuando-elegir-cada-uno",
+      "heading": "Impacto ambiental y cuándo elegir cada sustrato según tus plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista ecológico, la diferencia es abismal. Las turberas cubren apenas el 3 % de la superficie terrestre pero almacenan más carbono que todos los bosques del planeta juntos; extraer turba rubia libera CO2 acumulado durante milenios y destruye ecosistemas irreemplazables a escala humana. La fibra de coco aprovecha un residuo de la industria alimentaria tropical que antes se quemaba o acumulaba.",
+        "Por tanto, para el 90 % de los terrarios decorativos domésticos, la fibra de coco lavada es la base recomendada. Reserva la turba rubia únicamente si cultivas especies estrictamente acidófilas como Drosera, Pinguicula o musgos de turbera que no prosperan en pH superior a 5.0, o usa musgo Sphagnum vivo picado como alternativa renovable para acidificar ligeramente la mezcla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar la fibra de coco para lograr un sustrato profesional.",
+    "paragraphs": [
+      "Ninguno de los dos materiales debe usarse al 100 % en solitario dentro de un recipiente de vidrio sin agujeros de drenaje. La fibra de coco pura retiene demasiada agua en la base y carece de estructura gruesa para sostener raíces aéreas o rizomas.",
+      "Una fórmula equilibrada y duradera para terrarios tropicales consiste en mezclar 40 % de fibra de coco hidratada, 25 % de corteza de orquídea fina (3–8 mm), 15 % de musgo Sphagnum picado, 10 % de humus de lombriz o compost suave y 10 % de carbón activado o perlita. Así aprovechas la estabilidad de la fibra de coco sin riesgo de encharcamiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar fibra de coco pura para plantar un terrario cerrado?",
+      "answer": "No es recomendable usarla al 100 % sola. Aunque drena mejor que la tierra universal, en un frasco cerrado sin salida de agua tiende a compactarse ligeramente en la base y carece de nutrientes suficientes a largo plazo. Mézclala siempre con corteza de pino fina, carbón activado y algo de musgo Sphagnum."
+    },
+    {
+      "question": "¿La fibra de coco genera moho blanco en los primeros días del terrario?",
+      "answer": "Puede aparecer un velo blanco superficial durante la primera o segunda semana por hongos saprófitos inofensivos que aprovechan la humedad inicial. No se debe a la fibra de coco en exclusiva, sino al exceso de agua o falta de colémbolos. Ventila 20 minutos durante dos días y desaparecerá."
+    },
+    {
+      "question": "¿Qué pasa si mezclo fibra de coco y turba rubia al 50 %?",
+      "answer": "Es una combinación válida para terrarios donde buscas un pH intermedio (alrededor de 5.0) y una retención hídrica alta sin perder toda la aireación. Aun así, recuerda añadir al menos un 30 % de materiales estructurantes como corteza, piedra pómez o carbón vegetal para evitar que se apelmace."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

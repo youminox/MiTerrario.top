@@ -1,0 +1,262 @@
+{
+  "id": "tx-115",
+  "slug": "flairosol-pulverizadores-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "humedad-y-accesorios",
+  "title": "Flairosol: Guía de Tamaños (150, 300 y 500 ml) y Cómo Identificar el Original",
+  "metaDescription": "Todo sobre la boquilla patentada Flairosol en Amazon: cómo evitar copias que gotean, mantenimiento antical y formato ideal para terrarios.",
+  "primaryKeyword": "pulverizadores flairosol plantas terrario",
+  "secondaryKeywords": [
+    "pulverizadores flairosol plantas terrario amazon",
+    "pulverizadores flairosol plantas terrario precio",
+    "pulverizadores flairosol plantas terrario opiniones",
+    "humedad y accesorios interior"
+  ],
+  "amazonBrandsModels": [
+    "Flairosol Original 150ml",
+    "Flairosol Original 300ml",
+    "Flairosol Original 500ml",
+    "Flairosol Repuesto Cabezal"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Epífitas / Musgos",
+    "humidityRange": "Bruma fina uniforme sin encharcamiento",
+    "lightRequirement": "Universal (mantenimiento higrométrico)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1738,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los pulverizadores Flairosol originales utilizan una boquilla patentada de presurización mecánica (AFA) que genera una niebla continua ultrafina de 0.3 mm sin gases propelentes. Para la mayoría de terrarios cerrados y musgos domésticos, el tamaño de 300 ml es el más equilibrado; el formato de 150 ml resulta ideal para escritorios y urnas nano, mientras que el de 500 ml conviene si cuidas varios terrarios grandes o plantas epífitas a diario.",
+  "comparisonTable": {
+    "caption": "Comparativa de tamaños Flairosol Original en Amazon según uso en terrarios.",
+    "headers": [
+      "Modelo Flairosol",
+      "Capacidad",
+      "Autonomía Típica",
+      "Perfil Ideal",
+      "Precio Aprox."
+    ],
+    "rows": [
+      [
+        "Flairosol Original 150 ml",
+        "150 ml",
+        "15 – 25 sesiones cortas",
+        "Escritorio, 1–2 tarros nano y viajes",
+        "10 € – 14 €"
+      ],
+      [
+        "Flairosol Original 300 ml",
+        "300 ml",
+        "35 – 50 sesiones",
+        "Uso diario en 2–5 terrarios medianos",
+        "12 € – 17 €"
+      ],
+      [
+        "Flairosol Original 500 ml",
+        "500 ml",
+        "60+ sesiones",
+        "Colecciones grandes, orquídeas y Tillandsias",
+        "15 € – 21 €"
+      ],
+      [
+        "Botella genérica 'tipo bruma'",
+        "200 – 300 ml",
+        "Irregular (gotea al final)",
+        "No recomendada (boquilla sin patente AFA)",
+        "6 € – 9 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flairosol Original 300 ml Pulverizador Niebla Continua",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Mantenimiento diario de musgos, helechos y terrarios medianos",
+      "dimensionsSpec": "25 × 5.8 cm · 300 ml",
+      "materialSpec": "PET reciclable libre de BPA + cabezal patentado AFA",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa / epífitas",
+      "lightOrMoistureSpec": "Gotas de 0.3 mm con pulverización 360°",
+      "priceRange": "12 € – 17 € / $13 – $19",
+      "keySpecs": [
+        "Boquilla de 0.3 mm con presión previa continua (1–2 s por pulsación)",
+        "Funciona incluso inclinado o boca abajo sin perder cebado",
+        "Cero aerosoles ni propelentes químicos",
+        "Rosca media vuelta de apertura rápida para rellenar"
+      ],
+      "pros": [
+        "Tamaño ergonómico perfecto para manejar con una sola mano",
+        "Niebla tan ligera que no tumba musgos recién plantados",
+        "No gotea al soltar el gatillo tras la pulsación"
+      ],
+      "cons": [
+        "La boquilla fina se obstruye si usas agua del grifo con mucha cal",
+        "El plástico PET no debe exponerse al sol directo junto a una ventana"
+      ],
+      "analysis": "El formato de 300 ml es el estándar de oro de Flairosol para aficionados a los terrarios. Frente a un pulverizador convencional de jardín que dispara chorros gruesos capaces de desenterrar musgos o llenar de agua el cristal en dos segundos, Flairosol presuriza el agua destilada mecánicamente y la libera en forma de nube flotante. Al pulsar el gatillo dos o tres veces seguidas, la niebla desciende suavemente sobre las hojas de Fittonia, Selaginella y Leucobryum sin crear charcos en el sustrato. El equilibrio en mano de los 300 ml permite apuntar con precisión dentro de urnas abiertas o bocas de jarrones sin que el peso de la botella fatigue la muñeca.",
+      "queryES": "Flairosol original pulverizador 300ml",
+      "queryUS": "Flairosol original continuous mist spray bottle 300ml"
+    },
+    {
+      "name": "Flairosol Original 150 ml Formato Compacto",
+      "badge": "Mejor para Escritorio",
+      "bestFor": "Quienes solo tienen 1 o 2 terrarios pequeños junto al ordenador",
+      "dimensionsSpec": "19.5 × 5.2 cm · 150 ml",
+      "materialSpec": "PET transparente o mate + cabezal AFA",
+      "ecosystemSpec": "Nano terrarios / musgos de escritorio",
+      "lightOrMoistureSpec": "Dosificación controlada en espacios reducidos",
+      "priceRange": "10 € – 14 € / $11 – $15",
+      "keySpecs": [
+        "Cabe en cualquier cajón o bandeja de escritorio",
+        "Misma calidad de boquilla de 0.3 mm que los tamaños mayores",
+        "Ideal para renovar agua destilada con frecuencia sin que se estanque",
+        "Ligero y manejable para dosificar 1–2 pulsaciones exactas"
+      ],
+      "pros": [
+        "Estética discreta para dejarlo a la vista junto a las plantas",
+        "Evita que el agua pase meses almacenada dentro del depósito"
+      ],
+      "cons": [
+        "Relación precio-capacidad menos favorable que el 300 ml",
+        "Se queda corto si además pulverizas plantas de interior grandes"
+      ],
+      "analysis": "Un terrario cerrado bien equilibrado apenas necesita unas pocas pulverizaciones cada varias semanas o meses. Por eso, para quien solo mantiene un par de tarros pequeños en su despacho, comprar una botella de medio litro puede resultar excesivo. El Flairosol Original de 150 ml ofrece exactamente la misma tecnología de nebulización continua en un cuerpo compacto que apenas ocupa sitio y te anima a renovar el agua destilada fresca con regularidad.",
+      "queryES": "Flairosol original 150ml pulverizador",
+      "queryUS": "Flairosol original 150ml spray bottle"
+    },
+    {
+      "name": "Flairosol Original 500 ml Gran Capacidad",
+      "badge": "Para Coleccionistas",
+      "bestFor": "Estanterías con muchos terrarios, orquídeas en corteza y helechos fuera de urna",
+      "dimensionsSpec": "28 × 6.5 cm · 500 ml",
+      "materialSpec": "PET resistente + cabezal AFA",
+      "ecosystemSpec": "Colecciones amplias / terrarios abiertos XL",
+      "lightOrMoistureSpec": "Largo alcance de niebla continua",
+      "priceRange": "15 € – 21 € / $16 – $23",
+      "keySpecs": [
+        "Depósito de medio litro para sesiones largas sin rellenar",
+        "Mantiene la presión uniforme durante pulsaciones repetidas",
+        "Cierre de media vuelta seguro y estanco",
+        "Disponible en versiones transparente, negra y blanca"
+      ],
+      "pros": [
+        "Mejor coste por mililitro de toda la gama",
+        "Muy práctico si también hidratas Tillandsias, calatheas o musgos montados"
+      ],
+      "cons": [
+        "Más pesado e incómodo para maniobrar dentro de bocas estrechas"
+      ],
+      "analysis": "Cuando tu colección crece más allá de cinco o seis urnas, o combinas terrarios con plantas epífitas como Tillandsias y microorquídeas montadas en corcho, el tamaño de 300 ml obliga a rellenar con demasiada frecuencia. El Flairosol de 500 ml resuelve ese problema manteniendo exactamente la misma calidad de microgota. Eso sí, al ser más alto y ancho, resulta algo más torpe para inclinarlo justo encima de un frasco pequeño en una balda con poca altura libre.",
+      "queryES": "Flairosol original 500ml pulverizador",
+      "queryUS": "Flairosol original 500ml continuous mist"
+    },
+    {
+      "name": "Flairosol Botella Transparente vs Opaca (Pack 2 uds)",
+      "badge": "Control Visual",
+      "bestFor": "Vigilar el nivel y limpieza del agua destilada de un vistazo",
+      "dimensionsSpec": "300 ml · Cuerpo transparente",
+      "materialSpec": "PET cristalino sin tintes",
+      "ecosystemSpec": "Universal para terrarios",
+      "lightOrMoistureSpec": "Permite detectar biofilm o algas internas",
+      "priceRange": "19 € – 26 € / $20 – $28",
+      "keySpecs": [
+        "Visibilidad total del nivel restante de agua",
+        "Detección inmediata de suciedad o algas en el depósito",
+        "Útil para diferenciar agua pura de soluciones foliares suaves"
+      ],
+      "pros": [
+        "Nunca te quedas sin agua a mitad de una sesión",
+        "Más fácil comprobar la limpieza interior al aclarar"
+      ],
+      "cons": [
+        "Si le da luz solar directa puede generar algas verdes dentro del agua"
+      ],
+      "analysis": "Aunque los modelos en negro mate o blanco lucen muy elegantes en fotografías, en el día a día botánico la botella transparente ofrece una ventaja práctica evidente: ves al instante cuánta agua destilada queda y si el interior está completamente limpio. Si eliges un modelo transparente, guárdalo dentro de un armario o lejos de la ventana para evitar que la luz fomente algas dentro del depósito.",
+      "queryES": "Flairosol original transparente 300ml",
+      "queryUS": "Flairosol clear 300ml spray bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identificar-flairosol-original-vs-copias",
+      "heading": "Cómo identificar un Flairosol original y evitar copias en Amazon.",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de Flairosol ha llenado los marketplaces de botellas con silueta casi idéntica vendidas bajo decenas de nombres genéricos. El problema de esas imitaciones es que no integran la válvula patentada por AFA Dispensing Group: al cabo de dos semanas empiezan a gotear por el gatillo, pierden la presión tras la primera pulsación o escupen gotas gruesas mezcladas con la bruma.",
+        "Para asegurarte de comprar el auténtico, revisa tres detalles físicos: la caja o etiqueta debe indicar expresamente la marca registrada Flairosol (o fabricante AFA), la rosca entre botella y cabezal cierra con un giro rápido de media vuelta con tope firme, y en la base o el cuello suele figurar el grabado de la patente."
+      ],
+      "bullets": [
+        "Desconfía de anuncios que solo dicen 'botella tipo Flairosol' o 'pulverizador peluquería'.",
+        "El original produce un sonido suave y constante durante 1.5 segundos tras soltar el gatillo.",
+        "La boquilla original no deja goterones colgando tras detener la pulverización."
+      ]
+    },
+    {
+      "id": "por-que-importa-el-tamano-de-gota-en-terrarios",
+      "heading": "Por qué una gota de 0.3 mm protege tus musgos y el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Pulverizar un terrario con un spray doméstico normal tiene dos efectos indeseados: la fuerza del chorro aplasta los brotes tiernos del musgo vivo y las gotas pesadas escurren por las hojas hacia el fondo, encharcando la capa de drenaje antes de que te des cuenta.",
+        "La microgota de Flairosol imita la niebla matinal de un bosque nuboso. Queda suspendida sobre la superficie de las frondas de los helechos y las almohadillas de Leucobryum, elevando la humedad relativa ambiental dentro de la urna de forma homogénea sin saturar las raíces."
+      ],
+      "callout": {
+        "label": "Uso correcto",
+        "text": "En un terrario cerrado pequeño basta con una o dos pulsaciones breves dirigidas hacia el centro del espacio libre, nunca pegando la boquilla directamente contra el cristal."
+      }
+    },
+    {
+      "id": "mantenimiento-antical-de-la-boquilla",
+      "heading": "Mantenimiento antical para que la boquilla nunca se atasque.",
+      "level": 2,
+      "paragraphs": [
+        "La única debilidad real de una boquilla de 0.3 milímetros es la dureza del agua. Si rellenas tu Flairosol con agua corriente del grifo en zonas calcáreas, los minerales cristalizan en el microorificio de salida y acaban bloqueando la cámara de presión interna.",
+        "Utiliza exclusivamente agua destilada, de ósmosis inversa o agua de lluvia filtrada. Además de proteger el pulverizador para que dure años, evitarás las molestas manchas blancas de cal sobre las hojas y las paredes del terrario. Si alguna vez notas pérdida de presión, desenrosca el cabezal y pulveriza agua destilada tibia con un 10% de vinagre blanco durante unos segundos antes de aclarar con agua pura."
+      ]
+    },
+    {
+      "id": "que-liquidos-no-debes-meter-en-flairosol",
+      "heading": "Qué líquidos nunca debes introducir en un pulverizador Flairosol.",
+      "level": 2,
+      "paragraphs": [
+        "La cámara de presurización interna contiene juntas y válvulas diseñadas para agua limpia o soluciones acuosas muy ligeras. Introducir aceite de neem denso, jabón potásico sin filtrar o abonos orgánicos turbios obstruirá los conductos internos de forma irreversible en el primer uso.",
+        "Reserva tu Flairosol exclusivamente para agua pura de riego ambiental y utiliza un pulverizador barato aparte si alguna vez necesitas aplicar un tratamiento fitosanitario puntual fuera del terrario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tamaño de Flairosol elegir para tus terrarios de interior.",
+    "paragraphs": [
+      "Para el 80% de los usuarios de MiTerrario, el Flairosol Original de 300 ml es la compra más acertada: tiene capacidad suficiente para varias semanas de mantenimiento en tres o cuatro urnas, resulta ligero para apuntar con precisión con una sola mano y no abulta demasiado en la estantería.",
+      "Elige el de 150 ml si solo cuidas un par de frascos pequeños en tu mesa de trabajo y prefieres renovar el agua destilada con frecuencia; o da el salto al de 500 ml si mantienes colecciones amplias, jardines verticales o plantas epífitas fuera de urna que exigen hidratación diaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi Flairosol nuevo no pulveriza en las primeras pulsaciones?",
+      "answer": "Es completamente normal en el primer uso: la cámara de presión interna viene vacía de fábrica. Pulsa el gatillo cinco o seis veces seguidas con agua en el depósito para cebar el circuito; a partir de ahí generará niebla continua al instante."
+    },
+    {
+      "question": "¿Puedo usar agua mineral embotellada en un Flairosol para terrarios?",
+      "answer": "Es preferible evitarla, ya que muchas aguas minerales contienen calcio y magnesio suficientes para dejar cercos blancos en el cristal y obstruir gradualmente la boquilla. Usa siempre agua destilada o de ósmosis."
+    },
+    {
+      "question": "¿Cuánto dura un pulverizador Flairosol original con buen uso?",
+      "answer": "Usándolo exclusivamente con agua destilada o de lluvia y sin exponer el plástico al sol directo, el cabezal original suele funcionar sin perder presión durante varios años de uso doméstico."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-condensacion-cristal-terrario",
+    "cada-cuanto-se-riega-terrario-cerrado",
+    "que-agua-usar-regar-terrario-destilada-lluvia",
+    "moho-blanco-algodonoso-terrario-recien-montado"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "tx-074",
+  "slug": "hiro-aquatics-iluminacion-terrarios-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-led",
+  "title": "Hiro Aquatics: Bases LED de Bambú y Lámparas para Nano Terrarios",
+  "metaDescription": "Repasamos todo el catálogo de Hiro Aquatics en Amazon para terrarios en frasco, paludarios y wabi-kusa: potencias 5W, 7W, 9W y bases.",
+  "primaryKeyword": "hiro aquatics iluminacion terrarios",
+  "secondaryKeywords": [
+    "hiro aquatics iluminacion terrarios amazon",
+    "hiro aquatics iluminacion terrarios precio",
+    "hiro aquatics iluminacion terrarios opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "Hiro Aquatics Bamboo Base LED 9W",
+    "Hiro Aquatics Bamboo Base LED 7W",
+    "Hiro Aquatics Nano LED 5W",
+    "Hiro Aquatics Wabi-Kusa Light"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Wabi-Kusa / Nano Paludario",
+    "humidityRange": "65–95% HR",
+    "lightRequirement": "LED 5000K–6500K Full Spectrum",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hiro Aquatics destaca en Amazon por sus lámparas LED de espectro completo integradas sobre bases de madera de bambú tratada, pensadas para frascos cerrados, cuencos wabi-kusa y nano terrarios de escritorio. Su modelo de 9W con brazo telescópico ofrece potencia sobrada para urnas medianas de hasta 30 cm, mientras que las versiones de 7W y 5W cubren frascos compactos sin recalentar el vidrio.",
+  "comparisonTable": {
+    "caption": "Catálogo comparativo de lámparas Hiro Aquatics para terrarios de interior y wabi-kusa.",
+    "headers": [
+      "Modelo Hiro Aquatics",
+      "Potencia / Espectro",
+      "Formato de montaje",
+      "Diámetro recomendado",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Bamboo Base LED 9W",
+        "9W · 6000K Full Spectrum",
+        "Base bambú + mástil telescópico",
+        "Urnas 18–30 cm diámetro",
+        "45 € – 58 € / $49 – $62"
+      ],
+      [
+        "Bamboo Base LED 7W",
+        "7W · 6000K Full Spectrum",
+        "Base bambú compacta fija/ajustable",
+        "Frascos 12–20 cm diámetro",
+        "36 € – 46 € / $39 – $49"
+      ],
+      [
+        "Nano LED 5W",
+        "5W · 6000K Luz Día",
+        "Base madera/bambú mini",
+        "Micro frascos hasta 14 cm",
+        "28 € – 36 € / $30 – $39"
+      ],
+      [
+        "Wabi-Kusa Light (Brazo)",
+        "7W–9W · Cabezal giratorio 360°",
+        "Mástil metálico extensible",
+        "Cuencos abiertos y paludarios",
+        "42 € – 55 € / $45 – $59"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 9W",
+      "badge": "Ganador Versatilidad",
+      "bestFor": "Terrarios medianos, damajuanas de 5–10 L y plantas exigentes en luz",
+      "dimensionsSpec": "Base bambú ~20 × 20 cm · Altura regulable hasta 42 cm",
+      "materialSpec": "Tablero de bambú barnizado + aluminio disipador",
+      "ecosystemSpec": "Cerrado tropical, wabi-kusa y suculentas en interior",
+      "lightOrMoistureSpec": "9W · ~6000K espectro completo · Cabezal 360°",
+      "priceRange": "45 € – 58 € / $49 – $62",
+      "keySpecs": [
+        "Brazo telescópico regulable en altura para controlar intensidad",
+        "Cabezal LED de aluminio con rotación de 360 grados",
+        "Espectro blanco neutro-frío (~6000K) con buen CRI",
+        "Alimentación USB / adaptador estándar con interruptor en cable"
+      ],
+      "pros": [
+        "Potencia real suficiente para mantener fitonias rojas y musgos compactos",
+        "La base de bambú integra el terrario como pieza decorativa de salón",
+        "Permite elevar el foco a medida que crecen las plantas"
+      ],
+      "cons": [
+        "No incluye temporizador programable integrado (requiere enchufe smart)",
+        "Si colocas el foco a menos de 10 cm de una tapa cerrada puede entibiar el cristal"
+      ],
+      "analysis": "El modelo de 9W sobre base de bambú es el buque insignia de Hiro Aquatics para iluminar un terrario sin atornillar pinzas al borde del cristal. Al apoyar el frasco sobre la plataforma de bambú tratada, todo el conjunto queda ordenado con un único cable trasero. Sus 9W de espectro completo atraviesan tapas de vidrio grueso o corcho evitando que las fitonias y tapizantes se estiren, y el mástil telescópico adapta la distancia al tamaño de cada urna.",
+      "queryES": "Hiro Aquatics LED 9W bamboo base",
+      "queryUS": "Hiro Aquatics 9W LED light bamboo base"
+    },
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 7W",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Frascos de vidrio de 2 a 5 litros y escritorios con poca luz natural",
+      "dimensionsSpec": "Base bambú ~16 × 16 cm · Altura ~30 cm",
+      "materialSpec": "Bambú natural sellado + cuerpo LED de aluminio",
+      "ecosystemSpec": "Cerrado tropical y nano jarrones",
+      "lightOrMoistureSpec": "7W · 6000K Full Spectrum · Bajo calor",
+      "priceRange": "36 € – 46 € / $39 – $49",
+      "keySpecs": [
+        "Consumo reducido de 7W ideal para fotoperiodos de 8–10 horas",
+        "Base estable antideslizante para frascos redondos",
+        "Luz blanca natural sin tintes rosados artificiales",
+        "Disipación pasiva silenciosa sin ventiladores"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre intensidad y ausencia de sobrecalentamiento",
+        "Estética minimalista muy discreta en estanterías o mesitas",
+        "Realza el verde natural del musgo sin distorsionar colores"
+      ],
+      "cons": [
+        "Base algo justa para urnas de más de 18 cm de diámetro",
+        "Sin regulador de intensidad (dimmer) en la mayoría de lotes"
+      ],
+      "analysis": "Para un tarro de entre 2 y 5 litros con helechos miniatura y musgo almohadilla, la versión de 7W rinde mejor que la de 9W. Una potencia excesiva en un recipiente pequeño genera demasiado calor radiante y acelera las algas verdes en el vidrio. Con 7W obtienes luz blanca limpia (~6000K) que mantiene los colores intensos y permite ubicar el terrario en cualquier estantería interior sin ventana cercana.",
+      "queryES": "Hiro Aquatics LED 7W terrario bambu",
+      "queryUS": "Hiro Aquatics 7W LED nano terrarium light"
+    },
+    {
+      "name": "Hiro Aquatics Nano LED 5W",
+      "badge": "Para Micro Frascos",
+      "bestFor": "Micro terrarios de 0,5 a 1,5 litros y musgarios de escritorio",
+      "dimensionsSpec": "Base compacta ~12–14 cm · Perfil bajo",
+      "materialSpec": "Bambú + brazo fino de acero/aluminio",
+      "ecosystemSpec": "Micro terrarios cerrados y musgarios",
+      "lightOrMoistureSpec": "5W · 6000K · Emisión térmica mínima",
+      "priceRange": "28 € – 36 € / $30 – $39",
+      "keySpecs": [
+        "5W calibrados para recipientes pequeños sin quemar musgo",
+        "Huella compacta ideal para mesas de trabajo pequeñas",
+        "Conexión USB compatible con regletas o cargadores 5V/2A",
+        "Encendido instantáneo con interruptor en línea"
+      ],
+      "pros": [
+        "Precio de entrada más accesible dentro de la marca",
+        "No recalienta micro urnas con poco volumen de aire interno",
+        "Muy ligera y fácil de reubicar por toda la casa"
+      ],
+      "cons": [
+        "Insuficiente para urnas altas de más de 25 cm",
+        "Cobertura limitada si agrupas varios frascos en la misma base"
+      ],
+      "analysis": "Los micro terrarios de menos de un litro y medio son sensibles al calor de las lámparas potentes: si el aire interior sube cinco grados, el musgo pierde vigor rápido. El modelo de 5W de Hiro Aquatics evita ese efecto invernadero excesivo y entrega la luz justa para sostener musgo leucobryum, fitonias mini o Ficus pumila en un escritorio apartado de la ventana, con un consumo eléctrico mínimo.",
+      "queryES": "Hiro Aquatics 5W LED mini terrario",
+      "queryUS": "Hiro Aquatics 5W LED mini terrarium"
+    },
+    {
+      "name": "Hiro Aquatics Wabi-Kusa Light",
+      "badge": "Ideal Cuencos Abiertos",
+      "bestFor": "Cuencos wabi-kusa, kokedamas en plato y paludarios de mesa",
+      "dimensionsSpec": "Mástil regulable · Cabezal giratorio 360°",
+      "materialSpec": "Aluminio anodizado + base impermeable de bambú",
+      "ecosystemSpec": "Wabi-Kusa, abierto húmedo y semicerrado",
+      "lightOrMoistureSpec": "7W–9W · Alto CRI para tonos rojos y verdes",
+      "priceRange": "42 € – 55 € / $45 – $59",
+      "keySpecs": [
+        "Cabezal orientable para dirigir el haz según altura de los tallos",
+        "Base tratada resistente a salpicaduras al pulverizar",
+        "Ángulo de apertura amplio para cubrir cuencos bajos",
+        "Diseño sin marco superior que deja ver las plantas desde arriba"
+      ],
+      "pros": [
+        "Permite contemplar paisajes wabi-kusa sin obstáculos visuales",
+        "Buena reproducción cromática en plantas emergidas y musgos",
+        "Fácil montaje en dos minutos sin herramientas"
+      ],
+      "cons": [
+        "El agua derramada debe secarse de la base de bambú para evitar cercos",
+        "Menor disponibilidad puntual en Amazon España frente al modelo 9W"
+      ],
+      "analysis": "En el cultivo wabi-kusa o en cuencos abiertos bajos, el atractivo reside en observar la bola de musgo y los tallos emergidos desde arriba. Las lámparas de pinza rompen esa estética al acoplarse al vidrio. La Wabi-Kusa Light eleva el foco desde la base trasera mediante un mástil fino y un cabezal pivotante que dirige la luz hacia el centro del cuenco, estimulando los tonos rojizos sin deslumbrar.",
+      "queryES": "Hiro Aquatics Wabi-Kusa Light LED",
+      "queryUS": "Hiro Aquatics Wabi-Kusa LED light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-triunfan-bases-bambu-hiro-aquatics",
+      "heading": "Por qué el formato de base de bambú supera a las pinzas en frascos.",
+      "level": 2,
+      "paragraphs": [
+        "Las pinzas de acuariofilia están pensadas para cristales planos de 4 a 8 mm. En un frasco cilíndrico o una damajuana curva, la pinza resbala o impide cerrar la tapa de corcho.",
+        "Hiro Aquatics integra el mástil en una base de bambú independiente sobre la que apoyas el recipiente. Así levantas el terrario para podarlo sin desmontar la luz y ocultas el cableado."
+      ],
+      "callout": {
+        "label": "Consejo de uso",
+        "text": "Añade un enchufe temporizador económico (mecánico o Wi-Fi) para fijar un fotoperiodo exacto de 8 a 10 horas diarias; la regularidad evita el estrés lumínico y controla las algas."
+      }
+    },
+    {
+      "id": "elegir-potencia-5w-7w-9w-segun-urna",
+      "heading": "Cómo elegir entre 5W, 7W y 9W según el tamaño y altura de tu terrario.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario el aire transmite casi el 100% de la luz hasta las hojas. Si colocas un foco de 9W pegado a un tarro de 15 cm, el calor acumulado puede superar los 28 °C en el interior.",
+        "Usa 5W para micro frascos (<15 cm de diámetro), 7W para tarros medianos (15–20 cm) y reserva los 9W para urnas amplias (>22 cm) o terrarios altos donde el foco quede a más de 20 cm."
+      ],
+      "bullets": [
+        "Distancia mínima recomendada: deja entre 10 y 18 cm desde el LED hasta la tapa superior.",
+        "Si ves condensación caliente solo en la parte superior, eleva el brazo 5 cm más.",
+        "Para musgos delicados (Leucobryum), 7W a 20 cm de distancia ofrece el mejor tono verde."
+      ]
+    },
+    {
+      "id": "espectro-6000k-y-temperatura-color",
+      "heading": "Espectro 6000K frente a luces moradas: estética y fotosíntesis real.",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lámparas económicas emiten luz magenta muy molesta en un salón. Hiro Aquatics usa diodos blancos de espectro completo en torno a 6000K (luz día neutra).",
+        "Las plantas fotosintetizan con entrenudos compactos mientras tú disfrutas de los colores naturales del musgo, las fitonias y la roca dragón."
+      ]
+    },
+    {
+      "id": "cuidado-base-bambu-frente-humedad",
+      "heading": "Mantenimiento de la base de bambú y prevención de cercos de agua.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las bases vienen selladas contra salpicaduras, el bambú es un material natural y el agua estancada durante días puede levantar el barniz.",
+        "Coloca un posavasos fino de corcho o silicona bajo urnas húmedas y seca cualquier gota tras pulverizar para conservar la madera impecable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lámpara Hiro Aquatics comprar según tu espacio.",
+    "paragraphs": [
+      "Para un terrario cerrado mediano de 3 a 6 litros, el Bamboo Base LED 7W o el 9W telescópico son las compras más seguras. El de 9W ofrece margen extra si luego cambias a una urna mayor o cultivas suculentas abiertas.",
+      "Mide el diámetro inferior de tu frasco antes de pedir en Amazon para confirmar que cabe centrado sobre la plataforma sin rozar el mástil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las lámparas Hiro Aquatics sirven para suculentas además de terrarios húmedos?",
+      "answer": "El modelo de 9W puede mantener suculentas de interior en macetas pequeñas o terrarios abiertos si colocas el cabezal a unos 12–15 cm de las plantas durante 10–12 horas diarias. Sin embargo, para cactus muy exigentes en sol directo conviene complementar con luz de ventana."
+    },
+    {
+      "question": "¿Calientan mucho el cristal de un terrario cerrado?",
+      "answer": "La tecnología LED de 5W a 9W emite muy poco calor comparado con bombillas halógenas o fluorescentes, pero el cuerpo de aluminio se entibia. Manteniendo al menos 10–15 cm de separación respecto a la tapa superior evitarás subidas térmicas dentro del frasco."
+    },
+    {
+      "question": "¿Incluyen adaptador de enchufe europeo o americano según la tienda?",
+      "answer": "La mayoría de modelos recientes utilizan conector USB estándar con adaptador incluido según el país de compra (Amazon.es suele entregar enchufe europeo EU y Amazon.com clavija US). Verifica la ficha del vendedor antes de finalizar el pedido."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

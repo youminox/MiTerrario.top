@@ -1,0 +1,266 @@
+{
+  "id": "tx-123",
+  "slug": "mini-higrometros-digitales-interior-terrario",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "humedad-y-accesorios",
+  "title": "Mejores Mini Higrómetros Digitales Pequeños para Dentro del Terrario",
+  "metaDescription": "Sensores discretos de menos de 5 cm (redondos y rectangulares) para comprobar que tu ecosistema cerrado se mantiene entre 70% y 90% HR.",
+  "primaryKeyword": "mini higrometro digital interior terrario",
+  "secondaryKeywords": [
+    "mini higrometro digital interior terrario amazon",
+    "mini higrometro digital interior terrario precio",
+    "mini higrometro digital interior terrario opiniones",
+    "humedad y accesorios interior"
+  ],
+  "amazonBrandsModels": [
+    "ThermoPro TP49 Mini Higrómetro",
+    "Govee H5074 Bluetooth Termohigrómetro",
+    "Pack 4 Mini Higrómetros Redondos LCD",
+    "Xiaomi Mi Temperature and Humidity Monitor 2"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Semicerrado / Vitrina",
+    "humidityRange": "10–99% HR (rango óptimo terrario 70–90%)",
+    "lightRequirement": "Pantalla LCD legible con luz indirecta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 2024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores mini higrómetros digitales para colocar dentro de un terrario miden menos de 5 cm, prescinden de cables y ofrecen buena precisión en humedad alta (70–90% HR). Si quieres fiabilidad contrastada y lectura rápida directa en pantalla, el ThermoPro TP49 es el más equilibrado. Si prefieres consultar gráficas desde el móvil sin abrir nunca la tapa de cristal, el Govee H5074 Bluetooth es la mejor inversión; y para controlar varios frascos baratos a la vez, los packs de 4 mini LCD redondos cumplen muy bien.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 mejores mini higrómetros digitales compactos para interior de terrarios.",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Conectividad",
+      "Precisión declarada",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "ThermoPro TP49 Mini",
+        "4.3 × 4.3 × 1.3 cm",
+        "Solo pantalla LCD",
+        "±2–3% HR · ±1 °C",
+        "Lectura directa fiable tras una roca o cristal"
+      ],
+      [
+        "Govee H5074 Bluetooth",
+        "3.5 × 3.5 × 1.6 cm",
+        "App móvil Bluetooth (hasta 50 m)",
+        "±3% HR (sensor suizo)",
+        "Terrarios cerrados donde no quieres ver pantallas"
+      ],
+      [
+        "Pack 4 Mini Redondos LCD",
+        "Ø 4.5 × 1.5 cm",
+        "Solo pantalla LCD",
+        "±5% HR",
+        "Controlar 3 o 4 tarros económicos a la vez"
+      ],
+      [
+        "Xiaomi Mi Monitor 2",
+        "4.3 × 4.3 × 1.25 cm",
+        "Pantalla + Bluetooth Mi Home",
+        "±3% HR · ±0.1 °C",
+        "Estética minimalista blanca en urnas modernas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP49 Mini Termohigrómetro Digital",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan precisión real en lectura directa sin depender de aplicaciones móviles",
+      "dimensionsSpec": "4.3 × 4.3 × 1.3 cm",
+      "materialSpec": "Carcasa ABS mate con soporte plegable e imán",
+      "ecosystemSpec": "Cerrado tropical, semicerrado y vitrinas",
+      "lightOrMoistureSpec": "Rango 10–99% HR · Muestreo cada 10 s",
+      "priceRange": "10 € – 14 € / $10 – $12",
+      "keySpecs": [
+        "Formato cuadrado compacto que ocupa muy poco espacio en el paisaje",
+        "Actualización rápida cada 10 segundos al abrir o pulverizar",
+        "Números grandes y nítidos fáciles de leer a través del vidrio",
+        "Funciona con 1 pila AAA estándar (más duradera que pilas de botón LR44)"
+      ],
+      "pros": [
+        "Mucho más estable en lecturas por encima del 80% HR que los sensores genéricos",
+        "La pila AAA dura meses incluso en ambientes húmedos",
+        "Disponible en negro o blanco para integrarlo con rocas oscuras o fondos claros"
+      ],
+      "cons": [
+        "No guarda historial ni tiene conexión Bluetooth",
+        "No es sumergible; debe apoyarse sobre piedra o madera seca, no sobre tierra empapada"
+      ],
+      "analysis": "El ThermoPro TP49 es el estándar de facto cuando quieres un sensor discreto pero serio. A diferencia de los higrómetros analógicos de aguja (que suelen descalibrarse y atascarse en poco tiempo dentro de un terrario húmedo), el sensor digital del TP49 responde en segundos cuando ventilas o pulverizas el frasco. Su punto diferencial frente a otros mini termohigrómetros baratos es usar una pila AAA en lugar de pilas de botón LR44: esto le da una autonomía muy superior y evita lecturas erráticas cuando baja la carga. Colocado de canto sobre una pizarra o escondido tras un tronco de Spider Wood orientado hacia el cristal, pasa casi desapercibido.",
+      "queryES": "ThermoPro TP49 mini termohigrometro digital",
+      "queryUS": "ThermoPro TP49 Digital Mini Hygrometer"
+    },
+    {
+      "name": "Govee H5074 Bluetooth Mini Higrómetro",
+      "badge": "Mejor Sin Pantalla (Ocultable)",
+      "bestFor": "Terrarios cerrados estéticos donde quieres esconder el sensor por completo y verlo en el móvil",
+      "dimensionsSpec": "3.5 × 3.5 × 1.6 cm",
+      "materialSpec": "Policarbonato compacto con cordón de sujeción",
+      "ecosystemSpec": "Cerrado eterno, damajuanas y vitrinas",
+      "lightOrMoistureSpec": "Sensor suizo Sensirion · 0–99% HR",
+      "priceRange": "15 € – 22 € / $14 – $19",
+      "keySpecs": [
+        "Sensor digital Sensirion de alta precisión fabricado en Suiza",
+        "Registro interno de datos y gráficas de 24 horas, semanas y meses",
+        "Alertas configurables en la app si la humedad cae por debajo del 70% HR",
+        "Tamaño minúsculo (3.5 cm) que se oculta detrás de cualquier piedra o musgo alto"
+      ],
+      "pros": [
+        "No rompe la estética natural del paisaje porque no tiene pantalla que mirar",
+        "Permite ver el ciclo día/noche de temperatura y humedad sin destapar el cristal",
+        "Precisión excelente incluso en el rango crítico del 80–95% HR"
+      ],
+      "cons": [
+        "Necesitas abrir la app Govee en el teléfono para consultar el dato",
+        "La pila CR2477 dura alrededor de 6–12 meses según frecuencia de lectura"
+      ],
+      "analysis": "Si montas un terrario cerrado como pieza decorativa en el salón, ver una pantalla digital gris en medio del musgo rompe parte de la magia. El Govee H5074 resuelve justo eso: mide apenas 3.5 centímetros, no tiene pantalla y puedes esconderlo detrás de una roca Dragon Stone o pegado bajo el corcho de la tapa. Su sensor Sensirion envía los datos por Bluetooth al móvil, permitiéndote comprobar si al mediodía la temperatura sube demasiado cerca de la ventana o si el ecosistema lleva semanas estable en un 82% HR sin abrir la tapa.",
+      "queryES": "Govee H5074 bluetooth higrometro",
+      "queryUS": "Govee H5074 Bluetooth Hygrometer Thermometer"
+    },
+    {
+      "name": "Pack 4 Mini Higrómetros Redondos Digitales LCD",
+      "badge": "Más Económico por Unidad",
+      "bestFor": "Aficionados con 4 o 5 tarros pequeños que quieren una referencia rápida en cada uno",
+      "dimensionsSpec": "Ø 4.5 × 1.5 cm",
+      "materialSpec": "Plástico ABS ligero con pantalla circular",
+      "ecosystemSpec": "Frascos medianos, propagadores y semilleros",
+      "lightOrMoistureSpec": "Rango 10–99% HR · 2 pilas botón LR44",
+      "priceRange": "9 € – 13 € / $8 – $12 (pack de 4)",
+      "keySpecs": [
+        "Precio muy bajo por unidad (alrededor de 2–3 € cada sensor)",
+        "Diseño redondo que encaja bien en tarros cilíndricos de cristal",
+        "Lectura simultánea de temperatura en °C y humedad en %",
+        "Peso mínimo (< 20 g) fácil de sujetar con cinta de doble cara bajo tapas"
+      ],
+      "pros": [
+        "Ideal para equipar varios terrarios o cajas de propagación de musgo a la vez",
+        "Suficiente para saber de un vistazo si un frasco está seco (<60%) o saturado (>95%)"
+      ],
+      "cons": [
+        "Tolerancia de error mayor (±5% HR) que ThermoPro o Govee",
+        "Las pilas LR44 se agotan más rápido en humedades superiores al 90% HR"
+      ],
+      "analysis": "Los packs de cuatro mini higrómetros redondos de marcas genéricas (como Youshiko, Veanic o similares en Amazon) son la puerta de entrada más práctica cuando tienes varios tarros de pruebas o propagadores de musgo. Aunque no tienen la exactitud de laboratorio de un sensor Sensirion (es habitual ver diferencias de 3 a 5 puntos porcentuales entre dos unidades del mismo pack), cumplen perfectamente su papel orientativo para detectar cuándo un terrario ha perdido humedad o cuándo está cerca de la saturación.",
+      "queryES": "pack 4 mini higrometro termometro digital redondo",
+      "queryUS": "mini digital hygrometer thermometer 4 pack round"
+    },
+    {
+      "name": "Xiaomi Mi Temperature and Humidity Monitor 2",
+      "badge": "Diseño Minimalista",
+      "bestFor": "Vitrinas de plantas tropicales y terrarios modernos de estética limpia",
+      "dimensionsSpec": "4.3 × 4.3 × 1.25 cm",
+      "materialSpec": "ABS blanco minimalista + pantalla LCD alto contraste",
+      "ecosystemSpec": "Vitrinas, semicerrados y cerrados amplios",
+      "lightOrMoistureSpec": "Sensor Sensirion · Bluetooth Low Energy",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Combina lectura directa en pantalla con registro Bluetooth en app Mi Home",
+        "Sensor Sensirion de alta sensibilidad (resoluciones de 0.1 °C y 1% HR)",
+        "Cuerpo blanco ultracompacto con adhesivo trasero incluido",
+        "Pila CR2032 estándar de fácil reemplazo"
+      ],
+      "pros": [
+        "Excelente relación entre precisión, pantalla visible y conectividad móvil",
+        "Precio muy competitivo para incluir sensor Sensirion"
+      ],
+      "cons": [
+        "El color blanco destaca bastante dentro de un terrario oscuro de tierra y musgo",
+        "No está sellado contra salpicaduras directas al pulverizar"
+      ],
+      "analysis": "El Xiaomi Monitor 2 ofrece lo mejor de ambos mundos a un precio muy contenido: tiene una pantalla muy nítida para verlo de pasada y, al mismo tiempo, guarda historial vía Bluetooth en el móvil gracias a su sensor Sensirion. Su única pega estética en terrarios naturales es la carcasa blanca, que llama más la atención que un cuerpo negro mate; en cambio, en vitrinas blancas o estanterías luminosas se integra a la perfección.",
+      "queryES": "Xiaomi Mi Temperature and Humidity Monitor 2",
+      "queryUS": "Xiaomi Mijia Bluetooth Hygrometer Thermometer 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-humedad-dentro",
+      "heading": "Por qué la condensación del cristal engaña y conviene medir la humedad real.",
+      "level": 2,
+      "paragraphs": [
+        "La regla tradicional para vigilar un terrario cerrado dice que debe haber algo de vaho en el cristal por la mañana y despejarse a lo largo del día. Aunque es una buena pista visual, depende mucho de la temperatura exterior de la habitación: si tu salón está muy cálido y estable, el cristal puede verse casi seco incluso cuando el sustrato está al 92% HR.",
+        "Un mini higrómetro digital dentro de la urna elimina las conjeturas durante las primeras semanas de rodaje. Te confirma en segundos si las fitonias, musgos y helechos se mantienen en su zona de confort (entre 70% y 90% HR) o si el aire interior ha caído por debajo del 60% HR por culpa de una tapa de corcho que no sella bien."
+      ],
+      "bullets": [
+        "70–85% HR: rango ideal para la mayoría de terrarios tropicales cerrados.",
+        "92–99% HR sostenido: riesgo alto de moho blanco, setas en masa y podredumbre.",
+        "Por debajo de 60% HR: síntoma de fuga de vapor en tapa o falta de agua."
+      ]
+    },
+    {
+      "id": "donde-colocar-el-sensor",
+      "heading": "Dónde colocar el mini higrómetro sin estropearlo ni falsear la lectura.",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de estos mini higrómetros es sumergible ni resistente a chorros de agua. Nunca lo apoyes directamente sobre tierra mojada o musgo empapado, porque la humedad ascendente acabará condensándose en la placa electrónica y sulfatando los contactos de la pila.",
+        "La mejor ubicación es apoyado sobre una piedra seca, una losa de pizarra elevada o pegado con un punto de masilla reutilizable en la cara interior de la tapa o en la parte alta del vidrio (siempre orientado hacia fuera para leerlo). Evita también que reciba sol directo o el haz pegado de un foco LED, ya que el plástico calentado marcará una temperatura falsa y bajará artificialmente el porcentaje de humedad relativa."
+      ],
+      "callout": {
+        "label": "Protección rápida",
+        "text": "Cuando vayas a pulverizar el terrario, retira momentáneamente el higrómetro o cubre su rejilla superior con un dedo para que la niebla no entre directa al sensor."
+      }
+    },
+    {
+      "id": "como-comprobar-calibracion",
+      "heading": "Cómo comprobar en casa si tu mini higrómetro marca bien (prueba de la sal).",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un pack económico de varios sensores y notas que uno marca 76% y otro 83% en el mismo sitio, puedes verificar cuál es el más exacto con una prueba física muy sencilla. Mezcla una cucharada de sal común con unas gotas de agua en un tapón pequeño hasta formar una pasta húmeda (no líquida).",
+        "Introduce el tapón y los higrómetros dentro de una bolsa hermética tipo zip cerrada con aire y déjalos reposar 6 horas a temperatura ambiente estable. Una solución saturada de cloruro de sodio estabiliza el aire interior exactamente al 75% de humedad relativa. Así sabrás si tu sensor tiene una desviación de +3% o -4% y podrás tenerla en cuenta."
+      ]
+    },
+    {
+      "id": "digital-vs-analogico",
+      "heading": "Por qué evitar los higrómetros analógicos de aguja en terrarios de plantas.",
+      "level": 2,
+      "paragraphs": [
+        "En muchas tiendas venden pequeños diales redondos analógicos con aguja que parecen muy decorativos. El problema es que funcionan mediante una espiral bimetálica o de fibra higroscópica que pierde calibración con mucha facilidad cuando pasa semanas por encima del 80% HR.",
+        "Es habitual ver higrómetros analógicos baratos atascados marcando 65% mientras el cristal chorrea agua, o viceversa. Los modelos digitales con sensor capacitivo (como ThermoPro, Xiaomi o Govee) reaccionan mucho más rápido y mantienen una lectura coherente durante años cambiando solo la pila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mini higrómetro elegir según tu tipo de terrario.",
+    "paragraphs": [
+      "Si quieres la opción más práctica, precisa y duradera para mirar de reojo cada mañana, compra el ThermoPro TP49. Su pila AAA y su respuesta cada 10 segundos lo convierten en el compañero ideal para terrarios medianos y grandes.",
+      "Si la estética natural lo es todo para ti y no quieres ver pantallas electrónicas entre el musgo, esconde un Govee H5074 detrás de una piedra y revisa la gráfica desde el móvil. Y si estás montando varios frascos experimentales a la vez, un pack de 4 mini LCD redondos te resolverá el control por menos de lo que cuesta una sola planta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se estropea un higrómetro digital si lo dejo siempre dentro de un terrario al 85% HR?",
+      "answer": "En rangos normales de 70% a 88% HR sin gotas directas suelen funcionar durante años, aunque la pila puede durar un poco menos que en una habitación seca. Si el terrario está al 98–99% HR con condensación chorreando sobre el aparato, conviene sacarlo unas horas tras tomar la lectura."
+    },
+    {
+      "question": "¿La señal Bluetooth del Govee o Xiaomi atraviesa el cristal grueso de una damajuana?",
+      "answer": "Sí, el vidrio normal y el corcho apenas atenúan la señal Bluetooth de 2.4 GHz a distancias domésticas de 5 a 15 metros dentro de casa. Solo perderías alcance si el terrario estuviera dentro de una caja metálica."
+    },
+    {
+      "question": "¿Es normal que la humedad baje cuando enciendo la lámpara LED del terrario?",
+      "answer": "Sí, es pura física. Al subir un par de grados la temperatura interior por la luz, el aire caliente puede retener más vapor de agua, por lo que la humedad relativa (%) baja unos puntos aunque siga habiendo la misma cantidad de agua dentro del frasco."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-condensacion-cristal-terrario",
+    "cada-cuanto-se-riega-terrario-cerrado",
+    "que-agua-usar-regar-terrario-destilada-lluvia",
+    "moho-blanco-algodonoso-terrario-recien-montado"
+  ]
+}

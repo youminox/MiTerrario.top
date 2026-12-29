@@ -1,0 +1,207 @@
+{
+  "id": "info-055",
+  "slug": "distancia-lampara-led-cristal-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "A Qué Distancia Colocar una Lámpara LED del Cristal del Terrario",
+  "metaDescription": "Tabla de distancias en centímetros según vatios (5W a 24W) para lograr un PPFD ideal sin recalentar la cúpula ni quemar el musgo.",
+  "primaryKeyword": "a que distancia poner luz led terrario",
+  "secondaryKeywords": [
+    "a que distancia poner luz led terrario guia",
+    "a que distancia poner luz led terrario consejos",
+    "a que distancia poner luz led terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Hiro Aquatics Bamboo Base LED",
+    "ONF Flat Nano Plus"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa",
+    "humidityRange": "75% – 90% HR",
+    "lightRequirement": "LED Full Spectrum 4000K–6500K (40–90 µmol/m²/s)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1598,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia ideal entre una lámpara LED y el cristal superior de un terrario oscila entre 10 y 30 centímetros, dependiendo de la potencia real en vatios y el ángulo de apertura de los diodos. Para focos de 5W a 10W bastan 10–15 cm; en pantallas de 15W a 24W conviene elevar el foco a 20–30 cm. Esta separación evita el efecto lupa térmico, mantiene el PPFD entre 40 y 90 µmol/m²/s y protege el musgo de quemaduras.",
+  "comparisonTable": {
+    "caption": "Distancia recomendada entre lámpara LED y cristal superior según potencia real y tipo de planta.",
+    "headers": [
+      "Potencia LED real",
+      "Distancia al cristal",
+      "PPFD estimado en sustrato",
+      "Plantas adecuadas",
+      "Riesgo si se acerca de más"
+    ],
+    "rows": [
+      [
+        "5W – 7W (Base o clip mini)",
+        "8 – 15 cm",
+        "35 – 55 µmol/m²/s",
+        "Musgos, helechos mini, Ficus pumila",
+        "Calor leve en tapa y algas verdes en vidrio"
+      ],
+      [
+        "8W – 12W (Aro o foco compacto)",
+        "15 – 22 cm",
+        "50 – 75 µmol/m²/s",
+        "Fitonias, Peperomia, Selaginella, Anubias",
+        "Puntas amarillas en musgo leucobryum"
+      ],
+      [
+        "14W – 18W (Pantalla regulable)",
+        "20 – 28 cm",
+        "65 – 95 µmol/m²/s",
+        "Bromelias mini, Marcgravia, Begonia rex",
+        "Deshidratación rápida y efecto invernadero"
+      ],
+      [
+        "20W – 24W (Alta intensidad)",
+        "25 – 35 cm (o atenuada al 60%)",
+        "80 – 120 µmol/m²/s",
+        "Terrarios altos (>40 cm) o Wabi-Kusa denso",
+        "Blanqueamiento foliar y sobrecalentamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base LED 9W",
+      "badge": "Ideal para Frascos Medianos",
+      "bestFor": "Terrarios cerrados de 2 a 6 litros en escritorio",
+      "dimensionsSpec": "Base 20 × 20 cm · Brazo extensible hasta 36 cm",
+      "materialSpec": "Bambú tratado + cuerpo de aluminio disipador",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "9W · 6000K Full Spectrum · 850 lúmenes",
+      "priceRange": "45 € – 59 € / $49 – $65",
+      "keySpecs": [
+        "Mástil giratorio 360° con ajuste vertical progresivo",
+        "Disipación pasiva silenciosa en aluminio",
+        "Espectro blanco neutro 6000K para verde natural",
+        "Apta para recipientes de hasta 30 cm de altura"
+      ],
+      "pros": [
+        "Permite regular la altura exacta en centímetros en segundos",
+        "No recalienta la tapa de corcho ni el vidrio superior",
+        "Estética limpia que integra el terrario en cualquier estantería"
+      ],
+      "cons": [
+        "No incluye regulador de intensidad (dimmer) integrado",
+        "La base limita el diámetro máximo del frasco a unos 19 cm"
+      ],
+      "analysis": "La Hiro Aquatics Bamboo Base LED resuelve el problema clásico de la distancia fija gracias a su mástil telescópico. Con 9W reales de consumo, ofrece un haz concentrado que atraviesa cristales gruesos sin generar puntos calientes. Colocada a 15 cm por encima de un frasco de 25 cm de alto, entrega unos 55–65 µmol/m²/s en la base, cifra perfecta para que las fitonias mantengan su nervadura marcada y el musgo conserve un verde compacto sin estirarse hacia arriba.",
+      "queryES": "Hiro Aquatics Bamboo Base LED 9W terrario",
+      "queryUS": "Hiro Aquatics Bamboo Base LED Grow Light"
+    },
+    {
+      "name": "ONF Flat Nano Plus",
+      "badge": "Control de Intensidad Preciso",
+      "bestFor": "Terrarios de diseño con plantas exigentes o Wabi-Kusa",
+      "dimensionsSpec": "23 × 14 × 21 cm · Brazo plegable",
+      "materialSpec": "Aluminio anodizado y difusor acrílico",
+      "ecosystemSpec": "Cerrado tropical / Abierto húmedo",
+      "lightOrMoistureSpec": "15W · 7000K ColorFull LED · Dimmer 4 niveles + App",
+      "priceRange": "115 € – 139 € / $119 – $145",
+      "keySpecs": [
+        "Atenuación electrónica del 25% al 100% y temporizador por app",
+        "Encendido progresivo (rampa) para evitar estrés lumínico",
+        "Índice de reproducción cromática alto para tonos rojos y verdes",
+        "Soporte orientable para ajustar el ángulo sobre el vidrio"
+      ],
+      "pros": [
+        "Compensa distancias cortas bajando la potencia al 50% o 75%",
+        "El arranque suave evita el choque térmico matutino en el cristal",
+        "Construcción robusta que no cede con el paso de los años"
+      ],
+      "cons": [
+        "Precio elevado frente a lámparas de escritorio genéricas",
+        "La pinza trasera exige un borde plano o base auxiliar en frascos redondos"
+      ],
+      "analysis": "Cuando una estantería impide elevar el foco a 25 cm, la ONF Flat Nano Plus permite mantener la pantalla a solo 12 cm del cristal reduciendo la potencia al 50% desde su aplicación. Sus 15W reales con espectro ColorFull realzan los matices rosados de fitonias y begonias sin disparar el crecimiento de algas en las paredes húmedas. Es la solución más fiable si buscas precisión milimétrica tanto en distancia como en fotoperiodo.",
+      "queryES": "ONF Flat Nano Plus LED acuario terrario",
+      "queryUS": "ONF Flat Nano Plus LED Light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ley-inverso-cuadrado-vidrio",
+      "heading": "Por qué la distancia importa tanto: ley del inverso del cuadrado y efecto cristal.",
+      "level": 2,
+      "paragraphs": [
+        "La intensidad lumínica útil para la fotosíntesis (PPFD) no disminuye de forma lineal cuando alejas la lámpara, sino que cae de manera exponencial según la ley del inverso del cuadrado. Duplicar la distancia entre los diodos LED y el musgo reduce la energía que llega a las hojas hasta en un 75%, siempre que el foco no tenga lentes muy cerradas. Por eso, mover un foco apenas cinco centímetros cambia por completo el equilibrio del microclima.",
+        "En un terrario de vidrio intervienen dos factores adicionales: la reflexión superficial y el grosor de la cúpula. Un cristal limpio de 3 a 4 mm refleja alrededor del 8% al 10% de la luz incidente, cifra que sube al 20% cuando hay una película densa de condensación matutina. Si colocas un foco potente pegado al vidrio para compensar esa pérdida, el disipador transmite calor por conducción y convierte la parte alta del frasco en un horno."
+      ],
+      "bullets": [
+        "La mayoría de plantas de terrario cerrado (musgos, fitonias, helechos) prosperan con 40 a 80 µmol/m²/s en el sustrato.",
+        "Superar los 110 µmol/m²/s sin ventilación dispara la temperatura interior entre 3 °C y 6 °C respecto a la habitación.",
+        "Un cristal sucio o con sarro de agua dura bloquea hasta un 25% de los fotones útiles."
+      ]
+    },
+    {
+      "id": "senales-luz-cerca-o-lejos",
+      "heading": "Cómo saber si tu lámpara LED está demasiado cerca o demasiado lejos.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas de interior cultivadas bajo vidrio reaccionan en cuestión de siete a catorce días a una distancia incorrecta. No necesitas un medidor cuántico profesional para detectar el problema: basta con observar el color del musgo, la dirección de los tallos y el patrón de condensación en las paredes.",
+        "Cuando el foco está demasiado cerca, el exceso de radiación y calor local quema las puntas más altas del musgo, que pasan de verde esmeralda a amarillo pajizo o marrón seco. En cambio, una lámpara colocada demasiado lejos provoca etiolación: los tallos de la fitonia o la pilea se alargan con entrenudos débiles buscando el techo del frasco y las hojas nuevas nacen pequeñas y pálidas."
+      ],
+      "bullets": [
+        "Demasiado cerca: puntas de musgo blanquecinas, hojas superiores enrolladas hacia abajo y aparición rápida de algas verde-azuladas en el vidrio.",
+        "Demasiado lejos: tallos largos y delgados inclinados hacia la luz, pérdida de coloración en fitonias y musgo deshilachado hacia arriba.",
+        "Distancia correcta: crecimiento compacto a ras de sustrato, condensación ligera solo al amanecer o anochecer y brotes nuevos firmes."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la mano",
+        "text": "Coloca el dorso de la mano justo encima de la tapa de cristal durante 30 segundos con el LED encendido al máximo. Si notas calor evidente en la piel, la lámpara está demasiado cerca y elevará la temperatura interna del terrario."
+      }
+    },
+    {
+      "id": "ajuste-altura-segun-recipiente",
+      "heading": "Cómo ajustar la altura según el tamaño y forma del recipiente.",
+      "level": 2,
+      "paragraphs": [
+        "No es lo mismo iluminar un bote cilíndrico de 18 cm de altura que una damajuana de 45 cm. La distancia que realmente importa para la planta es la suma de dos tramos: la separación desde el LED hasta el cristal superior y la columna de aire desde la tapa hasta el musgo. En frascos muy altos, la luz pierde fuerza antes de tocar el suelo, por lo que conviene acercar el foco al cristal (10–12 cm) o elegir un modelo de 12W–18W.",
+        "También influye el tipo de cierre. Los tapones de corcho opacos bloquean la entrada cenital si la lámpara está justo encima; en esos casos, orienta el cabezal LED en un ángulo de 20° a 30° desde un lateral superior para que el haz atraviese la curva limpia del vidrio. Si usas tapas transparentes de cristal o acrílico con LED integrado, asegúrate de que exista al menos una cámara de aire o disipación para no cocer la capa vegetal."
+      ]
+    },
+    {
+      "id": "fotoperiodo-y-dimmer-alternativa",
+      "heading": "Fotoperiodo y dimmer: cómo compensar si no puedes subir más el foco.",
+      "level": 2,
+      "paragraphs": [
+        "En estanterías cerradas o baldas bajas es habitual que el espacio impida dejar 25 cm libres por encima del terrario. Cuando la geometría del mueble te obliga a situar la lámpara a apenas 6 u 8 cm del cristal, la solución más limpia es reducir la intensidad mediante un regulador (dimmer) entre el 40% y el 65%, y acortar el fotoperiodo a 8 horas diarias en lugar de 10 o 12.",
+        "Otra estrategia práctica consiste en interponer un filtro difusor mate (como una lámina fina de metacrilato translúcido) o desplazar el frasco ligeramente fuera del centro directo del haz. De este modo, las plantas reciben la dosis diaria de luz integrada (DLI) que necesitan sin sufrir picos de radiación ni calentamiento en la cúpula."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo apoyar una lámpara LED directamente sobre la tapa de cristal del terrario?",
+      "answer": "Solo si se trata de una tapa LED específica de muy baja potencia (3W–5W) diseñada con disipador superior y ventilación. Apoyar un foco estándar de 10W o más directamente sobre el vidrio transfiere calor al interior, acelera la evaporación y puede provocar manchas marrones en el musgo en pocos días."
+    },
+    {
+      "question": "¿A qué distancia pongo una bombilla LED de 10W en un flexo normal?",
+      "answer": "Con una bombilla LED doméstica de 9W a 11W (unos 900–1100 lúmenes, 4000K–6500K) montada en un flexo, colócala entre 18 y 25 cm por encima de la parte superior del terrario. Si notas que el sustrato se seca rápido o aparece exceso de vaho continuo, súbela 5 cm adicionales."
+    },
+    {
+      "question": "¿Cuántas horas al día debe estar encendida la luz LED?",
+      "answer": "Para la mayoría de terrarios cerrados tropicales, un fotoperiodo de 8 a 10 horas diarias con temporizador es el punto óptimo. Superar las 12 horas no hace crecer mejor a las plantas de sombra y favorece la aparición de algas verdes en las paredes húmedas del cristal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

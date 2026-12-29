@@ -1,0 +1,261 @@
+{
+  "id": "tx-061",
+  "slug": "akadama-piedra-pomez-fina-terrarios-wabi-kusa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sustratos-y-kits",
+  "title": "Mejor Akadama y Piedra Pómez de Grano Fino para Terrarios",
+  "metaDescription": "Guía de compra de Akadama Ibaraki (1-3 mm) y piedra pómez volcánica para muros húmedos, wabi-kusa y drenaje profesional.",
+  "primaryKeyword": "akadama piedra pomez fina terrarios",
+  "secondaryKeywords": [
+    "akadama piedra pomez fina terrarios amazon",
+    "akadama piedra pomez fina terrarios precio",
+    "akadama piedra pomez fina terrarios opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Grano Fino 1-3mm",
+    "Piedra Pómez Volcánica 3-6mm",
+    "Kiryuzuna Fina"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Wabi-Kusa / Cerrado / Muros Húmedos",
+    "humidityRange": "65–95% HR",
+    "lightRequirement": "Universal según especie",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para terrarios húmedos, wabi-kusa y sustratos técnicos en Amazon, la mejor combinación mineral es Akadama japonesa de doble cocción (Ibaraki) en grano fino de 1–3 mm mezclada con piedra pómez volcánica de 3–6 mm en proporción 1:1 o 2:1. La Akadama aporta intercambio catiónico y retención hídrica controlada, mientras la piedra pómez garantiza aireación eterna sin deshacerse con el paso de los años.",
+  "comparisonTable": {
+    "caption": "Comparativa de sustratos minerales de grano fino en Amazon para terrarios y wabi-kusa.",
+    "headers": [
+      "Mineral / Modelo",
+      "Granulometría",
+      "Retención de agua",
+      "Durabilidad estructural",
+      "Uso principal en terrario"
+    ],
+    "rows": [
+      [
+        "Akadama Ibaraki Doble Cocción",
+        "1 – 3 mm (Shohin / Fina)",
+        "Alta (absorbe sin encharcar)",
+        "Media-Alta (3–5 años)",
+        "Base wabi-kusa, sustrato ABG y enraizado"
+      ],
+      [
+        "Piedra Pómez Volcánica (Pumice)",
+        "3 – 6 mm",
+        "Media-Baja (muy porosa)",
+        "Eterna (no se degrada)",
+        "Drenaje fino, aireación y mezcla suculentas"
+      ],
+      [
+        "Kiryuzuna Japonesa Fina",
+        "2 – 4 mm",
+        "Media-Baja",
+        "Muy alta (rica en hierro)",
+        "Refuerzo drenante para raíces sensibles"
+      ],
+      [
+        "Mezcla Volcánica Tipo Pumice + Lava",
+        "2 – 5 mm",
+        "Baja-Media",
+        "Eterna",
+        "Estratos vistos y terrarios abiertos secos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Akadama Ibaraki Original Grano Fino 1–3 mm (Shohin)",
+      "badge": "Estándar Profesional",
+      "bestFor": "Bolas de wabi-kusa, cultivo de musgos exigentes y mezcla estructural en terrarios húmedos",
+      "dimensionsSpec": "Saco 2 L – 14 L · Grano tamizado 1–3 mm",
+      "materialSpec": "Arcilla volcánica japonesa de Ibaraki horneada",
+      "ecosystemSpec": "Wabi-kusa, paludarios y terrarios cerrados",
+      "lightOrMoistureSpec": "Cambia de color al humedecerse (indicador visual)",
+      "priceRange": "14 € – 24 € / $16 – $28",
+      "keySpecs": [
+        "pH ligeramente ácido (6.0–6.8) ideal para flora tropical",
+        "Alta capacidad de intercambio catiónico (CIC)",
+        "Grano fino uniforme apto para microfrascos",
+        "Versión Hard Quality / Doble línea roja resistente"
+      ],
+      "pros": [
+        "Muestra al instante si falta agua al pasar de marrón oscuro a ocre claro",
+        "Favorece una ramificación densa de raíces finas",
+        "No flota cuando se hidrata en wabi-kusa"
+      ],
+      "cons": [
+        "Contiene polvo en el fondo del saco: conviene tamizar antes de usar",
+        "Si es de baja dureza, puede deshacerse en barro tras varios años en agua estancada"
+      ],
+      "analysis": "La Akadama japonesa de grano fino (1–3 mm) es el secreto detrás de la mayoría de montajes wabi-kusa y terrarios de alta gama. Su arcilla granular volcánica absorbe agua en su interior mientras mantiene espacios de aire entre granos, creando el equilibrio exacto que buscan musgos, helechos mini y especies palustres emergidas. Además, ofrece una ventaja práctica insuperable para principiantes y expertos: su color cambia drásticamente de ocre pálido cuando está seca a marrón chocolate cuando está hidratada. Busca siempre sacos etiquetados como Ibaraki Hard Quality o doble cocción para evitar que el grano se desmorone con la humedad constante.",
+      "queryES": "Akadama grano fino 1-3mm Ibaraki bonsai terrario",
+      "queryUS": "Akadama fine grain 1-3mm Japanese soil bonsai"
+    },
+    {
+      "name": "Piedra Pómez Volcánica Tamizada 3–6 mm (Pumice)",
+      "badge": "Mejor Aireación Eterna",
+      "bestFor": "Aligerar sustratos cerrados, drenaje de nano frascos y terrarios abiertos de suculentas",
+      "dimensionsSpec": "Bolsa 2 L – 5 L · Grano 3–6 mm",
+      "materialSpec": "Roca ígnea volcánica natural microporosa",
+      "ecosystemSpec": "Universal (cerrado, abierto y wabi-kusa)",
+      "lightOrMoistureSpec": "Inerte · Alta porosidad interna",
+      "priceRange": "11 € – 18 € / $12 – $20",
+      "keySpecs": [
+        "No se descompone ni apelmaza jamás",
+        "Peso ligero que reduce la carga total en urnas grandes",
+        "pH neutro que no altera la química del sustrato",
+        "Superficie rugosa ideal para colonización bacteriana"
+      ],
+      "pros": [
+        "Sustituye con ventaja a la perlita blanca sin flotar ni afear el vidrio",
+        "Mantiene canales de oxígeno abiertos durante décadas",
+        "Precio más contenido que la Akadama importada"
+      ],
+      "cons": [
+        "Algunas bolsas traen polvo volcánico que requiere enjuague",
+        "Retiene menos nutrientes por sí sola que la arcilla horneada"
+      ],
+      "analysis": "La piedra pómez volcánica de 3 a 6 mm es el complemento estructural perfecto para cualquier mezcla de terrario. A diferencia de la perlita agrícola —que termina subiendo a la superficie con el tiempo y deja puntitos blancos artificiales contra el cristal—, la piedra pómez se integra visualmente con tonos piedra naturales y permanece firme en su sitio. Su red de microporos internos almacena pequeñas reservas de humedad y al mismo tiempo impide la compactación anaeróbica del sustrato. En nano frascos de menos de un litro funciona también como capa de drenaje mucho más estética y fina que la arlita gruesa.",
+      "queryES": "piedra pomez volcanica grano fino 3-6mm sustrato",
+      "queryUS": "horticultural pumice stone 3-6mm volcanic soil"
+    },
+    {
+      "name": "Kiryuzuna Japonesa Grano Fino 2–4 mm",
+      "badge": "Máxima Dureza Mineral",
+      "bestFor": "Reforzar mezclas húmedas que no deben perder estructura ni tras 5 años",
+      "dimensionsSpec": "Bolsa 2 L – 5 L · Grano 2–4 mm",
+      "materialSpec": "Grava volcánica silícea rica en óxido de hierro",
+      "ecosystemSpec": "Cerrado húmedo, bonsái mini y muros húmedos",
+      "lightOrMoistureSpec": "Drenaje rápido con mínima disgregación",
+      "priceRange": "15 € – 22 € / $17 – $25",
+      "keySpecs": [
+        "Grano muy duro que no se convierte en lodo",
+        "Aporte mineral natural de hierro",
+        "Tono arena-grisáceo discreto",
+        "Compatible al 100% con Akadama y sphagnum"
+      ],
+      "pros": [
+        "Prolonga la vida útil de mezclas con Akadama",
+        "Excelente drenaje vertical en pendientes",
+        "No altera el pH ácido de los musgos"
+      ],
+      "cons": [
+        "Más pesada que la piedra pómez",
+        "Menor capacidad de retención de agua que la Akadama"
+      ],
+      "analysis": "La Kiryuzuna suele usarse en Japón para coníferas, pero en terrarios cerrados y muros húmedos cumple una función estratégica: mezclada al 25% con Akadama fina, evita que los granos de arcilla se peguen entre sí con los años y garantiza que el agua sobrante descienda hacia el drenaje sin estancarse. Su contenido natural en hierro resulta además bienvenido para helechos y musgos que agradecen micronutrientes minerales suaves.",
+      "queryES": "Kiryuzuna grano fino bonsai sustrato",
+      "queryUS": "Kiryuzuna fine grain Japanese volcanic soil"
+    },
+    {
+      "name": "Mezcla Mineral Terrarios Pómez + Lava Negra + Zeolita (3–5 mm)",
+      "badge": "Lista para Usar",
+      "bestFor": "Terrarios abiertos de cactus/suculentas y capas vistas de contraste",
+      "dimensionsSpec": "Bolsa 2.5 L · Grano 3–5 mm prelavado",
+      "materialSpec": "Pómez, basalto/lava volcánica y zeolita natural",
+      "ecosystemSpec": "Abierto árido y drenaje decorativo",
+      "lightOrMoistureSpec": "Secado ultrarrápido · Control de olores por zeolita",
+      "priceRange": "13 € – 19 € / $14 – $21",
+      "keySpecs": [
+        "Proporción equilibrada sin materia orgánica en exceso",
+        "Zeolita incluida para retener amonio y malos olores",
+        "Estética volcánica gris-negra limpia",
+        "Libre de semillas de malas hierbas y plagas"
+      ],
+      "pros": [
+        "Ahorra comprar tres sacos distintos si solo montas un terrario",
+        "Cero riesgo de mosca del sustrato al no llevar turba húmeda",
+        "Drenaje inmediato para raíces sensibles a la pudrición"
+      ],
+      "cons": [
+        "Demasiado seca por sí sola para fitonias o helechos tropicales",
+        "La zeolita se satura tras un par de años si hay exceso de abono"
+      ],
+      "analysis": "Para quienes montan terrarios abiertos con Haworthias, Echeverias mini o pequeñas crasas en boles de vidrio sin agujero, una mezcla 100% mineral de pómez, lava y zeolita es el seguro de vida más eficaz contra la pudrición. Al carecer de turba esponjosa, el agua baja rápido al fondo y se evapora a través de los poros volcánicos sin asfixiar las raíces.",
+      "queryES": "sustrato mineral piedra pomez lava zeolita suculentas",
+      "queryUS": "volcanic pumice lava rock zeolite succulent mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-akadama-y-piedra-pomez",
+      "heading": "Diferencias reales entre Akadama, piedra pómez y grava común.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista parezcan simples piedrecitas, la Akadama y la piedra pómez cumplen roles complementarios pero muy distintos. La Akadama es arcilla volcánica horneada: cada gránulo absorbe agua y nutrientes como una microesponja firme, liberándolos poco a poco hacia las raíces y los rizoides del musgo.",
+        "La piedra pómez, en cambio, es roca volcánica ligera llena de vesículas de aire. Apenas retiene nutrientes químicos, pero es prácticamente indestructible y mantiene huecos de oxígeno permanentes. Mientras la grava de río lisa solo ocupa espacio y pesa mucho, la combinación de Akadama y pómez crea un sustrato vivo, ligero y oxigenado."
+      ]
+    },
+    {
+      "id": "como-preparar-bolas-wabi-kusa-y-muros-humedos",
+      "heading": "Cómo usar Akadama fina en wabi-kusa y muros húmedos de terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Para moldear una bola de wabi-kusa o recubrir un fondo vertical húmedo (estilo DOOA o muros de hygrolon/arcilla), el grano grueso de 5 mm resulta inmanejable porque no compacta. En esos montajes necesitas Akadama de 1 a 3 mm mezclada con un 20–30% de turba negra tamizada o musgo sphagnum picado muy fino.",
+        "Al añadir agua poco a poco y amasar suavemente, el grano fino de Akadama se vuelve ligeramente plástico por fuera manteniendo estructura por dentro, permitiéndote pegar musgo tapizante y plantas palustres en pendientes de hasta 70 grados sin que el sustrato resbale hacia el fondo."
+      ],
+      "callout": {
+        "label": "Paso previo obligatorio",
+        "text": "Tamiza siempre la Akadama seca con un colador de cocina de malla fina antes de mezclarla. Ese 5–10% de polvo suelto del fondo del saco es lo que atasca los poros y convierte la mezcla en barro con el tiempo."
+      }
+    },
+    {
+      "id": "proporciones-recomendadas-segun-ecosistema",
+      "heading": "Proporciones exactas según el tipo de terrario que vayas a montar.",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única receta válida para todas las plantas. En un terrario cerrado tropical con fitonias, helechos y musgos, interesa que la mezcla retenga humedad sin encharcarse: combina 40% de fibra de coco o turba rubia, 25% de Akadama fina (1–3 mm), 25% de piedra pómez (3–6 mm) y 10% de carbón activado y corteza fina.",
+        "En cambio, si vas a montar un cuenco abierto de suculentas sin drenaje inferior, invierte la fórmula hacia lo mineral: 60% de piedra pómez de 3–6 mm, 25% de Akadama o Kiryuzuna y solo un 15% de humus o fibra de coco tamizada."
+      ]
+    },
+    {
+      "id": "drenaje-en-nano-terrarios-sin-arlita-gruesa",
+      "heading": "Por qué usar piedra pómez fina como drenaje en nano frascos.",
+      "level": 2,
+      "paragraphs": [
+        "En frascos de menos de 1.5 litros, usar bolas de arcilla expandida (arlita) de 10–14 mm desperdicia hasta un tercio de la altura útil del recipiente y deja huecos enormes donde se cuela la tierra. Sustituir esa capa por 2 cm de piedra pómez de 3–6 mm ahorra altura visual, ofrece un soporte estable para la malla geotextil y mantiene una reserva hídrica capilar limpia en la base."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir grano y calidad al comprar Akadama o pómez en Amazon.",
+    "paragraphs": [
+      "Fíjate siempre en dos datos de la ficha antes de añadir al carrito: el tamaño del grano en milímetros (1–3 mm para wabi-kusa y nano terrarios; 3–6 mm para drenaje y mezclas generales) y el origen o dureza. En Akadama, busca etiquetas como 'Hard Quality', 'Ibaraki' o 'Doble Línea Roja', ya que las versiones blandas sin marca se deshacen en meses bajo humedad continua.",
+      "Si solo vas a montar uno o dos terrarios medianos, evita comprar sacos agrícolas de 15 litros que ocuparán espacio en casa; los envases re-sellables de 2 a 5 litros son más fáciles de almacenar secos y mantienen el grano intacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que lavar la piedra pómez y la Akadama antes de meterlas al terrario?",
+      "answer": "La piedra pómez sí conviene enjuagarla con agua para retirar el polvo blanco volcánico antes de usarla en drenaje o capas vistas. La Akadama, en cambio, nunca debe lavarse bajo el grifo porque el agua rompe el grano seco y lo convierte en lodo; simplemente tamízala en seco con un colador."
+    },
+    {
+      "question": "¿La Akadama sustituye por completo al sustrato orgánico en un terrario cerrado?",
+      "answer": "Puede usarse sola en montajes estilo wabi-kusa o con musgos epífitos, pero la mayoría de plantas tropicales de terrario (fitonias, helechos, pileas) crecen más vigorosas si mezclas la Akadama con un 30–50% de turba, fibra de coco y algo de humus de lombriz."
+    },
+    {
+      "question": "¿Cuánto dura la Akadama en un terrario húmedo antes de descomponerse?",
+      "answer": "Una Akadama Ibaraki de buena dureza mantiene su estructura granular entre 3 y 5 años en terrarios cerrados húmedos sin agua estancada. Mezclarla con un 30–40% de piedra pómez o Kiryuzuna alarga aún más su aireación."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

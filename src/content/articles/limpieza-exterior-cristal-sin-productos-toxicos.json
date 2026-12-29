@@ -1,0 +1,213 @@
+{
+  "id": "info-090",
+  "slug": "limpieza-exterior-cristal-sin-productos-toxicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Limpiar el Cristal Exterior del Terrario sin Químicos Peligrosos",
+  "metaDescription": "Por qué evitar sprays con amoníaco cerca de urnas abiertas y usar microfibra con agua destilada y unas gotas de vinagre.",
+  "primaryKeyword": "limpiar cristal exterior terrario seguro",
+  "secondaryKeywords": [
+    "limpiar cristal exterior terrario seguro guia",
+    "limpiar cristal exterior terrario seguro consejos",
+    "limpiar cristal exterior terrario seguro terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "Cualquier exposición interior",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1702,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar el cristal exterior de un terrario sin riesgo para musgos ni hojas delicadas, evita cualquier limpiacristales en aerosol con amoníaco, alcohol o tensioactivos perfumados. Pulveriza agua destilada con un 5 % de vinagre blanco directamente sobre un paño de microfibra de pelo corto —nunca sobre la urna— y seca al instante con una segunda bayeta seca para evitar cercos minerales.",
+  "comparisonTable": {
+    "caption": "Seguridad y eficacia de agentes de limpieza exterior en terrarios de plantas.",
+    "headers": [
+      "Agente limpiador",
+      "Riesgo por deriva de vapor",
+      "Residuo en el vidrio",
+      "Apto para urnas abiertas",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Agua destilada pura + microfibra",
+        "Nulo",
+        "Cero cercos minerales",
+        "Sí, 100 % seguro",
+        "Uso diario y huellas ligeras"
+      ],
+      [
+        "Agua destilada + 5 % vinagre blanco",
+        "Mínimo si se aplica en paño",
+        "Disuelve cal y grasa",
+        "Sí, sin pulverizar al aire",
+        "Manchas de cal y dedos"
+      ],
+      [
+        "Alcohol isopropílico diluido (10 %)",
+        "Moderado por volatilidad",
+        "Secado rápido sin marcas",
+        "Solo con urna cerrada",
+        "Desengrase puntual exterior"
+      ],
+      [
+        "Limpiacristales comercial con amoníaco",
+        "Muy alto (fitotóxico)",
+        "Película tensioactiva",
+        "No, peligroso para musgo",
+        "Prohibido cerca de plantas"
+      ],
+      [
+        "Agua del grifo + papel de cocina",
+        "Nulo",
+        "Pelusa y sales de calcio",
+        "Sí, pero poco eficaz",
+        "Evitar por acabado opaco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MR.SIGA Paños de Limpieza de Microfibra para Cristales (Pack 6 uds)",
+      "badge": "Básico Imprescindible",
+      "bestFor": "Secado sin pelusas y pulido final en urnas de vidrio templado o borosilicato",
+      "dimensionsSpec": "40 × 40 cm · Tejido liso ultra fino",
+      "materialSpec": "80 % poliéster / 20 % poliamida sin costuras abrasivas",
+      "ecosystemSpec": "Universal (cerrado, abierto y vitrinas)",
+      "lightOrMoistureSpec": "Uso en seco o ligeramente humedecido",
+      "priceRange": "11 € – 15 € / $12 – $16",
+      "keySpecs": [
+        "Tejido plano específico para vidrio sin dejar microfibras sueltas",
+        "Alta capacidad de absorción para retirar agua destilada de una pasada",
+        "Lavable a máquina sin suavizante hasta 300 ciclos",
+        "Bordes suaves seguros para juntas de silicona y sellos de estaño"
+      ],
+      "pros": [
+        "Elimina huellas dactilares usando solo agua destilada",
+        "No raya vidrios acrílicos ni recubrimientos antirreflejo",
+        "Tamaño generoso para abrazar urnas cilíndricas grandes"
+      ],
+      "cons": [
+        "Pierde eficacia si se lava con suavizante textil",
+        "No incluye pulverizador"
+      ],
+      "analysis": "Un paño de microfibra de tejido liso marca la diferencia frente a las bayetas mullidas de uso doméstico, que suelen soltar fibras en los bordes de silicona o en las soldaduras metálicas de los terrarios geométricos. Al trabajar con vidrio de borosilicato o cristal óptico, la microfibra plana atrapa la grasa de los dedos por acción electrostática y capilar sin necesidad de disolventes agresivos. Combinada con agua destilada a temperatura ambiente, permite dejar la cara exterior impecable en menos de treinta segundos sin generar aerosoles suspendidos cerca de la boca del recipiente.",
+      "queryES": "MR SIGA panos microfibra cristales sin pelusa",
+      "queryUS": "MR SIGA microfiber glass cleaning cloth lint free"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-peligrosos-sprays-convencionales",
+      "heading": "Por qué los limpiacristales con amoníaco dañan tus plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Los limpiacristales convencionales están formulados con hidróxido de amonio, éteres de glicol, alcoholes volátiles y fragancias sintéticas diseñadas para evaporarse rápido. Cuando pulverizas uno de estos productos cerca de un terrario abierto o de una urna con tapa de corcho no hermética, las microgotas quedan suspendidas en el aire durante varios segundos y descienden por gravedad directamente sobre el follaje y la capa superior de musgo.",
+        "Las especies habituales en terrarios decorativos, como *Fittonia*, *Ficus pumila*, helechos *Nephrolepis* o briófitos como el musgo *Leucobryum*, carecen de cutícula gruesa protectora en sus tejidos jóvenes. El amoníaco altera el pH superficial de la hoja en cuestión de minutos y provoca quemaduras necróticas en los bordes, mientras que los tensioactivos obstruyen los estomas. Incluso en terrarios cerrados, los vapores pueden filtrarse por las holguras de la tapa o adherirse a las juntas de silicona y liberar compuestos orgánicos volátiles hacia el interior."
+      ],
+      "bullets": [
+        "Deriva de aerosol: hasta un 15 % del spray atomizado se dispersa fuera de la superficie del vidrio.",
+        "Daño en soldaduras: el amoníaco acelera la oxidación en terrarios geométricos de cobre o estaño.",
+        "Residuo graso en juntas: los siliconados comerciales atraen polvo en los cordones de sellado."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Nunca presiones el gatillo de un pulverizador apuntando hacia el terrario. Aplica siempre la solución limpiadora sobre el paño a más de un metro de distancia."
+      }
+    },
+    {
+      "id": "formula-segura-agua-destilada-vinagre",
+      "heading": "La fórmula segura: agua destilada y ácido acético diluido.",
+      "level": 2,
+      "paragraphs": [
+        "El agua del grifo contiene bicarbonatos de calcio y magnesio que, al secarse sobre el vidrio, dejan cercos blanquecinos difíciles de eliminar. Usar agua destilada, desionizada o de ósmosis inversa como base elimina este problema de raíz porque carece de sales disueltas. Para la limpieza rutinaria de huellas recientes o polvo ambiental, basta con humedecer ligeramente la bayeta en agua destilada pura.",
+        "Cuando aparecen manchas de cal por salpicaduras de riego o marcas persistentes de grasa, añade exactamente una cucharada sopera de vinagre blanco de limpieza (ácido acético al 5–8 %) por cada 250 ml de agua destilada. Esta concentración suave disuelve los depósitos minerales sin atacar la silicona acética ni los metales, y su olor ligero desaparece en segundos sin dejar película química sobre la superficie."
+      ],
+      "bullets": [
+        "Proporción exacta: 250 ml de agua destilada + 15 ml de vinagre blanco destilado.",
+        "Sin aceites esenciales: evita añadir limón o lavanda porque dejan película grasa.",
+        "Almacenamiento: guarda la mezcla en un pulverizador opaco etiquetado solo para limpieza."
+      ]
+    },
+    {
+      "id": "tecnica-dos-panos-paso-a-paso",
+      "heading": "Técnica de los dos paños paso a paso sin dejar cercos.",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar el exterior de un terrario plantado exige estabilidad mecánica para no agitar el sustrato ni volcar rocas decorativas. Antes de empezar, retira el polvo seco superficial con un plumero suave o una brocha limpia de pelo blando; si frotas polvo mineral directamente con un paño húmedo sobre vidrio fino de 2 o 3 mm, puedes generar microrrayaduras circulares visibles bajo la luz LED.",
+        "A continuación, humedece la primera microfibra con dos o tres pulsaciones de la mezcla de agua destilada y vinagre hasta que esté apenas húmeda al tacto, nunca chorreando. Limpia en trazos verticales continuos de arriba abajo y cambia de cara del paño cuando notes resistencia. Inmediatamente después, pasa la segunda microfibra completamente seca con movimientos en zig-zag suaves para pulir y eliminar cualquier resto de humedad antes de que se evapore."
+      ],
+      "bullets": [
+        "Paso 1: Retira polvo suelto con brocha seca para evitar abrasión.",
+        "Paso 2: Humedece el paño de lavado lejos de la urna y limpia de arriba abajo.",
+        "Paso 3: Pule en seco al instante con una segunda bayeta de microfibra lisa."
+      ]
+    },
+    {
+      "id": "cuidado-juntas-silicona-marcos-metal",
+      "heading": "Precauciones en juntas de silicona, corcho y marcos metálicos.",
+      "level": 2,
+      "paragraphs": [
+        "No todos los recipientes reaccionan igual ante la humedad exterior. En terrarios geométricos tipo Wardian o poliedros con soldadura de estaño y pátina negra, evita que la solución con vinagre se acumule en las aristas metálicas, ya que la acidez prolongada puede aclarar la pátina oscura con el paso de los meses. En esos casos, limita el uso de vinagre al centro del cristal y repasa los bordes solo con agua destilada.",
+        "Si tu terrario utiliza tapa de corcho natural o base de madera tratada, mantén estos materiales completamente secos durante la limpieza del vidrio. El corcho absorbe con rapidez cualquier líquido y puede desarrollar manchas oscuras o moho superficial en la zona de contacto con la boca del frasco. Protege el tapón retirándolo un momento o cubriéndolo mientras pasas el paño por el cuello de la botella."
+      ],
+      "callout": {
+        "label": "Cuidado del acrílico",
+        "text": "Si tu urna es de metacrilato o policarbonato en lugar de vidrio, descarta el vinagre y el alcohol: usa exclusivamente agua destilada y microfibra ultrasuave para no opacar el plástico."
+      }
+    },
+    {
+      "id": "frecuencia-prevencion-huellas",
+      "heading": "Frecuencia ideal y hábitos para mantener el vidrio transparente.",
+      "level": 2,
+      "paragraphs": [
+        "En interiores domésticos estándar, una limpieza exterior ligera cada 10 o 15 días resulta suficiente para conservar la máxima transmisión lumínica hacia las plantas. Una película de polvo doméstico sobre el vidrio superior puede reducir entre un 8 % y un 12 % la radiación fotosintéticamente activa que reciben los musgos situados en el fondo del recipiente, especialmente si iluminas desde arriba con una barra LED.",
+        "Para espaciar las limpiezas, manipula las urnas por la base o utilizando guantes finos de algodón cuando necesites girarlas para equilibrar el fototropismo. Asimismo, realiza las pulverizaciones de mantenimiento en terrarios abiertos orientando la boquilla hacia el sustrato y nunca hacia las paredes laterales, evitando así que las gotas reboten hacia el borde exterior."
+      ],
+      "bullets": [
+        "Gira el terrario sujetándolo por la base para no dejar huellas en el área visual.",
+        "Limpia el exterior justo antes de encender la iluminación LED para detectar cualquier cerco a contraluz.",
+        "Lava las bayetas por separado sin suavizante para conservar su capacidad de pulido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios básicos tener en tu kit de limpieza exterior.",
+    "paragraphs": [
+      "No necesitas productos especializados caros para mantener impecable el cristal exterior de tus terrarios. Un juego de tres componentes basta para cubrir cualquier escenario: un pulverizador pequeño opaco dedicado en exclusiva al agua destilada, un par de paños de microfibra de tejido liso específicos para vidrio (diferenciados por color para lavado y secado) y una brocha ancha de cerda suave para retirar el polvo seco de tapas, marcos y juntas.",
+      "Si tienes una colección de varios frascos en estantería, guarda este mini kit junto a tus pinzas de poda y agua de riego. Tener el paño seco a mano te permitirá limpiar cualquier salpicadura accidental en el momento en que ocurra, evitando que las sales del sustrato o los restos de pulverización se incrusten en el borde del vidrio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol de farmacia para quitar manchas rebeldes del exterior?",
+      "answer": "Sí, pero únicamente en terrarios completamente cerrados y aplicando una cantidad mínima sobre el paño, nunca directamente sobre el vidrio. El alcohol isopropílico o etílico diluido al 10 % en agua destilada elimina muy bien restos de adhesivos o grasa persistente, aunque conviene ventilar la zona unos segundos antes de abrir la tapa del terrario."
+    },
+    {
+      "question": "¿El vinagre blanco daña la silicona de las urnas rectangulares?",
+      "answer": "A una dilución baja del 5 % (una cucharada en 250 ml de agua destilada) y secado inmediato con microfibra, el vinagre no degrada la silicona neutra ni la acética curada. El riesgo solo aparece si se deja líquido ácido estancado de forma continua sobre juntas viejas o porosas."
+    },
+    {
+      "question": "¿Sirve el papel de cocina para secar el cristal del terrario?",
+      "answer": "No es recomendable porque la celulosa suelta microfibras y pelusa que se adhieren por electricidad estática al vidrio seco y a las juntas de silicona. Además, el papel reciclado puede contener partículas minerales rígidas capaces de dejar finos arañazos si se frota con presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

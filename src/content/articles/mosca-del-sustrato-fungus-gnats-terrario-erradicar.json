@@ -1,0 +1,206 @@
+{
+  "id": "info-103",
+  "slug": "mosca-del-sustrato-fungus-gnats-terrario-erradicar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Mosca del Sustrato (*Fungus Gnats*) en Terrarios: Erradicación Segura",
+  "metaDescription": "Ciclo de vida de *Bradysia* en sustrato húmedo y combinación eficaz de trampas discretas, BTI y ventilación sin tóxicos.",
+  "primaryKeyword": "mosquitos mosca sustrato en terrario solucion",
+  "secondaryKeywords": [
+    "mosquitos mosca sustrato en terrario solucion guia",
+    "mosquitos mosca sustrato en terrario solucion consejos",
+    "mosquitos mosca sustrato en terrario solucion terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Semiabierto / Abierto",
+    "humidityRange": "65–95% HR",
+    "lightRequirement": "N/A (Control biológico)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1511,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para erradicar la mosca del sustrato (*Bradysia* spp.) de un terrario sin usar insecticidas químicos que dañen el musgo o los colémbolos, debes atacar simultáneamente a los adultos y a las larvas. Coloca una trampa cromática amarilla recortada dentro o junto al borde del recipiente para capturar los mosquitos voladores y riega la superficie del sustrato con agua macerada con BTI (*Bacillus thuringiensis israelensis*), una bacteria selectiva que elimina únicamente las larvas en 48–72 horas.",
+  "comparisonTable": {
+    "caption": "Ciclo biológico de *Bradysia* (mosca del sustrato) y método de control seguro en cada fase.",
+    "headers": [
+      "Fase biológica",
+      "Duración aproximada (22 °C)",
+      "Ubicación en el terrario",
+      "Daño o molestia",
+      "Control seguro recomendado"
+    ],
+    "rows": [
+      [
+        "Huevo",
+        "3 – 5 días",
+        "Primeros 2 cm de sustrato húmedo",
+        "Ninguno directo (eclosión rápida)",
+        "Capa fina de arena/grava + bajar humedad"
+      ],
+      [
+        "Larva (4 estadios)",
+        "10 – 14 días",
+        "Capa orgánica entre raíces y musgo",
+        "Roe pelos radiculares tiernos y brotes",
+        "Riego con BTI (*B. thuringiensis israelensis*)"
+      ],
+      [
+        "Pupa",
+        "4 – 6 días",
+        "Sustrato superficial aireado",
+        "Fase de transición inactiva",
+        "Repetir dosis de BTI a los 7 días"
+      ],
+      [
+        "Adulto volador",
+        "7 – 10 días",
+        "Cristal interior y entorno del mueble",
+        "Pone 100–200 huevos y molesta en casa",
+        "Trampas adhesivas amarillas discretas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Summit Mosquito Bits (BTI Granulado Biológico)",
+      "badge": "Elimina Larvas sin Tóxicos",
+      "bestFor": "Erradicar larvas de *fungus gnats* en terrarios cerrados y macetas de interior",
+      "dimensionsSpec": "Bote de 226 g / 850 g (gránulos de maíz con BTI)",
+      "materialSpec": "*Bacillus thuringiensis* subespecie *israelensis*",
+      "ecosystemSpec": "Cerrado tropical / Semiabierto / Abierto",
+      "lightOrMoistureSpec": "Se macera en agua tibia 30 min y se aplica sin gránulos",
+      "priceRange": "15 € – 24 € / $12 – $19",
+      "keySpecs": [
+        "Larvicida biológico específico para dípteros (*Bradysia* y mosquitos)",
+        "Inocuo para musgos, helechos, *Fittonia* y microfauna beneficiosa",
+        "No deja residuos químicos volátiles dentro de frascos cerrados",
+        "Actúa por ingestión exclusivamente sobre las larvas del sustrato"
+      ],
+      "pros": [
+        "Corta el ciclo reproductivo desde la raíz en dos aplicaciones",
+        "Permite seguir manteniendo colémbolos vivos sin afectarlos",
+        "Un bote dura varios años guardado en lugar seco"
+      ],
+      "cons": [
+        "No debes dejar los gránulos de maíz sobre el sustrato húmedo porque crían moho",
+        "Requiere colar el agua tras macerar antes de pulverizar o regar"
+      ],
+      "analysis": "El BTI presente en Summit Mosquito Bits es la herramienta más limpia y selectiva disponible para acabar con las larvas translúcidas de cabeza negra que viven bajo el musgo. La clave para usarlo correctamente en un terrario cerrado está en no esparcir nunca los granos de maíz directamente sobre la tierra húmeda, ya que el soporte orgánico del grano generaría moho blanco en pocos días. En su lugar, remoja una cucharada de gránulos en medio litro de agua destilada tibia durante treinta minutos, cuela el líquido con un filtro de café o colador fino y aplica únicamente esa agua activada sobre el sustrato.",
+      "queryES": "Summit Mosquito Bits BTI larvicida",
+      "queryUS": "Summit Mosquito Bits BTI fungus gnat control"
+    },
+    {
+      "name": "Trampas Adhesivas Amarillas Miniatura para Plantas",
+      "badge": "Captura de Adultos",
+      "bestFor": "Atrapar mosquitos adultos antes de que pongan nuevos huevos",
+      "dimensionsSpec": "Pack 24–48 láminas (recortables a tiras de 2 × 4 cm)",
+      "materialSpec": "Cartón plástico amarillo fototrópico + adhesivo sin olor",
+      "ecosystemSpec": "Universal (interior o junto al recipiente)",
+      "lightOrMoistureSpec": "Resistente a humedad ambiente y pulverización",
+      "priceRange": "7 € – 11 € / $6 – $9",
+      "keySpecs": [
+        "Color amarillo específico que atrae visualmente a *Bradysia* adultos",
+        "Adhesivo de doble cara sin insecticidas ni vapores químicos",
+        "Se pueden recortar en cuadraditos discretos ocultos tras una roca",
+        "Sirven como indicador para saber si aún quedan adultos activos"
+      ],
+      "pros": [
+        "Reduce drásticamente la puesta de huevos en cuestión de días",
+        "Muy baratas y fáciles de ocultar detrás de una hoja alta o fuera del tarro",
+        "No pierden pegajosidad con la condensación moderada"
+      ],
+      "cons": [
+        "Por sí solas no eliminan las larvas que ya están bajo el sustrato",
+        "En terrarios muy estrechos hay que cuidar que no peguen hojas de *Fittonia*"
+      ],
+      "analysis": "Las trampas cromáticas amarillas son el complemento obligatorio del BTI porque el larvicida biológico no mata a los insectos adultos que ya vuelan dentro del cristal. Al recortar una esquina de 2 × 3 cm e hincarla con un palillo detrás de una piedra o en la maceta cercana más próxima, atraparás en pocos días a las hembras antes de que depositen sus siguientes cien huevos.",
+      "queryES": "trampas adhesivas amarillas mosca sustrato plantas",
+      "queryUS": "yellow sticky traps fungus gnats indoor plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-bradysia-vs-otros-insectos",
+      "heading": "Cómo confirmar que se trata de mosca del sustrato (*Bradysia*).",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier tratamiento, conviene asegurarse de que los pequeños insectos negros que revolotean junto a tu terrario son realmente *fungus gnats* (*Bradysia* spp.) y no moscas de la fruta (*Drosophila*). Las moscas del sustrato miden entre 2 y 3 milímetros, tienen cuerpo alargado y oscuro, patas largas y finas y un vuelo torpe y errático a ras de tierra.",
+        "Su presencia suele delatar un exceso de humedad retenida en sustratos ricos en turba, compost o restos vegetales en descomposición. Aunque los adultos son inofensivos para las personas, sus larvas —pequeños gusanos blancos translúcidos con la cabeza negra brillante— se alimentan de micelio fúngico y, cuando la población crece, muerden los pelos radiculares de esquejes jóvenes y helechos."
+      ],
+      "bullets": [
+        "Vuelan pegadas al sustrato y caminan nerviosamente sobre las hojas y el cristal.",
+        "Suelen entrar en casa a través de bolsas de tierra de vivero mal selladas o macetas nuevas.",
+        "Un solo adulto puede poner más de 150 huevos en la capa superficial húmeda."
+      ]
+    },
+    {
+      "id": "por-que-evitar-insecticidas-en-terrarios",
+      "heading": "Por qué los aerosoles y aceites esenciales dañan un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Rociar un insecticida doméstico o incluso preparados caseros concentrados de jabón potásico y aceite de neem dentro de un recipiente de vidrio cerrado suele provocar más daños que beneficios. Los aceites obstruyen los estomas y la superficie celular de los musgos, que carecen de cutícula gruesa protectora, provocando su ennegrecimiento en menos de 48 horas.",
+        "Además, en un ambiente hermético sin corrientes de aire, los compuestos químicos permanecen atrapados durante semanas y aniquilan a los colémbolos (*Collembola*), la microfauna beneficiosa encargada de reciclar materia orgánica y mantener el terrario libre de moho."
+      ],
+      "callout": {
+        "label": "Compatibilidad con colémbolos",
+        "text": "A diferencia de los insecticidas de amplio espectro o los aceites vegetales, el BTI (*Bacillus thuringiensis israelensis*) actúa exclusivamente en el intestino alcalino de las larvas de dípteros y respeta por completo a los colémbolos y cochinillas limpiadoras."
+      }
+    },
+    {
+      "id": "protocolo-combinado-en-tres-semanas",
+      "heading": "Plan de erradicación en tres pasos durante 21 días.",
+      "level": 2,
+      "paragraphs": [
+        "Dado que ni las trampas ni el BTI destruyen los huevos ni las pupas ya formadas, el éxito depende de mantener la presión durante un ciclo completo de tres semanas. El día 1, retira cualquier hoja muerta o resto podrido de la superficie, abre el terrario un par de horas para bajar ligeramente el exceso de agua superficial y aplica el primer riego ligero con agua macerada en BTI.",
+        "Simultáneamente, coloca un pequeño recorte de trampa amarilla pegado en la cara interna de la tapa o clavado en una esquina discreta fuera del alcance de las hojas. Repite la aplicación de agua con BTI en el día 7 y una tercera vez en el día 14 para capturar a las larvas que hayan eclosionado de huevos previos."
+      ]
+    },
+    {
+      "id": "prevencion-en-futuros-montajes",
+      "heading": "Cómo blindar tus terrarios frente a nuevas infestaciones.",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de los brotes de *fungus gnats* llegan ocultos en las macetas de vivero de las plantas recién compradas. Antes de plantar una *Fittonia*, un helecho o una *Peperomia* en un terrario cerrado, retira toda la tierra comercial de turba de sus raíces lavándolas suavemente en un cuenco con agua templada.",
+        "Asimismo, evita el estancamiento de agua en el fondo del drenaje y mantén una población activa de colémbolos desde el primer día: al competir directamente por los mismos hongos microscópicos de los que se alimentan las larvas de *Bradysia*, reducen de forma natural la probabilidad de que la plaga prospere."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué elegir según la gravedad del brote en tu colección.",
+    "paragraphs": [
+      "Si solo ves uno o dos mosquitos aislados dentro de un tarro recién montado, empieza colocando un pequeño fragmento de trampa adhesiva amarilla y ventilando el recipiente durante veinte minutos dos días seguidos para secar ligeramente la película superficial. Muchas veces eso basta para frenar la puesta antes de que se establezca.",
+      "Si en cambio notas decenas de adultos en el cristal o ves larvas diminutas moviéndose junto a las raíces visibles contra el vidrio, no pierdas tiempo con remedios caseros de canela o vinagre: combina de inmediato las trampas amarillas con dos o tres aplicaciones semanales de agua colada de BTI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El agua con BTI puede quemar el musgo vivo o las hojas de Fittonia?",
+      "answer": "No. Siempre que maceres los gránulos en agua destilada o de ósmosis y cueles los restos sólidos antes de aplicar el líquido, el tratamiento es completamente inocuo para briófitos, helechos y plantas tropicales de interior."
+    },
+    {
+      "question": "¿Sirve echar canela en polvo o cerillas clavadas contra la mosca del sustrato?",
+      "answer": "La canela frena superficialmente ciertos hongos, pero en un terrario cerrado muy húmedo acaba formando una pasta que apelmaza el musgo sin eliminar las larvas enterradas. El fósforo de las cerillas tampoco resuelve brotes reales y puede liberar compuestos indeseados en el sustrato."
+    },
+    {
+      "question": "¿Debo aislar el terrario infectado del resto de plantas de la habitación?",
+      "answer": "Sí, especialmente si se trata de un terrario abierto o semiabierto. Las hembras adultas vuelan con facilidad hacia otras macetas húmedas cercanas; mantener el recipiente cerrado o alejado durante las tres semanas de tratamiento evita que el brote se propague."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

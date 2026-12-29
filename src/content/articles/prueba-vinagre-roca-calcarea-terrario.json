@@ -1,0 +1,222 @@
+{
+  "id": "info-147",
+  "slug": "prueba-vinagre-roca-calcarea-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "La Prueba del Vinagre: Cómo Saber si una Roca es Calcárea antes de Usarla",
+  "metaDescription": "Test casero de 30 segundos para comprobar si una piedra subirá el pH del sustrato y afectará a musgos acidófilos.",
+  "primaryKeyword": "prueba vinagre roca calcarea terrario",
+  "secondaryKeywords": [
+    "prueba vinagre roca calcarea terrario guia",
+    "prueba vinagre roca calcarea terrario consejos",
+    "prueba vinagre roca calcarea terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Roca Dragón Ohko Stone",
+    "Roca Volcánica Negra Natural"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa / Universal",
+    "humidityRange": "60–95% HR",
+    "lightRequirement": "Luz indirecta media / LED 5000K-6500K",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La prueba del vinagre consiste en aplicar unas gotas de ácido acético al 5%–8% (vinagre blanco o de limpieza) sobre una roca limpia y seca. Si aparecen burbujas, espuma o un siseo audible en los primeros 10 segundos, la piedra contiene carbonato cálcico, liberará minerales alcalinos en ambientes húmedos y elevará el pH del sustrato por encima de 7,5, dañando musgos y helechos acidófilos.",
+  "comparisonTable": {
+    "caption": "Reacción al vinagre y compatibilidad botánica de las rocas más habituales en terrarios.",
+    "headers": [
+      "Tipo de roca",
+      "Reacción al vinagre",
+      "Efecto en pH del sustrato",
+      "Apta para musgos tropicales",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Roca Dragón (Ohko Stone)",
+        "Nula (sin burbujas)",
+        "Neutra (0 cambio)",
+        "Sí, ideal",
+        "Arcilla endurecida; lavar bien sus cavidades"
+      ],
+      [
+        "Roca Volcánica (Basalto/Tezontle)",
+        "Nula (sin burbujas)",
+        "Neutra",
+        "Sí, excelente agarre",
+        "Porosidad alta perfecta para fijar musgo"
+      ],
+      [
+        "Pizarra negra natural",
+        "Nula (salvo vetas blancas)",
+        "Neutra",
+        "Sí, comprobar vetas",
+        "Evitar piezas con líneas de calcita o pirita"
+      ],
+      [
+        "Seiryu Stone / Ryuoh",
+        "Moderada a alta",
+        "Alcaliniza (+0,6 a +1,2 pH)",
+        "Solo con control o en abiertos",
+        "Libera calcio lento en humedad constante"
+      ],
+      [
+        "Caliza, mármol o travertino",
+        "Efervescencia fuerte",
+        "Muy alcalina (pH 7,8–8,4)",
+        "No recomendada",
+        "Quema puntas de musgos y fitonias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Dragón Ohko Stone Natural Pack Terrario",
+      "badge": "Inerte y Ligera",
+      "bestFor": "Terrarios cerrados tropicales, paisajismo en capas y musgos acidófilos",
+      "dimensionsSpec": "Piezas surtidas 8–20 cm · Pack 2–5 kg",
+      "materialSpec": "Arcilla mineralizada 100% libre de carbonatos",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa / Abierto",
+      "lightOrMoistureSpec": "Inerte bajo humedad 75–95%",
+      "priceRange": "18 € – 26 € / $20 – $28",
+      "keySpecs": [
+        "pH neutro comprobado sin reacción ácida",
+        "Textura erosionada con cavidades para epífitas",
+        "Peso reducido frente a granito o basalto",
+        "Tonos ocres y verdosos naturales"
+      ],
+      "pros": [
+        "No altera la química del sustrato ABG ni del musgo",
+        "Fácil de fragmentar con martillo para crear escalas",
+        "Excelente superficie para enraizar helechos mini"
+      ],
+      "cons": [
+        "Trae polvo arcilloso en los huecos que requiere cepillado",
+        "Algo frágil si se golpea en seco"
+      ],
+      "analysis": "La Ohko Stone es la referencia segura cuando no quieres sorpresas químicas en un frasco cerrado. Al ser una formación de arcilla endurecida sin carbonato cálcico, supera la prueba del vinagre sin emitir una sola burbuja. Su ligereza protege el cristal del terrario frente a apoyos puntuales y sus oquedades retienen la humedad justa para que el musgo colonice la piedra en pocas semanas.",
+      "queryES": "roca dragon ohko stone terrario acuario",
+      "queryUS": "ohko dragon stone aquarium terrarium rocks"
+    },
+    {
+      "name": "Roca Volcánica Negra Natural para Paisajismo",
+      "badge": "Mejor Agarre para Musgo",
+      "bestFor": "Fijación de briófitos, falso fondo elevado y microclimas húmedos",
+      "dimensionsSpec": "Piezas 7–16 cm · Pack 3 kg",
+      "materialSpec": "Basalto volcánico poroso inerte",
+      "ecosystemSpec": "Cerrado tropical / Paludario húmedo",
+      "lightOrMoistureSpec": "Alta capilaridad en 80–95% HR",
+      "priceRange": "15 € – 22 € / $17 – $25",
+      "keySpecs": [
+        "Completamente inerte al ácido acético",
+        "Microporosidad que absorbe y reparte humedad",
+        "Color oscuro que realza el verde del follaje",
+        "Sin bordes cortantes tras lavado inicial"
+      ],
+      "pros": [
+        "Retiene humedad superficial para que el musgo prenda rápido",
+        "Cero liberación de sales ni subida de dureza",
+        "Muy económica y fácil de combinar con raíces"
+      ],
+      "cons": [
+        "Superficie abrasiva si rozas el cristal al colocarla",
+        "Aspecto uniforme si se usan piezas del mismo tamaño"
+      ],
+      "analysis": "La piedra volcánica negra aporta dos ventajas técnicas claras en terrarios de interior: estabilidad química total y capilaridad. Al pasar la prueba del vinagre sin efervescencia, garantiza que la turba rubia y la fibra de coco mantengan su acidez natural entre 5,5 y 6,2. Además, su red de poros actúa como esponja mineral para musgos y pequeñas peperomias.",
+      "queryES": "roca volcanica negra natural terrario acuario",
+      "queryUS": "black lava rock aquarium terrarium hardscape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-ph-de-las-rocas",
+      "heading": "Por qué una roca calcárea arruina un terrario húmedo.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario cerrado, el agua de condensación es ligeramente ácida porque disuelve dióxido de carbono del aire y entra en contacto con sustratos ricos en turba, corteza de pino y humus. Si introduces una piedra rica en carbonato cálcico (CaCO3) o dolomita, esa humedad ácida disuelve poco a poco la superficie de la roca y libera iones de calcio y bicarbonato hacia la capa de plantado.",
+        "El resultado no se nota el primer día, pero entre la cuarta y la octava semana el pH del sustrato sube desde un rango óptimo de 5,5–6,2 hasta valores alcalinos de 7,6 o superiores. Plantas acidófilas como los musgos Leucobryum, los helechos Nephrolepis mini, las fitonias y las begonias rex bloquean la absorción de hierro y manganeso, amarillean por las puntas y acaban pudriéndose."
+      ],
+      "bullets": [
+        "El ciclo cerrado concentra sales porque no hay drenaje abierto hacia el exterior.",
+        "Los musgos absorben agua directamente por sus hojas y son los primeros en sufrir.",
+        "En terrarios abiertos de suculentas el riesgo es menor, pero conviene evitar polvos calizos."
+      ]
+    },
+    {
+      "id": "protocolo-prueba-vinagre-paso-a-paso",
+      "heading": "Cómo hacer la prueba del vinagre en 30 segundos.",
+      "level": 2,
+      "paragraphs": [
+        "Para que el test sea fiable no basta con mojar una piedra sucia del campo. El polvo superficial o los restos orgánicos pueden falsear la lectura o impedir que el ácido toque el mineral real. Prepara un vaso pequeño con vinagre blanco doméstico (5% de acidez) o vinagre de limpieza (8% de acidez), un cuentagotas o cuchara y un cepillo viejo.",
+        "Si recoges piedras en senderos o riberas, realiza siempre la prueba sobre una cara recién cepillada y completamente seca. El agua previa en los poros diluye el vinagre y oculta reacciones débiles que sí importarán tras meses dentro de un frasco hermético."
+      ],
+      "bullets": [
+        "1. Lava la roca bajo el grifo con cepillo de cerdas duras para retirar tierra y líquenes.",
+        "2. Déjala secar por completo al sol o con papel absorbente durante al menos una hora.",
+        "3. Vierte entre 5 y 10 gotas de vinagre blanco sobre dos zonas distintas, incluyendo vetas blancas.",
+        "4. Observa de cerca durante 20 segundos y acerca el oído para detectar un chisporroteo fino."
+      ],
+      "callout": {
+        "label": "Truco de laboratorio casero",
+        "text": "Si tienes dudas con una piedra oscura de reacción débil, raspa una esquina oculta con una lima metálica o un clavo antes de aplicar el vinagre: el polvo mineral recién expuesto reacciona el doble de rápido."
+      }
+    },
+    {
+      "id": "interpretar-reacciones-y-falsos-negativos",
+      "heading": "Cómo interpretar burbujas, espuma y vetas ocultas.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las rocas calcáreas reaccionan como una pastilla efervescente. El mármol y la caliza blanca generan espuma inmediata y visible a simple vista, mientras que rocas mixtas como la Seiryu Stone o ciertas pizarras con vetas de calcita producen microburbujas lentas que solo se ven a contraluz o se escuchan como un leve siseo.",
+        "Ten especial cuidado con el aire atrapado en rocas muy porosas como la piedra pómez o la lava volcánica. Al echar vinagre, las cavidades expulsan aire durante dos o tres segundos y puede parecer efervescencia. La diferencia clave es que el aire atrapado se detiene enseguida y no suena, mientras que la reacción química continúa mientras quede ácido activo."
+      ]
+    },
+    {
+      "id": "desinfeccion-y-lavado-tras-el-test",
+      "heading": "Limpieza obligatoria después del test antes de plantar.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la roca haya superado la prueba del vinagre sin ninguna burbuja, nunca la metas al terrario con restos de ácido acético. El vinagre residual acidifica de golpe la zona de contacto y puede quemar raíces tiernas de fitonias o esfagno vivo. Aclara la pieza con abundante agua tibia durante dos minutos.",
+        "Si la piedra procede de la naturaleza y no de tienda especializada, aprovecha el lavado final para hervirla 10 minutos en una olla vieja o dejarla en remojo con agua oxigenada diluida (nunca con lejía en rocas porosas). Así eliminarás esporas de moho, algas latentes y huevos de insectos no deseados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué piedras elegir si buscas seguridad química total.",
+    "paragraphs": [
+      "Cuando montas tu primer terrario cerrado y no quieres arriesgarte con minerales recolectados, la opción más rentable es comprar rocas comerciales ya clasificadas como inertes. La Roca Dragón (Ohko Stone), el basalto volcánico negro, el cuarzo lechoso y la pizarra negra sin vetas blancas ofrecen pH neutro estable durante años.",
+      "Si te atrae la estética gris estriada de la Seiryu Stone, resérvala para terrarios abiertos de suculentas o crasuláceas donde el riego es escaso y el pH neutro-alcalino no perjudica a las plantas. Para bosques húmedos con musgos y helechos, prioriza siempre rocas sin reacción al vinagre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el zumo de limón si no tengo vinagre blanco en casa?",
+      "answer": "Sí, el ácido cítrico del zumo de limón natural reacciona también con el carbonato cálcico, aunque de forma algo más suave que el vinagre de limpieza al 8%. Si usas limón, exprime varias gotas sobre una zona raspada y observa con buena luz durante al menos 30 segundos."
+    },
+    {
+      "question": "¿Puedo usar una roca que solo burbujeó en una veta blanca?",
+      "answer": "No es recomendable en terrarios cerrados con musgos delicados. Esa veta blanca suele ser calcita pura que se disolverá progresivamente con la condensación. Si te encanta la pieza, úsala únicamente en un terrario abierto seco para cactus o echeverias."
+    },
+    {
+      "question": "¿El test del vinagre detecta metales pesados o sal en piedras de playa?",
+      "answer": "No. El vinagre solo detecta carbonatos alcalinos. Las piedras recogidas en playas marinas contienen sal acumulada y restos de conchas que también dañan las plantas de interior. Para terrarios, evita rocas costeras o lávalas en múltiples cambios de agua dulce durante semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

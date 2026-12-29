@@ -1,0 +1,195 @@
+{
+  "id": "info-106",
+  "slug": "periodo-ciclado-30-dias-terrario-nuevo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "El Periodo de Ciclado de 30 Días de un Terrario Nuevo: Semana a Semana",
+  "metaDescription": "Qué cambios son totalmente normales en las primeras 4 semanas (vaho, leve moho en madera, ajuste foliar) hasta estabilizarse.",
+  "primaryKeyword": "ciclado estabilizacion 30 dias terrario nuevo",
+  "secondaryKeywords": [
+    "ciclado estabilizacion 30 dias terrario nuevo guia",
+    "ciclado estabilizacion 30 dias terrario nuevo consejos",
+    "ciclado estabilizacion 30 dias terrario nuevo terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Govee H5074 Mini Termohigrómetro",
+    "Flairosol Original Pulverizador 300ml"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media constante",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1398,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El periodo de ciclado de un terrario nuevo dura entre 3 y 4 semanas y corresponde al tiempo que tardan el agua, las plantas y los microorganismos en alcanzar un equilibrio estable. Durante los primeros 30 días es normal observar condensación intensa, aparición de moho blanco superficial en troncos nuevos y caída de algunas hojas viejas de aclimatación. Solo debes intervenir abriendo la tapa 30 minutos si el cristal permanece opaco todo el día.",
+  "comparisonTable": {
+    "caption": "Cronograma semanal del ciclado de un terrario cerrado nuevo y qué acciones tomar en cada fase.",
+    "headers": [
+      "Semana",
+      "Qué ocurre dentro del vidrio",
+      "Nivel de riesgo",
+      "Acción recomendada",
+      "Error frecuente"
+    ],
+    "rows": [
+      [
+        "Semana 1 (Días 1–7)",
+        "Condensación intensa en todas las paredes y aclimatación radicular",
+        "Bajo (esperado)",
+        "Ventilar 20–30 min si gotea por el techo todo el día",
+        "Añadir más agua pensando que el sustrato se secó"
+      ],
+      [
+        "Semana 2 (Días 8–14)",
+        "Posible pelusa blanca saprófita en madera o restos orgánicos",
+        "Moderado (controlable)",
+        "Retirar restos con pinzas y dejar airear 15 min al día",
+        "Aplicar fungicidas químicos agresivos"
+      ],
+      [
+        "Semana 3 (Días 15–21)",
+        "El vaho se concentra solo en un lado por la mañana/tarde",
+        "Bajo",
+        "Observar brotes nuevos y retirar hojas amarillas",
+        "Mover el tarro de habitación cada pocos días"
+      ],
+      [
+        "Semana 4 (Días 22–30)",
+        "Ciclo hídrico autorregulado y crecimiento estable",
+        "Óptimo",
+        "Cerrar de forma continua y revisar solo una vez al mes",
+        "Dejar la tapa abierta de forma permanente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 Mini Termohigrómetro Bluetooth",
+      "badge": "Control de Precisión",
+      "bestFor": "Monitorizar humedad y picos térmicos durante los primeros 30 días sin abrir el terrario",
+      "dimensionsSpec": "3.5 × 3.5 × 1.5 cm · Sensor interno Swiss-made",
+      "materialSpec": "Carcasa compacta ABS con cordón de colocación",
+      "ecosystemSpec": "Terrarios cerrados medianos y grandes",
+      "lightOrMoistureSpec": "Rango 0–99% HR con registro histórico en app",
+      "priceRange": "14 € – 19 € / $13 – $17",
+      "keySpecs": [
+        "Tamaño diminuto fácil de ocultar tras una roca o tronco",
+        "Gráficas horarias de temperatura y humedad vía Bluetooth",
+        "Alertas configurables si sube la temperatura por sol cercano",
+        "Precisión de ±3% en humedad relativa"
+      ],
+      "pros": [
+        "Evita abrir la tapa constantemente para comprobar el ambiente",
+        "Detecta picos de calor antes de que dañen el musgo",
+        "Batería de botón de larga duración"
+      ],
+      "cons": [
+        "No es sumergible; no debe tocar el sustrato encharcado",
+        "En mini frascos de menos de 1 litro ocupa demasiado espacio"
+      ],
+      "analysis": "Durante el primer mes de un terrario recién montado, la duda principal es si sobra o falta humedad. El Govee H5074 cabe discretamente en cualquier esquina trasera de una urna mediana y permite consultar en el móvil la evolución exacta de la humedad y la temperatura a lo largo del día sin romper el sello del ecosistema.",
+      "queryES": "Govee H5074 mini termohigrometro bluetooth",
+      "queryUS": "Govee H5074 bluetooth hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-ciclado-un-terrario",
+      "heading": "Qué ocurre realmente durante el ciclado de un ecosistema cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario recién plantado no es un objeto estático: reúne sustrato recién hidratado, raíces estresadas por el trasplante, esporas ambientales y madera natural que empieza a absorber humedad. Durante las primeras cuatro semanas, todos esos elementos buscan un punto de equilibrio biológico y térmico.",
+        "Al cerrar la tapa, el agua del sustrato se evapora con el calor ambiental, se condensa en las paredes más frías del cristal y vuelve a caer en forma de microgotas. Paralelamente, la microbiota beneficiosa del suelo (bacterias y hongos descomponedores) coloniza la materia orgánica disponible. Entender este proceso evita intervenciones apresuradas que suelen arruinar montajes perfectamente sanos."
+      ],
+      "callout": {
+        "label": "Señal de éxito",
+        "text": "Un terrario estabilizado muestra una ligera neblina o gotas finas en el vidrio por la mañana y al atardecer, pero permite ver con total nitidez las plantas durante las horas centrales del día."
+      }
+    },
+    {
+      "id": "semana-1-ajuste-hidrico-y-vaho",
+      "heading": "Semana 1: condensación intensa y aclimatación de las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Los primeros siete días suelen generar alarma en quienes montan su primer terrario. Es habitual que el cristal amanezca completamente empañado tras el riego inicial. Si el agua apenas deja ver el interior durante más de 24 horas seguidas, significa que añadiste algo más de humedad de la necesaria al hidratar el sustrato.",
+        "Para corregirlo sin estresar las raíces, retira la tapa durante 30 a 60 minutos y seca el exceso de gotas de la cara interna del vidrio con papel absorbente limpio. Vuelve a cerrar y observa al día siguiente. También es normal que plantas como Fittonia o helechos doblen ligeramente alguna hoja vieja por el cambio brusco de humedad ambiental."
+      ],
+      "bullets": [
+        "No añadas más agua durante la primera semana salvo que el sustrato se vea seco al tacto y no haya nada de vaho.",
+        "Mantén el terrario en su ubicación definitiva con luz indirecta estable.",
+        "Evita que reciba sol directo en esta fase, pues dispararía la temperatura interna por encima de los 30 °C."
+      ]
+    },
+    {
+      "id": "semana-2-moho-blanco-en-madera",
+      "heading": "Semana 2: la aparición del moho blanco algodonoso y cómo actuar.",
+      "level": 2,
+      "paragraphs": [
+        "Entre el séptimo y el decimocuarto día es muy frecuente detectar una pelusa blanca fina sobre troncos de Spider Wood, raíces de azalea, restos de musgo Sphagnum o semillas caídas. Se trata de hongos saprófitos oportunistas que se alimentan de azúcares superficiales presentes en la madera recién humedecida.",
+        "Aunque su aspecto impresiona, este moho blanco rara vez ataca tejido vegetal sano y suele remitir por sí solo cuando agota los nutrientes disponibles o cuando la microfauna (como colémbolos, si los has introducido) lo consume. Nunca rocíes fungicidas sintéticos dentro de un frasco cerrado, ya que dañarías los briófitos y la flora microbiana útil."
+      ],
+      "bullets": [
+        "Retira con pinzas largas los restos de hojas muertas o flores marchitas que alimentan el hongo.",
+        "Limpia la pelusa visible de los troncos con un bastoncillo de algodón humedecido en agua limpia.",
+        "Airea el recipiente 15 minutos diarios durante tres días seguidos para reducir el exceso de humedad superficial."
+      ]
+    },
+    {
+      "id": "semana-3-poda-sanitaria-y-equilibrio",
+      "heading": "Semana 3: limpieza foliar y lectura de la condensación.",
+      "level": 2,
+      "paragraphs": [
+        "Al entrar en la tercera semana, las plantas ya han emitido raíces nuevas hacia la mezcla de sustrato y la transpiración foliar se regulariza. Es el momento ideal para realizar una pequeña inspección sanitaria con tijeras curvas limpias: corta cualquier hoja inferior que haya amarilleado o quedado pegada al cristal húmedo.",
+        "En este punto deberías notar un patrón predecible en el vidrio. Si el terrario está cerca de una ventana luminosa, la condensación aparecerá principalmente en la cara opuesta o en el lado más fresco de la habitación, despejándose parcialmente a mediodía. Si el cristal está totalmente seco durante 48 horas seguidas, aplica dos o tres pulverizaciones suaves con agua destilada."
+      ]
+    },
+    {
+      "id": "semana-4-cierre-estable-y-mantenimiento",
+      "heading": "Semana 4: estabilización definitiva y paso al mantenimiento mínimo.",
+      "level": 2,
+      "paragraphs": [
+        "Al cumplirse los 30 días, el ciclo del agua dentro del terrario funciona de manera autónoma. El musgo habrá recuperado su verde intenso, los tallos de Ficus pumila o Peperomia mostrarán brotes tiernos y la madera ya no generará nuevos brotes de moho algodonoso.",
+        "A partir de este momento, el terrario entra en fase de mantenimiento mínimo: basta con girar el recipiente un cuarto de vuelta cada dos semanas para que todas las plantas crezcan rectas hacia la luz y realizar podas puntuales cada dos o tres meses cuando alguna especie toque la tapa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios que facilitan superar los primeros 30 días sin sobresaltos.",
+    "paragraphs": [
+      "Aunque un terrario puede ciclarse solo a base de observación visual, contar con un mini higrómetro digital durante el primer mes elimina las dudas sobre si el ambiente está al 60% o al 95% de humedad relativa. Así evitas abrir la tapa más de la cuenta.",
+      "Igualmente recomendable es utilizar un pulverizador de niebla fina cargado con agua destilada o de ósmosis en lugar de chorros directos de regadera, evitando encharcar la capa superficial donde descansan las bases de musgo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo dejar el terrario abierto las primeras semanas para que no salga moho?",
+      "answer": "No de forma continua. Un terrario cerrado necesita mantener su humedad interna para que las raíces y el musgo se adapten. Solo debes abrirlo entre 15 y 30 minutos al día si ves condensación excesiva que gotea constantemente o si estás retirando pelusa blanca de la madera."
+    },
+    {
+      "question": "¿Es normal que se caigan algunas hojas durante las primeras dos semanas?",
+      "answer": "Sí, es una respuesta habitual al estrés de trasplante y al cambio hacia una atmósfera saturada de humedad. Mientras los tallos sigan firmes y aparezcan brotes nuevos en los ápices hacia la tercera semana, la planta está superando el ciclado correctamente."
+    },
+    {
+      "question": "¿Cuándo puedo añadir agua por primera vez si monté el terrario bien hidratado?",
+      "answer": "Si humedeciste el sustrato de forma correcta al montarlo, normalmente no necesitarás volver a pulverizar agua durante todo el primer mes, e incluso durante varios meses después, siempre que observes condensación ligera diaria en el vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

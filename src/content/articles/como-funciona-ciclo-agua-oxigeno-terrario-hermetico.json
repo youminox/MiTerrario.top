@@ -1,0 +1,174 @@
+{
+  "id": "info-004",
+  "slug": "como-funciona-ciclo-agua-oxigeno-terrario-hermetico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Funciona el Ciclo del Agua y el Oxígeno en un Terrario Eterno",
+  "metaDescription": "Explicación clara de la fotosíntesis, transpiración, condensación y reciclaje cerrado de gases que permite a un terrario vivir años sin abrirse.",
+  "primaryKeyword": "como funciona ciclo del agua terrario cerrado",
+  "secondaryKeywords": [
+    "como funciona ciclo del agua terrario cerrado guia",
+    "como funciona ciclo del agua terrario cerrado consejos",
+    "como funciona ciclo del agua terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Hermético Autosuficiente",
+    "humidityRange": "75% – 90% HR en equilibrio dinámico",
+    "lightRequirement": "Luz indirecta media (impulsa la fotosíntesis)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un terrario hermético, el agua absorbida por las raíces sube por los tallos y se libera en forma de vapor por las hojas (transpiración). Ese vapor choca contra el vidrio más frío, se condensa en gotitas y resbala de vuelta al sustrato como lluvia interna. Paralelamente, las plantas generan oxígeno de día mediante fotosíntesis y consumen el dióxido de carbono que ellas mismas y los microorganismos del suelo producen al respirar.",
+  "comparisonTable": {
+    "caption": "Procesos biológicos y físicos que mantienen vivo un terrario cerrado entre el día y la noche.",
+    "headers": [
+      "Proceso",
+      "Cuándo ocurre",
+      "Elemento protagonista",
+      "Resultado en el ecosistema"
+    ],
+    "rows": [
+      [
+        "Absorción y transpiración",
+        "Principalmente de día",
+        "Raíces y estomas foliares",
+        "Eleva la humedad del aire al 75–90% HR"
+      ],
+      [
+        "Condensación en vidrio",
+        "Amanecer y atardecer (cambio térmico)",
+        "Paredes de cristal",
+        "Devuelve gotas de agua líquida al suelo"
+      ],
+      [
+        "Fotosíntesis",
+        "Horas con luz indirecta",
+        "Clorofila + CO₂ + agua",
+        "Produce azúcares para crecer y libera O₂"
+      ],
+      [
+        "Respiración y descomposición",
+        "24 horas (visible de noche)",
+        "Plantas, bacterias y hongos del sustrato",
+        "Consume O₂ y repone CO₂ para el día siguiente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Terrario Cerrado con Tapón de Corcho Natural (5 Litros)",
+      "badge": "Recipiente Ideal para Ciclo Estable",
+      "bestFor": "Iniciar un ecosistema eterno con suficiente volumen de aire para amortiguar cambios bruscos de temperatura",
+      "dimensionsSpec": "22 × 28 cm · Volumen útil 5 litros",
+      "materialSpec": "Vidrio soplado transparente + tapón de corcho cónico",
+      "ecosystemSpec": "Cerrado tropical autosuficiente",
+      "lightOrMoistureSpec": "Mantiene 80–90% HR con evaporación mínima",
+      "priceRange": "28 € – 42 € / $32 – $46",
+      "keySpecs": [
+        "Cierre de corcho ajustado que retiene el vapor sin sellar al vacío industrial",
+        "Volumen de 5 litros que estabiliza mejor la temperatura que frascos diminutos",
+        "Boca ancha para plantar cómodamente sin dañar los brotes"
+      ],
+      "pros": [
+        "Permite observar con claridad la condensación matinal y vespertina",
+        "Fácil de destapar puntualmente si se necesita equilibrar exceso de humedad"
+      ],
+      "cons": [
+        "El corcho natural puede oscurecer ligeramente en la base si toca condensación constante"
+      ],
+      "analysis": "Para que el ciclo del agua y de los gases no colapse por falta de inercia térmica, el volumen del recipiente importa mucho. Los frascos de menos de un litro se calientan y enfrían demasiado rápido, mientras que un tarro de 5 litros con tapón de corcho ofrece un colchón de aire equilibrado donde las plantas transpiran sin cocerse al mediodía.",
+      "queryES": "Terrario Cristal Tapon Corcho 5 Litros",
+      "queryUS": "Large Glass Terrarium Jar with Cork Lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciclo-hidrologico-en-miniatura",
+      "heading": "El ciclo del agua en miniatura: transpiración y lluvia interna.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cerrado no pierde agua al exterior porque el tapón de corcho o la junta de goma impiden que el vapor escape a la habitación. El motor de este circuito son las propias plantas: sus raíces absorben humedad de la capa de sustrato y la bombean hasta las hojas, donde se evapora a través de poros microscópicos llamados estomas.",
+        "Cuando la temperatura de la habitación desciende al caer la tarde o al amanecer, el cristal se enfría antes que el aire interior. El vapor saturado entra en contacto con el vidrio frío, se transforma en microgotas de agua destilada pura y desciende por gravedad hacia el musgo y la capa de drenaje para reiniciar el viaje."
+      ]
+    },
+    {
+      "id": "como-se-reciclan-oxigeno-y-co2",
+      "heading": "Equilibrio entre fotosíntesis diurna y respiración nocturna.",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente se pregunta cómo no se ahogan las plantas dentro de un frasco hermético si nadie abre la tapa para renovar el aire. La respuesta está en la alternancia complementaria entre fotosíntesis y respiración celular.",
+        "Durante las horas de claridad, las hojas capturan dióxido de carbono (CO₂) del aire encerrado y lo combinan con agua gracias a la energía lumínica para fabricar glucosa y liberar oxígeno (O₂). Por la noche, en ausencia de luz, las plantas consumen parte de ese oxígeno y liberan CO₂. Al mismo tiempo, las bacterias beneficiosas del sustrato descomponen hojas viejas caídas y generan un aporte constante de CO₂ y nutrientes minerales."
+      ],
+      "callout": {
+        "label": "Dato biológico",
+        "text": "Un sustrato vivo con materia orgánica equilibrada actúa como el pulmón subterráneo del terrario: sin la respiración de los microorganismos descomponedores, las plantas agotarían el CO₂ diurno en pocos días."
+      }
+    },
+    {
+      "id": "por-que-importa-el-falso-fondo-y-el-carbon",
+      "heading": "El papel oculto del falso fondo y del carbón activado.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el ciclo es cerrado, la cantidad inicial de agua introducida debe ser exacta. El falso fondo de grava volcánica o arlita actúa como depósito de seguridad: recoge el agua líquida sobrante para que las raíces no queden sumergidas en barro sin oxígeno.",
+        "Si las raíces se encharcan, las bacterias anaerobias sustituyen a las aerobias y producen sulfuro de hidrógeno (olor a huevo podrido) que mata el ecosistema. El carbón activado intercalado entre el drenaje y el sustrato adsorbe toxinas orgánicas y mantiene el agua del fondo limpia."
+      ]
+    },
+    {
+      "id": "como-interpretar-la-condensacion-del-cristal",
+      "heading": "Cómo leer la condensación para saber si el ciclo está sano.",
+      "level": 2,
+      "paragraphs": [
+        "Observar el empañamiento del vidrio es la forma más fiable de diagnosticar tu terrario sin abrirlo. En un ecosistema bien calibrado, el cristal muestra una neblina ligera o gotitas finas en un tercio de la pared a primera hora de la mañana y al anochecer, pero se ve completamente transparente durante las horas centrales del día.",
+        "Si las paredes chorrean gotas gruesas las 24 horas del día y apenas ves las plantas, sobra agua: basta con dejar el frasco destapado unas horas hasta que se evapore el exceso. Si por el contrario nunca aparece ni rastro de vaho en todo el mes y el musgo palidece, el ciclo está seco y conviene pulverizar un par de veces agua destilada."
+      ]
+    },
+    {
+      "id": "cuanto-dura-un-terrario-sin-abrirse",
+      "heading": "Por qué un terrario eterno puede vivir años sin abrir la tapa.",
+      "level": 2,
+      "paragraphs": [
+        "El famoso terrario de David Latimer en Reino Unido lleva más de cincuenta años sellado y sigue verde porque el vidrio deja pasar la energía externa necesaria para todo el sistema: la luz. Mientras haya fotones llegando a las hojas y el sello no pierda humedad, la materia dentro del frasco —agua, carbono, oxígeno y minerales— se recicla indefinidamente.",
+        "En la práctica doméstica, conviene abrir el terrario dos o tres veces al año únicamente para podar las hojas que toquen la tapa, retirar algún tallo seco y limpiar el polvo exterior del cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué necesita tu terrario para arrancar con un ciclo estable desde el día 1.",
+    "paragraphs": [
+      "La clave del éxito en un ecosistema cerrado ocurre antes de poner el tapón: usa siempre agua destilada, de lluvia o de ósmosis inversa para el primer riego, ya que el agua del grifo rica en cal termina dejando manchas blancas permanentes en el vidrio al evaporarse y condensarse cientos de veces.",
+      "No llenes el frasco de agua hasta verla en el fondo; humedece el sustrato de forma uniforme con un pulverizador hasta que quede como una esponja escurrida y observa su evolución durante las dos primeras semanas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si pongo el terrario en un rincón oscuro sobrevive gracias al ciclo cerrado?",
+      "answer": "No. El ciclo de agua y gases es cerrado en cuanto a materia, pero abierto en cuanto a energía: sin luz indirecta suficiente para realizar la fotosíntesis, las plantas no pueden generar oxígeno ni alimento y mueren en pocas semanas."
+    },
+    {
+      "question": "¿Es malo que el cristal se empañe por la mañana?",
+      "answer": "No, una condensación ligera al amanecer o al caer la noche es la señal normal de que el ciclo del agua funciona. Solo debes preocuparte y ventilar si el cristal permanece completamente opaco y goteando durante todo el día."
+    },
+    {
+      "question": "¿Puedo usar agua mineral embotellada para hidratar el ciclo inicial?",
+      "answer": "Es preferible evitarla si tiene mineralización media o alta. Con el paso de los meses, las sales disueltas se acumulan en el sustrato y pueden blanquear el cristal o quemar las puntas del musgo; el agua destilada o de lluvia es siempre la opción segura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

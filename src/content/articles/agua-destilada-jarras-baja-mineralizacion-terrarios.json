@@ -1,0 +1,264 @@
+{
+  "id": "tx-128",
+  "slug": "agua-destilada-jarras-baja-mineralizacion-terrarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "humedad-y-accesorios",
+  "title": "Mejores Filtros y Destiladores de Agua para Evitar Cal en Terrarios",
+  "metaDescription": "Opciones domésticas (jarras ZeroWater, filtros de desmineralización y medidores TDS) para pulverizar agua sin residuos blancos en el cristal.",
+  "primaryKeyword": "agua destilada filtro cal terrarios",
+  "secondaryKeywords": [
+    "agua destilada filtro cal terrarios amazon",
+    "agua destilada filtro cal terrarios precio",
+    "agua destilada filtro cal terrarios opiniones",
+    "humedad y accesorios interior"
+  ],
+  "amazonBrandsModels": [
+    "Jarra Filtrante ZeroWater 0 TDS",
+    "Medidor Digital TDS/EC",
+    "Agua Destilada 5L"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "Cualquier iluminación",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las jarras de carbón activado convencionales apenas reducen los sólidos disueltos y siguen dejando cercos blancos de cal en el cristal. Para pulverizar y regar sin residuos minerales, la solución doméstica más cómoda es una jarra desmineralizadora de cinco etapas como ZeroWater (0 TDS) combinada con un medidor digital TDS, o un destilador eléctrico de 4 litros si mantienes una colección grande.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos domésticos para obtener agua libre de cal y sales en terrarios.",
+    "headers": [
+      "Producto / Sistema",
+      "TDS resultante",
+      "Capacidad / Producción",
+      "Coste por litro",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Jarra ZeroWater 0 TDS (1.7L–2.8L)",
+        "0–2 ppm",
+        "1.7–2.8 L por llenado",
+        "0,15 € – 0,30 €",
+        "Colecciones pequeñas y medianas"
+      ],
+      [
+        "Agua Destilada en Garrafa 5L",
+        "0–5 ppm",
+        "5 L listos para usar",
+        "0,40 € – 0,80 €",
+        "Usuarios con 1–3 terrarios cerrados"
+      ],
+      [
+        "Destilador Eléctrico VEVOR 4L",
+        "0–3 ppm",
+        "1 L/hora (4 L por ciclo)",
+        "0,08 € – 0,15 € (luz)",
+        "Colecciones grandes o Wabi-Kusa"
+      ],
+      [
+        "Medidor Digital TDS/EC",
+        "Mide 0–9990 ppm",
+        "Control instantáneo",
+        "Pago único (10 €–16 €)",
+        "Indispensable con filtros de resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZeroWater Jarra Filtrante 5 Etapas (Incluye Medidor TDS)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Producir agua a 0 ppm en casa sin cargar garrafas ni gastar electricidad",
+      "dimensionsSpec": "Depósito de 1.7 L o 2.8 L · Filtro de intercambio iónico 5 etapas",
+      "materialSpec": "Plástico libre de BPA + cartucho de carbón y resina desionizadora",
+      "ecosystemSpec": "Cerrado tropical, musgos, helechos y plantas carnívoras",
+      "lightOrMoistureSpec": "Reduce sólidos disueltos a 000 ppm verificados",
+      "priceRange": "32 € – 48 € / $34 – $49",
+      "keySpecs": [
+        "Filtración en 5 etapas con resina de intercambio iónico real (no solo carbón)",
+        "Incluye medidor digital TDS de serie en la mayoría de packs",
+        "Elimina calcio, magnesio, cloro, cloraminas y metales pesados",
+        "Cero consumo eléctrico y formato compacto de nevera o encimera"
+      ],
+      "pros": [
+        "Deja el agua al nivel de pureza del agua destilada en cuestión de minutos",
+        "Evita manchas blancas de cal al pulverizar sobre cristal y hojas",
+        "Ideal también para regar plantas sensibles como Dionaea o musgo Sphagnum"
+      ],
+      "cons": [
+        "Si el agua de tu ciudad supera los 350 ppm, el cartucho se satura en unos 60–80 litros",
+        "Los recambios de filtro son más caros que los de jarras convencionales"
+      ],
+      "analysis": "A diferencia de las jarras de carbón estándar que apenas reducen la dureza, ZeroWater utiliza una resina de lecho mixto en cinco etapas que intercambia el 99.6% de los iones disueltos hasta marcar 000 ppm. En terrarios cerrados, esto evita cercos blancos en el cristal y quemaduras en las puntas del musgo. Usada solo para plantas, un cartucho dura entre seis meses y un año.",
+      "queryES": "ZeroWater jarra filtrante 5 etapas",
+      "queryUS": "ZeroWater 5-stage water filter pitcher"
+    },
+    {
+      "name": "Medidor Digital TDS / EC / Temperatura (Tipo Bolígrafo)",
+      "badge": "Control Imprescindible",
+      "bestFor": "Verificar cuándo cambiar el filtro de la jarra y medir la dureza del grifo",
+      "dimensionsSpec": "15 × 3 × 1.5 cm · Rango 0–9990 ppm",
+      "materialSpec": "Carcasa ABS + electrodos de aleación de titanio",
+      "ecosystemSpec": "Universal (control de agua de riego y pulverización)",
+      "lightOrMoistureSpec": "Lectura instantánea en menos de 3 segundos",
+      "priceRange": "10 € – 16 € / $11 – $18",
+      "keySpecs": [
+        "Sonda de aleación de titanio resistente a la corrosión",
+        "Compensación automática de temperatura (ATC) para lecturas fiables",
+        "Función Hold para congelar el valor en pantalla al sacar la sonda",
+        "Apagado automático tras 2 minutos para conservar pila CR2032"
+      ],
+      "pros": [
+        "Te avisa exactamente cuándo un filtro ha dejado de retener cal",
+        "Permite comprobar si el agua embotellada o de lluvia es realmente blanda",
+        "Precio muy bajo para evitar perder musgos caros por exceso de sales"
+      ],
+      "cons": [
+        "No mide pH ni detecta bacterias biológicas, solo sales disueltas",
+        "Las versiones muy económicas pueden venir descalibradas de fábrica en 5–10 ppm"
+      ],
+      "analysis": "La dureza del grifo varía drásticamente según la ciudad (de 50 ppm a más de 400 ppm), por lo que no conviene confiar a ciegas en la duración teórica de un filtro. Un medidor digital TDS comprueba en tres segundos si el agua está por debajo de 10–25 ppm para pulverizar sin manchas y te avisa exactamente cuándo sustituir el cartucho.",
+      "queryES": "medidor digital TDS agua",
+      "queryUS": "digital TDS water quality tester"
+    },
+    {
+      "name": "Garrafa de Agua Destilada / Desionizada Pura 5 Litros (Sin Perfumes)",
+      "badge": "Opción Más Rápida",
+      "bestFor": "Quienes tienen pocos terrarios cerrados y buscan gasto mínimo inicial",
+      "dimensionsSpec": "Garrafa de 5 L con asa y tapón de rosca",
+      "materialSpec": "Agua desmineralizada sin aditivos ni fragancias",
+      "ecosystemSpec": "Terrarios cerrados, musgos y pulverización de cristal",
+      "lightOrMoistureSpec": "Conductividad < 5 µS/cm · 0–2 ppm",
+      "priceRange": "3 € – 6 € / $5 – $9",
+      "keySpecs": [
+        "Pureza inmediata lista para trasvasar a botellas de pico curvo o pulverizadores",
+        "Sin cloro, flúor, calcio ni magnesio que manchen el vidrio",
+        "Compatible con plantas carnívoras, bromelias epífitas y helechos finos",
+        "Vida útil indefinida si se almacena cerrada lejos del sol directo"
+      ],
+      "pros": [
+        "Cero inversión en aparatos ni mantenimiento de cartuchos",
+        "Cinco litros bastan para más de un año en tres o cuatro terrarios cerrados",
+        "Fácil de reponer en cualquier pedido"
+      ],
+      "cons": [
+        "Resulta cara y poco práctica si tienes muchos terrarios abiertos o Wabi-Kusa",
+        "Debes revisar la etiqueta para asegurarte de que no lleva perfume de plancha"
+      ],
+      "analysis": "Si mantienes dos o tres terrarios cerrados con mínima evaporación, una garrafa de cinco litros de agua destilada pura cubre montajes y pulverizaciones durante más de un año sin gastar en aparatos. Revisa siempre la etiqueta para confirmar que no contiene perfumes para plancha, ya que los aditivos aromáticos dañan el musgo y dejan película grasa.",
+      "queryES": "agua destilada 5 litros sin perfume",
+      "queryUS": "distilled water 1 gallon pure"
+    },
+    {
+      "name": "Destilador de Agua Eléctrico 4 Litros Acero Inoxidable (VEVOR)",
+      "badge": "Para Colecciones Grandes",
+      "bestFor": "Aficionados con muchos terrarios, Wabi-Kusa, orquídeas y plantas carnívoras",
+      "dimensionsSpec": "23 × 23 × 38 cm · Cámara interna 4 L en acero 304",
+      "materialSpec": "Acero inoxidable 304 + jarra colectora de vidrio borosilicato",
+      "ecosystemSpec": "Múltiples terrarios, paludarios y sistemas de niebla",
+      "lightOrMoistureSpec": "750W · Produce 1 litro por hora a 0–2 ppm",
+      "priceRange": "75 € – 105 € / $79 – $115",
+      "keySpecs": [
+        "Hierve y condensa el vapor separando el 99.9% de minerales y sólidos",
+        "Jarra colectora de cristal borosilicato que no aporta olor a plástico",
+        "Apagado automático al finalizar la evaporación de los 4 litros",
+        "Independiente de la dureza del agua de red: siempre entrega ~0 ppm"
+      ],
+      "pros": [
+        "No depende de comprar cartuchos de resina caros cuando el agua local es muy dura",
+        "Coste por litro muy bajo a medio plazo si consumes más de 15 L al mes",
+        "Prolonga la vida útil de boquillas ultrasónicas de niebla y pulverizadores finos"
+      ],
+      "cons": [
+        "Tarda unas cuatro horas en completar el ciclo de cuatro litros y genera calor",
+        "La caldera interna requiere limpieza periódica con ácido cítrico para quitar la cal acumulada"
+      ],
+      "analysis": "En zonas con agua muy calcárea (400–600 ppm), las jarras de resina agotan los cartuchos demasiado rápido. Un destilador doméstico de 4 litros separa los minerales mediante evaporación y condensación física, entregando agua a 0–2 ppm sin importar la dureza de entrada. Quienes mantienen varios Wabi-Kusa o sistemas de niebla lo amortizan en pocos meses.",
+      "queryES": "destilador de agua 4 litros acero inoxidable VEVOR",
+      "queryUS": "VEVOR water distiller 4L stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-del-grifo-dana-terrarios",
+      "heading": "Por qué el agua del grifo estropea el cristal y el musgo con el tiempo.",
+      "level": 2,
+      "paragraphs": [
+        "En una maceta con drenaje inferior, parte de las sales se lavan con cada riego. En un terrario cerrado no existe salida: el agua se recicla en ciclo perpetuo, pero el calcio y el magnesio disueltos se quedan atrapados dentro para siempre.",
+        "Al pulverizar agua dura, cada gota deja un aro blanco en el cristal y las especies calcífugas como el musgo *Sphagnum* o los helechos desarrollan puntas marrones por exceso mineral."
+      ],
+      "bullets": [
+        "Acumulación irreversible de sales en el sustrato sin lavado posible",
+        "Cercos blancos de carbonato cálcico difíciles de limpiar en cuellos estrechos",
+        "Estrés osmótico en raíces finas de plantas tropicales sensibles"
+      ]
+    },
+    {
+      "id": "diferencia-brita-vs-zerowater-vs-osmotica",
+      "heading": "Jarra de carbón estándar frente a desmineralización real (0 TDS).",
+      "level": 2,
+      "paragraphs": [
+        "Las jarras filtrantes de cocina estándar eliminan el cloro, pero apenas reducen entre un 15% y un 30% los sólidos disueltos. Si tu grifo marca 300 ppm, el agua filtrada seguirá rondando los 220 ppm.",
+        "Para proteger un terrario necesitas agua blanda por debajo de 25 ppm, algo que solo logran las resinas de intercambio iónico completo (ZeroWater), la ósmosis inversa, la destilación térmica o el agua de lluvia limpia."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Si ya tienes manchas blancas de cal adheridas al interior del cristal, humedece un bastoncillo largo con unas gotas de vinagre blanco o ácido cítrico diluido, frota solo la zona opaca y aclara inmediatamente con agua destilada."
+      }
+    },
+    {
+      "id": "agua-mineral-embotellada-sirve-o-no",
+      "heading": "¿Sirve el agua mineral embotellada de mineralización muy débil?",
+      "level": 2,
+      "paragraphs": [
+        "Un agua embotellada de mineralización muy débil (<30 mg/L de residuo seco) sirve en emergencias, pero muchas marcas superan los 150–250 mg/L. Revisa la etiqueta buscando calcio bajo (<5 mg/L) o compruébala con tu medidor TDS."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-limpieza-agua-pura",
+      "heading": "Cómo almacenar agua destilada sin que críe algas verdes.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el agua destilada carece de minerales, una botella transparente junto a una ventana soleada cría algas verdes con las semanas. Guarda tus garrafas en un armario oscuro y vacía los pulverizadores si no los usas a menudo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué opción elegir según el número de terrarios que mantengas.",
+    "paragraphs": [
+      "Con uno a tres terrarios cerrados, una garrafa de 5 litros de agua destilada sin perfume dura más de un año por menos de seis euros. Si cuidas de cuatro a quince recipientes o Wabi-Kusa abiertos, la jarra ZeroWater con medidor TDS es la opción más práctica; reserva el destilador eléctrico de 4L para colecciones grandes en zonas de agua muy dura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El agua destilada a 0 ppm carece de nutrientes necesarios para las plantas?",
+      "answer": "Las plantas obtienen sus minerales del sustrato (tierra, roca volcánica y humus), no del agua de riego. Usar agua a 0 ppm evita salinizar un sistema cerrado sin drenaje."
+    },
+    {
+      "question": "¿Puedo usar agua de la secadora o del aire acondicionado para regar terrarios?",
+      "answer": "No es recomendable: aunque tiene baja dureza, suele arrastrar restos de detergente perfumado en la secadora o metales y bacterias del serpentín del aire acondicionado."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el filtro de una jarra ZeroWater usada solo para plantas?",
+      "answer": "Depende de la dureza de tu grifo y del volumen filtrado. Con un agua media de 150 ppm, un filtro produce unos 130 litros a 0 ppm; si solo gastas dos litros al mes en terrarios, el cartucho puede durar más de un año comprobándolo con el medidor TDS."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-condensacion-cristal-terrario",
+    "cada-cuanto-se-riega-terrario-cerrado",
+    "que-agua-usar-regar-terrario-destilada-lluvia",
+    "moho-blanco-algodonoso-terrario-recien-montado"
+  ]
+}

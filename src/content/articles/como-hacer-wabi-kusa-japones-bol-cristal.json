@@ -1,0 +1,173 @@
+{
+  "id": "info-014",
+  "slug": "como-hacer-wabi-kusa-japones-bol-cristal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Cómo Hacer un Wabi-Kusa Japonés Paso a Paso en un Bol de Cristal",
+  "metaDescription": "Guía completa para moldear la esfera de sustrato, fijar plantas acuáticas emergidas y gestionar la transición de humedad alta.",
+  "primaryKeyword": "como hacer wabi kusa paso a paso",
+  "secondaryKeywords": [
+    "como hacer wabi kusa paso a paso guia",
+    "como hacer wabi kusa paso a paso consejos",
+    "como hacer wabi kusa paso a paso terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Bol de Cristal Ancho Wabi-Kusa 20cm",
+    "Sustrato Keto + Akadama / Aquasoil para Wabi-Kusa"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Wabi-Kusa (Emergido sobre lámina de agua)",
+    "humidityRange": "85–95% fase inicial / 55–75% maduro",
+    "lightRequirement": "LED 5000K–6500K directo (8–10 h)",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un Wabi-Kusa japonés en un bol de cristal, amasa una bola compacta de sustrato arcilloso (mezcla de tierra keto o arcilla negra, aquasoil nutritivo y musgo Sphagnum triturado) envuelta con una capa fina de musgo verde sujeto con hilo de algodón. Planta encima esquejes de plantas de acuario en formato emergido o in vitro, coloca la esfera sobre un lecho fino de grava dentro del bol con 1–2 cm de agua y cubre el recipiente con film transparente las primeras 2–3 semanas para aclimatación.",
+  "comparisonTable": {
+    "caption": "Fases de transición y parámetros ambientales para un Wabi-Kusa recién montado.",
+    "headers": [
+      "Fase",
+      "Duración",
+      "Cobertura del bol",
+      "Humedad relativa",
+      "Cuidados clave"
+    ],
+    "rows": [
+      [
+        "1. Enraizamiento húmedo",
+        "Días 1 a 14",
+        "Tapado con film plástico con 3–4 microagujeros",
+        "90–98% HR",
+        "Pulverizar 1 vez al día y retirar condensación excesiva"
+      ],
+      [
+        "2. Transición progresiva",
+        "Días 15 a 28",
+        "Abrir film 1–2 cm cada día hasta retirarlo",
+        "70–85% HR",
+        "Vigilar puntas secas; si se arrugan, volver a cerrar un día"
+      ],
+      [
+        "3. Mantenimiento abierto",
+        "A partir de semana 4",
+        "Bol completamente destapado",
+        "50–70% HR",
+        "Rellenar 1–2 cm de agua destilada en la base y podar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bol de Cristal Bajo Tipo Wabi-Kusa (Ø 20–24 cm)",
+      "badge": "Recipiente Ideal",
+      "bestFor": "Alojar la esfera de sustrato con lámina de agua visible y buena circulación de aire",
+      "dimensionsSpec": "Ø 20–22 cm × 12–15 cm alto",
+      "materialSpec": "Vidrio transparente soplado de borde pulido",
+      "ecosystemSpec": "Wabi-Kusa japonés y paludario nano abierto",
+      "lightOrMoistureSpec": "Compatible con lámpara LED de brazo o base",
+      "priceRange": "18 € – 28 € / $19 – $29",
+      "keySpecs": [
+        "Boca ancha que facilita la poda con tijeras en onda y la evaporación limpia",
+        "Base plana estable para apoyar la bola de sustrato sobre grava decorativa",
+        "Vidrio de alta transparencia sin tonos verdosos marcados",
+        "Altura contenida para acercar el foco LED sin calentar el agua"
+      ],
+      "pros": [
+        "Permite contemplar la esfera vegetal en 360 grados desde el escritorio",
+        "Fácil de limpiar por dentro y de rellenar agua sin salpicar las hojas"
+      ],
+      "cons": [
+        "No incluye tapa de cristal (necesitarás film transparente durante el primer mes)",
+        "Al ser abierto, la evaporación es rápida en habitaciones con calefacción"
+      ],
+      "analysis": "A diferencia de un terrario cerrado en tarro alto, el Wabi-Kusa japonés necesita un recipiente bajo y ancho donde la esfera de sustrato respire y reciba luz cenital directa. Un bol cilíndrico o semiesférico de unos 20 centímetros de diámetro deja espacio suficiente para rodear la bola con grava de río o arena cosmética y mantener un centímetro de agua en el fondo sin ahogar la corona de plantas.",
+      "queryES": "bol cristal bajo terrario acuario wabi kusa 20cm",
+      "queryUS": "shallow glass bowl wabi kusa terrarium 8 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-wabi-kusa",
+      "heading": "Qué diferencia un Wabi-Kusa de un terrario tradicional en capas.",
+      "level": 2,
+      "paragraphs": [
+        "El Wabi-Kusa, popularizado por Takashi Amano y la firma japonesa ADA, invierte la lógica habitual del terrario: en lugar de rellenar el fondo del cristal con capas horizontales de drenaje y tierra, todo el sustrato se concentra en una esfera compacta (de unos 8 a 12 cm de diámetro) que descansa parcialmente sumergida en una lámina fina de agua.",
+        "Esta técnica aprovecha la capacidad de muchas plantas acuáticas de tallo y tapizantes (como *Hydrocotyle tripartita*, *Rotala*, *Bacopa*, *Alternanthera* o musgo de Java) para crecer en forma emergida fuera del agua. En formato emergido sus hojas cambian ligeramente de forma, desarrollan tallos más firmes y muchas especies llegan incluso a florecer dentro del salón."
+      ],
+      "bullets": [
+        "La bola absorbe agua por capilaridad desde la base del bol.",
+        "El diseño celebra el crecimiento espontáneo e imperfecto (*wabi-sabi*).",
+        "No lleva drenaje de arlita: el exceso de agua rodea la bola en el bol."
+      ]
+    },
+    {
+      "id": "como-moldear-la-bola-sustrato",
+      "heading": "Paso 1: Cómo preparar y compactar la esfera de sustrato sin que se deshaga.",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para que la bola no se desmorone al tocar el agua está en combinar un núcleo nutritivo con un aglutinante arcilloso. Mezcla dos partes de sustrato nutritivo de acuario (aquasoil), una parte de tierra arcillosa japonesa tipo *Keto* (o arcilla bentonítica/negra sin aditivos) y un puñado de musgo *Sphagnum* picado o fibra de coco fina.",
+        "Añade agua poco a poco mientras amasas con las manos hasta lograr una textura firme similar a la plastilina húmeda. Forma una esfera del tamaño de un puño o una naranja grande. A continuación, cubre la superficie exterior con una capa delgada de musgo verde vivo o *Sphagnum* húmedo y enrolla hilo de algodón negro o marrón alrededor varias veces para sujetar la forma; con el tiempo, las raíces colonizarán la bola y el hilo se degradará."
+      ]
+    },
+    {
+      "id": "plantado-de-especies-emergidas",
+      "heading": "Paso 2: Plantar especies in vitro o emergidas y colocar en el bol.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter la bola en el bol, realiza pequeños orificios con unas pinzas finas en distintos ángulos de la esfera e inserta grupos de 3 o 4 tallos de plantas de acuario (idealmente cultivos *in vitro*, que vienen libres de algas y ya están adaptados a una humedad muy alta). Combina una especie vertical en el centro, plantas de porte medio en los costados y alguna tapizante rastrera o musgo en el contorno.",
+        "Cubre el fondo del bol de cristal con 1 o 2 centímetros de grava fina lavada o arena decorativa, asienta la esfera en el centro y añade agua destilada o declorada hasta cubrir aproximadamente la mitad de la grava (tocando solo el tercio inferior de la bola). Así evitas que las raíces superiores se pudran por falta de oxígeno."
+      ],
+      "callout": {
+        "label": "Truco de enraizamiento",
+        "text": "Si usas plantas compradas en maceta sumergida de acuario, recorta las hojas más blandas antes de plantarlas en la bola: brotarán hojas aéreas nuevas mucho más resistentes."
+      }
+    },
+    {
+      "id": "transicion-de-humedad-sin-marchitez",
+      "heading": "Paso 3: La transición crítica de humedad alta a aire abierto.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al hacer un Wabi-Kusa es dejar el bol destapado desde el primer día. Las plantas acuáticas cultivadas *in vitro* o bajo el agua carecen de cutícula cerosa gruesa y se deshidratan en cuestión de horas si pasan de golpe al aire seco de una vivienda (45–55% HR).",
+        "Cubre la boca del bol con film transparente de cocina y hazle tres o cuatro pequeños agujeros con un palillo. Mantén esa cúpula improvisada durante dos semanas mientras pulverizas agua destilada una vez al día. A partir de la tercera semana, ve abriendo una rendija cada día más ancha para que las hojas nuevas endurezcan su cutícula poco a poco hasta retirar el plástico por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué materiales básicos reunir antes de empezar tu Wabi-Kusa.",
+    "paragraphs": [
+      "Necesitarás un bol ancho de cristal transparente, sustrato nutritivo de acuario mezclado con tierra arcillosa Keto (para que la bola no se deshaga en el agua), hilo de algodón fino, pinzas de aquascaping y una lámpara LED blanca de 5000K–6500K.",
+      "En cuanto a plantas, los vasos *in vitro* de marcas como Tropica o Dennerle son la opción más limpia y fácil de adaptar porque no traen caracoles ni esporas de algas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tierra normal de macetas para hacer la bola del Wabi-Kusa?",
+      "answer": "No es aconsejable. La tierra universal con turba ligera flota o se deshace al estar en contacto continuo con la lámina de agua, enturbiando el bol y provocando explosiones de algas verdes. Usa aquasoil arcilloso y tierra Keto o arcilla sin abonos."
+    },
+    {
+      "question": "¿Con qué frecuencia hay que rellenar el agua del bol?",
+      "answer": "Cuando el bol ya está destapado, tendrás que reponer el nivel de 1 a 2 cm cada 2 o 3 días usando agua destilada o de ósmosis para que no se acumulen sales blancas en el borde del cristal."
+    },
+    {
+      "question": "¿Hace falta abonar un Wabi-Kusa maduro?",
+      "answer": "Durante los primeros 3 o 4 meses el aquasoil aporta suficientes nutrientes. Después, si notas hojas pálidas, puedes añadir un par de gotas de fertilizante líquido suave de acuario al agua de reposición cada dos semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

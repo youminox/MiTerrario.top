@@ -1,0 +1,186 @@
+{
+  "id": "info-034",
+  "slug": "como-cultivar-propagar-musgo-en-casa-cajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Cómo Cultivar tu Propio Musgo Vivo en Cajas de Propagación en Casa",
+  "metaDescription": "Monta una caja transparente de cultivo continuo sobre fibra de coco y realiza cuarentena segura para evitar plagas.",
+  "primaryKeyword": "como cultivar propagar musgo vivo en casa",
+  "secondaryKeywords": [
+    "como cultivar propagar musgo vivo en casa guia",
+    "como cultivar propagar musgo vivo en casa consejos",
+    "como cultivar propagar musgo vivo en casa terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss Musgo Sphagnum",
+    "Cajas Propagación Transparente Con Ventilación"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Propagación",
+    "humidityRange": "85–95% HR",
+    "lightRequirement": "LED 5000K–6500K indirecto (10–12 h/día)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cultivar y propagar musgo vivo en casa necesitas una caja de plástico transparente con tapa, una base de fibra de coco o musgo sphagnum hidratado sobre 2 cm de drenaje, luz LED blanca de 5000K–6500K durante 10 horas diarias y agua destilada. Al mantener una humedad constante del 85–95% en este invernadero limpio, el musgo pasa por cuarentena libre de plagas y genera brotes frescos y densos listos para tus terrarios todo el año.",
+  "comparisonTable": {
+    "caption": "Sustratos y condiciones recomendadas según el tipo de musgo propagado en caja.",
+    "headers": [
+      "Tipo de musgo",
+      "Base de cultivo ideal",
+      "Humedad en caja",
+      "Velocidad de propagación",
+      "Uso en terrario"
+    ],
+    "rows": [
+      [
+        "Musgo almohadilla (Leucobryum)",
+        "Fibra de coco + arena fina",
+        "80 – 90% HR",
+        "Lenta",
+        "Volumen y colinas verdes"
+      ],
+      [
+        "Musgo laminar (Hypnum / Thuidium)",
+        "Musgo sphagnum picado",
+        "85 – 95% HR",
+        "Media",
+        "Tapizado de suelo y rocas"
+      ],
+      [
+        "Musgo de Java / Vesicularia (emergido)",
+        "Sphagnum húmedo o malla",
+        "90 – 98% HR",
+        "Rápida",
+        "Troncos y zonas muy húmedas"
+      ],
+      [
+        "Musgo estrella (Tortula / Atrichum)",
+        "Turba rubia + carbón fino",
+        "80 – 90% HR",
+        "Media",
+        "Textura frondosa en primer plano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Besgrow Spagmoss (Musgo Sphagnum de Nueva Zelanda 150g)",
+      "badge": "Base de Cultivo Limpia",
+      "bestFor": "Cama de propagación estéril y retención de humedad en cajas",
+      "dimensionsSpec": "Bloque prensado 150 g · Rinde hasta 12 litros hidratado",
+      "materialSpec": "Musgo sphagnum natural deshidratado de fibra larga",
+      "ecosystemSpec": "Propagación de musgos vivos y sustratos húmedos",
+      "lightOrMoistureSpec": "Retiene hasta 20 veces su peso en agua destilada",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Libre de semillas de malas hierbas y fertilizantes químicos",
+        "pH ligeramente ácido (4,8–5,5) ideal para briofitas",
+        "Estructura esponjosa que evita el encharcamiento de los rizoides"
+      ],
+      "pros": [
+        "Propiedades antisépticas naturales que frenan la aparición de moho",
+        "Fácil de cortar y repartir en varias cajas de cultivo"
+      ],
+      "cons": [
+        "Requiere hidratación previa con agua destilada durante 15 minutos"
+      ],
+      "analysis": "El Besgrow Spagmoss es una de las mejores bases inertes para montar cajas de propagación en casa. A diferencia de la tierra de jardín o los sustratos universales con abono —que queman las delicadas estructuras del musgo y disparan el crecimiento de algas y hongos—, el sphagnum de fibra larga mantiene una humedad constante en superficie mientras deja respirar la base. Además, su ligera acidez imita el entorno forestal natural donde prosperan la mayoría de musgos tapizantes de terrario.",
+      "queryES": "Besgrow Spagmoss musgo sphagnum",
+      "queryUS": "Besgrow Spagmoss New Zealand Sphagnum Moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tener-un-banco-de-musgo-en-casa",
+      "heading": "Ventajas de cultivar tu propio banco de musgo frente a recolectarlo.",
+      "level": 2,
+      "paragraphs": [
+        "Recolectar musgo silvestre directamente antes de montar un terrario suele traer dos problemas habituales: el choque ambiental al pasar del frío exterior a una casa calefactada, y la entrada accidental de babosas, ácaros, ciempiés o semillas ocultas en la tierra adherida.",
+        "Mantener una o dos cajas de propagación transparentes en una estantería te garantiza un suministro continuo de musgo ya aclimatado a la temperatura interior de tu vivienda. Además, los nuevos brotes nacidos bajo luz LED desarrollan un verde más vibrante y compacto, y puedes trasplantar solo lo que necesites sin dañar el entorno natural."
+      ],
+      "bullets": [
+        "Cero estrés de adaptación al pasarlo a tus frascos definitivos.",
+        "Cuarentena controlada durante 3 a 4 semanas antes de usarlo en montajes cerrados.",
+        "Aprovechamiento de restos y podas de terrarios antiguos para generar nuevas planchas."
+      ]
+    },
+    {
+      "id": "montaje-paso-a-paso-de-la-caja-de-propagacion",
+      "heading": "Cómo montar la caja transparente paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "Elige una caja de almacenaje de polipropileno totalmente transparente (tipo caja de zapatos o táper alto de 4 a 6 litros) con tapa translúcida que deje pasar la luz. Coloca en el fondo una capa de 1,5 cm de arlita, grava volcánica o leca lavada para recoger cualquier exceso de agua y evitar que el sustrato se convierta en barro.",
+        "Sobre el drenaje extiende 2 a 3 cm de fibra de coco húmeda mezclada con un poco de carbón activo triturado, o bien una cama de musgo sphagnum hidratado y bien escurrido. Presiona suavemente para dejar una superficie firme y nivelada, y distribuye encima las porciones de musgo vivo apretándolas con los dedos para que no queden bolsas de aire debajo."
+      ],
+      "callout": {
+        "label": "Método de multiplicación rápida",
+        "text": "Si tienes pocos trozos de musgo laminar sano, pícalo en fragmentos de 3 a 5 mm con tijeras limpias y espárcelo como si fuera césped sobre el sphagnum húmedo. En cuatro semanas cubrirá toda la bandeja."
+      }
+    },
+    {
+      "id": "cuarentena-segura-y-eliminacion-de-plagas",
+      "heading": "Cómo realizar una cuarentena segura para evitar plagas y hongos.",
+      "level": 2,
+      "paragraphs": [
+        "Si introduces musgo recogido de una zona permitida o comprado en vivero exterior, realiza siempre un lavado previo antes de meterlo en la caja de propagación. Retira con pinzas toda la tierra original del reverso y sumerge el musgo durante 15 minutos en un bol con agua destilada o filtrada a temperatura ambiente para expulsar larvas e insectos ocultos.",
+        "Durante las primeras dos semanas en la caja, observa cada pocos días si aparecen filamentos de moho blanco o pequeños caracoles. Si ves insectos indeseados, retíralos manualmente y mantén la caja en observación un mes completo antes de llevar ese musgo a un terrario principal; puedes añadir una pequeña colonia de colémbolos blancos para que mantengan a raya cualquier hongo."
+      ]
+    },
+    {
+      "id": "iluminacion-ventilacion-y-riego-de-la-caja",
+      "heading": "Luz, ventilación y mantenimiento semanal del cultivo.",
+      "level": 2,
+      "paragraphs": [
+        "Sitúa la caja bajo una tira o lámpara LED blanca de 5000K a 6500K durante 10 horas al día, a unos 20 o 30 cm de distancia. Nunca la dejes al sol directo detrás de una ventana: el plástico cerrado genera un efecto horno que supera los 35 °C en minutos y cuece el musgo hasta volverlo marrón.",
+        "Respecto a la ventilación, basta con abrir la tapa durante 5 minutos un par de veces por semana para renovar el dióxido de carbono y comprobar la humedad al tacto. Si la tapa apenas muestra microgotas de condensación y el sustrato se siente seco, pulveriza ligeramente con agua destilada sin encharcar el fondo."
+      ]
+    },
+    {
+      "id": "cuando-cosechar-y-como-guardar-el-excedente",
+      "heading": "Cuándo cosechar el musgo propagado para tus terrarios.",
+      "level": 2,
+      "paragraphs": [
+        "Sabrás que el cultivo está maduro cuando veas decenas de puntas nuevas de color verde claro erguidas sobre la base anterior y el reverso presente rizoides firmes adheridos al sphagnum. En ese punto puedes levantar con una espátula la porción exacta que necesites, dejando huecos libres en la caja que volverán a cerrarse solos en pocas semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material básico recomendado para empezar tu primer propagador.",
+    "paragraphs": [
+      "No necesitas comprar invernaderos eléctricos costosos para propagar briofitas en casa. Una caja transparente de 5 litros con tapa bien ajustada, una bolsa de musgo sphagnum limpio o fibra de coco sin fertilizantes y un temporizador enchufable para una regleta LED de 6500K son suficientes para producir más musgo del que usarás en un año.",
+      "Si vives en una zona con agua muy dura, ten siempre a mano una garrafa de agua destilada: el calcio y el cloro del grifo queman las puntas del musgo en cuestión de días y dejan costras blancas sobre el cultivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi musgo en caja se está poniendo marrón por las puntas?",
+      "answer": "Las causas más frecuentes son el uso de agua del grifo con cal o cloro, el exceso de calor por recibir sol directo o una ventilación excesiva que reseca el ambiente. Cambia a agua destilada, aléjalo de la ventana y mantén la tapa cerrada."
+    },
+    {
+      "question": "¿Puedo mezclar diferentes especies de musgo en la misma caja de propagación?",
+      "answer": "Sí, aunque conviene separar físicamente los musgos tapizantes rápidos (como Hypnum) de los musgos almohadilla lentos (como Leucobryum) para que los primeros no terminen invadiendo y ahogando a los segundos."
+    },
+    {
+      "question": "¿Necesita agujeros de ventilación la tapa de la caja de propagación?",
+      "answer": "No es obligatorio si abres la caja un par de veces por semana durante unos minutos. Hacer demasiados agujeros seca el sustrato demasiado rápido; si prefieres perforar la tapa, haz solo dos o tres orificios pequeños de 3 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

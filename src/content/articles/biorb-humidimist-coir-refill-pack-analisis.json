@@ -1,0 +1,227 @@
+{
+  "id": "tx-054",
+  "slug": "biorb-humidimist-coir-refill-pack-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sustratos-y-kits",
+  "title": "biOrb HumidiMist y Pack de Sustrato de Coco: Análisis de Repuestos",
+  "metaDescription": "Revisamos los consumibles oficiales biOrb AIR: solución electrolítica HumidiMist, compost de coco estéril y cartucho de filtro de carbón.",
+  "primaryKeyword": "biorb humidimist coir refill analisis",
+  "secondaryKeywords": [
+    "biorb humidimist coir refill analisis amazon",
+    "biorb humidimist coir refill analisis precio",
+    "biorb humidimist coir refill analisis opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "biOrb HumidiMist Refill",
+    "biOrb Coir Compost",
+    "biOrb Carbon Filter Cartridge"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Terrario Automatizado (biOrb AIR)",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "LED integrado biOrb AIR",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1717,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los repuestos oficiales biOrb AIR —el líquido HumidiMist, el compost de coco estéril y el cartucho de filtro de carbón— están diseñados específicamente para proteger la membrana ultrasónica del nebulizador y mantener el ciclo de aire limpio sin obstrucciones ni depósitos de cal. Aunque su precio por unidad supera al de consumibles genéricos, evitar la calcificación del transductor en el biOrb AIR 30 o 60 compensa claramente frente a usar agua del grifo o sustratos con polvo mineral.",
+  "comparisonTable": {
+    "caption": "Desglose técnico y vida útil de los consumibles biOrb AIR frente a alternativas compatibles.",
+    "headers": [
+      "Repuesto / Consumible",
+      "Función crítica en biOrb AIR",
+      "Frecuencia de reemplazo",
+      "Riesgo si se omite o sustituye mal",
+      "Valoración calidad-precio"
+    ],
+    "rows": [
+      [
+        "biOrb HumidiMist (500 ml)",
+        "Alimenta el nebulizador ultrasónico sin cal",
+        "Cada 4–8 semanas según nivel HR",
+        "Obstrucción de membrana y manchas blancas",
+        "Alta (protege el cabezal caro)"
+      ],
+      [
+        "biOrb Coir Compost (sustrato)",
+        "Base estéril de fibra de coco sobre estera capilar",
+        "Cada 12–18 meses o nuevo montaje",
+        "Compactación y exceso de sales en el depósito",
+        "Media-alta (muy limpio de origen)"
+      ],
+      [
+        "biOrb Carbon Filter Cartridge",
+        "Purifica el aire recirculado del ventilador",
+        "Cada 3–4 meses",
+        "Olores estancados y proliferación de esporas",
+        "Alta (ajuste exacto en tapa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "biOrb HumidiMist Solución para Nebulizador de Terrario (500 ml)",
+      "badge": "Repuesto Crítico #1",
+      "bestFor": "Propietarios de biOrb AIR 30 y 60 que quieren alargar la vida del disco nebulizador ultrasónico.",
+      "dimensionsSpec": "Botella 500 ml (también packs de 2x o 4x)",
+      "materialSpec": "Agua purificada desmineralizada con traza electrolítica controlada",
+      "ecosystemSpec": "Terrario automatizado biOrb AIR",
+      "lightOrMoistureSpec": "Mantiene niebla fina constante sin residuos cálcicos",
+      "priceRange": "11 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Formulación libre de calcio y magnesio que evita incrustaciones",
+        "Conductividad calibrada para activar el sensor de nivel del depósito",
+        "No deja halo mineral blanco sobre el acrílico transparente",
+        "Tapón dosificador limpio para rellenar sin derrames"
+      ],
+      "pros": [
+        "Previene el fallo prematuro del transductor ultrasónico",
+        "Mantiene la esfera acrílica cristalina sin manchas de cal",
+        "Activa correctamente el sensor electrónico de agua baja"
+      ],
+      "cons": [
+        "Coste por litro muy superior al agua destilada convencional",
+        "En climas secos se consume con mayor rapidez"
+      ],
+      "analysis": "Muchos usuarios de biOrb AIR se preguntan si pueden sustituir el bote de HumidiMist por agua destilada de supermercado. El detalle técnico que explica la existencia de esta fórmula es el sensor de nivel de agua: el agua ultrapura o destilada de laboratorio tiene una conductividad casi nula y, en algunas versiones de biOrb AIR, la electrónica no detecta correctamente que el depósito está lleno o reduce la eficiencia de la vibración ultrasónica. HumidiMist resuelve ese equilibrio aportando una conductividad mínima controlada sin incorporar carbonatos ni minerales incrustantes. En uso real, la esfera permanece libre de velos calcáreos y el cabezal nebulizador trabaja silencioso durante años.",
+      "queryES": "biOrb HumidiMist 500ml",
+      "queryUS": "biOrb HumidiMist 500ml refill"
+    },
+    {
+      "name": "biOrb Coir Compost Sustrato de Coco Estéril para Terrarios",
+      "badge": "Sustrato Oficial",
+      "bestFor": "Renovar el lecho vegetal del biOrb AIR con un medio libre de plagas, semillas y fertilizantes.",
+      "dimensionsSpec": "Bloque/bolsa calibrada para biOrb AIR 60 (o 2x AIR 30)",
+      "materialSpec": "Fibra de coco tamizada y esterilizada de bajo contenido salino",
+      "ecosystemSpec": "Terrario automatizado / Cerrado tropical",
+      "lightOrMoistureSpec": "Absorción capilar uniforme desde la estera inferior",
+      "priceRange": "13 € – 19 € / $14 – $20",
+      "keySpecs": [
+        "Esterilizado térmicamente contra mosca del sustrato y hongos",
+        "Granulometría esponjosa adaptada al riego capilar inferior",
+        "pH ligeramente ácido ideal para musgos, orquídeas y helechos",
+        "Cero abonos químicos que quemen raíces delicadas"
+      ],
+      "pros": [
+        "No introduce cochinillas ni larvas de sciaridae dentro de la esfera",
+        "Sube la humedad de forma homogénea desde la mecha capilar",
+        "Listo para hidratar y plantar en pocos minutos"
+      ],
+      "cons": [
+        "Carece de nutrientes a largo plazo para plantas muy exigentes tras 1 año",
+        "Precio más alto que un ladrillo de coco genérico sin tamizar"
+      ],
+      "analysis": "A diferencia de un frasco artesanal con capa de grava, el biOrb AIR utiliza una bandeja inferior con mecha capilar que sube el agua lentamente hacia el sustrato. Si utilizas tierra universal pesada o sustratos con mucha turba fina, el medio se satura en exceso y acaba pudriendo las raíces. El Coir Compost de biOrb viene lavado para eliminar el exceso de sales de sodio típicas del coco barato y presenta una estructura fibrosa que retiene aire incluso estando húmedo. Además, al venir esterilizado, evitas plagas de mosquitos del sustrato que resultarían muy incómodas dentro de una esfera cerrada en el salón.",
+      "queryES": "biOrb Coir Compost sustrato coco",
+      "queryUS": "biOrb AIR Coir Compost terrarium substrate"
+    },
+    {
+      "name": "biOrb AIR Cartucho de Filtro de Carbón Activado",
+      "badge": "Mantenimiento Trimestral",
+      "bestFor": "Mantener el flujo de aire limpio y sin olores en el sistema de ventilación superior.",
+      "dimensionsSpec": "Cartucho circular específico para tapa biOrb AIR",
+      "materialSpec": "Carcasa plástica + esponja impregnada / carbón activado",
+      "ecosystemSpec": "biOrb AIR 30 y biOrb AIR 60",
+      "lightOrMoistureSpec": "Soporta flujo de aire húmedo continuo 24/7",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Encaje exacto en el alojamiento del ventilador superior",
+        "Retiene polvo en suspensión y compuestos orgánicos volátiles",
+        "Evita que el ventilador acumule humedad sucia en las aspas",
+        "Cambio rápido sin herramientas en menos de un minuto"
+      ],
+      "pros": [
+        "Mantiene el aroma fresco a bosque húmedo al abrir la tapa",
+        "Protege el pequeño motor del ventilador frente a partículas",
+        "Sustitución limpia y directa sin cortar esponjas a medida"
+      ],
+      "cons": [
+        "Duración limitada a unos 3 meses si hay mucha materia orgánica",
+        "Solo compatible con modelos biOrb AIR"
+      ],
+      "analysis": "El cartucho de carbón es el repuesto que más usuarios olvidan cambiar y el que más se nota cuando empieza a saturarse. El pequeño ventilador del biOrb AIR renueva el aire de la esfera para que las hojas reciban dióxido de carbono fresco y no se forme moho blanco. Cuando el filtro supera los cuatro meses de uso continuo en humedad alta, el carbón pierde capacidad de adsorción y la circulación de aire pierde caudal. Sustituirlo cada trimestre garantiza que la brisa interna siga siendo limpia e inodora.",
+      "queryES": "biOrb AIR filtro carbon cartucho",
+      "queryUS": "biOrb AIR carbon filter cartridge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-ecosistema-consumibles-biorb",
+      "heading": "Cómo interactúan estos tres repuestos dentro del biOrb AIR.",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un frasco de vidrio pasivo, el biOrb AIR es un microclima semiautomatizado con iluminación LED programada, ventilador superior y nebulizador ultrasónico inferior. Cada consumible oficial cumple un papel mecánico preciso dentro de ese circuito cerrado.",
+        "El HumidiMist se atomiza mediante vibración de alta frecuencia para humidificar el aire sin mojar en exceso las hojas; el sustrato de coco absorbe el sobrante por capilaridad desde la estera inferior manteniendo las raíces oxigenadas; y el cartucho de carbón filtra el aire que entra y recircula para evitar olores y esporas."
+      ]
+    },
+    {
+      "id": "por-que-no-conviene-usar-agua-del-grifo",
+      "heading": "Por qué no conviene usar agua del grifo ni agua destilada pura sin control.",
+      "level": 2,
+      "paragraphs": [
+        "Echar agua del grifo en el depósito del biOrb AIR es la causa número uno de averías en el nebulizador. En zonas de agua dura, los carbonatos se depositan sobre el disco piezoeléctrico en cuestión de semanas, reduciendo la niebla hasta bloquearla por completo y dejando un velo blanco difícil de pulir sobre el acrílico transparente.",
+        "Por otro lado, usar agua destilada completamente pura puede confundir al sensor de conductividad en determinados modelos y hacer que el indicador parpadee marcando depósito vacío. Si alguna vez te quedas sin HumidiMist de emergencia, es preferible usar agua mineral muy blanda de residuo seco mínimo temporalmente antes que agua calcárea del grifo, y volver a la solución oficial en cuanto puedas."
+      ],
+      "callout": {
+        "label": "Ahorro inteligente en envases",
+        "text": "Comprar los packs múltiples de HumidiMist (2 o 4 botellas de 500 ml) reduce el coste por recarga entre un 20% y un 30% frente al bote suelto."
+      }
+    },
+    {
+      "id": "cuando-cambiar-el-sustrato-de-coco-y-el-filtro",
+      "heading": "Cuándo conviene renovar el sustrato de coco y el filtro de carbón.",
+      "level": 2,
+      "paragraphs": [
+        "El cartucho de carbón activado tiene una vida útil recomendada de 90 a 120 días. Notarás que toca cambiarlo si percibes un olor húmedo algo cargado al levantar la tapa superior o si la esponja oscura empieza a acumular polvo fino.",
+        "En cuanto al Coir Compost, no es necesario cambiarlo cada pocos meses si las plantas crecen sanas; suele aguantar entre 12 y 18 meses antes de perder estructura esponjosa. Renuévalo cuando replantes el diseño completo o si observas que la superficie se ha compactado y drena más lento."
+      ]
+    },
+    {
+      "id": "compatibilidad-entre-biorb-air-30-y-air-60",
+      "heading": "Compatibilidad exacta entre biOrb AIR 30 y biOrb AIR 60.",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual antes de hacer el pedido es si los consumibles cambian según el tamaño de la esfera. Tanto el líquido HumidiMist como el cartucho de filtro de carbón son exactamente los mismos para el biOrb AIR 30 y para el biOrb AIR 60, ya que comparten módulo superior y tecnología de nebulización.",
+        "La única diferencia práctica está en la cantidad de sustrato: una bolsa de Coir Compost llena por completo un biOrb AIR 60, mientras que en un AIR 30 te sobrará aproximadamente la mitad para guardar bien cerrada de cara a futuros retoques."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo planificar tus recambios biOrb AIR sin gastar de más.",
+    "paragraphs": [
+      "Si acabas de estrenar tu biOrb AIR o estás haciendo mantenimiento anual, lo más rentable es calcular el consumo según la sequedad de tu vivienda. En hogares con calefacción intensa en invierno o aire acondicionado en verano, el depósito de HumidiMist se vacía más rápido porque el sistema compensa la pérdida de humedad ambiental; tener un pack de dos botellas en reserva evita quedarte sin niebla un fin de semana.",
+      "Para el sustrato y el filtro, apunta la fecha de instalación en una etiqueta discreta bajo la base. Cambiar el cartucho de carbón cada tres o cuatro meses y reservar el Coir Compost únicamente para renovaciones completas del paisaje mantiene el equipo funcionando en silencio y tus plantas libres de hongos durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua de ósmosis inversa o agua destilada en lugar de biOrb HumidiMist?",
+      "answer": "El agua destilada no daña con cal, pero su falta total de electrolitos puede impedir que el sensor de nivel detecte el líquido en el biOrb AIR. HumidiMist incorpora la conductividad exacta para que el sensor funcione y la membrana ultrasónica no se calcifique."
+    },
+    {
+      "question": "¿Cuánto dura una botella de 500 ml de HumidiMist?",
+      "answer": "Depende de la humedad ambiental de la habitación y del nivel seleccionado (75% o más), pero en condiciones normales de interior suele durar entre 4 y 8 semanas por recarga completa."
+    },
+    {
+      "question": "¿El sustrato biOrb Coir Compost sirve también para terrarios de vidrio normales?",
+      "answer": "Sí, funciona muy bien como base orgánica estéril en frascos herméticos si lo mezclas con un 20–30% de corteza de pino fina y perlita para darle aún más aireación en sistemas sin ventilador."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

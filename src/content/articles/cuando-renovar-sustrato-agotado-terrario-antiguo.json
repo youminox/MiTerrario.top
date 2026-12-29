@@ -1,0 +1,198 @@
+{
+  "id": "info-049",
+  "slug": "cuando-renovar-sustrato-agotado-terrario-antiguo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Cuándo Desmontar y Renovar el Sustrato de un Terrario Antiguo",
+  "metaDescription": "Señales de compactación severa, colapso de porosidad y guía paso a paso para trasplantar tus plantas a un sustrato fresco.",
+  "primaryKeyword": "cuando cambiar tierra sustrato terrario viejo",
+  "secondaryKeywords": [
+    "cuando cambiar tierra sustrato terrario viejo guia",
+    "cuando cambiar tierra sustrato terrario viejo consejos",
+    "cuando cambiar tierra sustrato terrario viejo terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Semicerrado",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Luz indirecta media / LED 4000K-6000K",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un terrario cerrado bien equilibrado puede durar entre 2 y 5 años sin cambiar el sustrato, pero conviene desmontarlo y renovarlo cuando la mezcla pierde su estructura porosa y se convierte en una pasta compacta y oscura que impide la oxigenación radicular. Las señales inequívocas son el olor agrio o sulfuroso al abrir la tapa, el encharcamiento persistente, el amarilleamiento crónico de hojas nuevas, la desaparición del musgo vivo y la presencia de limo verde pegado a las raíces.",
+  "comparisonTable": {
+    "caption": "Diagnóstico del estado del sustrato en terrarios antiguos y acción recomendada.",
+    "headers": [
+      "Síntoma Observado",
+      "Causa Técnica",
+      "Gravedad",
+      "Acción Recomendada"
+    ],
+    "rows": [
+      [
+        "Sustrato apelmazado tipo barro y sin gránulos visibles",
+        "Degradación total de fibra de coco, turba y corteza",
+        "Alta",
+        "Desmontaje completo y renovación de capas"
+      ],
+      [
+        "Olor agrio o a huevo podrido al destapar",
+        "Falta de oxígeno y proliferación de bacterias anaerobias",
+        "Crítica",
+        "Renovación inmediata + lavado de raíces"
+      ],
+      [
+        "Limo verde o cianobacteria invadiendo el cristal bajo tierra",
+        "Exceso de agua retenida + exceso de luz directa",
+        "Media-Alta",
+        "Sifonar drenaje, reducir luz o renovar sustrato"
+      ],
+      [
+        "Plantas estancadas con hojas pálidas tras 3+ años",
+        "Agotamiento de micronutrientes y acidificación del pH",
+        "Media",
+        "Rejuvenecer capa superior o trasplantar a mezcla fresca"
+      ],
+      [
+        "Mezcla de capas (sustrato caído entre la grava de drenaje)",
+        "Ausencia o rotura de la malla geotextil separadora",
+        "Media-Alta",
+        "Reconstruir con malla nueva y sustrato fresco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Mezcla Especial Terrarios (5 Litros)",
+      "badge": "Mejor Sustituto Listo",
+      "bestFor": "Renovar terrarios cerrados antiguos con una mezcla aireada que no se apelmaza a corto plazo",
+      "dimensionsSpec": "Bolsa resellable 5 L (~1,8 kg)",
+      "materialSpec": "Fibra de coco, corteza fina de pino, humus de lombriz, carbón activo y perlita/pómice",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Retiene humedad uniforme manteniendo 30–35 % de porosidad aérea",
+      "priceRange": "18 € – 24 € / $20 – $27",
+      "keySpecs": [
+        "Formulación equilibrada inspirada en la mezcla ABG de larga duración",
+        "Incluye componente mineral volcánico que evita el colapso estructural",
+        "Aporte suave de nutrientes orgánicos para plantas recién trasplantadas",
+        "Libre de patógenos y semillas de malas hierbas"
+      ],
+      "pros": [
+        "Dura entre 3 y 5 años sin compactarse como la tierra universal",
+        "No requiere comprar 5 ingredientes por separado",
+        "Excelente drenaje vertical hacia la capa de arlita"
+      ],
+      "cons": [
+        "Precio por litro superior al de un sustrato de jardinería estándar",
+        "En urnas grandes de más de 20 L conviene comprar dos bolsas"
+      ],
+      "analysis": "Cuando un terrario antiguo colapsa, el peor error es volver a rellenarlo con tierra universal de maceta, ya que la turba fina vuelve a compactarse en menos de un año. SYBASoil ofrece una mezcla formulada específicamente para microclimas cerrados, combinando fibras gruesas, corteza estable y áridos volcánicos que conservan los canales de aire incluso bajo un 85 % de humedad constante. Su textura suelta facilita envolver las raíces lavadas tras el desmontaje sin dañarlas y reactiva el crecimiento foliar en pocas semanas.",
+      "queryES": "SYBASoil sustrato terrario 5L",
+      "queryUS": "ABG mix terrarium substrate 5L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-util-sustrato-terrario",
+      "heading": "Cuánto dura realmente el sustrato de un terrario cerrado.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario hermético no es inmortal en términos químicos: aunque el agua recicle durante años, la materia orgánica del sustrato se descompone de forma continua gracias a bacterias, hongos saprófitos y microfauna como los colémbolos. Con el paso de los años, los fragmentos de fibra de coco, musgo sphagnum y corteza de pino se fragmentan en partículas cada vez más pequeñas.",
+        "Cuando esas partículas rellenan los huecos de aire, la porosidad se desploma. Un sustrato tipo ABG rico en áridos volcánicos y corteza dura resiste entre 3 y 5 años en buen estado, mientras que una mezcla basada solo en turba o tierra negra puede colapsar en 12 a 18 meses."
+      ]
+    },
+    {
+      "id": "cinco-senales-colapso",
+      "heading": "Cinco señales inequívocas de que debes cambiar la tierra.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de que las plantas mueran de golpe, el ecosistema emite avisos claros visibles a través del cristal y al abrir la tapa para revisar la condensación:",
+        "Si detectas dos o más de estos síntomas de manera simultánea, añadir más carbón activado por encima no resolverá el problema: el sustrato ya ha perdido su estructura física y necesita reemplazo."
+      ],
+      "bullets": [
+        "Olor agrio, pantanoso o sulfuroso al destapar la urna (indica fermentación anaerobia en el fondo).",
+        "Capa de drenaje anegada o de color marrón oscuro turbio porque el barro ha atravesado la malla separadora.",
+        "Podredumbre blanda en la base de los tallos de fitonias, begonias o peperomias que antes crecían sanas.",
+        "Musgo que pasa de verde intenso a marrón negruzco de forma generalizada pese a mantener buena luz.",
+        "Hojas nuevas diminutas, deformes o amarillentas por bloqueo radicular y acidificación extrema del medio."
+      ],
+      "callout": {
+        "label": "Prueba del palillo",
+        "text": "Introduce un palillo de madera limpio hasta el fondo del sustrato y sácalo tras 10 segundos. Si sale cubierto de lodo pegajoso y con olor a cieno, es momento de desmontar."
+      }
+    },
+    {
+      "id": "diferencia-entre-renovar-todo-o-parcial",
+      "heading": "Renovación parcial frente a desmontaje completo.",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta vaciar el frasco por completo. Si el drenaje inferior sigue limpio y sin agua estancada, pero la capa superficial presenta salitre, restos de hojas muertas o agotamiento tras dos años, puedes realizar un refresco parcial: retira con una cuchara los 2 centímetros superiores de sustrato viejo y sustitúyelos por sustrato fresco mezclado con un poco de humus de lombriz y musgo sphagnum picado.",
+        "Por el contrario, si el olor es desagradable, la malla separadora se ha roto o las raíces están ennegrecidas, el desmontaje total es la única salida segura para salvar las plantas."
+      ]
+    },
+    {
+      "id": "paso-a-paso-trasplante-terrario",
+      "heading": "Guía paso a paso para desmontar y renovar sin perder tus plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Prepara la mesa con papel absorbente, agua declorada o destilada, tijeras de poda limpias y los materiales nuevos antes de extraer nada. Trabajar con orden reduce el estrés hídrico que sufren las raíces al salir de su microclima húmedo.",
+        "Sigue esta secuencia para reconstruir la urna con garantías:"
+      ],
+      "bullets": [
+        "1. Extrae las plantas con pinzas largas sujetando desde el cepellón y colócalas sobre musgo húmedo o papel mojado mientras trabajas.",
+        "2. Retira rocas y raíces decorativas, cepíllalas bajo el grifo y sécalas; si tienen algas rebeldes, sumérgelas 10 minutos en agua oxigenada diluida al 3 % y enjuaga bien.",
+        "3. Vacía el sustrato viejo y el drenaje antiguo. Lava el vidrio con agua tibia y un chorro de vinagre blanco; aclara con agua destilada para no dejar restos de cal.",
+        "4. Lava las raíces de tus plantas con agua templada sin cloro y recorta con tijera esterilizada cualquier raíz blanda, negra o podrida.",
+        "5. Reconstruye las capas desde cero: arlita o grava volcánica limpia, malla geotextil nueva, carbón activado y sustrato fresco aireado.",
+        "6. Replanta, pulveriza suavemente con agua destilada y mantén la tapa semiabierta las primeras 24 horas para equilibrar la condensación."
+      ]
+    },
+    {
+      "id": "como-alargar-vida-nuevo-sustrato",
+      "heading": "Cómo lograr que el nuevo sustrato dure otros cinco años.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez renovado el montaje, el secreto de la longevidad reside en dos hábitos: evitar el exceso de agua desde el primer día e introducir microfauna detritívora como colémbolos blancos (Folsomia candida). Los colémbolos consumen restos vegetales en descomposición y esporas de moho antes de que formen costras, manteniendo el suelo aireado.",
+        "Combina la grava de drenaje con una malla sintética resistente que no se pudra (evita telas de algodón o gasas médicas) y utiliza agua destilada o de lluvia para impedir que las sales minerales saturen el sustrato con el paso de los años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Materiales básicos que conviene tener preparados antes de desmontar.",
+    "paragraphs": [
+      "Renovar un terrario antiguo lleva entre 45 y 90 minutos si cuentas con los insumos a mano. Además del sustrato aireado nuevo (como una mezcla tipo ABG o fibra de coco con perlita y corteza fina), asegúrate de tener malla geotextil sintética recortable, carbón activado vegetal limpio y grava volcánica o arlita lavada.",
+      "Si el terrario tenía musgo tapizante envejecido que ya no se recupera, aprovecha el desmontaje para reponerlo con una porción pequeña de musgo fresco limpio y pulveriza solo con agua de mineralización muy débil o destilada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar las piedras de drenaje y el carbón activado del terrario viejo?",
+      "answer": "Las piedras de arlita o grava volcánica sí pueden reutilizarse si se lavan a fondo con agua caliente y se dejan secar al sol, aunque conviene desecharlas si estaban impregnadas de barro anaerobio. El carbón activado, en cambio, debe reemplazarse siempre por uno nuevo porque sus poros ya estarán saturados."
+    },
+    {
+      "question": "¿Es normal que las plantas se marchiten un poco tras cambiar el sustrato?",
+      "answer": "Sí, un ligero decaimiento durante los primeros 5 a 10 días es habitual por el estrés del trasplante radicular. Mantén una humedad estable sin encharcar y evita el sol directo hasta que notes brotes nuevos firmes."
+    },
+    {
+      "question": "¿Debo añadir fertilizante líquido al sustrato nuevo de un terrario cerrado?",
+      "answer": "No es recomendable usar abonos líquidos convencionales en urnas cerradas, ya que acumulan sales minerales que queman las raíces y disparan algas en el vidrio. Un sustrato aireado con un 10 % de humus de lombriz aporta suficiente nutrición gradual para varios años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

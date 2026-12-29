@@ -1,0 +1,234 @@
+{
+  "id": "tx-012",
+  "slug": "terrarios-relaxdays-invernaderos-interior-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Terrarios y Mini Invernaderos Relaxdays: Análisis en Amazon.es",
+  "metaDescription": "Evaluamos los mini invernaderos de sobremesa y terrarios poliedro de Relaxdays en Amazon España: relación calidad-precio, acabados y usos ideales.",
+  "primaryKeyword": "terrarios relaxdays cristal",
+  "secondaryKeywords": [
+    "terrarios relaxdays cristal amazon",
+    "terrarios relaxdays cristal precio",
+    "terrarios relaxdays cristal opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "Relaxdays Mini Invernadero Cristal",
+    "Relaxdays Terrario Geométrico",
+    "Esschert Design Wardian"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto / Semiabierto (Wardian)",
+    "humidityRange": "45–70% HR según sellado",
+    "lightRequirement": "Luz indirecta media a brillante",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los terrarios y mini invernaderos de Relaxdays en Amazon España destacan por su excelente relación calidad-precio para montajes decorativos abiertos y semiabiertos de sobremesa. Sus casitas de cristal con marco metálico negro y sus poliedros geométricos ofrecen buena nitidez visual y diseños muy atractivos entre 20 y 40 euros, aunque al no tener juntas herméticas ni base impermeable soldada al 100%, requieren precauciones sencillas si vas a usar sustratos húmedos.",
+  "comparisonTable": {
+    "caption": "Comparativa de modelos Relaxdays más populares frente a alternativas de estilo Wardian.",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Dimensiones aprox.",
+      "Estanqueidad base",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Relaxdays Mini Invernadero Casita",
+        "Casa techo abatible",
+        "24 × 14 × 20,5 cm",
+        "No estanco (requiere bandeja)",
+        "Macetas mini, Tillandsias, cactus"
+      ],
+      [
+        "Relaxdays Terrario Geométrico Poliedro",
+        "Icosaedro / Pentagonal",
+        "17 × 17 × 15 cm",
+        "Juntas sellables o macetas",
+        "Suculentas y aireadas"
+      ],
+      [
+        "Relaxdays Tarro Vidrio Grande",
+        "Tarro cilíndrico / corcho",
+        "20 × 28 cm (4–5 L)",
+        "Estanco (vidrio continuo)",
+        "Terrario cerrado tropical"
+      ],
+      [
+        "Esschert Design Wardian Case",
+        "Invernadero hierro/vidrio",
+        "32 × 20 × 36 cm",
+        "Incluye bandeja metálica",
+        "Colecciones de helechos y orquídeas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Relaxdays Mini Invernadero de Cristal y Metal (Formato Casita)",
+      "badge": "Más Vendido en Amazon.es",
+      "bestFor": "Exhibir mini macetas, suculentas o un paisaje seco de sobremesa",
+      "dimensionsSpec": "24 × 14 × 20,5 cm · Techo abatible con soporte",
+      "materialSpec": "Paneles de vidrio plano + marco de metal pintado en negro",
+      "ecosystemSpec": "Semiabierto para suculentas, Tillandsias o macetas individuales",
+      "lightOrMoistureSpec": "Ventilación natural mediante tapa superior abatible",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Techo articulado con varilla de sujeción para regular la ventilación",
+        "Vidrio plano totalmente transparente sin distorsión óptica",
+        "Estructura ligera fácil de colocar en alféizares y escritorios",
+        "Base desmontable o bandeja según variante del modelo"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a invernaderos de marcas botánicas europeas",
+        "Estética vintage muy decorativa en salones luminosos",
+        "Acceso cómodo por el techo para regar o reubicar plantas"
+      ],
+      "cons": [
+        "Las uniones de la base no son estancas al agua líquida",
+        "El metal pintado puede mostrar puntos de óxido si se encharca de continuo"
+      ],
+      "analysis": "El mini invernadero tipo casita de Relaxdays es uno de los contenedores más buscados en Amazon.es por su precio contenido y su silueta clásica de invernadero victoriano. Sin embargo, conviene entender exactamente qué estás comprando antes de echar tierra y agua dentro: sus paneles de vidrio van encajados o soldados en un marco metálico sin sellado de silicona de acuario. Si viertes agua directamente sobre un sustrato en la base, el líquido se filtrará hacia el mueble y acabará oxidando las esquinas inferiores. La forma inteligente de sacarle el máximo partido es colocar dentro una bandeja plástica a medida, usar macetas individuales de barro o cerámica, o bien sellar las aristas interiores con silicona neutra transparente antes del montaje.",
+      "queryES": "Relaxdays mini invernadero cristal metal negro",
+      "queryUS": "geometric glass house terrarium black metal"
+    },
+    {
+      "name": "Relaxdays Terrario Geométrico de Vidrio (Poliedro Abierto)",
+      "badge": "Diseño Moderno",
+      "bestFor": "Terrarios abiertos de cactus, haworthias y Tillandsias",
+      "dimensionsSpec": "17 × 17 × 15 cm aprox. · Abertura frontal amplia",
+      "materialSpec": "Vidrio plano de 2–3 mm soldado con estaño oscuro",
+      "ecosystemSpec": "Abierto de baja humedad (35–50% HR)",
+      "lightOrMoistureSpec": "Abertura frontal constante que evita condensación",
+      "priceRange": "18 € – 26 € / $20 – $29",
+      "keySpecs": [
+        "Diseño facetado que capta la luz desde múltiples ángulos",
+        "Boca frontal generosa para plantar con facilidad",
+        "Peso contenido para estanterías y mesas auxiliares"
+      ],
+      "pros": [
+        "Cero distorsión visual al mirar las plantas a través de caras planas",
+        "Ventilación excelente para evitar podredumbre en suculentas"
+      ],
+      "cons": [
+        "No sirve para terrarios cerrados tropicales de alta humedad",
+        "Las juntas inferiores tampoco garantizan estanqueidad total sin sellado extra"
+      ],
+      "analysis": "El terrario poliedro de Relaxdays cumple muy bien su cometido como pieza decorativa geométrica para plantas de bajo requerimiento hídrico. Gracias a su gran abertura frontal, el aire circula libremente y seca rápido el sustrato mineral tras cada riego moderado con pipeta. Eso sí, al igual que ocurre con casi todos los terrarios soldados de gama económica, te recomendamos poner una capa de grava volcánica en el fondo y regar con mucha moderación para que nunca quede agua libre tocando las líneas de soldadura inferiores.",
+      "queryES": "Relaxdays terrario geometrico cristal",
+      "queryUS": "Relaxdays geometric glass terrarium"
+    },
+    {
+      "name": "Esschert Design Wardian Case (Alternativa Superior en Hierro y Bandeja)",
+      "badge": "Gama Superior",
+      "bestFor": "Quienes buscan mayor volumen y bandeja inferior impermeable incluida",
+      "dimensionsSpec": "32 × 20 × 36 cm · Mayor altura útil",
+      "materialSpec": "Cristal grueso + estructura de hierro con bandeja metálica extraíble",
+      "ecosystemSpec": "Semiabierto para helechos, Fittonias y mini orquídeas",
+      "lightOrMoistureSpec": "Retiene humedad moderada (60–75% HR) con ventilación regulable",
+      "priceRange": "48 € – 68 € / $55 – $75",
+      "keySpecs": [
+        "Incluye bandeja base estanca para proteger el mueble",
+        "Altura de 36 cm ideal para helechos y plantas de porte medio",
+        "Acabado robusto de estilo botánico clásico"
+      ],
+      "pros": [
+        "Estructura mucho más sólida y estable que las casitas ligeras",
+        "Permite mantener una humedad ambiental notablemente superior"
+      ],
+      "cons": [
+        "Precio aproximadamente el doble que el mini invernadero Relaxdays"
+      ],
+      "analysis": "Si te atrae la estética de los invernaderos de sobremesa de Relaxdays pero quieres plantar directamente en sustrato húmedo o cultivar helechos medianos con mayor altura, el Wardian Case de Esschert Design justifica la diferencia de precio. Su bandeja inferior extraíble resuelve el problema de las filtraciones sobre la madera y sus 36 cm de altura permiten crear composiciones con raíces y rocas sin que las hojas choquen con el techo.",
+      "queryES": "Esschert Design invernadero wardian cristal",
+      "queryUS": "Esschert Design Wardian Case terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-relaxdays-y-como-son-sus-terrarios",
+      "heading": "Qué ofrece Relaxdays en su catálogo de terrarios e invernaderos.",
+      "level": 2,
+      "paragraphs": [
+        "Relaxdays es una marca alemana muy presente en Amazon España especializada en artículos de hogar y jardinería a precios accesibles. En el ámbito de los terrarios, su catálogo se divide claramente en dos líneas: los mini invernaderos y poliedros de vidrio plano con marco metálico, y los tarros de cristal continuo con tapa de corcho o cristal.",
+        "Mientras que sus tarros cilíndricos sí son piezas continuas aptas para terrarios cerrados eternos, sus populares casitas y figuras geométricas están concebidas principalmente como portamacetas decorativos o terrarios abiertos secos."
+      ],
+      "bullets": [
+        "Diseños variados: casitas rectangulares, cúpulas geométricas y poliedros.",
+        "Envíos rápidos desde almacenes europeos de Amazon.",
+        "Embalaje habitualmente bien protegido con espuma moldeada para evitar roturas."
+      ]
+    },
+    {
+      "id": "estanqueidad-y-sellado-el-punto-critico",
+      "heading": "Estanqueidad y sellado: el detalle técnico que debes revisar antes de plantar.",
+      "level": 2,
+      "paragraphs": [
+        "La crítica más repetida en las reseñas de compradores que intentan montar un terrario tropical húmedo dentro de una casita o poliedro Relaxdays es que 'pierde agua por abajo'. En realidad no se trata de un defecto de fabricación aislado, sino de una característica propia de los terrarios de paneles soldados con estaño o encajados en chapa fina.",
+        "Si deseas plantar directamente con tierra y musgo dentro de un modelo geométrico o casita de la marca, la solución tarda diez minutos: limpia las aristas interiores con alcohol y aplica un cordón fino de silicona neutra transparente (la misma usada en acuarios) en todas las juntas inferiores. Una vez curada 24 horas, el recipiente queda impermeable y proteges las soldaduras de la humedad."
+      ],
+      "callout": {
+        "label": "Alternativa sin silicona",
+        "text": "Si no quieres sellar el cristal, coloca dentro del mini invernadero una bandeja de plástico transparente o varios platillos bajos bajo tus macetas; mantendrás la humedad alta alrededor sin mojar el metal."
+      }
+    },
+    {
+      "id": "plantas-ideales-para-modelos-relaxdays",
+      "heading": "Qué plantas funcionan mejor en los modelos de la marca.",
+      "level": 2,
+      "paragraphs": [
+        "Para los terrarios geométricos abiertos y las casitas sin sellado extra, las opciones más seguras son las suculentas compactas (Haworthia, Echeveria pequeña, Crassula), los cactus de crecimiento lento y las Tillandsias o claveles del aire sobre grava seca.",
+        "Si sellas la base de la casita con silicona o introduces una bandeja interior con arlita húmeda y mantienes el techo cerrado la mayor parte del día, también podrás disfrutar de Fittonias, Peperomias y mini helechos con una humedad ambiental cómoda del 65–75%."
+      ]
+    },
+    {
+      "id": "relacion-calidad-precio-frente-a-competidores",
+      "heading": "Relación calidad-precio frente a marcas botánicas especializadas.",
+      "level": 2,
+      "paragraphs": [
+        "Por debajo de los 30 euros, resulta difícil encontrar mini invernaderos de cristal real con un acabado visual tan limpio como los de Relaxdays. Frente a copias sin marca que sustituyen el vidrio por láminas de acrílico o PVC que se rayan al limpiarlas, Relaxdays mantiene cristal auténtico fácil de limpiar con un paño de microfibra.",
+        "Solo merece la pena pagar el doble por marcas como Esschert Design o H. Potter si necesitas grandes dimensiones para helechos altos o buscas una bandeja de latón o hierro forjado diseñada expresamente para soportar riegos frecuentes sin mantenimiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el modelo Relaxdays adecuado según tu proyecto.",
+    "paragraphs": [
+      "Antes de añadir al carrito, define si tu proyecto es un ecosistema cerrado húmedo o una composición abierta seca. Si buscas un terrario eterno con musgo que apenas se riegue al año, elige uno de los tarros de cristal continuo con tapa de corcho de la marca en lugar de la casita metálica.",
+      "Por el contrario, si te enamora la estética de mini invernadero tipo casita o poliedro geométrico para decorar una estantería luminosa, ten previsto usar macetas individuales en su interior o dedicar diez minutos a sellar las juntas de la base con silicona neutra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer un terrario cerrado eterno en el mini invernadero casita de Relaxdays?",
+      "answer": "No es 100% hermético porque el techo abatible y las uniones metálicas dejan pasar aire. Se comporta como un terrario semiabierto: mantiene más humedad que una habitación normal, pero requerirá riegos cada una o dos semanas y sellar la base si plantas directamente."
+    },
+    {
+      "question": "¿El metal negro de Relaxdays se oxida si pulverizo agua dentro?",
+      "answer": "Si el agua se queda encharcada en las esquinas inferiores durante semanas, la pintura puede deteriorarse y aparecer óxido. Usando agua destilada moderada, ventilando el exceso y protegiendo la base con una bandeja o silicona neutra, el marco se conserva en buen estado."
+    },
+    {
+      "question": "¿Los paneles son de cristal real o de plástico acrílico?",
+      "answer": "Los modelos de mini invernadero y terrarios geométricos de Relaxdays descritos están fabricados con paneles de vidrio real transparente, lo que evita que se rayen al limpiarlos o se vuelvan opacos con el sol."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "tx-136",
+  "slug": "shop-succulents-costa-farms-packs-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "decoracion-y-plantas",
+  "title": "Shop Succulents y Costa Farms: Packs de Mini Plantas en Amazon.com",
+  "metaDescription": "Comparativa de los dos viveros líderes en Amazon USA para recibir mini suculentas, fittonias y helechos listos para terrarios.",
+  "primaryKeyword": "shop succulents costa farms mini plants terrarium",
+  "secondaryKeywords": [
+    "shop succulents costa farms mini plants terrarium amazon",
+    "shop succulents costa farms mini plants terrarium precio",
+    "shop succulents costa farms mini plants terrarium opiniones",
+    "decoracion y plantas interior"
+  ],
+  "amazonBrandsModels": [
+    "Shop Succulents Mini Pack",
+    "Costa Farms Mini Foliage Pack",
+    "Josh's Frogs Terrarium Plant Kit"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto (Suculentas) y Cerrado (Follaje Tropical)",
+    "humidityRange": "35–50% HR (Abierto) / 75–90% HR (Cerrado)",
+    "lightRequirement": "Luz brillante (Abierto) / Indirecta media (Cerrado)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Amazon.com, Shop Succulents es la referencia para terrarios abiertos de clima seco gracias a sus mini suculentas en macetas de 2 pulgadas bien enraizadas, mientras que Costa Farms domina los packs de follaje tropical compacto (fittonias, helechos y hiedras). Si buscas especies ya seleccionadas específicamente para terrarios cerrados de alta humedad, el kit botánico de Josh's Frogs ofrece la combinación más segura.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales packs de mini plantas vivas disponibles en Amazon.com para terrarios abiertos y cerrados.",
+    "headers": [
+      "Vivero / Pack",
+      "Tamaño de maceta",
+      "Tipo de terrario ideal",
+      "Variedad incluida",
+      "Embalaje en envío"
+    ],
+    "rows": [
+      [
+        "Shop Succulents Mini Pack (5 o 12 uds)",
+        "2 pulgadas (5 cm)",
+        "Terrario abierto o cuenco geométrico",
+        "Echeveria, Haworthia, Crassula, Sedum",
+        "Embalaje individual en papel protector"
+      ],
+      [
+        "Costa Farms Mini Foliage Pack (4–6 uds)",
+        "2 a 3 pulgadas (5–7,5 cm)",
+        "Terrario cerrado, cloche o semicerrado",
+        "Fittonia, helechos, Peperomia, Pothos",
+        "Caja ventilada con sujeción de maceta"
+      ],
+      [
+        "Josh's Frogs Terrarium Plant Kit",
+        "2 a 2,5 pulgadas (bare root / maceta)",
+        "Terrario cerrado húmedo 100%",
+        "Helechos, Ficus pumila, fittonias, bromelias nano",
+        "Aislamiento térmico opcional según clima"
+      ],
+      [
+        "Shop Succulents Air Plant Pack (Tillandsias)",
+        "Sin maceta (5–10 cm)",
+        "Globos colgantes y diseños aéreos",
+        "Tillandsia ionantha, capitata, bulbosa",
+        "Surtido seco ligero resistente al transporte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shop Succulents Mini Pack (5 o 12 Mini Suculentas en 2\")",
+      "badge": "Líder para Terrarios Abiertos",
+      "bestFor": "Cuencos abiertos de vidrio, centros geométricos y macetas con grava volcánica",
+      "dimensionsSpec": "Macetas de 2 pulgadas (5 cm) · altura 5–9 cm",
+      "materialSpec": "Plantas vivas enraizadas en sustrato mineral ligero",
+      "ecosystemSpec": "Exclusivo para terrarios abiertos y secos",
+      "lightOrMoistureSpec": "Luz brillante 6+ h · humedad baja (30–50% HR)",
+      "priceRange": "18 € – 29 € / $19 – $32",
+      "keySpecs": [
+        "Rosetas compactas seleccionadas por contraste de color",
+        "Sistema radicular desarrollado listo para trasplante",
+        "Incluye guía básica de cuidados tras el envío",
+        "Disponible en formatos de 5, 12 y 20 unidades"
+      ],
+      "pros": [
+        "Excelente tasa de supervivencia durante el envío en Amazon.com",
+        "Gran variedad de texturas (Haworthia, Echeveria, Sedum)",
+        "Escala perfecta de 5 cm para recipientes medianos"
+      ],
+      "cons": [
+        "No aptas bajo ningún concepto para terrarios cerrados húmedos",
+        "Las especies exactas varían según disponibilidad de temporada"
+      ],
+      "analysis": "Shop Succulents se ha convertido en el estándar de Amazon USA para quienes montan terrarios abiertos de inspiración desértica. Cada ejemplar llega envuelto individualmente para evitar que las hojas carnosas se partan o manchen de tierra durante el transporte. En montaje real, las Haworthias y los pequeños Sedum resisten mejor el interior luminoso que las Echeverias de roseta muy apretada, por lo que conviene situar las especies más exigentes en luz junto a una ventana orientada al sur o bajo un LED potente.",
+      "queryES": "mini suculentas vivas pack terrario",
+      "queryUS": "Shop Succulents 5 pack mini succulents 2 inch"
+    },
+    {
+      "name": "Costa Farms Mini Foliage Plant Pack (Follaje Tropical)",
+      "badge": "Mejor para Terrarios Cerrados",
+      "bestFor": "Frascos cerrados, botellas grandes y cúpulas cloche de clima húmedo",
+      "dimensionsSpec": "Macetas de 2 a 3 pulgadas · altura 8–14 cm",
+      "materialSpec": "Follaje tropical de vivero cultivado en invernadero",
+      "ecosystemSpec": "Terrarios cerrados y semicerrados tropicales",
+      "lightOrMoistureSpec": "Luz indirecta media · humedad 70–90% HR",
+      "priceRange": "20 € – 32 € / $22 – $35",
+      "keySpecs": [
+        "Selección habitual de Fittonia, helechos rizados y hiedras",
+        "Follaje vigoroso con buena ramificación basal",
+        "Compatible con sustratos de fibra de coco y turba",
+        "Envío directo desde viveros de Florida"
+      ],
+      "pros": [
+        "Plantas tropicales que agradecen la humedad alta del cristal cerrado",
+        "Colores vibrantes en nervaduras rosas, blancas y verdes",
+        "Buen tamaño para rellenar urnas de 5 a 15 litros"
+      ],
+      "cons": [
+        "Algunas plantas del surtido pueden crecer rápido y pedir poda",
+        "Conviene lavar parte de la turba comercial antes de plantar"
+      ],
+      "analysis": "Costa Farms es uno de los mayores viveros ornamentales de Norteamérica y sus packs de mini follaje en Amazon.com ofrecen una base muy fiable para terrarios húmedos. A diferencia de los packs de suculentas, estas plantas prosperan en el microclima cerrado de un frasco de cristal. Como suelen llegar en macetas pequeñas de turba fertilizada de vivero, es recomendable retirar el exceso de tierra original de las raíces y revisar que no incluyan fertilizante de liberación lenta en bolitas antes de pasarlas al sustrato limpio del terrario.",
+      "queryES": "pack mini plantas tropicales terrario cerrado",
+      "queryUS": "Costa Farms mini indoor plants foliage pack"
+    },
+    {
+      "name": "Josh's Frogs Terrarium Plant Kit (Surtido Botánico)",
+      "badge": "Selección Especializada",
+      "bestFor": "Montajes tropicales equilibrados con mezcla de tapizante, punto focal y trepadora",
+      "dimensionsSpec": "Plantas de 2 a 2,5 pulgadas · pack para 10–20 galones o varios frascos",
+      "materialSpec": "Especies cultivadas libres de pesticidas sistémicos",
+      "ecosystemSpec": "Terrarios cerrados tropicales de alta humedad",
+      "lightOrMoistureSpec": "Humedad 75–95% HR · luz LED 4000K-6500K",
+      "priceRange": "24 € – 38 € / $26 – $42",
+      "keySpecs": [
+        "Combinación pensada por estratos (suelo, medio y vertical)",
+        "Especies testadas en ambientes cerrados de humedad continua",
+        "Cultivo libre de químicos agresivos para microfauna",
+        "Embalaje con protección frente a frío o calor extremo"
+      ],
+      "pros": [
+        "No mezcla plantas incompatibles de distintos climas",
+        "Incluye variedades compactas ideales para cristal",
+        "Ahorra tiempo seleccionando especies una por una"
+      ],
+      "cons": [
+        "Disponibilidad principalmente enfocada al mercado USA",
+        "Algunas plantas llegan a raíz desnuda envueltas en papel húmedo"
+      ],
+      "analysis": "La gran ventaja del kit botánico de Josh's Frogs frente a los surtidos decorativos genéricos es la coherencia ecológica: todas las plantas incluidas en la caja comparten exactamente los mismos requerimientos de humedad alta y luz indirecta. Al recibir especies como Ficus pumila, fittonias compactas y helechos enanos cultivados sin pesticidas persistentes, puedes plantar directamente en sustrato estéril con microfauna limpiadora (colémbolos) sin riesgo de intoxicar el ecosistema del terrario.",
+      "queryES": "kit plantas naturales terrario tropical humedo",
+      "queryUS": "Joshs Frogs terrarium plant kit tropical"
+    },
+    {
+      "name": "Shop Succulents Air Plant Pack (Tillandsias Variadas)",
+      "badge": "Sin Sustrato",
+      "bestFor": "Globos colgantes de vidrio, terrarios geométricos abiertos y ramas decorativas",
+      "dimensionsSpec": "5 a 10 cm por ejemplar · pack de 5 o 10 unidades",
+      "materialSpec": "Plantas epífitas aéreas (Tillandsia spp.)",
+      "ecosystemSpec": "Terrarios abiertos muy ventilados",
+      "lightOrMoistureSpec": "Luz brillante indirecta · inmersión semanal 20 min",
+      "priceRange": "16 € – 24 € / $17 – $26",
+      "keySpecs": [
+        "No requieren tierra ni capa de drenaje",
+        "Incluye variedades como Ionantha, Caput Medusae o Velutina",
+        "Fáciles de combinar con arena blanca o grava decorativa",
+        "Transporte ligero sin riesgo de derrame de sustrato"
+      ],
+      "pros": [
+        "Montaje limpio en cinco minutos sin manchar el cristal",
+        "Ideales para globos abiertos colgados junto a ventanas",
+        "Excelente resistencia al envío postal"
+      ],
+      "cons": [
+        "Mueren si se encierran en frascos herméticos sin circulación de aire",
+        "Deben secarse boca abajo tras cada baño semanal"
+      ],
+      "analysis": "Si quieres decorar terrarios abiertos colgantes tipo globo o figuras geométricas donde añadir tierra resulta incómodo o demasiado pesado, el pack de Tillandsias de Shop Succulents es la alternativa más práctica. Al absorber humedad y nutrientes a través de los tricomas de sus hojas, basta con apoyarlas sobre guijarros secos o musgo preservado y sacarlas una vez por semana para hidratarlas.",
+      "queryES": "pack tillandsias plantas aire terrario",
+      "queryUS": "Shop Succulents air plants tillandsia pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-packs-abiertos-cerrados",
+      "heading": "El error número uno al comprar packs en Amazon: mezclar clima seco y tropical.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores adquieren un pack de Shop Succulents y lo plantan dentro de un frasco de cristal con tapón de corcho porque visualmente luce atractivo. En menos de tres semanas, las echeverias y haworthias pierden las hojas basales, se vuelven translúcidas y colapsan por podredumbre blanda debido a la condensación atrapada.",
+        "La regla botánica es estricta: los packs de suculentas y tillandsias pertenecen exclusivamente a recipientes abiertos con boca ancha y sustrato mineral drenante; los packs de follaje tropical como Costa Farms o Josh's Frogs están pensados para recipientes cerrados, semicerrados o cúpulas cloche donde la humedad se mantiene alta."
+      ],
+      "bullets": [
+        "Terrario abierto sin tapa = Shop Succulents (suculentas o tillandsias).",
+        "Terrario cerrado con tapa o corcho = Costa Farms Foliage o Josh's Frogs.",
+        "Nunca plantes suculentas junto a fittonias o musgo vivo en la misma urna."
+      ]
+    },
+    {
+      "id": "aclimatacion-despues-del-envio",
+      "heading": "Protocolo de aclimatación al recibir plantas vivas por mensajería.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas viajan entre dos y cinco días a oscuras. Al abrir la caja, retira el papel protector, elimina hojas quebradas y deja las macetas en luz indirecta 48 horas antes de trasplantar.",
+        "En mini tropicales conviene retirar el exceso de turba comercial de vivero bajo agua templada; en suculentas, deja secar cualquier raíz dañada al aire antes del primer riego."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Si pides plantas en pleno invierno o verano extremo en Amazon.com, comprueba si el vendedor ofrece paquete térmico (heat pack / cold pack) y evita dejar la caja en el buzón exterior más de un par de horas."
+      }
+    },
+    {
+      "id": "que-hacer-si-crecen-demasiado",
+      "heading": "Cómo aprovechar las plantas del pack que crecen más rápido que el frasco.",
+      "level": 2,
+      "paragraphs": [
+        "En surtidos de 5 o 6 especies es normal que alguna planta crezca con más vigor (como un Pothos o hiedra) frente a otras muy compactas (Fittonia o Peperomia). No fuerces todas en un frasco pequeño.",
+        "Usa las especies compactas en el terrario principal y reserva las de mayor porte o los esquejes podados para macetas individuales o urnas más altas."
+      ]
+    },
+    {
+      "id": "alternativas-espana-latam",
+      "heading": "Qué buscar si compras desde Amazon España o fuera de Estados Unidos.",
+      "level": 2,
+      "paragraphs": [
+        "Shop Succulents, Costa Farms y Josh's Frogs operan principalmente en Amazon.com (Estados Unidos). Desde España encontrarás equivalentes directos en macetas de 5–6 cm buscando lotes de mini suculentas o packs de mini plantas tropicales para terrario en Amazon.es."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el pack correcto en Amazon según tu proyecto.",
+    "paragraphs": [
+      "Para cuencos abiertos o centros geométricos, elige el pack de 5 mini suculentas de Shop Succulents; para globos colgantes sin tierra, su pack de Tillandsias.",
+      "Para frascos herméticos, damajuanas o urnas tropicales, descarta las suculentas y elige Costa Farms Mini Foliage o el kit botánico de Josh's Frogs junto a musgo vivo y sustrato aireado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo elegir exactamente qué especies vienen en los packs de Shop Succulents o Costa Farms?",
+      "answer": "Por lo general no; ambos viveros envían una selección variada de temporada entre sus cultivos más sanos de esa semana, garantizando que no se repitan en packs pequeños de 4 a 5 unidades."
+    },
+    {
+      "question": "¿Las macetas de 2 pulgadas (5 cm) caben por la boca de un frasco estándar?",
+      "answer": "Normalmente deberás sacar la planta de la maceta plástica, sacudir parte del cepellón para reducir el diámetro de raíces a 2–3 cm e introducirla con pinzas largas. Así entra sin problemas en bocas de 6 a 8 cm."
+    },
+    {
+      "question": "¿Qué hago si alguna planta llega dañada por el frío o el transporte?",
+      "answer": "Toma fotografías el mismo día de la entrega sin trasplantar la planta y contacta directamente con el soporte de Amazon o el vivero vendedor; tanto Shop Succulents como Costa Farms suelen ofrecer reemplazo o reembolso rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plantas-pequenas-terrario-cerrado-principiantes",
+    "cuidados-fittonia-planta-mosaico-terrario-cerrado",
+    "principios-paisajismo-japones-iwagumi-terrarios",
+    "como-crear-profundidad-perspectiva-terrario-pequeno"
+  ]
+}

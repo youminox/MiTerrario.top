@@ -1,0 +1,181 @@
+{
+  "id": "info-051",
+  "slug": "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cuánta Luz Necesita un Terrario Cerrado y Por Qué el Sol Directo lo Mata",
+  "metaDescription": "Física del efecto invernadero dentro del vidrio, temperaturas críticas a pleno sol y cuánta luz indirecta necesitan las especies tropicales.",
+  "primaryKeyword": "cuanta luz necesita un terrario cerrado",
+  "secondaryKeywords": [
+    "cuanta luz necesita un terrario cerrado guia",
+    "cuanta luz necesita un terrario cerrado consejos",
+    "cuanta luz necesita un terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "HIRO Aquatics Bamboo Base LED Full Spectrum",
+    "ONF Flat Nano Plus Lámpara LED"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75% – 95% HR",
+    "lightRequirement": "Luz indirecta media-alta (1.500–4.500 lux)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un terrario cerrado necesita luz indirecta brillante —equivalente a entre 1.500 y 4.500 lux durante 8 a 11 horas al día— procedente de una ventana orientada al norte o este sin rayos directos, o de un foco LED de espectro completo de baja generación térmica. Exponer un frasco cerrado al sol directo dispara el efecto invernadero en su interior, superando los 40 °C en menos de 30 minutos y cociendo literalmente las hojas.",
+  "comparisonTable": {
+    "caption": "Niveles de iluminación recomendados y temperatura interior resultante según la ubicación del terrario.",
+    "headers": [
+      "Ubicación en casa",
+      "Iluminancia aproximada (lux)",
+      "Temperatura interior estimada",
+      "Efecto en plantas tropicales",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Alféizar con sol directo (sur/oeste)",
+        "25.000 – 70.000 lux",
+        "38 °C – 52 °C (letal)",
+        "Escaldado foliar, colapso en horas",
+        "Prohibido en terrarios cerrados"
+      ],
+      [
+        "A 1–2 metros de ventana luminosa sin sol directo",
+        "2.000 – 5.000 lux",
+        "21 °C – 25 °C",
+        "Crecimiento compacto y color vivo",
+        "Ubicación natural ideal"
+      ],
+      [
+        "Bajo lámpara LED dedicada (15–25 cm distancia)",
+        "2.500 – 6.000 lux",
+        "22 °C – 26 °C",
+        "Fotosíntesis estable todo el año",
+        "Óptimo en pisos interiores"
+      ],
+      [
+        "Rincón alejado (> 4 m de ventana) sin LED",
+        "200 – 600 lux",
+        "19 °C – 22 °C",
+        "Etiolación, pérdida de hojas y musgo marrón",
+        "Insuficiente; añadir LED"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HIRO Aquatics Base de Bambú con Lámpara LED 9W",
+      "badge": "Estética y Seguridad Térmica",
+      "bestFor": "Colocar un tarro o urna mediana en estanterías sin luz natural sin riesgo de sobrecalentamiento",
+      "dimensionsSpec": "Base Ø 15 cm · altura ajustable",
+      "materialSpec": "Bambú tratado + brazo aluminio + LED 6000K",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "9W Full Spectrum · baja emisión de calor",
+      "priceRange": "39 € – 49 € / $42 – $55",
+      "keySpecs": [
+        "Espectro blanco natural 6000K agradable a la vista",
+        "Brazo giratorio de 360° para centrar la luz",
+        "No emite radiación infrarroja que recaliente el cristal",
+        "Base estable con acabado resistente a salpicaduras"
+      ],
+      "pros": [
+        "Permite situar el terrario en escritorios o pasillos oscuros",
+        "Ilumina musgos y Fittonias sin quemar hojas cercanas a la tapa",
+        "Diseño limpio que integra el cableado con discreción"
+      ],
+      "cons": [
+        "No incluye temporizador programable integrado de serie",
+        "Limitada a frascos con base menor de 14–15 cm de diámetro"
+      ],
+      "analysis": "La gran ventaja de sustituir la ventana soleada por una lámpara LED dedicada como la HIRO Aquatics Bamboo Base está en la física de la luz: los diodos LED modernos convierten la electricidad en fotones visibles sin apenas radiación infrarroja hacia el frente. Mientras un rayo de sol atravesando el cristal convierte un tarro hermético en una olla a presión, este foco de 9 W entrega una intensidad lumínica constante de espectro completo manteniendo la temperatura interior prácticamente idéntica a la del salón.",
+      "queryES": "HIRO Aquatics Bamboo LED terrario",
+      "queryUS": "HIRO Aquatics bamboo LED grow light terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-efecto-invernadero-vidrio",
+      "heading": "La física del efecto invernadero: por qué el sol directo cocina un terrario.",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio transparente permite el paso de la radiación solar de onda corta (luz visible e infrarrojo cercano), que calienta el sustrato oscuro, las piedras y las hojas en el interior del recipiente. Cuando esos materiales intentan liberar el calor acumulado en forma de radiación infrarroja de onda larga, el propio cristal bloquea su salida y la tapa hermética impide cualquier intercambio de aire por convección.",
+        "En un día soleado, incluso en invierno, apenas 20 minutos de sol directo sobre un tarro cerrado bastan para elevar la temperatura interna por encima de los 42 °C. A esa temperatura, las proteínas celulares de musgos, helechos y Fittonias se desnaturalizan irreversiblemente: al día siguiente las hojas aparecen blandas, oscuras y con aspecto de verdura hervida."
+      ],
+      "callout": {
+        "label": "Cuidado con el efecto lupa",
+        "text": "Los recipientes curvos como peceras esfera o damajuanas actúan como lentes convergentes bajo el sol, concentrando el calor en un punto focal capaz de quemar hojas o incluso marcar muebles de madera."
+      }
+    },
+    {
+      "id": "cuanta-luz-necesitan-especies",
+      "heading": "Cuánta luz necesitan realmente las plantas de sotobosque tropical.",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de especies aptas para terrarios cerrados —musgo Leucobryum, Fittonia, Pilea depressa, Peperomia, Selaginella o pequeños helechos— proceden del suelo húmedo de bosques tropicales. En la naturaleza reciben luz filtrada por las copas de los árboles, nunca sol abrasador directo.",
+        "En términos prácticos dentro de una vivienda, esto equivale a entre 1.500 y 4.500 lux (aproximadamente 30–65 µmol/m²/s de PAR). Puedes comprobarlo gratis con cualquier aplicación de luxómetro en tu móvil colocando el sensor junto al vidrio del terrario en la hora más luminosa del día."
+      ],
+      "bullets": [
+        "Musgos tapizantes y helechos delicados: prosperan entre 1.200 y 2.500 lux; demasiada luz los vuelve amarillentos.",
+        "Fittonia, Hypoestes y Begonias de hoja moteada: requieren 2.500 a 4.500 lux para conservar sus venas rosas o rojas intensas.",
+        "Ficus pumila y Peperomias compactas: toleran hasta 5.000 lux de luz indirecta brillante sin sufrir estrés."
+      ]
+    },
+    {
+      "id": "orientacion-ventanas-y-estaciones",
+      "heading": "Cómo ubicar el terrario según la orientación de tu ventana.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las ventanas iluminan igual ni mantienen el mismo ángulo solar en enero que en julio. Una ventana que en invierno recibe solo claridad difusa puede recibir dos horas de sol directo muy intenso en verano al cambiar la inclinación solar.",
+        "Las ventanas orientadas al norte (en el hemisferio norte) son las más seguras todo el año si colocas el terrario a 30–60 centímetros del cristal. En orientaciones este u oeste, sitúalo a un metro y medio o detrás de un visillo translúcido blanco que difumine los rayos de la mañana o la tarde."
+      ]
+    },
+    {
+      "id": "luz-artificial-led-cuando-elegirla",
+      "heading": "Cuándo conviene usar iluminación LED en lugar de luz de ventana.",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso interior, tienes el terrario en una estantería lejos de la ventana o buscas un crecimiento simétrico sin que todos los tallos se inclinen hacia un lado (fototropismo), un pequeño foco LED cenital resuelve ambos problemas.",
+        "Al iluminar desde arriba de forma controlada durante un horario fijo, las plantas crecen compactas, el musgo mantiene su verde aterciopelado en invierno y evitas por completo los picos térmicos peligrosos de las olas de calor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en una luz para terrario si no tienes buena ventana.",
+    "paragraphs": [
+      "Elige siempre lámparas LED de espectro completo (Full Spectrum) con temperatura de color neutra entre 4000K y 6500K, evitando focos halógenos o incandescentes que emiten muchísimo calor hacia abajo.",
+      "Comprueba también que la potencia sea acorde al tamaño del recipiente: entre 5 W y 10 W bastan para frascos de sobremesa de hasta 10 litros, colocados a 15–25 centímetros por encima de la tapa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Le puede dar aunque sea una hora de sol suave por la mañana?",
+      "answer": "En invierno, una hora de sol muy temprano antes de las 9:30 a través de un visillo suele ser tolerable en frascos grandes, pero en primavera o verano incluso 30 minutos de sol directo pueden elevar la temperatura interna peligrosamente. Es mucho más seguro mantenerlo siempre en luz indirecta brillante."
+    },
+    {
+      "question": "¿La condensación excesiva en el cristal bloquea la luz que llega a las plantas?",
+      "answer": "Una ligera niebla matinal reduce muy poco el paso de luz y es parte normal del ciclo. Sin embargo, si el vidrio permanece cubierto de gotas gruesas todo el día, sí resta luminosidad y suele indicar exceso de agua o cambios bruscos de temperatura junto a la ventana."
+    },
+    {
+      "question": "¿Puedo usar una lámpara de escritorio normal con bombilla LED doméstica?",
+      "answer": "Sí, muchas bombillas LED domésticas de 7–10 W, 4000K–6500K y alto CRI (>80) funcionan sorprendentemente bien para mantener musgos y Fittonias en terrarios medianos, siempre que no generen calor excesivo pegadas a la tapa de vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

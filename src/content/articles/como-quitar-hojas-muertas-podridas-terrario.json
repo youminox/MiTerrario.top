@@ -1,0 +1,189 @@
+{
+  "id": "info-080",
+  "slug": "como-quitar-hojas-muertas-podridas-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Retirar Hojas Marchitas del Terrario sin Propagar Esporas de Moho",
+  "metaDescription": "Por qué las hojas descompuestas pegadas al cristal son el principal foco fúngico y cómo extraerlas limpiamente con pinza curva.",
+  "primaryKeyword": "quitar hojas podridas terrario cerrado",
+  "secondaryKeywords": [
+    "quitar hojas podridas terrario cerrado guia",
+    "quitar hojas podridas terrario cerrado consejos",
+    "quitar hojas podridas terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Fluval Plant Aquascaping Tool Set",
+    "Tropica Pinzas Curvas Acero Inoxidable 25 cm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar hojas podridas en un terrario cerrado sin esparcir esporas, usa pinzas largas de punta curva esterilizadas con alcohol al 70%. Sujeta el pecíolo por la base antes de tirar o corta el tallo afectado con tijeras curvas, extrae el tejido de una sola pieza sin rozar el musgo sano ni el cristal húmedo y retira el exceso de condensación alrededor con papel absorbente limpio.",
+  "comparisonTable": {
+    "caption": "Protocolo de extracción según el estado de descomposición de la hoja.",
+    "headers": [
+      "Estado del tejido",
+      "Riesgo de esporas",
+      "Herramienta recomendada",
+      "Técnica de extracción",
+      "Acción posterior"
+    ],
+    "rows": [
+      [
+        "Amarilla o seca en punta",
+        "Bajo",
+        "Tijera curva 25 cm",
+        "Corte limpio en nudo sano",
+        "Revisar riego y luz"
+      ],
+      [
+        "Blanda y traslúcida",
+        "Medio",
+        "Pinza curva estriada",
+        "Sujeción firme en base sin apretar",
+        "Secar gotas en cristal"
+      ],
+      [
+        "Pegada al vidrio húmedo",
+        "Alto",
+        "Pinza curva + papel",
+        "Despegar deslizando hacia arriba",
+        "Limpiar vidrio con alcohol"
+      ],
+      [
+        "Cubierta de pelusa blanca",
+        "Muy alto",
+        "Pinza + tijera + carbón",
+        "Cortar tallo completo sin agitar",
+        "Ventilar 20 min y aislar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fluval Plant Aquascaping Tool Set",
+      "badge": "Recomendado para mantenimiento",
+      "bestFor": "Terrarios medianos y grandes de boca estrecha",
+      "dimensionsSpec": "Pinza 27 cm + tijera curva 25 cm",
+      "materialSpec": "Acero inoxidable carbonizado antioxidante",
+      "ecosystemSpec": "Cerrado tropical y paludarios",
+      "lightOrMoistureSpec": "Apto para uso continuo en 80-95% HR",
+      "priceRange": "24 € – 32 € / $26 – $35",
+      "keySpecs": [
+        "Punta curva estriada antideslizante",
+        "Acero inoxidable resistente a la oxidación",
+        "Longitud de 27 cm para botellas profundas",
+        "Tijera de precisión para cortes en nudos"
+      ],
+      "pros": [
+        "Alcanza rincones tras rocas sin doblar tallos sanos",
+        "Agarre firme que evita que la hoja podrida caiga sobre el musgo",
+        "Fácil desinfección con alcohol isopropílico tras cada uso"
+      ],
+      "cons": [
+        "Las tijeras rectas son menos cómodas en cuellos muy angostos",
+        "Requiere secado tras limpiar tejido muy húmedo"
+      ],
+      "analysis": "Este conjunto de Fluval resuelve el problema principal al limpiar urnas cerradas: extraer restos vegetales blandos sin aplastarlos ni soltarlos a mitad de camino. Sus pinzas de 27 cm cuentan con estriado interno en las puntas curvas, lo que permite sujetar pecíolos resbaladizos de Fittonia o helechos sin ejercer una presión excesiva que libere savia contaminada. Al combinar la pinza con su tijera curva, puedes seccionar el tejido ennegrecido justo por encima del sustrato o del nudo sano, evitando arrancar raíces jóvenes.",
+      "queryES": "Fluval Plant Aquascaping Tool Set pinzas tijeras",
+      "queryUS": "Fluval Plant Aquascaping Tool Set stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hojas-pegadas-cristal-foco-moho",
+      "heading": "Por qué las hojas pegadas al cristal son el principal foco fúngico.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario cerrado, la temperatura diurna y el enfriamiento nocturno generan condensación en las paredes interiores de vidrio. Cuando una hoja de Fittonia, Pilea o musgo toca esa lámina de agua, queda adherida por tensión superficial. Sin intercambio gaseoso en su envés, la pared celular se macera en menos de 48 horas.",
+        "Ese tejido macerado libera azúcares simples que atraen hongos oportunistas como Botrytis o Trichoderma. A diferencia de una hoja seca sobre grava inerte, una hoja pegada al vidrio actúa como incubadora: el agua condensada arrastra las esporas hacia abajo hasta alcanzar el sustrato y los tallos sanos."
+      ],
+      "bullets": [
+        "El contacto prolongado con gotas frías bloquea los estomas y asfixia la lámina foliar.",
+        "La savia filtrada sobre el vidrio alimenta biopelículas bacterianas y algas verdes.",
+        "Un solo foco foliar sin retirar puede colonizar el musgo circundante en 3 a 5 días."
+      ],
+      "callout": {
+        "label": "Regla de prevención",
+        "text": "Poda cualquier brote que roce el cristal antes de que se curve hacia la pared; mantener un margen libre de 1,5 cm reduce drásticamente la pudrición foliar."
+      }
+    },
+    {
+      "id": "preparacion-desinfeccion-herramientas",
+      "heading": "Desinfección previa de pinzas y tijeras para no cruzar patógenos.",
+      "level": 2,
+      "paragraphs": [
+        "Introducir herramientas sin limpiar dentro de un ecosistema cerrado equivale a sembrar esporas de la cocina o de macetas exteriores en un ambiente cálido y húmedo sin depredadores naturales. Antes de abrir el frasco, pasa una gasa humedecida en alcohol etílico o isopropílico al 70% por toda la hoja de la tijera y los últimos diez centímetros de las pinzas curvas, dejando evaporar el líquido por completo durante treinta segundos.",
+        "Si vas a intervenir varios terrarios en la misma sesión, repite la limpieza entre cada recipiente y también después de cortar una hoja con pelusa gris o blanca visible. Evita el uso de pinzas de madera o bambú en tareas de saneamiento: su porosidad retiene humedad y restos orgánicos microscópicos difíciles de esterilizar."
+      ]
+    },
+    {
+      "id": "paso-a-paso-extraccion-limpia",
+      "heading": "Paso a paso para extraer tejido podrido sin dispersar esporas.",
+      "level": 2,
+      "paragraphs": [
+        "Abre el recipiente en una habitación sin corrientes de aire para no levantar esporas ni resecar los helechos. Observa la pieza desde fuera para planificar el ángulo de entrada de la pinza curva.",
+        "Si la hoja aún está unida a un tallo firme, no tires con fuerza o descalzarás las raíces jóvenes. Sujeta el limbo afectado con la pinza y corta el pecíolo por debajo de la zona blanda con tijeras curvas. Extrae la hoja en un movimiento vertical lento hacia un papel desechable."
+      ],
+      "bullets": [
+        "Paso 1: Esteriliza pinza curva y tijera con alcohol al 70% y deja secar.",
+        "Paso 2: Si la hoja está adherida al cristal, desliza la punta curva entre el vidrio y la hoja en lugar de tirar hacia el centro.",
+        "Paso 3: Corta el pecíolo 3 mm por encima del nudo sano si el tallo aún es verde y turgente.",
+        "Paso 4: Limpia el rastro húmedo del cristal con un trozo de papel absorbente sujeto por la pinza."
+      ]
+    },
+    {
+      "id": "que-hacer-cuando-hay-moho-visible",
+      "heading": "Cómo actuar si la hoja ya tiene pelusa blanca o esporulación oscura.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el tejido muerto ya presenta hifas blancas algodonosas o puntos negros, el movimiento brusco es tu peor enemigo. Cada sacudida libera miles de conidios microscópicos sobre el musgo vivo. Humedece ligeramente un bastoncillo o un trozo pequeño de papel con agua oxigenada al 3% (peróxido de hidrógeno) o simplemente usa pinzas de punta fina para envolver y atrapar la hoja sin rozar nada más.",
+        "Tras retirar la pieza contaminada y los fragmentos de musgo que hayan quedado manchados debajo, espolvorea una pizca mínima de carbón activo triturado sobre ese punto exacto del sustrato. Deja la tapa entreabierta entre 20 y 30 minutos para disipar el exceso de vapor acumulado y vigila la zona durante los cinco días siguientes."
+      ]
+    },
+    {
+      "id": "frecuencia-inspeccion-y-equilibrio",
+      "heading": "Inspección semanal y ajuste tras la poda de saneamiento.",
+      "level": 2,
+      "paragraphs": [
+        "Una revisión visual de treinta segundos cada semana basta para detectar hojas amarillentas antes de que entren en licuefacción. Es normal que las plantas sacrifiquen sus hojas basales viejas durante las primeras tres semanas tras el montaje.",
+        "Si notas que aparecen hojas podridas de forma recurrente cada pocos días en un terrario maduro, el problema no es la vejez foliar sino un exceso de agua libre en el fondo o una iluminación demasiado débil para sostener la densidad de follaje. Ajusta la ventilación y reduce la sombra excesiva antes de seguir podando."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo quitar todas las hojas amarillas o solo las que tienen moho?",
+      "answer": "Conviene retirar ambas, pero por motivos distintos. Las hojas amarillas ya no realizan fotosíntesis útil y terminarán pudriéndose al caer sobre el musgo húmedo; cortarlas a tiempo evita que se conviertan en alimento para hongos dentro de la urna cerrada."
+    },
+    {
+      "question": "¿Sirven las pinzas de depilar o de cocina para limpiar un terrario?",
+      "answer": "Solo en recipientes muy anchos y poco profundos. En frascos altos o damajuanas, unas pinzas cortas obligan a meter la mano y aplastan el follaje. Unas pinzas de paisajismo de 25 a 27 cm con punta curva permiten trabajar con precisión quirúrgica."
+    },
+    {
+      "question": "¿Puedo dejar las hojas muertas para que sirvan de abono natural?",
+      "answer": "En un nano terrario doméstico sin microfauna detritívora abundante, dejar hojas grandes en descomposición genera más riesgo de podredumbre fúngica que beneficio nutricional. Solo los restos diminutos en ecosistemas maduros con colémbolos se reciclan sin problemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

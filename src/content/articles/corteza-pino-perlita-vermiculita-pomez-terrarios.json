@@ -1,0 +1,250 @@
+{
+  "id": "info-039",
+  "slug": "corteza-pino-perlita-vermiculita-pomez-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Corteza de Pino, Perlita, Vermiculita y Piedra Pómez en Terrarios",
+  "metaDescription": "Qué aporta cada aireador mineral u orgánico, por qué la perlita flota con el tiempo y cuándo elegir piedra pómez.",
+  "primaryKeyword": "perlita vs vermiculita vs pomez terrarios",
+  "secondaryKeywords": [
+    "perlita vs vermiculita vs pomez terrarios guia",
+    "perlita vs vermiculita vs pomez terrarios consejos",
+    "perlita vs vermiculita vs pomez terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Sustrato Volcánico Piedra Pómez 3-6mm",
+    "Corteza de Pino Orquídeas Grano Fino"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical y Abierto",
+    "humidityRange": "40–90% HR según mezcla",
+    "lightRequirement": "Independiente del sustrato",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1648,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La piedra pómez es el aireador mineral más estable para terrarios de larga duración porque no flota ni se descompone. La perlita airea bien al principio, pero su baja densidad hace que suba a la superficie tras varios riegos. La vermiculita retiene agua y nutrientes en lugar de drenar, mientras que la corteza de pino aporta estructura orgánica ácida y porosidad media para helechos y fitonias.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de aireadores minerales y orgánicos en sustratos para terrarios.",
+    "headers": [
+      "Material",
+      "Origen",
+      "Retención de agua",
+      "Estabilidad (5+ años)",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Piedra pómez (3-6 mm)",
+        "Volcánico natural",
+        "Media (porosidad interna)",
+        "Muy alta (no flota)",
+        "Terrarios cerrados eternos y mezclas ABG"
+      ],
+      [
+        "Perlita expandida",
+        "Vidrio volcánico tratado",
+        "Baja (superficial)",
+        "Media (tiende a flotar)",
+        "Esquejes rápidos o mezclas económicas"
+      ],
+      [
+        "Vermiculita",
+        "Filosilicato expandido",
+        "Muy alta (esponja mineral)",
+        "Baja-Media (se compacta)",
+        "Germinación y plantas muy higrófilas"
+      ],
+      [
+        "Corteza de pino fina",
+        "Orgánico compostado",
+        "Media-Baja",
+        "Media (se degrada lento)",
+        "Epífitas, helechos y aporte de acidez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Floragard Piedra Pómez Volcánica 3-8 mm",
+      "badge": "Más Estable",
+      "bestFor": "Terrarios cerrados eternos y sustratos minerales sin compactación",
+      "dimensionsSpec": "Granulometría 3–8 mm · Saco 5 L / 10 L",
+      "materialSpec": "Roca volcánica porosa natural lavada",
+      "ecosystemSpec": "Cerrado tropical y abierto suculentas",
+      "lightOrMoistureSpec": "pH neutro 6.5–7.2 · Drenaje estructural",
+      "priceRange": "12 € – 18 € / $14 – $22",
+      "keySpecs": [
+        "Densidad superior al agua: nunca flota hacia el musgo",
+        "Microporos internos que alojan bacterias nitrificantes",
+        "Sin polvo calcáreo tras un enjuague rápido",
+        "Granulometría homogénea apta para frascos medianos"
+      ],
+      "pros": [
+        "No se deshace con los años ni altera el pH del terrario",
+        "Mantiene bolsas de oxígeno alrededor de las raíces",
+        "Estética discreta gris-ocre que no destaca sobre el musgo"
+      ],
+      "cons": [
+        "Aporta más peso al recipiente que la perlita",
+        "Requiere tamizado o lavado previo para quitar polvo fino"
+      ],
+      "analysis": "Al montar un terrario pensado para durar varios años sin renovar el sustrato, la piedra pómez de calibre fino (3 a 6 u 8 mm) supera claramente a la perlita tradicional. Su peso específico impide que migre hacia la capa superior de musgo cada vez que pulverizas o condensas agua en las paredes. Además, su red de microcavidades retiene una película mínima de humedad sin saturar el espacio poroso, lo que evita la anoxia radicular en fitonias, peperomias y helechos enanos. En mezclas tipo ABG o sustratos minerales para suculentas en urna abierta, sustituye por completo a la perlita sin dejar bolitas blancas antiestéticas contra el vidrio.",
+      "queryES": "piedra pomez 3 6 mm sustrato plantas",
+      "queryUS": "horticultural pumice 1/4 inch terrarium substrate"
+    },
+    {
+      "name": "Westland Corteza de Pino Fina para Orquídeas y Terrarios",
+      "badge": "Estructura Orgánica",
+      "bestFor": "Mezclas tipo ABG y terrarios tropicales con helechos o micro-orquídeas",
+      "dimensionsSpec": "Astilla calibrada 4–10 mm · Saco 4 L / 10 L",
+      "materialSpec": "Corteza de pino marítimo tratada térmicamente",
+      "ecosystemSpec": "Cerrado tropical húmedo",
+      "lightOrMoistureSpec": "pH ligeramente ácido 5.2–5.8",
+      "priceRange": "9 € – 15 € / $11 – $17",
+      "keySpecs": [
+        "Calibre fino ideal para recipientes de 2 a 15 litros",
+        "Aporta lignina de descomposición lenta y microfauna útil",
+        "Evita el apelmazamiento de la fibra de coco o turba",
+        "Libre de resinas frescas tóxicas para raíces finas"
+      ],
+      "pros": [
+        "Crea huecos de aireación orgánica muy naturales",
+        "Favorece el desarrollo de colémbolos y hongos saprófitos benignos",
+        "Ligera acidificación ideal para musgos y helechos"
+      ],
+      "cons": [
+        "Con el paso de 2 a 4 años termina descomponiéndose en humus",
+        "Si no está bien compostada puede generar moho blanco inicial"
+      ],
+      "analysis": "La corteza de pino de grano fino cumple un papel doble en terrarios cerrados: separa mecánicamente las partículas de fibra de coco o turba y sirve de soporte biológico para las raíces aéreas de plantas tropicales. A diferencia de la corteza gruesa de jardín, las astillas de 4 a 10 mm se integran sin deformar el relieve en botellas y frascos medianos. Al degradarse muy despacio, libera ácidos húmicos suaves que mantienen el sustrato en un rango ligeramente ácido, muy agradecido por la mayoría de especies de sotobosque.",
+      "queryES": "corteza de pino grano fino orquideas terrario",
+      "queryUS": "fine orchid bark reptile plant terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-aireadores-en-terrarios",
+      "heading": "Por qué un sustrato sin aireadores se pudre en pocas semanas.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario de vidrio carece de agujeros de drenaje inferiores y de corrientes de aire profundas. Si rellenas la urna únicamente con turba, humus o tierra universal de macetas, la gravedad y la humedad constante compactan las partículas hasta expulsar el oxígeno entre los poros. En ese ambiente anaeróbico proliferan bacterias sulfurosas que generan olor a huevo podrido y necrosan las raíces en cuestión de semanas.",
+        "Añadir entre un 25 % y un 40 % de aireadores minerales u orgánicos crea una matriz rígida que resiste la compactación. Cada partícula actúa como un pilar estructural que preserva canales de aire incluso cuando el sustrato está húmedo. Elegir bien qué material ocupa ese porcentaje marca la diferencia entre una biosfera estable durante años y un frasco que colapsa al tercer mes."
+      ],
+      "bullets": [
+        "Proporción base en terrario cerrado: 2 partes de base orgánica + 1 parte de corteza fina + 1 parte de aireador mineral.",
+        "Proporción en terrario abierto de suculentas: hasta un 60 % de áridos minerales como pómez y grava volcánica."
+      ]
+    },
+    {
+      "id": "perlita-ventajas-y-por-que-flota",
+      "heading": "Perlita expandida: ligera para empezar, problemática a largo plazo.",
+      "level": 2,
+      "paragraphs": [
+        "La perlita es vidrio volcánico sometido a altas temperaturas hasta expandirse en gránulos blancos ultraligeros llenos de aire. Su gran ventaja es el precio y la disponibilidad en cualquier vivero, además de ofrecer un pH neutro y una aireación inmediata excelente para enraizar esquejes de tradescantia o ficus pumila.",
+        "Sin embargo, en terrarios de cristal presenta dos inconvenientes claros. Primero, su color blanco nieve rompe la estética natural del corte lateral cuando se pega al vidrio. Segundo, al pesar menos que el agua, cada riego o episodio de condensación intensa empuja las bolitas hacia la superficie. Al cabo de seis meses, gran parte de la perlita termina asomando entre el musgo tapizante."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si ya tienes perlita en casa, resérvala para el tercio inferior de la mezcla de sustrato o para macetas de propagación previas, nunca en la capa superficial donde apoya el musgo."
+      }
+    },
+    {
+      "id": "vermiculita-cuando-usarla-y-cuando-evitarla",
+      "heading": "Vermiculita: retiene agua, no sustituye al drenaje.",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente confundir perlita y vermiculita porque ambas son minerales expandidos usados en semilleros. Mientras la perlita repele el agua en su interior y acelera el secado, la vermiculita funciona como una esponja laminar: absorbe varias veces su peso en agua y retiene cationes nutritivos como potasio, calcio y magnesio.",
+        "En un terrario cerrado hermético, donde la evaporación ya es mínima, incorporar demasiada vermiculita convierte el sustrato en un lodo húmedo que ahoga las raíces y dispara la aparición de algas verdes contra el cristal. Úsala únicamente en dosis muy bajas (5–10 %) si cultivas musgos muy exigentes o plantas palustres en recipientes semiabiertos, y descártala por completo en terrarios de suculentas o cactus."
+      ]
+    },
+    {
+      "id": "piedra-pomez-y-corteza-de-pino-combinacion-ganadora",
+      "heading": "Piedra pómez y corteza de pino: el estándar en mezclas duraderas.",
+      "level": 2,
+      "paragraphs": [
+        "La combinación de piedra pómez de 3 a 6 mm con corteza de pino compostada fina es la base de las mezclas profesionales tipo ABG (Atlanta Botanical Garden). La pómez aporta permanencia eterna: no se aplasta, no flota y su rugosidad superficial facilita el anclaje de raíces capilares y microorganismos beneficiosos.",
+        "Por su parte, la corteza de pino introduce carbono de liberación lenta y evita que el bloque mineral quede frío o estéril. Si vas a montar un terrario pequeño en frasco de 2 a 4 litros, vigila que las astillas de corteza no superen los 8 mm para no dificultar la plantación con pinzas largas."
+      ],
+      "table": {
+        "caption": "Receta orientativa según tipo de terrario (% en volumen).",
+        "headers": [
+          "Tipo de terrario",
+          "Fibra coco / Turba",
+          "Piedra pómez",
+          "Corteza pino fina",
+          "Carbón + Humus"
+        ],
+        "rows": [
+          [
+            "Cerrado tropical estándar",
+            "40 %",
+            "25 %",
+            "20 %",
+            "15 % (10 % carbón + 5 % humus)"
+          ],
+          [
+            "Cerrado musgos y helechos",
+            "45 %",
+            "20 %",
+            "25 %",
+            "10 % carbón activo"
+          ],
+          [
+            "Abierto suculentas / cactus",
+            "25 %",
+            "55 % (pómez + gravilla)",
+            "0 %",
+            "20 % (arena gruesa + carbón)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-previa-antes-de-mezclar",
+      "heading": "Cómo lavar y tamizar cada componente antes de montar el frasco.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la piedra pómez como la perlita acumulan polvo fino por rozamiento dentro del saco. Si viertes ese polvo sin enjuagar dentro de un recipiente de vidrio, el primer riego lo arrastrará hacia las paredes formando una película gris opaca imposible de limpiar después sin desmontar el paisaje.",
+        "Coloca la piedra pómez en un colador de malla media y aclárala bajo el grifo hasta que el agua salga transparente. En el caso de la corteza de pino, basta con retirar las astillas demasiado grandes o fibrosas y humedecerla ligeramente antes de mezclarla para que absorba agua de forma uniforme desde el primer día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué aireador comprar según tu proyecto y presupuesto.",
+    "paragraphs": [
+      "Si estás montando tu primer frasco de prueba con esquejes económicos, una mezcla con perlita al 25 % funciona sin problemas durante el primer año. En cambio, si inviertes en una urna geométrica de calidad, un Wardian case o especies delicadas como Begonia rex o mini helechos, elige piedra pómez lavada de 3 a 6 mm combinada con corteza de pino fina.",
+      "Evita la vermiculita en recetas cerradas estándar y desconfía de las cortezas decorativas teñidas de jardín: suelen contener fungicidas o resinas frescas que frenan el crecimiento del musgo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir la piedra pómez por arlita o grava volcánica?",
+      "answer": "La grava volcánica (puzolana) de 3 a 6 mm es un sustituto excelente de la piedra pómez, aunque pesa algo más. La arlita (arcilla expandida) funciona bien en la capa de drenaje inferior, pero sus bolas de 8 a 16 mm son demasiado grandes y flotantes para mezclarlas dentro del sustrato principal."
+    },
+    {
+      "question": "¿Por qué aparece moho blanco sobre la corteza de pino recién plantada?",
+      "answer": "Es un hongo saprófito inofensivo que se alimenta de los azúcares superficiales de la corteza cuando la humedad supera el 80 %. Suele desaparecer en dos o tres semanas conforme madura la microfauna, especialmente si introduces un pequeño cultivo de colémbolos."
+    },
+    {
+      "question": "¿La perlita es tóxica para el musgo de un terrario cerrado?",
+      "answer": "No es tóxica, pero los musgos prefieren superficies estables y ligeramente ácidas. Al ser la perlita muy ligera, tiende a subir cuando el musgo se asienta, dejando gránulos blancos expuestos que retienen menos humedad superficial que la piedra pómez o la fibra vegetal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

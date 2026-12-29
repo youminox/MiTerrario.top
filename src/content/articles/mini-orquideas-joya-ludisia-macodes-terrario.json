@@ -1,0 +1,164 @@
+{
+  "id": "info-133",
+  "slug": "mini-orquideas-joya-ludisia-macodes-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Orquídeas Joya (*Macodes petola* y *Ludisia discolor*) en Terrario Cerrado",
+  "metaDescription": "Sustrato ultraporoso de Sphagnum y corteza fina para cultivar estas joyas de nervaduras doradas bajo cúpula.",
+  "primaryKeyword": "orquideas joya macodes ludisia terrario",
+  "secondaryKeywords": [
+    "orquideas joya macodes ludisia terrario guia",
+    "orquideas joya macodes ludisia terrario consejos",
+    "orquideas joya macodes ludisia terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss Musgo Sphagnum",
+    "Sybasoil Mezcla Sustrato Terrarios"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "70–85% HR",
+    "lightRequirement": "Luz indirecta baja-media (800–1500 lux)",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las orquídeas joya (*Macodes petola* y *Ludisia discolor*) prosperan en terrarios cerrados siempre que el sustrato sea ultraporoso y aireado: mezcla 50% musgo Sphagnum hidratado, 30% corteza de pino fina (4–8 mm), 15% perlita o piedra pómez y 5% carbón vegetal. Mantén la humedad entre 70% y 85% sin encharcar los rizomas rastreros y evita el sol directo, que quema sus hojas aterciopeladas.",
+  "comparisonTable": {
+    "caption": "Comparativa de cultivo entre Macodes petola y Ludisia discolor dentro de terrarios de interior.",
+    "headers": ["Parámetro", "Macodes petola", "Ludisia discolor", "Recomendación práctica"],
+    "rows": [
+      ["Humedad relativa ideal", "75% – 90% HR", "65% – 80% HR", "Macodes exige urna más hermética"],
+      ["Tolerancia a luz", "Baja-media (sin sol)", "Media (más flexible)", "Evitar rayos directos tras vidrio"],
+      ["Temperatura óptima", "20 °C – 26 °C", "18 °C – 25 °C", "Alejar de radiadores y corrientes"],
+      ["Tamaño adulto en urna", "10 – 15 cm de ancho", "15 – 25 cm (rastrera)", "Elegir cúpula de mínimo 20 cm"],
+      ["Sensibilidad a pudrición", "Alta en sustrato compacto", "Media-alta", "Rizoma siempre superficial"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum",
+      "badge": "Base ideal para orquídeas joya",
+      "bestFor": "Preparar mezclas esponjosas y oxigenadas para rizomas sensibles",
+      "dimensionsSpec": "Bloque prensado 150 g · Rinde ~12 L",
+      "materialSpec": "Musgo Sphagnum cristatum natural de Nueva Zelanda",
+      "ecosystemSpec": "Cerrado tropical y orquídeas terrestres",
+      "lightOrMoistureSpec": "Retención hídrica 20x su peso sin compactarse",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Fibras largas y limpias libres de patógenos",
+        "Mantiene cámaras de aire constantes alrededor del rizoma",
+        "pH ligeramente ácido (4.8–5.5) ideal para orquídeas",
+        "Sin fertilizantes añadidos que quemen raíces finas"
+      ],
+      "pros": [
+        "Evita el apelmazamiento durante meses bajo cúpula",
+        "Facilita el enraizamiento de esquejes de tallo",
+        "Absorbe el exceso de humedad sin formar barro"
+      ],
+      "cons": [
+        "Requiere hidratación previa con agua destilada",
+        "Coste superior al musgo de jardín sin tratar"
+      ],
+      "analysis": "El Besgrow Spagmoss destaca frente a musgos económicos porque sus hebras largas conservan estructura tridimensional incluso tras meses de humedad constante. En orquídeas joya terrestres como *Macodes petola*, las raíces carecen de velamen grueso y necesitan oxígeno continuo junto a humedad ambiental estable. Mezclado con corteza fina y perlita, crea el equilibrio exacto para que el rizoma rastrero avance sin pudrirse.",
+      "queryES": "Besgrow Spagmoss musgo sphagnum",
+      "queryUS": "Besgrow Spagmoss New Zealand sphagnum moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-macodes-ludisia",
+      "heading": "Diferencias botánicas entre Macodes petola y Ludisia discolor.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas pertenecen al grupo de las orquídeas joya terrestres, su comportamiento dentro de un recipiente cerrado varía bastante. *Macodes petola* es famosa por sus hojas verde esmeralda recorridas por nervaduras doradas que parecen circuitos eléctricos luminosos bajo luz suave. Tiene un porte compacto y rizomas delgados que demandan una humedad ambiental sostenida por encima del 75% para que sus bordes no se ricen.",
+        "*Ludisia discolor*, en cambio, presenta hojas de tono burdeos oscuro o terciopelo negro con venas cobrizas o rosadas, y desarrolla tallos carnosos más vigorosos. Tolera ligeramente mejor los descensos puntuales de humedad y se adapta bien a urnas semicerradas o terrarios con tapa de ventilación regulable."
+      ],
+      "bullets": [
+        "Macodes petola: crecimiento lento, hojas de 4 a 7 cm, ideal para urnas nano o campanas de vidrio.",
+        "Ludisia discolor: tendencia rastrera más rápida, conviene podar ápices si toca las paredes."
+      ]
+    },
+    {
+      "id": "receta-sustrato-ultraporoso",
+      "heading": "Cómo formular el sustrato ultraporoso paso a paso.",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al plantar orquídeas joya en terrario es usar tierra universal o sustrato de bosque estándar. Esas mezclas se compactan en pocas semanas, bloquean el intercambio gaseoso y asfixian los rizomas carnosos. Estas plantas habitan la hojarasca húmeda del suelo selvático, donde el agua escurre de inmediato y el aire circula entre fibras vegetales.",
+        "Para replicar ese entorno, combina 50% de musgo Sphagnum picado en trozos de 2 a 3 cm, 30% de corteza de pino de calibre fino (4 a 8 mm), 15% de piedra pómez o perlita gruesa y 5% de carbón activo vegetal. Antes de introducir la mezcla sobre la capa de drenaje de arlita y malla geotextil, humedécela ligeramente hasta que al apretarla con la mano no suelte ni una sola gota."
+      ],
+      "callout": {
+        "label": "Regla de plantación",
+        "text": "Nunca entierres el rizoma horizontal de la orquídea joya. Apóyalo suavemente sobre la superficie del sustrato y cubre solo las raicillas inferiores con unas hebras sueltas de Sphagnum."
+      }
+    },
+    {
+      "id": "luz-temperatura-microclima",
+      "heading": "Iluminación, temperatura y control de condensación.",
+      "level": 2,
+      "paragraphs": [
+        "Las orquídeas joya son plantas de sotobosque sombrío. Si reciben luz solar directa a través del cristal, la temperatura interna sube en minutos y las hojas sufren quemaduras irreversibles que borran el brillo metálico de sus nervaduras. Ubica el terrario a 1 o 2 metros de una ventana luminosa orientada al norte o este, o utiliza una lámpara LED de espectro completo de 4000K a 5000K situada a 25 cm por encima de la tapa.",
+        "Respecto al microclima, busca una temperatura estable entre 20 °C y 25 °C. Un vaho fino en el vidrio durante las primeras horas de la mañana indica un ciclo hídrico sano; si ves gotas gruesas cubriendo todo el cristal al mediodía, abre la tapa durante 20 minutos para evitar que el agua se deposite en el cuello de las hojas."
+      ]
+    },
+    {
+      "id": "riego-poda-propagacion",
+      "heading": "Riego con agua blanda, poda y propagación por esqueje.",
+      "level": 2,
+      "paragraphs": [
+        "Estas orquídeas son muy sensibles a las sales minerales y al cloro del agua del grifo, que dejan manchas blanquecinas sobre el terciopelo foliar y queman las puntas radiculares. Utiliza siempre agua destilada, de ósmosis o de lluvia recogida limpiamente. Dirige el riego al perímetro del sustrato con una pipeta o jeringa para no mojar directamente el centro de la roseta.",
+        "Cuando un tallo de *Ludisia* o *Macodes* crezca demasiado y amenace con tocar la cúpula, puedes cortarlo con unas tijeras esterilizadas dejando al menos dos nudos en la planta madre. El segmento cortado enraíza con facilidad si lo acuestas sobre Sphagnum húmedo dentro del mismo terrario."
+      ],
+      "bullets": [
+        "Retira las espigas florales si prefieres priorizar el follaje compacto y vigoroso.",
+        "Introduce colémbolos blancos en el sustrato para que consuman restos orgánicos antes de que formen moho."
+      ]
+    },
+    {
+      "id": "companeras-compatibles-terrario",
+      "heading": "Plantas compañeras y decoración compatible.",
+      "level": 2,
+      "paragraphs": [
+        "Para resaltar el contraste oscuro y dorado de las orquídeas joya, rodéalas de especies tapizantes de crecimiento bajo que no compitan por la luz superior. El musgo almohadilla (*Leucobryum glaucum*), *Selaginella kraussiana* y pequeños helechos como *Nephrolepis* enano o *Humata tyermannii* funcionan muy bien, siempre manteniendo un margen libre de 3 cm alrededor del rizoma.",
+        "En cuanto al hardscape, las raíces de madera curada como Spider Wood o rocas oscuras tipo lava negra enmarcan la silueta de las hojas sin alterar el pH ligeramente ácido que estas orquídeas prefieren."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Puntos clave antes de introducir orquídeas joya en tu terrario.",
+    "paragraphs": [
+      "Antes de comprar un ejemplar para tu urna, comprueba que venga cultivado en Sphagnum o mezcla aérea, nunca en turba densa compactada; si llega en maceta convencional, limpia con suavidad el cepellón bajo agua tibia destilada antes de pasarlo al terrario. Asegúrate también de que la altura libre del recipiente supere los 22 cm para que las hojas no rocen el cristal condensado.",
+      "Si estás empezando con orquídeas en terrario cerrado, comienza por *Ludisia discolor*, mucho más indulgente ante pequeños desajustes de riego o ventilación, y reserva *Macodes petola* para urnas ya maduras y estabilizadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se están pudriendo los tallos de mi Macodes petola en el terrario?",
+      "answer": "La causa principal es un sustrato demasiado compacto o encharcado que impide respirar al rizoma, combinado con agua acumulada sobre las hojas sin ventilación. Retira la parte blanda con cuchilla limpia, espolvorea un poco de carbón vegetal molido en el corte y replanta sobre una mezcla más rica en corteza fina y perlita."
+    },
+    {
+      "question": "¿Puedo pulverizar las hojas de las orquídeas joya?",
+      "answer": "No es recomendable pulverizar directamente sobre sus hojas aterciopeladas en un terrario cerrado, ya que las gotas atrapadas favorecen manchas fúngicas y podredumbre de corona. En una urna cerrada la humedad ambiental ya basta; hidrata solo el sustrato por el borde cuando notes el musgo casi seco."
+    },
+    {
+      "question": "¿Necesitan fertilizante las orquídeas joya dentro de un terrario cerrado?",
+      "answer": "Casi ninguno. Un exceso de abono quema sus raíces finas y dispara algas verdes sobre el cristal. Si notas crecimiento muy lento tras seis meses, puedes aplicar una vez en primavera abono líquido para orquídeas diluido a una cuarta parte de la dosis mínima recomendada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

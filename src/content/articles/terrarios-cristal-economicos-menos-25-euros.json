@@ -1,0 +1,267 @@
+{
+  "id": "tx-032",
+  "slug": "terrarios-cristal-economicos-menos-25-euros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Mejores Terrarios de Cristal Económicos por Menos de 25 €/$",
+  "metaDescription": "Selección verificada en Amazon de recipientes de vidrio asequibles, resistentes y bien rematados para iniciarte sin gastar de más.",
+  "primaryKeyword": "terrarios cristal economicos baratos",
+  "secondaryKeywords": [
+    "terrarios cristal economicos baratos amazon",
+    "terrarios cristal economicos baratos precio",
+    "terrarios cristal economicos baratos opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "Bormioli Rocco Fido 5L",
+    "Mkono Mini Terrario Geométrico",
+    "Frasco Corcho 2.5L",
+    "Bol Vidrio Oblicuo 18cm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Abierto Económico",
+    "humidityRange": "40–90% HR según modelo",
+    "lightRequirement": "Luz indirecta media-alta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1882,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 25 €/$ puedes conseguir recipientes de vidrio muy duraderos sin sacrificar transparencia ni capacidad. Si buscas un terrario eterno cerrado y amplio, el tarro hermético Bormioli Rocco Fido de 5 L (12 €–18 €) es el rey indiscutible en calidad-precio; si prefieres estética decorativa con tapa natural, un frasco de corcho de 2,5 L ronda los 18 €–24 €, mientras que para suculentas abiertas destacan los boles oblicuos y poliedros Mkono.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores terrarios de vidrio económicos por debajo de 25 €/$.",
+    "headers": [
+      "Modelo",
+      "Capacidad / Medidas",
+      "Tipo de ecosistema",
+      "Material y cierre",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Bormioli Rocco Fido 5L",
+        "5 L · 18 × 18 × 28 cm",
+        "Cerrado hermético",
+        "Vidrio grueso + junta de goma",
+        "12 € – 18 € / $14 – $20"
+      ],
+      [
+        "Frasco Corcho 2.5L",
+        "2,5 L · 15 × 22 cm",
+        "Cerrado / Semicerrado",
+        "Vidrio soplado + tapón corcho",
+        "16 € – 24 € / $18 – $25"
+      ],
+      [
+        "Mkono Mini Terrario Geométrico",
+        "~1,8 L · 16 × 13 × 17 cm",
+        "Abierto / Semicerrado",
+        "Vidrio + marco estaño negro",
+        "18 € – 24 € / $20 – $25"
+      ],
+      [
+        "Bol Vidrio Oblicuo 18cm",
+        "~2,2 L · 18 × 18 × 16 cm",
+        "Abierto (suculentas)",
+        "Vidrio transparente boca inclinada",
+        "14 € – 22 € / $15 – $24"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bormioli Rocco Fido 5L",
+      "badge": "Mejor Calidad-Precio Cerrado",
+      "bestFor": "Iniciarse en terrarios eternos de gran volumen con presupuesto mínimo",
+      "dimensionsSpec": "18 × 18 × 28 cm · 5L",
+      "materialSpec": "Vidrio grueso templado con cierre mecánico y goma",
+      "ecosystemSpec": "Cerrado tropical autosuficiente",
+      "lightOrMoistureSpec": "Retiene 85–95% HR constante",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Cinco litros reales de capacidad para 3 o 4 plantas tropicales",
+        "Boca ancha de unos 12 cm que facilita trabajar con las manos",
+        "Junta de caucho reemplazable para sellado hermético total",
+        "Vidrio resistente a golpes leves durante la manipulación"
+      ],
+      "pros": [
+        "Imbatible en precio por litro frente a urnas botánicas de diseño",
+        "Mantiene el ciclo del agua cerrado durante meses sin regar",
+        "Base cuadrada estable que aprovecha bien estanterías estrechas"
+      ],
+      "cons": [
+        "El alambre metálico del cierre rompe un poco la limpieza visual",
+        "El vidrio grueso tiene un ligero tono verdoso en las esquinas"
+      ],
+      "analysis": "El Bormioli Rocco Fido de 5 litros demuestra que no hace falta gastar 80 € para tener un terrario cerrado estable y atractivo. Fabricado en Italia con vidrio grueso de grado alimentario, su junta hermética supera en retención de humedad a muchos frascos decorativos que cuestan el triple. Su altura de 28 cm permite crear relieves pronunciados con roca dragón o grava volcánica y plantar helechos de porte medio sin que toquen la tapa en pocos meses. Si te molesta el aspecto industrial del aro metálico, basta con orientar la bisagra hacia la pared trasera para disfrutar de una vista frontal limpia.",
+      "queryES": "Bormioli Rocco Fido 5 litros tarro hermetico",
+      "queryUS": "Bormioli Rocco Fido 5L glass jar"
+    },
+    {
+      "name": "Frasco Corcho 2.5L",
+      "badge": "Más Estético Bajo 25 €",
+      "bestFor": "Salones y escritorios que buscan un acabado cálido sin cierres metálicos",
+      "dimensionsSpec": "15 cm diámetro × 22 cm altura · 2,5 L",
+      "materialSpec": "Vidrio claro fino + tapón cónico de corcho natural",
+      "ecosystemSpec": "Cerrado tropical (fitonias, musgo, ficus)",
+      "lightOrMoistureSpec": "75–85% HR · Micro-transpiración",
+      "priceRange": "16 € – 24 € / $18 – $25",
+      "keySpecs": [
+        "Tapa de corcho natural grueso que aporta calidez visual",
+        "Cuerpo cilíndrico sin costuras frontales para visión 360°",
+        "Transpiración mínima que reduce el empañamiento excesivo",
+        "Peso ligero fácil de mover para limpiar la mesa"
+      ],
+      "pros": [
+        "Estética minimalista muy superior a los botes de cocina convencionales",
+        "El corcho amortigua ligeramente los picos de condensación",
+        "Tamaño equilibrado para 2 plantas y una cama de musgo"
+      ],
+      "cons": [
+        "Si el corcho permanece empapado por condensación continua puede oscurecerse",
+        "Vidrio más fino que el Fido; requiere cuidado al apilar piedras pesadas"
+      ],
+      "analysis": "Un frasco cilíndrico con tapón de corcho de 2,5 litros es el punto dulce para quienes quieren regalar o exhibir un terrario en el salón gastando menos de 25 €. A diferencia de las tapas herméticas de goma, el corcho natural permite un intercambio gaseoso microscópico que evita que el vidrio pase el día empañado por completo, manteniendo al mismo tiempo humedad suficiente para fitonias, musgo cojín y peperomias durante varios meses seguidos. Conviene elegir modelos de boca ancha (mínimo 10 cm) para poder plantar sin depender exclusivamente de pinzas largas.",
+      "queryES": "terrario cristal tapa corcho 2.5 litros jarron",
+      "queryUS": "glass terrarium jar cork lid 2.5L"
+    },
+    {
+      "name": "Mkono Mini Terrario Geométrico",
+      "badge": "Mejor Diseño Geométrico",
+      "bestFor": "Suculentas compactas, cactus mini y plantas aéreas en espacios luminosos",
+      "dimensionsSpec": "16 × 13 × 17 cm · ~1,8 L",
+      "materialSpec": "Paneles de vidrio plano + soldadura de estaño negra",
+      "ecosystemSpec": "Abierto árido o semicerrado seco",
+      "lightOrMoistureSpec": "35–55% HR · Ventilación directa",
+      "priceRange": "18 € – 24 € / $20 – $25",
+      "keySpecs": [
+        "Forma poliédrica moderna con amplia abertura frontal",
+        "Ventilación constante que evita la pudrición de suculentas",
+        "Paneles planos sin distorsión óptica al fotografiar las plantas",
+        "Marco metálico resistente que protege las aristas"
+      ],
+      "pros": [
+        "Acceso comodísimo para plantar, regar y retirar hojas secas",
+        "No acumula humedad estancada ni hongos en ambientes cálidos",
+        "Queda espectacular como centro de mesa o en estanterías"
+      ],
+      "cons": [
+        "Las uniones inferiores no son 100% estancas si viertes agua en exceso",
+        "No sirve para musgos húmedos ni helechos tropicales"
+      ],
+      "analysis": "El Mkono Mini Terrario Geométrico demuestra que los recipientes soldados con estaño no tienen por qué ser caros. Con una altura de 17 cm y abertura frontal generosa, ofrece espacio de sobra para combinar una haworthia, una echeveria enana y grava decorativa blanca o volcánica. Al ser abierto, el aire circula libremente y seca el sustrato entre riegos, justo lo que necesitan las crasas. El único cuidado técnico es regar con cuentagotas o pulverizador en la base de cada planta para no filtrar agua por las juntas de las esquinas.",
+      "queryES": "Mkono terrario geometrico cristal negro",
+      "queryUS": "Mkono geometric glass terrarium planter"
+    },
+    {
+      "name": "Bol Vidrio Oblicuo 18cm",
+      "badge": "Mejor Opción Abierta Redonda",
+      "bestFor": "Composiciones minimalistas de suculentas o Wabi-Kusa con pulverización diaria",
+      "dimensionsSpec": "18 × 18 × 16 cm · ~2,2 L",
+      "materialSpec": "Vidrio soplado transparente con corte diagonal",
+      "ecosystemSpec": "Abierto luminoso",
+      "lightOrMoistureSpec": "40–60% HR · Fácil acceso superior",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Boca inclinada que enmarca el paisaje frontal como un escenario",
+        "Base sin juntas metálicas: 100% estanco para retener agua en Wabi-Kusa",
+        "Vidrio curvado continuo muy fácil de limpiar por dentro",
+        "Precio muy económico en Amazon en formatos de 16 a 20 cm"
+      ],
+      "pros": [
+        "Totalmente impermeable en la base: cero riesgo de manchas en muebles",
+        "Permite ver el interior sin reflejos frontales gracias al corte oblicuo",
+        "Excelente relación tamaño-precio para principiantes"
+      ],
+      "cons": [
+        "No incluye tapa, por lo que exige riego periódico en climas secos",
+        "La curvatura esférica puede concentrar rayos si le da sol directo fuerte"
+      ],
+      "analysis": "Un bol de vidrio de boca oblicua de 18 cm es uno de los recipientes más versátiles por menos de 22 €. Al ser una pieza única de vidrio sin soldaduras, es completamente estanco, lo que permite usarlo tanto para un jardín seco de cactus y arena decorativa como para un Wabi-Kusa húmedo con bola de musgo parcialmente sumergida. Su corte en diagonal inclina la abertura hacia el espectador, facilitando el acceso con las manos y creando un marco visual limpio sobre mesas de centro o recibidores.",
+      "queryES": "bol cristal boca inclinada terrario 18cm",
+      "queryUS": "slanted glass bowl terrarium 7 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-esperar-menos-25-euros",
+      "heading": "Qué obtienes realmente por menos de 25 € (y qué debes evitar).",
+      "level": 2,
+      "paragraphs": [
+        "En la franja económica por debajo de los 25 €/$ es perfectamente posible comprar vidrio claro, bien rematado y con volumen suficiente para crear ecosistemas duraderos. El truco está en saber qué formatos mantienen buena calidad a bajo coste: los tarros herméticos de conservación, los frascos cilíndricos con corcho y los poliedros pequeños.",
+        "Lo que conviene evitar en este rango de precio son las urnas gigantes de vidrio muy fino o las casas de latón grandes de marcas desconocidas, ya que suelen llegar con cristales mal cortados, soldaduras torcidas o tapas que no encajan."
+      ],
+      "bullets": [
+        "Comprueba siempre las medidas reales en centímetros: muchas fotos de producto hacen parecer gigante un frasco de 10 cm.",
+        "Revisa si el vendedor especifica el diámetro de la boca; menos de 8 cm complica mucho el plantado."
+      ]
+    },
+    {
+      "id": "cerrado-vs-abierto-presupuesto",
+      "heading": "Elegir entre recipiente cerrado hermético o urna abierta económica.",
+      "level": 2,
+      "paragraphs": [
+        "Tu presupuesto de 25 € rinde diferente según el tipo de plantas que te gusten. Si quieres olvidarte de regar y disfrutar de musgos verdes, fitonias y helechos, necesitas obligatoriamente un frasco con tapa (goma hermética o corcho ajustado) que retenga la humedad interna.",
+        "Si prefieres suculentas, cactus diminutos o tillandsias, nunca compres un frasco cerrado barato: la falta de ventilación pudrirá las raíces en dos semanas. En ese caso, destina esos 15 €–24 € a un bol oblicuo o a un terrario geométrico abierto."
+      ]
+    },
+    {
+      "id": "grosor-vidrio-y-envios",
+      "heading": "Grosor del cristal, burbujas ópticas y seguridad en el envío.",
+      "level": 2,
+      "paragraphs": [
+        "Los recipientes económicos se fabrican habitualmente en vidrio sodocálcico estándar (más pesado y grueso) o en borosilicato fino (más ligero y cristalino). El vidrio grueso tipo Bormioli resiste mejor los golpes al manipular piedras, aunque presenta ligeras ondas ópticas en las zonas curvas.",
+        "Al comprar en Amazon, fíjate en los comentarios recientes sobre el embalaje: los buenos modelos económicos vienen en cajas de doble cartón con separadores de espuma. Si el producto llega con una microfisura en la base, pide reemplazo inmediato antes de llenarlo de tierra húmeda."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si compras un terrario geométrico soldado por menos de 25 €, sella las aristas interiores del fondo con un cordón fino de silicona neutra transparente (de acuario) si planeas humedecer el sustrato con frecuencia."
+      }
+    },
+    {
+      "id": "inversion-restante-montaje",
+      "heading": "Cómo repartir el resto de tu presupuesto en sustrato y plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar en el cristal comprando un modelo de 15 € a 22 € te deja margen para invertir en lo que realmente mantiene vivas a las plantas: una buena capa de grava volcánica o arcilla expandida, carbón activado y sustrato específico para terrarios.",
+        "Con un frasco Bormioli de 15 € más una bolsa pequeña de grava, carbón y dos plantas mini de vivero, puedes completar un terrario eterno de 5 litros por unos 35 € en total, menos de la mitad de lo que cuesta uno ya montado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar un terrario barato en Amazon.",
+    "paragraphs": [
+      "Antes de añadir el recipiente al carrito, confirma tres datos técnicos en la ficha: capacidad real en litros (mínimo 1,5 L para principiantes), diámetro de la abertura superior (idealmente 9 cm o más para introducir la mano o herramientas con comodidad) y tipo de cierre.",
+      "Si el modelo es un frasco con tapa metálica o de bambú sin barnizar, ten en cuenta que la humedad constante de un terrario cerrado puede oxidar tapas de hojalata baratas o enmohecer maderas sin tratar en pocos meses. El vidrio, el corcho natural y el acero inoxidable son siempre apuestas más seguras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los tarros de cocina tipo Bormioli funcionan igual de bien que los terrarios caros?",
+      "answer": "Biológicamente funcionan incluso mejor para terrarios cerrados porque su junta de goma sella la humedad al 100 %, mientras que muchos terrarios decorativos con tapa suelta pierden agua cada semana. La única diferencia es estética, por el cierre metálico lateral."
+    },
+    {
+      "question": "¿Puedo usar un terrario geométrico barato para plantas tropicales y musgo?",
+      "answer": "Solo si tiene puerta o tapa superior que cierre razonablemente bien y sellas las esquinas inferiores con silicona para evitar fugas. Los modelos geométricos totalmente abiertos pierden la humedad demasiado rápido para el musgo."
+    },
+    {
+      "question": "¿Qué tamaño mínimo recomiendan por menos de 25 € si es mi primer terrario?",
+      "answer": "Busca una capacidad de al menos 2 a 5 litros (entre 18 y 28 cm de altura). Los mini frascos de 0,5 litros son muy baratos, pero tienen tan poca tierra que cualquier error de riego o temperatura afecta de inmediato a la planta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

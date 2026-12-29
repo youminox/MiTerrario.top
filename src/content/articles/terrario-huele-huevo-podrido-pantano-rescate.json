@@ -1,0 +1,175 @@
+{
+  "id": "info-041",
+  "slug": "terrario-huele-huevo-podrido-pantano-rescate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Por Qué Huele a Pantano el Fondo del Terrario y Cómo Rescatarlo",
+  "metaDescription": "Bacterias anaerobias por agua estancada en sustrato encharcado: protocolo de drenaje por jeringa, aireación y salvamento.",
+  "primaryKeyword": "terrario huele mal pantano solucion",
+  "secondaryKeywords": [
+    "terrario huele mal pantano solucion guia",
+    "terrario huele mal pantano solucion consejos",
+    "terrario huele mal pantano solucion terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Carbón Activado Granulado Acuario/Terrario",
+    "Jeringa Extractora con Sonda Flexible"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El olor a huevo podrido o pantano en un terrario aparece cuando el agua estancada desplaza el oxígeno del sustrato y activa bacterias anaerobias productoras de sulfuro de hidrógeno. Para rescatarlo sin desmontarlo por completo, retira el exceso de agua del falso drenaje con una jeringa y sonda flexible, deja la tapa abierta entre 24 y 48 horas hasta que el sustrato pierda el brillo húmedo y añade una capa fina de carbón activado granulado limpio en superficie.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido del olor en terrarios cerrados según causa y nivel de gravedad.",
+    "headers": [
+      "Tipo de olor percibido",
+      "Causa biológica principal",
+      "Estado del drenaje",
+      "Acción inmediata",
+      "Riesgo para las plantas"
+    ],
+    "rows": [
+      [
+        "Huevo podrido (azufre)",
+        "Bacterias anaerobias por anoxia total",
+        "Capa inferior inundada hasta la malla",
+        "Aspiración con jeringa + aireación 48 h",
+        "Alto: necrosis radicular en 3–5 días"
+      ],
+      [
+        "Pantano o cieno estancado",
+        "Descomposición lenta de materia orgánica",
+        "Agua turbia ocupando más del 50% de la grava",
+        "Drenaje parcial + retirada de hojas caídas",
+        "Medio: ralentización de brotes nuevos"
+      ],
+      [
+        "Moho dulce o tierra rancia",
+        "Hongo superficial sin ventilación",
+        "Drenaje seco, pero sustrato compactado",
+        "Airear 6 horas y espolvorear carbón",
+        "Bajo: reversible en 48 horas"
+      ],
+      [
+        "Amoníaco ligero",
+        "Exceso de fertilizante o abono fresco",
+        "Sustrato saturado de sales solubles",
+        "Lavado ligero y extracción inmediata",
+        "Alto: quemadura química en raíces"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fluval Carbón Activado Granulado para Filtración 900g",
+      "badge": "Recomendado para Rescate",
+      "bestFor": "Renovar la barrera química filtrante y neutralizar compuestos sulfurosos en terrarios recuperados.",
+      "dimensionsSpec": "Gránulo 2–4 mm · Envase 900 g",
+      "materialSpec": "Carbón bituminoso activado libre de fosfatos",
+      "ecosystemSpec": "Cerrado tropical / Paludario",
+      "lightOrMoistureSpec": "Alta capacidad de adsorción en ambientes >80% HR",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Porosidad microscópica apta para retener sulfuro de hidrógeno",
+        "Granulometría media que no compacta la capa de sustrato",
+        "Libre de cenizas alcalinas tras un enjuague previo rápido",
+        "Rendimiento suficiente para 6 a 8 terrarios medianos"
+      ],
+      "pros": [
+        "Elimina el olor residual tras el drenaje mecánico",
+        "No altera de forma brusca el pH del sustrato ácido",
+        "Fácil de dosificar con cuchara de mango largo"
+      ],
+      "cons": [
+        "Requiere lavado previo con agua destilada para quitar polvo fino",
+        "No sustituye el drenaje físico si el falso fondo sigue inundado"
+      ],
+      "analysis": "Cuando un terrario ha sufrido un episodio de anoxia, el sustrato conserva compuestos volátiles atrapados incluso después de extraer el agua sobrante. Utilizar carbón activado bituminoso de grado acuariofilia garantiza una superficie porosa libre de aditivos químicos o acelerantes de combustión, algo crítico porque el carbón de barbacoa resulta tóxico para musgos y fittonias. Basta con enjuagar un puñado pequeño con agua de lluvia o destilada, escurrirlo bien y distribuirlo bajo la capa de musgo vivo o mezclado en los primeros dos centímetros de tierra sana. En menos de 48 horas adsorbe los gases remanentes mientras la microfauna aerobia vuelve a colonizar el medio.",
+      "queryES": "Fluval carbon activado granulado acuario",
+      "queryUS": "Fluval activated carbon aquarium filter media"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-produce-el-olor-a-huevo-podrido",
+      "heading": "Por qué se produce el olor a huevo podrido en el fondo.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario equilibrado, la descomposición de hojas secas y restos vegetales corre a cargo de bacterias aerobias, hongos saprófitos y colémbolos que consumen oxígeno y liberan dióxido de carbono inodoro. El problema empieza cuando el riego acumulado supera la capacidad de evaporación del recipiente y el agua rebasa la capa de grava o arlita del falso drenaje.",
+        "Al quedar sumergida la base del sustrato, el agua bloquea los poros de aire. Sin oxígeno disuelto, las bacterias reductoras de sulfato toman el relevo metabólico y generan sulfuro de hidrógeno, el gas responsable del característico hedor a alcantarilla o huevo podrido. En paralelo, las raíces de especies sensibles como Fittonia albivenis o Peperomia caperata comienzan a asfixiarse, liberando más materia orgánica en putrefacción y acelerando el colapso del microclima."
+      ],
+      "bullets": [
+        "Nivel de agua superior a la mitad de la capa de drenaje durante más de una semana.",
+        "Ausencia de malla geotextil o mosquitera que separa la tierra de la grava inferior.",
+        "Uso de tierra universal de jardín con exceso de turba fina o compost sin madurar.",
+        "Ubicación en zonas frías donde la condensación se acumula sin evaporarse de día."
+      ]
+    },
+    {
+      "id": "protocolo-extraccion-con-jeringa-y-sonda",
+      "heading": "Protocolo de extracción con jeringa y sonda sin desmontar el paisaje.",
+      "level": 2,
+      "paragraphs": [
+        "Si el vidrio todavía conserva parte de la estructura vegetal sana, vaciar todo el frasco suele provocar más daños que beneficios. La técnica más limpia consiste en acoplar un tubo flexible de silicona de 4 o 6 milímetros a una jeringa veterinaria o de alimentación de 60 ml.",
+        "Introduce el extremo de la sonda pegado a una esquina del cristal, atravesando con suavidad el sustrato hasta tocar el fondo de vidrio entre la grava o las bolas de arcilla expandida. Aspira despacio para evitar que la succión arrastre partículas de tierra hacia el tubo. Repite la operación en dos puntos opuestos del recipiente hasta que solo quede una película mínima de humedad en la base."
+      ],
+      "callout": {
+        "label": "Regla de seguridad hídrica",
+        "text": "Nunca dejes agua libre visible por encima de los primeros 5 milímetros del fondo en un terrario cerrado; el falso drenaje funciona como cámara de aire y reserva, no como depósito inundado."
+      }
+    },
+    {
+      "id": "aireacion-y-limpieza-de-raices-afectadas",
+      "heading": "Aireación controlada y limpieza de raíces afectadas.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez drenado el exceso líquido, retira por completo la tapa o el tapón de corcho y traslada el terrario a una habitación luminosa sin sol directo y con corriente suave. Durante las primeras 24 a 48 horas, la evaporación eliminará el exceso de humedad atrapada en los microporos del sustrato y devolverá oxígeno al entorno radicular.",
+        "Aprovecha esa apertura para inspeccionar la base de los tallos con unas pinzas largas de acero inoxidable. Cualquier hoja amarillenta, musgo ennegrecido o raíz blanda con textura viscosa debe extraerse de inmediato; dejar tejido necrosado dentro del vidrio reactivará el mal olor en cuanto vuelvas a cerrar el ecosistema."
+      ]
+    },
+    {
+      "id": "cuando-es-obligatorio-rehacer-el-terrario",
+      "heading": "Cuándo conviene rescatar y cuándo es obligatorio rehacer.",
+      "level": 2,
+      "paragraphs": [
+        "El rescate in situ funciona cuando el mal olor se detecta en los primeros cuatro o cinco días y las plantas aún mantienen turgencia en los tallos principales. Si al presionar el sustrato notas que tiene textura de barro compacto y el agua extraída sale completamente negra y espesa, la estructura porosa del medio ya se ha perdido.",
+        "En ese escenario, lo más sensato es sacar las plantas recuperables, lavar sus raíces con agua tibia reposada, desechar todo el sustrato viejo y lavar el frasco con agua y una gota de vinagre blanco antes de montar capas nuevas. Reconstruir con grava limpia, malla separadora y una mezcla aireada con corteza de pino y perlita evitará que el problema vuelva a repetirse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El carbón activado elimina por sí solo el olor a pantano sin abrir el terrario?",
+      "answer": "No. El carbón activado adsorbe moléculas olorosas y toxinas disueltas, pero no puede secar el exceso de agua ni aportar oxígeno a un sustrato inundado. Si no aspiras el agua estancada y ventilas el recipiente, las bacterias anaerobias seguirán multiplicándose y el olor reaparecerá en pocos días."
+    },
+    {
+      "question": "¿Cuántos días debo dejar abierto el frasco tras aspirar el agua del fondo?",
+      "answer": "Lo habitual es mantenerlo destapado entre 24 y 48 horas en un lugar bien ventilado sin sol directo. El punto exacto para volver a cerrarlo llega cuando las paredes de vidrio dejan de empañarse por completo y la capa superficial de musgo se siente fresca pero no empapada."
+    },
+    {
+      "question": "¿Puedo añadir colémbolos durante el rescate para acelerar la limpieza?",
+      "answer": "Conviene esperar a que desaparezca el olor a huevo podrido y el sustrato recupere aireación. En un entorno con exceso de sulfuro de hidrógeno y falta de oxígeno, los colémbolos mueren rápido; introdúcelos solo cuando el terrario lleve tres o cuatro días estable y sin condensación excesiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "info-048",
+  "slug": "taninos-maderas-sustratos-terrario-agua-amarilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Taninos en el Fondo del Terrario: Por Qué el Agua se Tiñe de Ámbar",
+  "metaDescription": "Explicación del teñido natural por corteza y maderas, por qué suele ser inofensivo y cómo hervir raíces para reducirlo.",
+  "primaryKeyword": "agua amarilla taninos fondo terrario",
+  "secondaryKeywords": [
+    "agua amarilla taninos fondo terrario guia",
+    "agua amarilla taninos fondo terrario consejos",
+    "agua amarilla taninos fondo terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Raíz Spider Wood Azalea Natural",
+    "Carbón Activado Hortícola para Terrarios"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Paludario",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua amarilla o ámbar en la capa de drenaje de un terrario se debe casi siempre a la liberación natural de **taninos y ácidos húmicos** procedentes de raíces decorativas, corteza de pino, turba o fibra de coco sin lavar. Aunque su aspecto recuerda a un té cargado, este fenómeno es completamente inofensivo para musgos, helechos y plantas tropicales. Solo requiere atención si el nivel del agua sube hasta tocar el sustrato o si aparece olor agrio por falta de oxígeno.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido del agua coloreada en la capa de drenaje del terrario.",
+    "headers": [
+      "Aspecto del Agua en el Fondo",
+      "Causa Principal",
+      "¿Es Peligroso?",
+      "Acción Recomendada"
+    ],
+    "rows": [
+      [
+        "Amarillo claro o ámbar transparente, sin olor",
+        "Taninos de madera, corteza o fibra de coco",
+        "No (inofensivo y ligeramente ácido)",
+        "Ninguna; se estabiliza o atenúa con el tiempo"
+      ],
+      [
+        "Marrón turbio con partículas en suspensión",
+        "Falta de malla geotextil o sustrato lavado",
+        "Riesgo moderado de compactación",
+        "Reducir riegos y vigilar que no sature el sustrato"
+      ],
+      [
+        "Grisácea o lechosa con olor a huevo podrido",
+        "Estancamiento anaeróbico y pudrición",
+        "Sí (pudrición radicular inminente)",
+        "Sifonar el exceso de agua y ventilar 48 horas"
+      ],
+      [
+        "Verdosa adherida al vidrio inferior",
+        "Exceso de luz directa + nutrientes",
+        "Estético (compite poco con las plantas)",
+        "Alejar de la ventana directa y limpiar bordes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carbón Activado Hortícola de Cáscara de Coco para Terrarios",
+      "badge": "Filtro Químico Esencial",
+      "bestFor": "Adsorber exceso de taninos, compuestos orgánicos y evitar malos olores en frascos cerrados",
+      "dimensionsSpec": "Bolsa de 1 L / 2 kg · Gránulo de 2–5 mm",
+      "materialSpec": "Carbón vegetal activado libre de aditivos químicos",
+      "ecosystemSpec": "Cerrado tropical / Drenaje",
+      "lightOrMoistureSpec": "Uso en capa intermedia sobre malla geotextil",
+      "priceRange": "10 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Alta porosidad microporosa para retener impurezas disueltas",
+        "Gránulo lavado que no enturbia en exceso si se aclara antes",
+        "Estabiliza la química del agua de percolación en terrarios cerrados",
+        "Apto para múltiples montajes pequeños o un frasco grande"
+      ],
+      "pros": [
+        "Reduce olores orgánicos y parte de la coloración amarillenta",
+        "No altera el pH de forma agresiva como otros materiales",
+        "Fácil de dosificar en capas finas de 0.5 a 1 cm"
+      ],
+      "cons": [
+        "Su capacidad de adsorción se satura con los meses",
+        "Conviene enjuagar el polvo negro antes de verterlo al cristal"
+      ],
+      "analysis": "Colocar una capa fina de **carbón activado hortícola** justo encima de la malla separadora actúa como un filtro pasivo para el agua que atraviesa el sustrato camino del drenaje. Aunque no bloqueará el 100 % de los taninos si usas una raíz grande sin hervir, sí retiene compuestos orgánicos disueltos y frena el desarrollo de olores fermentados. En terrarios cerrados de larga duración, es una de las barreras preventivas más económicas y fiables.",
+      "queryES": "carbon activado horticultura terrarios",
+      "queryUS": "horticultural activated charcoal terrarium"
+    },
+    {
+      "name": "Raíz Spider Wood (Azalea) Natural para Terrarios",
+      "badge": "Hardscape con Pocos Taninos",
+      "bestFor": "Crear estructuras ramificadas en terrarios húmedos tras un breve hervido",
+      "dimensionsSpec": "Piezas variadas de 15 a 30 cm",
+      "materialSpec": "Madera natural de raíz de azalea curada",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "Alta humedad relativa",
+      "priceRange": "12 € – 22 € / $14 – $25",
+      "keySpecs": [
+        "Ramificaciones finas muy estéticas para guiar musgo y *Ficus pumila*",
+        "Libera menos taninos que las maderas de mopani o manglar",
+        "Textura porosa ideal para sujetar helechos epífitos",
+        "Fácil de cortar y adaptar a frascos de boca ancha"
+      ],
+      "pros": [
+        "Tiñe el agua mucho menos que las maderas oscuras densas",
+        "Peso ligero que facilita apoyarla sobre sustrato sin hundirse",
+        "Aspecto natural muy detallado incluso en terrarios pequeños"
+      ],
+      "cons": [
+        "Suele desarrollar biofilm blanco inocuo los primeros 15 días",
+        "Requiere hervido previo para minimizar el teñido inicial"
+      ],
+      "analysis": "Si quieres incorporar madera al diseño sin que el fondo de arlita parezca café oscuro al tercer día, la **Spider Wood (raíz de azalea)** es una de las opciones más limpias. Frente a maderas tropicales muy ricas en resina o corteza gruesa, su coloración residual es suave y desaparece casi por completo si la hierves durante veinte minutos antes de montarla en el terrario.",
+      "queryES": "raiz spider wood terrario",
+      "queryUS": "spider wood driftwood terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-los-taninos-y-de-donde-salen",
+      "heading": "Qué son los taninos y por qué tiñen el drenaje de color ámbar.",
+      "level": 2,
+      "paragraphs": [
+        "Los taninos son polifenoles naturales que las plantas y árboles producen en su corteza, hojas y madera como defensa frente a bacterias e insectos. Cuando montas un terrario húmedo, el agua de riego o de condensación atraviesa el sustrato y entra en contacto con trozos de corteza de pino, fibra de coco, hojarasca o raíces decorativas. Al disolverse lentamente, esos compuestos tiñen el agua acumulada entre la grava volcánica de un tono amarillo pálido o ámbar.",
+        "Este proceso es exactamente el mismo que ocurre en los suelos de selvas tropicales y bosques húmedos. Lejos de ser un fallo químico, indica que estás trabajando con materiales orgánicos auténticos. De hecho, las plantas acidófilas habituales en terrarios —como los helechos, los musgos y las *Fittonia*— toleran muy bien la ligera acidez que aportan los taninos."
+      ],
+      "bullets": [
+        "Raíces de mopani, manglar o vid sin curar: principales emisoras de color intenso.",
+        "Turba rubia y fibra de coco sin lavar: aportan tono amarillento en los primeros riegos.",
+        "Hojarasca seca y corteza de pino: liberan ácidos húmicos suaves de forma progresiva."
+      ]
+    },
+    {
+      "id": "cuando-es-inofensivo-y-cuando-preocuparse",
+      "heading": "Cómo distinguir los taninos inofensivos de un problema de pudrición.",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no alarmarse sin motivo está en observar la transparencia del agua y su nivel dentro de la capa de drenaje. Si el agua del fondo es cristalina aunque tenga color de té claro, y su altura ocupa menos de un tercio de la arlita o grava volcánica, no existe ningún peligro para tus plantas.",
+        "En cambio, debes actuar si el agua se vuelve turbia, blanquecina o alcanza la malla geotextil tocando el sustrato de forma permanente. Cuando la tierra permanece encharcada, el oxígeno desaparece y los microorganismos anaeróbicos empiezan a fermentar la materia orgánica. En ese caso el olor se vuelve agrio o sulfuroso al abrir la tapa."
+      ],
+      "callout": {
+        "label": "Regla visual",
+        "text": "Ámbar limpio y sin olor = taninos naturales. Agua turbia, nivel alto tocando el sustrato u olor agrio = exceso de riego que debes drenar con una jeringa o tubo fino."
+      }
+    },
+    {
+      "id": "como-hervir-y-curar-maderas-antes-del-montaje",
+      "heading": "Cómo hervir raíces y cortezas para reducir el teñido antes de plantar.",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres mantener el depósito inferior lo más transparente posible desde el primer día, la prevención antes de montar el terrario es mucho más sencilla que intentar aclarar el agua después. Cualquier raíz o rama decorativa debe someterse a un curado térmico rápido.",
+        "Sumerge la madera en una olla grande con agua limpia y llévala a ebullición durante 20 a 30 minutos. Verás cómo el agua de la olla se oscurece rápidamente al extraer la mayor parte de los taninos superficiales. Si la pieza es muy densa o gruesa, cambia el agua y repite el hervido una segunda vez, dejándola secar después antes de introducirla en el cristal."
+      ],
+      "bullets": [
+        "Cepilla previamente la corteza suelta y el polvo bajo el grifo.",
+        "Hierve de 20 a 30 minutos en agua limpia (nunca uses jabón ni lejía).",
+        "Para piezas grandes que no caben en la olla, déjalas en remojo con agua caliente 48 horas cambiando el agua cada 12 horas."
+      ]
+    },
+    {
+      "id": "soluciones-si-el-terrario-ya-esta-montado",
+      "heading": "Qué hacer si el terrario ya está cerrado y el fondo se ve amarillo.",
+      "level": 2,
+      "paragraphs": [
+        "Si ya terminaste el montaje y notas el agua amarilla entre la grava del fondo, lo más recomendable es no desmontar nada. Con el paso de las semanas, el carbón activado del sustrato adsorberá parte del pigmento y las maderas dejarán de soltar tanto color.",
+        "Solo en caso de que el nivel del agua sea demasiado alto, introduce una jeringa conectada a un tubito de silicona fino por una esquina del vidrio hasta llegar al drenaje y extrae el exceso de líquido. Reponer ese volumen con un poco de agua destilada fresca diluye ligeramente la coloración si te molesta a nivel estético, aunque en un terrario equilibrado apenas debería quedar agua libre visible en el fondo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo prevenir el exceso de coloración en tu próximo montaje.",
+    "paragraphs": [
+      "Elige sustratos específicos de fibra de coco lavada y evita añadir maderas muy oscuras sin hervir si usas recipientes de vidrio extraclaro donde el drenaje queda muy expuesto a la vista. Una capa de 1 centímetro de carbón activado hortícola sobre la malla geotextil ayuda a mantener el agua de percolación limpia y sin olores.",
+      "Controla también el volumen del primer riego: humedece el sustrato hasta que esté esponjoso al tacto, sin convertir la capa inferior de grava en un estanque. Con menos agua libre en el fondo, la extracción de taninos de la madera es mucho más lenta y apenas perceptible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El agua amarilla por taninos quema las raíces o mata el musgo?",
+      "answer": "No. Los taninos son compuestos orgánicos naturales presentes en cualquier suelo forestal y no resultan tóxicos para musgos, helechos, fittonias ni microfauna del sustrato. Solo dañan las raíces si el agua se estanca en exceso y sube hasta encharcar la tierra."
+    },
+    {
+      "question": "¿El carbón activado elimina por completo el color ámbar del fondo?",
+      "answer": "Lo reduce de forma notable cuando la cantidad de taninos es moderada, como la que suelta la corteza o la fibra de coco. Sin embargo, si introduces un tronco grande de madera densa sin hervir, el carbón se saturará pronto y el agua seguirá tiñéndose durante meses."
+    },
+    {
+      "question": "¿Es normal que salga pelusa blanca en la madera después de hervirla?",
+      "answer": "Sí, es un biofilm inocuo formado por bacterias y hongos que consumen los azúcares residuales de la superficie de la madera húmeda. Suele desaparecer solo en dos o tres semanas o mucho antes si hay colémbolos en el sustrato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

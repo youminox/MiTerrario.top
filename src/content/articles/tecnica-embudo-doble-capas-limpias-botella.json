@@ -1,0 +1,171 @@
+{
+  "id": "info-087",
+  "slug": "tecnica-embudo-doble-capas-limpias-botella",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Técnica del Embudo Largo para Capas Limpias en Botellas Estrechas",
+  "metaDescription": "Cómo dirigir grava, carbón y sustrato exactamente al centro del fondo evitando halos de polvo pegados al cuello.",
+  "primaryKeyword": "meter sustrato botella cuello estrecho",
+  "secondaryKeywords": [
+    "meter sustrato botella cuello estrecho guia",
+    "meter sustrato botella cuello estrecho consejos",
+    "meter sustrato botella cuello estrecho terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Embudo Largo Plegable Boca Ancha",
+    "Kit Herramientas Terrario Botella Telescópico"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical en Botella / Damajuana",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica del embudo largo consiste en introducir un tubo rígido o cono enrollado de cartulina/acetato hasta 3 centímetros por encima del fondo antes de verter grava, carbón o sustrato. Al dirigir los materiales por el interior del tubo y levantar este despacio en espiral, las capas se depositan limpias en el centro sin tocar jamás las paredes curvas ni dejar polvo adherido al cuello de la botella.",
+  "comparisonTable": {
+    "caption": "Opciones de embudo según el diámetro de boca y la altura de la botella.",
+    "headers": [
+      "Tipo de embudo",
+      "Diámetro boca compatible",
+      "Material recomendado",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Cono enrollado de acetato / PVC",
+        "2.5 – 6 cm (botellas y garrafas)",
+        "Lámina flexible lavable",
+        "Se ajusta al milímetro a cualquier altura"
+      ],
+      [
+        "Embudo rígido + tubo prolongador",
+        "3.5 – 8 cm (damajuanas)",
+        "Polipropileno + tubo 25 mm",
+        "Flujo muy rápido para grava y pómez"
+      ],
+      [
+        "Cartulina gruesa o papel kraft",
+        "2 – 5 cm (proyectos puntuales)",
+        "Papel 250 g/m²",
+        "Coste cero y desechable tras el uso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Herramientas Largas para Terrarios en Botella (Pinzas + Pala + Embudo)",
+      "badge": "Práctico para Botellas",
+      "bestFor": "Montaje limpio en damajuanas y botellas de cuello estrecho de 30 a 45 cm",
+      "dimensionsSpec": "Herramientas 27–38 cm · Acero inoxidable",
+      "materialSpec": "Acero inoxidable + embudo plástico flexible",
+      "ecosystemSpec": "Cerrado en botella estrecha",
+      "lightOrMoistureSpec": "Anticorrosivo · Fácil limpieza",
+      "priceRange": "14 € – 22 € / $15 – $24",
+      "keySpecs": [
+        "Pinzas largas de 27 a 38 cm para introducir esquejes sin rozar el cuello",
+        "Pala o cuchara estrecha para nivelar capas y excavar hoyos",
+        "Compactador plano para asentar la base de musgo",
+        "Evita el contacto directo de las manos con el vidrio húmedo"
+      ],
+      "pros": [
+        "Imprescindible cuando no cabe la mano por la boca del recipiente",
+        "Acero inoxidable que no se oxida al trabajar con sustrato húmedo",
+        "Permite corregir la posición de piedras pequeñas con precisión"
+      ],
+      "cons": [
+        "En garrafas de más de 40 cm de alto conviene añadir un tubo de extensión",
+        "Las pinzas rectas requieren algo de práctica al principio"
+      ],
+      "analysis": "Trabajar dentro de una botella o damajuana con boca de 3 a 5 centímetros es casi imposible con herramientas convencionales de jardinería. Un set de herramientas largas de acero inoxidable combinado con un embudo prolongado resuelve todo el proceso desde el llenado inicial hasta la plantación. La clave está en usar el embudo para depositar los áridos y el sustrato sin manchar las paredes, y luego emplear la pala estrecha y las pinzas largas para esculpir el relieve y sujetar cada raíz hasta su hoyo definitivo.",
+      "queryES": "kit herramientas terrario botella largas",
+      "queryUS": "long terrarium tools kit bottle neck"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-ensucia-el-cristal-al-verter-desde-arriba",
+      "heading": "Por qué verter desde la boca arruina la transparencia del vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando echas grava, carbón activo o tierra directamente por el cuello de una botella, las partículas caen desde 30 o 40 centímetros de altura, rebotan contra las piedras del fondo y generan una nube de polvo fino. Parte de ese polvo negro de carbón o marrón de turba se queda pegado por electricidad estática o humedad residual a las paredes curvas superiores.",
+        "Una vez que el vidrio interior está manchado de barro fino, limpiarlo a través de una boca de 4 centímetros es tedioso y casi siempre termina arrastrando agua sucia hacia las capas inferiores. La técnica del embudo largo elimina el rebote y la nube de polvo desde la primera capa."
+      ]
+    },
+    {
+      "id": "como-fabricar-y-usar-el-embudo-largo-paso-a-paso",
+      "heading": "Cómo aplicar la técnica del embudo largo en cuatro pasos.",
+      "level": 2,
+      "paragraphs": [
+        "Recorta una lámina rectangular de acetato transparente, radiografía limpia o cartulina satinada de unos 45 cm de largo y enróllala en forma de cono alargado cuyo extremo inferior tenga unos 2 centímetros de diámetro. Introduce el cono por el cuello de la botella hasta que la punta quede apenas 3 centímetros por encima del fondo.",
+        "Vierte primero la grava o arlita lavada poco a poco mientras mueves la punta del embudo en círculos suaves para repartir la capa de drenaje de forma homogénea. Sube el embudo unos centímetros a medida que crece la altura de las capas para añadir la malla o musgo sphagnum picado, el carbón activo y finalmente el sustrato aireado."
+      ],
+      "bullets": [
+        "Paso 1: Seca completamente el interior de la botella antes de empezar; el polvo no se pega al vidrio seco.",
+        "Paso 2: Lava y seca la grava y la piedra pómez previamente para eliminar el polvo mineral.",
+        "Paso 3: Mantén el sustrato ligeramente húmedo (sin gotear) para que no levante nube ni atasque el tubo.",
+        "Paso 4: Retira el embudo en vertical sin inclinarlo para que no caigan restos al cruzar el cuello."
+      ]
+    },
+    {
+      "id": "truco-del-embudo-doble-para-capas-perfectas",
+      "heading": "Variante del embudo doble para bordes visibles impecables.",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas un acabado de exposición donde las franjas de grava clara, carbón negro y sustrato oscuro se vean nítidas contra el cristal exterior, utiliza el método del embudo doble o concéntrico. Consiste en colocar primero un cilindro ancho de cartulina pegado por dentro de la boca como protector del cuello, y pasar por su interior el tubo estrecho que guía el material hasta el fondo.",
+        "De esta forma, incluso si se te escapa una cucharada de sustrato al llenar la parte superior del embudo, el protector exterior recoge los granos perdidos y evita que resbalen por la pared curva de la botella."
+      ],
+      "callout": {
+        "label": "Limpieza exprés si algo se mancha",
+        "text": "Ata un trozo pequeño de esponja o microfibra seca en la punta de una varilla de bambú o alambre forrado para limpiar cualquier mota de tierra en las paredes antes de pulverizar agua."
+      }
+    },
+    {
+      "id": "errores-frecuentes-con-el-sustrato-humedo",
+      "heading": "Qué hacer si el sustrato se atasca dentro del embudo.",
+      "level": 2,
+      "paragraphs": [
+        "El atasco ocurre casi siempre por dos motivos: el sustrato está demasiado mojado y forma grumos pegajosos, o el extremo inferior del embudo es demasiado estrecho para el calibre de la corteza de pino y la piedra pómez. Asegúrate de que el diámetro de salida tenga al menos 22 a 25 milímetros.",
+        "Si un tapón de tierra frena la caída, no golpees la botella ni sacudas el cono contra el cuello de cristal. Introduce una varilla fina de madera o el mango de una cuchara larga por dentro del embudo para deshacer el puente de sustrato con suavidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramientas necesitas realmente para botellas estrechas.",
+    "paragraphs": [
+      "No necesitas gastar mucho para conseguir capas limpias en damajuanas: una lámina de acetato tamaño A3 enrollada con cinta adhesiva funciona mejor que la mayoría de embudos de cocina rígidos porque llega hasta el fondo exacto de cualquier recipiente.",
+      "Donde sí merece la pena invertir es en unas pinzas largas de acero inoxidable de 27 a 38 cm y una pala estrecha de terrario, ya que permiten nivelar el sustrato y plantar cada esqueje con precisión sin dañar los tallos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un embudo de cocina normal para llenar una damajuana?",
+      "answer": "Un embudo de cocina estándar solo protege el cuello, pero el sustrato sigue cayendo libremente desde lo alto y rebota contra el fondo manchando las paredes. Para evitarlo, acopla un trozo de manguera o tubo de cartulina al pitorro del embudo hasta llegar cerca de la base."
+    },
+    {
+      "question": "¿Cómo meto la malla separadora de geotextil por un cuello de 3 cm?",
+      "answer": "Enrolla el círculo de malla como un cigarrillo fino, introdúcelo con las pinzas largas hasta el fondo y ve desenrollándolo poco a poco sobre la grava. Como alternativa más rápida en botellas muy estrechas, puedes usar una capa fina de musgo sphagnum hidratado bien extendida."
+    },
+    {
+      "question": "¿Cuándo debo humedecer el sustrato al montar una botella?",
+      "answer": "Humedece ligeramente la mezcla en un bol aparte antes de pasarla por el embudo (textura de esponja escurrida, sin soltar gotas) y realiza el ajuste final de agua con un pulverizador de chorro largo cuando todas las plantas ya estén colocadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

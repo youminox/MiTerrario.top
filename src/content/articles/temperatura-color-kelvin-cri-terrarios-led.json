@@ -1,0 +1,208 @@
+{
+  "id": "info-053",
+  "slug": "temperatura-color-kelvin-cri-terrarios-led",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Temperatura Kelvin (3000K vs 4000K vs 6500K) y CRI en Terrarios",
+  "metaDescription": "Qué espectro blanco natural impulsa la fotosíntesis y realza los verdes del musgo manteniendo una estética cálida en tu salón.",
+  "primaryKeyword": "kelvin cri luz led terrario plantas",
+  "secondaryKeywords": [
+    "kelvin cri luz led terrario plantas guia",
+    "kelvin cri luz led terrario plantas consejos",
+    "kelvin cri luz led terrario plantas terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ONF Flat Nano Plus LED Acuario y Terrario",
+    "Sansi Bombilla LED Cultivo E27 10W 4000K"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Wabi-Kusa)",
+    "humidityRange": "40% – 90% HR",
+    "lightRequirement": "LED 4000K – 6500K · CRI ≥ 85",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un terrario decorativo en el salón, la temperatura de color óptima se sitúa entre 4000K y 6500K combinada con un índice de reproducción cromática (CRI) igual o superior a 85 (ideal >90). Mientras 6500K ofrece una luz diurna nítida que fomenta el crecimiento compacto del musgo, los tonos de 4000K–5000K logran un blanco natural equilibrado que impulsa la fotosíntesis sin teñir la habitación de azul frío ni de rosa artificial.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica de temperaturas de color Kelvin y su efecto visual y botánico en terrarios de interior.",
+    "headers": [
+      "Temperatura (K)",
+      "Tono visual percibido",
+      "Crecimiento vegetal",
+      "Estética en salón / oficina",
+      "Veredicto para terrarios"
+    ],
+    "rows": [
+      [
+        "2700K – 3000K",
+        "Blanco cálido amarillento",
+        "Tendencia a tallos más largos (poco azul)",
+        "Muy acogedor, apaga los verdes",
+        "Solo como luz ambiental de apoyo"
+      ],
+      [
+        "4000K – 4500K",
+        "Blanco neutro natural",
+        "Equilibrado y compacto",
+        "Elegante, integra bien con decoración",
+        "Excelente para salas de estar"
+      ],
+      [
+        "5500K – 6500K",
+        "Blanco frío luz de día",
+        "Óptimo para musgos y follaje denso",
+        "Muy nítido, resalta verdes y rocas",
+        "Estándar botánico recomendado"
+      ],
+      [
+        "> 8000K / Rosa-morado",
+        "Azulado clínico o magenta",
+        "Alto rendimiento fotosintético",
+        "Desagradable en espacios habitados",
+        "Evitar en terrarios decorativos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ONF Flat Nano Plus Lámpara LED de Espectro Completo",
+      "badge": "Fidelidad Cromática Pro",
+      "bestFor": "Terrarios abiertos, Wabi-Kusa o urnas de diseño donde el color real de musgos y piedras importa",
+      "dimensionsSpec": "Brazo aluminio · cabezal ultrafino 15W",
+      "materialSpec": "Aleación de aluminio anodizado + LEDs ColorFull",
+      "ecosystemSpec": "Cerrado tropical y Wabi-Kusa",
+      "lightOrMoistureSpec": "7000K calibrado + alto CRI · App Bluetooth",
+      "priceRange": "115 € – 145 € / $125 – $155",
+      "keySpecs": [
+        "Tecnología de espectro completo orientada a colores vivos",
+        "Regulador táctil y programación vía smartphone",
+        "Cabezal giratorio de aluminio con excelente disipación",
+        "Iluminación uniforme sin sombras duras"
+      ],
+      "pros": [
+        "Realza los verdes del musgo y los tonos rojos sin efecto artificial",
+        "Acabado minimalista de gama alta para cualquier escritorio",
+        "Dimmer integrado muy preciso para evitar algas"
+      ],
+      "cons": [
+        "Precio elevado para principiantes con un solo tarro",
+        "Pensada para fijarse al borde de urnas abiertas o con soporte específico"
+      ],
+      "analysis": "La ONF Flat Nano Plus demuestra por qué los Kelvin por sí solos no cuentan toda la historia: aunque declara una temperatura cercana a los 7000K sobre papel, su matriz de diodos de espectro completo con altísimo CRI evita ese aspecto verdoso o azulado plano típico de las tiras LED baratas. Al encenderla sobre un paisaje de piedra dragón y musgo Leucobryum, los detalles de las texturas y las venas rojas de las Fittonias destacan con una naturalidad sorprendente, y su regulación por aplicación permite bajar la potencia si se usa sobre un tarro cerrado.",
+      "queryES": "ONF Flat Nano Plus LED",
+      "queryUS": "ONF Flat Nano Plus LED light"
+    },
+    {
+      "name": "Sansi Bombilla LED de Cultivo E27 10W 4000K CRI 95",
+      "badge": "Mejor Calidad-Precio E27",
+      "bestFor": "Convertir cualquier flexo o lámpara de pie bonita en un foco botánico de alto CRI",
+      "dimensionsSpec": "Casquillo estándar E27 · 10W",
+      "materialSpec": "Cuerpo cerámico disipador + óptica secundaria",
+      "ecosystemSpec": "Universal (cerrado y abierto)",
+      "lightOrMoistureSpec": "4000K blanco natural · CRI >95",
+      "priceRange": "14 € – 19 € / $15 – $21",
+      "keySpecs": [
+        "Índice CRI cercano a 95 (fidelidad de color casi solar)",
+        "Tono 4000K blanco natural agradable en el salón",
+        "Disipador cerámico patentado sin ventilador",
+        "Ángulo de haz concentrado hacia el terrario"
+      ],
+      "pros": [
+        "Precio muy contenido con rendimiento fotosintético real",
+        "Encaja en lámparas decorativas estándar E27",
+        "No tiñe la habitación de luz morada ni azul frío"
+      ],
+      "cons": [
+        "Estética industrial de la bombilla si queda a la vista sin pantalla",
+        "Requiere un flexo que soporte su peso ligeramente superior"
+      ],
+      "analysis": "Si no quieres luz azulada de laboratorio en tu salón pero tampoco quieres sacrificar el crecimiento de tus plantas, esta bombilla de Sansi de 10 W es una solución muy inteligente. Su espectro continuo en 4000K con un CRI superior a 95 combina la calidez visual de una lámpara doméstica con los picos rojos y azules necesarios para una fotosíntesis eficiente, todo ello en un casquillo estándar E27.",
+      "queryES": "Sansi bombilla LED cultivo 10W 4000K",
+      "queryUS": "SANSI 10W LED grow light bulb 4000K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-kelvin-en-plantas",
+      "heading": "Qué miden los grados Kelvin y cómo afectan al porte de las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "La escala Kelvin (K) describe la apariencia de color de una fuente de luz blanca, desde tonos cálidos anaranjados (2700K) hasta blancos azulados muy fríos (8000K o más). Aunque las plantas no 'ven' los Kelvin como nosotros, la proporción de longitud de onda azul frente a roja dentro de cada temperatura sí altera su crecimiento.",
+        "Las luces cálidas de 2700K–3000K contienen poca fracción azul y mucha roja; bajo ellas, las plantas tienden a estirar ligeramente sus tallos. Las luces de 5000K a 6500K aportan mayor proporción de luz azul, lo que mantiene los entrenudos cortos, el follaje compacto y el musgo bien pegado al sustrato."
+      ]
+    },
+    {
+      "id": "importancia-oculta-del-cri",
+      "heading": "Por qué el CRI (Índice de Reproducción Cromática) importa tanto como los Kelvin.",
+      "level": 2,
+      "paragraphs": [
+        "Dos lámparas LED pueden marcar exactamente 6500K en la caja y mostrar tu terrario de forma completamente distinta. La diferencia está en el CRI (Color Rendering Index), una escala del 0 al 100 que mide con qué fidelidad una luz revela los colores reales en comparación con la luz solar.",
+        "Un LED económico de taller con CRI 70 tiene huecos en su espectro (especialmente en los tonos rojos) y hace que un terrario exuberante parezca apagado, grisáceo o artificial. Un LED con CRI 85–95 reproduce tanto los matices esmeralda del musgo como los reflejos cobrizos de las cortezas y las venas rosadas de las hojas."
+      ],
+      "callout": {
+        "label": "Regla de compra",
+        "text": "Si un fabricante no indica el CRI en las especificaciones técnicas de una lámpara barata, suele rondar entre 70 y 75. Prioriza modelos que certifiquen CRI ≥ 85 o espectro completo (Full Spectrum)."
+      }
+    },
+    {
+      "id": "por-que-evitar-luces-moradas",
+      "heading": "El problema de las luces 'blurple' (rosa/morado) en terrarios de salón.",
+      "level": 2,
+      "paragraphs": [
+        "Hace años se popularizaron los focos LED morados que solo combinaban diodos rojos y azules bajo la idea de que las plantas rechazan la luz verde. Hoy sabemos que las hojas sí aprovechan los fotones verdes en capas internas del tejido y que vivir junto a una urna iluminada en magenta resulta agotador para la vista.",
+        "Además, la luz morada oculta síntomas tempranos de plagas, amarilleamiento por exceso de riego o moho blanco, impidiéndote reaccionar a tiempo. En terrarios decorativos domésticos, los diodos blancos de espectro completo superan en estética y diagnóstico a cualquier foco morado."
+      ]
+    },
+    {
+      "id": "como-elegir-kelvin-segun-plantas-y-cristal",
+      "heading": "Qué temperatura elegir según el tipo de plantas y el vidrio del recipiente.",
+      "level": 2,
+      "paragraphs": [
+        "El propio grosor y tinte del vidrio influyen en el resultado final: muchos tarros reciclados o económicos tienen un ligero matiz verdoso que enfría la luz, mientras que el vidrio extraclaro de bajo hierro transmite el espectro sin alterarlo. Ajustar los Kelvin al recipiente y a las especies evita resultados apagados:"
+      ],
+      "bullets": [
+        "Terrarios de solo musgo y helechos: 5500K–6500K realza el verde húmedo y mantiene los brotes pegados al sustrato.",
+        "Montajes con Fittonia roja, Begonia rex o Bromelias: 4000K–5000K con CRI >90 equilibra los tonos cálidos de las hojas sin apagar los verdes.",
+        "Recipientes de vidrio grueso verdoso: evita bajar de 4000K para que el conjunto no se vea amarillento o turbio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar Kelvin y estética en tu hogar.",
+    "paragraphs": [
+      "Si el terrario está en un despacho moderno o junto a luz natural, una lámpara de 5500K–6500K se integrará bien. En un salón cálido con lámparas de 2700K–3000K, un foco de 4000K–4500K con alto CRI evita contrastes fríos molestos.",
+      "Tanto en 4000K como en 6500K las plantas tropicales crecen sanas si la intensidad y las horas diarias son correctas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor 4000K o 6500K para que el musgo se mantenga verde?",
+      "answer": "Ambas temperaturas mantienen el musgo sano si tienen buena intensidad. Sin embargo, 6000K–6500K suele realzar un verde más fresco y vivo, mientras que 4000K aporta un tono ligeramente más cálido y dorado que combina mejor con maderas y decoración hogareña."
+    },
+    {
+      "question": "¿Qué pasa si uso una luz de acuario de 8000K o 10000K en un terrario?",
+      "answer": "Funcionará para las plantas, pero la estética suele resultar demasiado clínica y azulada para un terrario terrestre. Además, las lámparas de acuario potente de más de 8000K sin regulador pueden favorecer el crecimiento rápido de algas sobre el vidrio húmedo."
+    },
+    {
+      "question": "¿Cómo puedo saber el CRI de una lámpara que ya tengo en casa?",
+      "answer": "Suele venir impreso en el casquillo o en la caja como 'CRI > 80', 'Ra ≥ 90' o incluido en códigos como '840' (CRI 80, 4000K) o '965' (CRI 90, 6500K)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

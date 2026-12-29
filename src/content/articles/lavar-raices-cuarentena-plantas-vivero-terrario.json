@@ -1,0 +1,197 @@
+{
+  "id": "info-143",
+  "slug": "lavar-raices-cuarentena-plantas-vivero-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Cómo Lavar Raíces, Dividir y Hacer Cuarentena a Plantas de Vivero",
+  "metaDescription": "Elimina turba con fertilizantes, pesticidas y huevos de caracoles antes de introducir una planta comprada en tu urna.",
+  "primaryKeyword": "lavar raices cuarentena plantas terrario",
+  "secondaryKeywords": [
+    "lavar raices cuarentena plantas terrario guia",
+    "lavar raices cuarentena plantas terrario consejos",
+    "lavar raices cuarentena plantas terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss Musgo Sphagnum",
+    "Pinzas Largas Acero Inoxidable Terrario"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Universal",
+    "humidityRange": "75–90% HR durante aclimatación",
+    "lightRequirement": "Luz indirecta suave",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de plantar un ejemplar de vivero en un terrario cerrado, retira toda la turba comercial bajo agua tibia a raíz desnuda, divide los esquejes en matas pequeñas, sumerge la planta 10 minutos en una solución suave o enjuague de agua limpia para eliminar huevos de caracoles y pesticidas, y mantenla en cuarentena dentro de una caja o bolsa transparente húmeda de 7 a 14 días para detectar plagas ocultas.",
+  "comparisonTable": {
+    "caption": "Protocolo de preparación y riesgo sanitario según el origen de la planta.",
+    "headers": [
+      "Origen de la planta",
+      "Riesgo principal en vivero",
+      "Lavado de raíces",
+      "Cuarentena recomendada"
+    ],
+    "rows": [
+      [
+        "Vivero / Centro de jardinería",
+        "Bolitas de abono, mosca del sustrato y pesticidas",
+        "Obligatorio al 100% (raíz desnuda)",
+        "10 – 14 días en caja hermética con sphagnum"
+      ],
+      [
+        "Tienda de acuarofilia (in vitro / copa)",
+        "Gel nutritivo agar-agar que genera moho",
+        "Enjuague minucioso de gel con agua tibia",
+        "No requiere (estéril), plantar directo"
+      ],
+      [
+        "Supermercado / Floristería",
+        "Fungicidas foliares, cochinilla y araña roja",
+        "Lavado completo de hojas y raíces",
+        "14 días observando envés de hojas"
+      ],
+      [
+        "Esqueje de colección propia",
+        "Bajo, salvo hongos o colembolos previos",
+        "Sacudido suave o enjuague ligero",
+        "3 – 5 días de enraizamiento en musgo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum de Nueva Zelanda (150 g)",
+      "badge": "Cama de Cuarentena Ideal",
+      "bestFor": "Aclimatación, enraizamiento y cuarentena en caja de propagación húmeda",
+      "dimensionsSpec": "Bloque prensado 150 g (rinde ~12 L hidratado)",
+      "materialSpec": "Musgo Sphagnum cristatum secado al aire",
+      "ecosystemSpec": "Cerrado tropical y cajas de propagación",
+      "lightOrMoistureSpec": "Antifúngico natural · Retiene 20 veces su peso",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Fibras largas limpias sin ramas ni tierra",
+        "Propiedades antisépticas naturales contra podredumbre",
+        "pH ácido suave (~4.8)",
+        "Reutilizable como capa intermedia en terrarios"
+      ],
+      "pros": [
+        "Recupera plantas con raíces dañadas tras el lavado",
+        "Permite vigilar si aparecen babosas o larvas sin sustrato oscuro",
+        "Mantiene la humedad estable en cajas de cuarentena"
+      ],
+      "cons": [
+        "Debe escurrirse muy bien antes de apoyar tallos tiernos",
+        "No aporta nutrientes a largo plazo por sí solo"
+      ],
+      "analysis": "Cuando lavas a raíz desnuda una fitonia, un helecho o una pequeña begonia recién comprada en vivero, la planta sufre un estrés temporal de trasplante. Colocarla durante 10 días de cuarentena sobre una cama de musgo sphagnum limpio y escurrido dentro de un táper transparente es la forma más segura de regenerar pelos absorbentes nuevos mientras compruebas que no trae cochinillas, pulgones ni caracoles ocultos.",
+      "queryES": "Besgrow Spagmoss musgo sphagnum Nueva Zelanda",
+      "queryUS": "Besgrow Spagmoss New Zealand sphagnum moss"
+    },
+    {
+      "name": "Pinzas Largas Acero Inoxidable Punta Curva (27 cm)",
+      "badge": "Manipulación Limpia",
+      "bestFor": "Separar esquejes enredados y plantar raíces desnudas en el terrario definitivo",
+      "dimensionsSpec": "27 cm de longitud · Punta fina dentada",
+      "materialSpec": "Acero inoxidable grado quirúrgico",
+      "ecosystemSpec": "Universal para frascos y urnas",
+      "lightOrMoistureSpec": "Fácil desinfección con alcohol entre plantas",
+      "priceRange": "9 € – 14 € / $9 – $14",
+      "keySpecs": [
+        "Punta curva ergonómica para bocas estrechas",
+        "Agarre antideslizante en el tallo",
+        "Esterilizable con alcohol isopropílico",
+        "Evita compactar la tierra con los dedos"
+      ],
+      "pros": [
+        "Permite guiar raíces largas hacia el hueco sin romperlas",
+        "No contamina un terrario sano si se desinfecta tras manipular plantas nuevas",
+        "Imprescindible en frascos de cuello estrecho"
+      ],
+      "cons": [
+        "Si aprietas demasiado puedes pellizcar tallos herbáceos muy blandos",
+        "Conviene secarlas tras cada uso en agua"
+      ],
+      "analysis": "Dividir una maceta comercial de 8 cm en cuatro o cinco plantitas aptas para un nano terrario requiere separar raíces entrelazadas con delicadeza. Unas pinzas largas de punta curva te permiten desenredar fibras en el cubo de agua y luego insertar cada esqueje directamente en el sustrato definitivo sin aplastar el musgo circundante.",
+      "queryES": "pinzas largas curvas acero inoxidable terrario plantas",
+      "queryUS": "long curved stainless steel terrarium tweezers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-plantar-con-tierra-de-vivero",
+      "heading": "Por qué la tierra de vivero arruina un terrario cerrado en semanas.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas que compras en viveros o grandes superficies crecen en macetas rellenas de turba enriquecida con fertilizantes de liberación lenta (esas bolitas amarillas o verdes) y tratadas con fungicidas o insecticidas sistémicos. En una maceta abierta al aire libre eso funciona bien, pero dentro de un tarro hermético sin drenaje inferior se convierte en una bomba química.",
+        "Al acumularse las sales del abono en un volumen reducido de sustrato, las raíces finas se queman y la superficie del musgo se cubre de algas o moho blanco. Además, la tierra comercial suele esconder huevos diminutos de caracoles, babosas, larvas de mosca del sustrato (Sciaridae) y ácaros que en la humedad constante del terrario se multiplican sin depredadores."
+      ]
+    },
+    {
+      "id": "paso-a-paso-lavado-y-division-de-raices",
+      "heading": "Paso a paso para lavar raíces a cero y dividir la mata.",
+      "level": 2,
+      "paragraphs": [
+        "Saca la planta de su maceta de plástico sobre un cubo con agua tibia (nunca en el fregadero directo si quieres evitar atascos con turba). Masajea suavemente el cepellón bajo el agua para desprender toda la tierra adherida y retira con los dedos cualquier bolita de fertilizante o malla textil que envuelva el cuello del tallo.",
+        "Una vez limpias las raíces, observarás que casi todas las macetas comerciales de fitonia, helecho o hiedra mini traen entre 3 y 6 tallos independientes. Sepáralos con calma tirando suavemente desde la base o cortando con tijera limpia las raíces demasiado largas (puedes recortar hasta un 30% sin dañar la planta) para que quepan en tu composición."
+      ],
+      "bullets": [
+        "Usa agua reposada o sin cloro excesivo a temperatura ambiente (20–24 °C).",
+        "Lava también el haz y el envés de las hojas para arrastrar polvo y restos de spray foliar.",
+        "Descarta raíces negras, blandas o con olor agrio antes de pasar a cuarentena."
+      ]
+    },
+    {
+      "id": "bano-desinfectante-suave-anti-plagas",
+      "heading": "Baño preventivo suave contra huevos de caracoles y hongos.",
+      "level": 2,
+      "paragraphs": [
+        "Si la planta procede de un invernadero húmedo donde has visto caracoles o manchas en hojas vecinas, puedes realizar una inmersión rápida de seguridad antes de la cuarentena. Prepara un recipiente con 1 litro de agua limpia y añade una cucharadita de jabón potásico puro (sin perfumes) o 10 ml de agua oxigenada al 3%.",
+        "Sumerge la planta entera durante 5 minutos, muévela suavemente para que no queden burbujas de aire en las axilas de las hojas y aclara inmediatamente con abundante agua limpia a temperatura ambiente. Este paso elimina pulgones ocultos y esporas superficiales sin dañar follaje resistente como fitonias, peperomias o ficus pumila."
+      ],
+      "callout": {
+        "label": "Precaución con helechos y musgos",
+        "text": "No apliques jabón potásico ni agua oxigenada sobre musgos vivos ni sobre helechos de fronda muy fina como Adiantum (culantrillo); en esas especies basta con un lavado prolongado en agua limpia reposada."
+      }
+    },
+    {
+      "id": "protocolo-de-cuarentena-en-caja-humeda",
+      "heading": "Cómo montar una caja de cuarentena húmeda de 7 a 14 días.",
+      "level": 2,
+      "paragraphs": [
+        "Meter una planta recién lavada directamente en un terrario ya maduro es arriesgar meses de trabajo. En su lugar, utiliza un táper transparente alto o una bolsa hermética tipo zip con 2 cm de musgo sphagnum húmedo (escurrido con la mano) en el fondo. Apoya ahí los esquejes divididos y cierra el recipiente dejándolo en un lugar con luz indirecta suave.",
+        "Durante esos 10 días cumplirás dos objetivos a la vez: la planta se aclimata progresivamente a una humedad superior al 80% antes de entrar al terrario definitivo, y tú podrás detectar de inmediato si eclosiona alguna larva, aparece oídio en las hojas o algún tallo no toleró el lavado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede saltar la cuarentena si compro plantas etiquetadas como 'para terrario'?",
+      "answer": "Incluso las plantas vendidas en sección de terrarios suelen venir en turba fertilizada de vivero convencional. La única excepción real son las tarrinas de cultivo in vitro (tejido estéril en gel transparente): en ese caso basta con lavar muy bien el gel agar-agar bajo el grifo y plantar directamente."
+    },
+    {
+      "question": "¿Qué hago si la planta se queda lacia justo después de lavar las raíces?",
+      "answer": "Es una reacción normal por la pérdida momentánea de pelos radiculares finos. Métela enseguida en la caja de cuarentena cerrada con musgo húmedo para reducir la transpiración foliar; en 24 a 48 horas recuperará la turgencia mientras emite raíces nuevas."
+    },
+    {
+      "question": "¿Puedo usar agua del grifo para lavar las raíces?",
+      "answer": "Sí, para el lavado mecánico inicial puedes usar agua del grifo templada sin problema. Solo conviene hacer el último aclarado con agua reposada, filtrada o destilada si vives en una zona con agua muy dura o con mucho cloro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

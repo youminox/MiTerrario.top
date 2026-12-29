@@ -1,0 +1,199 @@
+{
+  "id": "info-018",
+  "slug": "errores-recipientes-vidrio-tenido-tallado-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Por Qué Evitar Vidrio Teñido o Muy Tallado en Terrarios de Plantas",
+  "metaDescription": "Cómo absorbe el cristal tintado el espectro azul y rojo de la fotosíntesis y dificulta vigilar la salud de las raíces.",
+  "primaryKeyword": "vidrio tenido o tallado para terrarios",
+  "secondaryKeywords": [
+    "vidrio tenido o tallado para terrarios guia",
+    "vidrio tenido o tallado para terrarios consejos",
+    "vidrio tenido o tallado para terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "Vidrio claro de alta transmisión",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los recipientes de vidrio teñido (verde, ámbar, azul o ahumado) y los jarrones muy tallados reducen de forma drástica la radiación fotosintéticamente activa (PAR) que llega a las plantas, absorbiendo precisamente las longitudes de onda azul y roja esenciales para la clorofila. Además, distorsionan los colores reales del musgo y ocultan los primeros síntomas de pudrición radicular o encharcamiento en la capa de drenaje.",
+  "comparisonTable": {
+    "caption": "Transmisión lumínica y visibilidad diagnóstica según el tipo de vidrio del terrario.",
+    "headers": [
+      "Tipo de vidrio",
+      "Transmisión luz útil (PAR)",
+      "Efecto en fotosíntesis",
+      "Control visual de raíces y drenaje",
+      "Apto para terrarios"
+    ],
+    "rows": [
+      [
+        "Vidrio óptico bajo en hierro / Borosilicato",
+        "90–92 %",
+        "Máxima fidelidad y vigor",
+        "Cristalino sin tinte verdoso",
+        "Óptimo (recomendado)"
+      ],
+      [
+        "Vidrio transparente estándar (soda-lima)",
+        "85–88 %",
+        "Muy buena para musgos y helechos",
+        "Clara (ligero tono verde en bordes)",
+        "Muy bueno"
+      ],
+      [
+        "Vidrio reciclado grueso muy tallado",
+        "65–75 % (dispersión)",
+        "Pérdida por refracción desigual",
+        "Baja (distorsiona hojas y raíces)",
+        "Poco recomendable"
+      ],
+      [
+        "Vidrio teñido verde o azul",
+        "35–55 %",
+        "Bloquea picos rojos o azules",
+        "Mala: enmascara amarilleo y algas",
+        "Evitar en plantas"
+      ],
+      [
+        "Vidrio ámbar o ahumado oscuro",
+        "15–35 %",
+        "Etiolación severa y muerte lenta",
+        "Nula para vigilar el sustrato",
+        "No apto para plantas vivas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urna Terrario de Vidrio Borosilicato Transparente con Tapa de Corcho",
+      "badge": "Alternativa Segura",
+      "bestFor": "Sustituir frascos tintados por un recipiente de máxima transmisión lumínica",
+      "dimensionsSpec": "18 × 25 cm (aprox. 5 L) · Vidrio 3 mm liso",
+      "materialSpec": "Vidrio de borosilicato transparente de alta pureza + corcho natural",
+      "ecosystemSpec": "Terrarios cerrados tropicales, musgos y helechos",
+      "lightOrMoistureSpec": "Transmisión > 90 % del espectro visible",
+      "priceRange": "24 € – 36 € / $26 – $39",
+      "keySpecs": [
+        "Paredes completamente lisas sin relieves que distorsionen la visión",
+        "Vidrio de borosilicato claro libre de tintes verdosos o azulados",
+        "Boca ancha cómoda para plantar con pinzas largas",
+        "Visión nítida de las capas de grava, carbón y sustrato"
+      ],
+      "pros": [
+        "Permite aprovechar al 100 % la luz LED o indirecta de la habitación",
+        "Facilita detectar de inmediato exceso de agua en el drenaje",
+        "Realza los colores reales de Fittonia, musgos y rocas"
+      ],
+      "cons": [
+        "El vidrio liso muestra huellas exteriores si se manipula con frecuencia",
+        "El borosilicato fino requiere apoyo estable sobre superficie plana"
+      ],
+      "analysis": "Cambiar una botella de vidrio verde o un jarrón tallado antiguo por una urna lisa de borosilicato transforma por completo la salud de un terrario en apenas un mes. Al eliminar la barrera cromática y las refracciones del tallado, las plantas reciben un espectro equilibrado sin tener que acercar lámparas potentes que recalienten el interior. Además, la transparencia total de la base convierte al propio recipiente en un instrumento de diagnóstico: puedes comprobar en dos segundos si la arlita inferior acumula agua libre o si las raíces de tus plantas avanzan sanas y blancas por el perfil del sustrato.",
+      "queryES": "terrario cristal transparente tapa corcho borosilicato",
+      "queryUS": "clear borosilicate glass terrarium jar cork lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-absorbe-espectro-vidrio-tenido",
+      "heading": "Cómo filtra el vidrio teñido las longitudes de onda que alimentan la planta.",
+      "level": 2,
+      "paragraphs": [
+        "Un cristal parece decorativo en tono verde esmeralda, azul cobalto o ámbar precisamente porque los pigmentos metálicos añadidos durante su fundición absorben parte del espectro visible y solo dejan pasar su propio color. El problema botánico es que la clorofila A y la clorofila B dependen sobre todo de la luz azul (430–470 nm) y la luz roja (630–680 nm) para realizar la fotosíntesis.",
+        "Un frasco de vidrio verde intenso refleja y deja pasar la banda verde —la menos aprovechada por las hojas— mientras absorbe gran parte de la luz roja útil. A su vez, el vidrio ámbar bloquea de raíz la banda azul necesaria para mantener tallos cortos y compactos. Aunque la habitación parezca luminosa para el ojo humano, dentro de una botella tintada las plantas sufren una penumbra fisiológica equivalente a vivir en un sótano."
+      ],
+      "bullets": [
+        "Vidrio ámbar/marrón: bloquea la luz azul y provoca etiolación rápida (tallos débiles y estirados).",
+        "Vidrio verde oscuro: reduce el flujo rojo y debilita la producción de azúcares de reserva.",
+        "Vidrio ahumado: recorta hasta un 70 % de la intensidad global, condenando a especies exigentes."
+      ]
+    },
+    {
+      "id": "problema-vidrio-tallado-y-refraccion",
+      "heading": "Vidrio muy tallado o con relieves: distorsión óptica y puntos calientes.",
+      "level": 2,
+      "paragraphs": [
+        "Los jarrones vintage con tallado geométrico profundo, burbujas internas o relieves gruesos presentan un doble inconveniente. En primer lugar, cada arista y faceta actúa como un prisma que dispersa y refleja hacia fuera buena parte de los rayos luminosos incidentes, reduciendo la uniformidad de la luz que llega al fondo.",
+        "En segundo lugar, determinadas curvas gruesas del tallado pueden concentrar la luz solar indirecta intensa o de focos cercanos en un punto focal reducido (efecto lupa localizado), quemando manchas concretas en las hojas pegadas al cristal. Desde el punto de vista estético, además, el tallado impide apreciar los detalles sutiles de las frondas de los helechos y los esporofitos del musgo."
+      ],
+      "callout": {
+        "label": "Excepción controlada",
+        "text": "Un detalle discreto en la base o en el cuello superior de la urna no perjudica a las plantas, siempre que las paredes principales frente al follaje sean lisas y completamente transparentes."
+      }
+    },
+    {
+      "id": "perdida-diagnostico-visual-raices",
+      "heading": "Ceguera diagnóstica: por qué necesitas ver el sustrato y el drenaje.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario sin agujero de drenaje en el fondo, tu única ventana de control para saber si te pasaste con el agua es observar el perfil lateral de las capas. En una urna clara ves al instante si hay agua estancada entre la grava volcánica, si aparecen colonias de moho blanco junto a las raíces o si el sustrato se ha resecado por completo.",
+        "El vidrio teñido o esmerilado oculta estos avisos tempranos. También disfraza los primeros signos de clorosis (amarilleo de hojas por falta de nutrientes o exceso de humedad) y las manchas incipientes de alga verde, haciendo que descubras los problemas cuando la podredumbre ya ha avanzado por todo el cepellón."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-reciclaje-vidrio",
+      "heading": "Qué recipientes cotidianos sí funcionan bien si buscas reciclar vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas gastar mucho dinero para conseguir una transmisión lumínica excelente: muchos envases domésticos reciclados superan con creces a los jarrones decorativos tintados. Las conservas grandes de cristal liso, las damajuanas transparentes de fermentación y las peceras de vidrio estándar ofrecen paredes uniformes con una transmisión superior al 85 %.",
+        "Si te atrae la estética vintage de las botellas antiguas pero solo encuentras modelos verdes o azulados, resérvalas para arreglos con ramas secas o flores preservadas, y destina siempre el vidrio claro e incoloro a tus ecosistemas vivos."
+      ],
+      "bullets": [
+        "Frascos de vidrio transparente liso (conservas, legumbres o boticario claro).",
+        "Urnas de borosilicato fino para máxima nitidez fotográfica.",
+        "Acuarios rimless de vidrio bajo en hierro para montajes panorámicos."
+      ]
+    },
+    {
+      "id": "como-corregir-terrario-ya-montado-en-vidrio-tenido",
+      "heading": "Qué hacer si ya tienes un terrario montado dentro de un frasco tintado.",
+      "level": 2,
+      "paragraphs": [
+        "Si recibiste como regalo un terrario en vidrio verde o ya montaste uno hace meses y notas que las plantas se estiran hacia la boca buscando claridad, no hace falta que tires la composición. La solución más limpia es trasplantar el conjunto a una urna transparente de tamaño similar aprovechando un día de mantenimiento.",
+        "Si prefieres conservar el recipiente original por valor sentimental, limita la selección vegetal exclusivamente a musgos de sombra muy tolerantes y *Ficus pumila* joven, y compensa la pérdida de transmisión lumínica colocando una barra LED blanca de 5000K directamente sobre la boca del frasco durante 9 horas diarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir un recipiente de vidrio sin errores.",
+    "paragraphs": [
+      "Antes de comprar cualquier urna o botella para un nuevo terrario, haz la prueba de la hoja blanca: coloca un folio blanco detrás del recipiente vacío bajo luz natural. Si el papel se ve grisáceo, verdoso oscuro o deformado por relieves, ese vidrio restará demasiada energía a tus plantas.",
+      "Prioriza siempre recipientes incoloros de paredes lisas (borosilicato o vidrio claro estándar de 2,5 a 4 mm de grosor) y comprueba que la abertura superior te permita introducir al menos unas pinzas largas de 25–27 cm para plantar y podar con comodidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El vidrio ligeramente verdoso de las botellas recicladas transparentes también es malo?",
+      "answer": "El ligero tono verde que se aprecia únicamente en el canto grueso del vidrio soda-lima estándar es normal y prácticamente inofensivo, ya que deja pasar alrededor del 85–88 % de la luz. El problema real ocurre con el vidrio teñido intencionadamente de verde botella, azul o ámbar."
+    },
+    {
+      "question": "¿Sirve el vidrio esmerilado o mate (translúcido) para hacer un terrario?",
+      "answer": "El vidrio esmerilado difumina la luz de forma uniforme y no bloquea tanto el espectro como el vidrio oscuro, pero reduce entre un 20 % y un 30 % la intensidad y, sobre todo, impide ver las plantas y vigilar la humedad del sustrato, perdiendo la gracia visual del terrario."
+    },
+    {
+      "question": "¿Puedo compensar un frasco muy tallado poniéndolo al sol directo de la ventana?",
+      "answer": "No es buena idea: el sol directo sobre vidrio grueso tallado genera un fuerte efecto invernadero que eleva la temperatura interior por encima de 35 °C y puede crear puntos focales tipo lupa capaces de quemar el musgo y las hojas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

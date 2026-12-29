@@ -1,0 +1,267 @@
+{
+  "id": "tx-060",
+  "slug": "sustrato-mineral-drenante-terrarios-suculentas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sustratos-y-kits",
+  "title": "Mejores Sustratos Minerales Drenantes para Terrarios de Suculentas",
+  "metaDescription": "Mezclas con piedra pómez, akadama, lava volcánica y arena de sílice en Amazon para cultivar suculentas en cristal sin pudrición.",
+  "primaryKeyword": "sustrato mineral terrarios suculentas",
+  "secondaryKeywords": [
+    "sustrato mineral terrarios suculentas amazon",
+    "sustrato mineral terrarios suculentas precio",
+    "sustrato mineral terrarios suculentas opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "Sustrato Mineral Suculentas Pómez",
+    "Soil Sunrise Succulent Mix",
+    "SYBASoil Cactus & Suculentas"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto Suculentas / Árido",
+    "humidityRange": "30–50% HR",
+    "lightRequirement": "Luz alta / Sol indirecto brillante",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1665,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cultivar suculentas en recipientes de cristal sin agujero de drenaje, necesitas un sustrato casi totalmente inorgánico que evacúe el agua y airee las raíces en horas. Las mejores opciones en Amazon son un **Sustrato Mineral con Piedra Pómez, Akadama y Lava** para máxima aireación, **SYBASoil Cactus & Suculentas** como mezcla técnica equilibrada en Europa, **Soil Sunrise Succulent Mix** para usuarios en EE. UU./Latam y **LECHUZA-PON** como base mineral estructural ultralimpia.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores sustratos minerales y drenantes para terrarios de suculentas en Amazon.",
+    "headers": [
+      "Sustrato",
+      "Ingredientes clave",
+      "Proporción mineral",
+      "Granulometría",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Sustrato Mineral Suculentas Pómez",
+        "Piedra pómez, lava volcánica, akadama/zeolita",
+        "90–100 % mineral",
+        "2–6 mm",
+        "Vidrio sin drenaje y crasas sensibles"
+      ],
+      [
+        "SYBASoil Cactus & Suculentas",
+        "Pómez, lava, arena gruesa, fibra coco mínima",
+        "~75–80 % mineral",
+        "2–5 mm",
+        "Cuencos abiertos de Haworthia y Echeveria"
+      ],
+      [
+        "Soil Sunrise Succulent Mix",
+        "Piedra pómez, grava hortícola, turba ligera",
+        "~65–70 % mineral",
+        "3–6 mm",
+        "Terrarios abiertos medianos en USA/Latam"
+      ],
+      [
+        "LECHUZA-PON Sustrato Mineral",
+        "Piedra pómez, zeolita, lava, abono lento",
+        "100 % mineral",
+        "4–8 mm",
+        "Capa drenante y cultivo mineral puro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sustrato Mineral Suculentas Pómez",
+      "badge": "Mejor Drenaje en Cristal",
+      "bestFor": "Terrarios abiertos sin agujero inferior y especies delicadas",
+      "dimensionsSpec": "Bolsa 3 L / 5 L · Grano 2–6 mm",
+      "materialSpec": "Piedra pómez, roca volcánica roja/negra y zeolita",
+      "ecosystemSpec": "Abierto árido de interior",
+      "lightOrMoistureSpec": "Secado rápido en 24–48 horas",
+      "priceRange": "13 € – 19 € / $15 – $22",
+      "keySpecs": [
+        "Fórmula prácticamente libre de turba pesada",
+        "Microporos en la pómez que oxigenan raíces sin encharcar",
+        "No se apelmaza ni se hunde con el paso de los meses",
+        "Estética mineral limpia visible a través del vidrio"
+      ],
+      "pros": [
+        "Seguridad máxima frente a pudrición radicular en vidrio cerrado abajo",
+        "No genera mosca del sustrato ni hongos superficiales",
+        "Excelente anclaje para rosetas pequeñas"
+      ],
+      "cons": [
+        "Requiere riegos ligeramente más frecuentes en verano al secar rápido",
+        "No aporta nutrientes orgánicos por sí solo tras el primer año"
+      ],
+      "analysis": "En un terrario de cristal sin salida inferior, una tierra universal se convierte en barro estancado. Las mezclas basadas en piedra pómez, lava volcánica y zeolita o akadama resuelven el problema de raíz: el agua desciende al instante hacia la grava inferior, dejando una película mínima de humedad en los poros de la pómez mientras el aire circula libremente entre los granos.",
+      "queryES": "sustrato mineral suculentas piedra pomez lava",
+      "queryUS": "gritty succulent mix pumice lava rock"
+    },
+    {
+      "name": "SYBASoil Cactus & Suculentas",
+      "badge": "Mejor Mezcla Equilibrada",
+      "bestFor": "Principiantes que buscan un sustrato listo para usar en Europa",
+      "dimensionsSpec": "Bolsa 2.5 L / 5 L",
+      "materialSpec": "Piedra pómez, grava volcánica, arena de sílice y fracción orgánica mínima",
+      "ecosystemSpec": "Terrarios abiertos de crasas y cactus",
+      "lightOrMoistureSpec": "Drenaje alto con ligera retención controlada",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Formulación específica para plantas crasas de interior",
+        "Incluye arena gruesa lavada y grava porosa que evita compactación",
+        "Textura suelta lista para verter directamente sin mezclar",
+        "Enriquecido suavemente con nutrientes de liberación controlada"
+      ],
+      "pros": [
+        "Equilibrio ideal entre drenaje rápido y sujeción radicular",
+        "Calidad muy constante y libre de restos leñosos grandes",
+        "Facilita el enraizamiento de esquejes de crasas"
+      ],
+      "cons": [
+        "Contiene un pequeño porcentaje orgánico que conviene no encharcar",
+        "Disponibilidad centrada principalmente en Amazon Europa"
+      ],
+      "analysis": "SYBASoil es una de las marcas europeas más fiables en sustratos técnicos listos para usar. Su mezcla para cactus y suculentas evita la turba negra fina: predomina la fracción mineral granulada con arena gruesa y un toque controlado de fibra que ayuda a hidratar raíces jóvenes sin compactarse. Es una opción muy cómoda para montar cuencos abiertos con *Haworthia*, *Gasteria* o *Crassula*.",
+      "queryES": "SYBASoil sustrato cactus suculentas",
+      "queryUS": "SYBASoil cactus succulent soil mix"
+    },
+    {
+      "name": "Soil Sunrise Succulent Mix",
+      "badge": "Referencia en USA / Latam",
+      "bestFor": "Compradores en Amazon.com que buscan mezcla drenante en bolsas pequeñas",
+      "dimensionsSpec": "Bolsa 2 Quarts (~2.2 L) o 4 Quarts",
+      "materialSpec": "Piedra pómez, lava, arena hortícola y turba de coco",
+      "ecosystemSpec": "Terrarios abiertos y macetas de suculentas",
+      "lightOrMoistureSpec": "Drenaje medio-alto",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Mezcla artesanal en lotes pequeños sin químicos agresivos",
+        "Formato compacto ideal para uno o dos terrarios medianos",
+        "Buena aireación gracias a la perlita/pómez gruesa",
+        "pH equilibrado para cactus y crasas comunes"
+      ],
+      "pros": [
+        "Tamaño perfecto para no almacenar sacos enormes en casa",
+        "Textura ligera fácil de manejar con cuchara en bocas estrechas",
+        "Muy valorado en reseñas para Echeveria y Aloe enanos"
+      ],
+      "cons": [
+        "En recipientes sin drenaje conviene añadir un 20 % extra de grava",
+        "Menor disponibilidad en Amazon España frente a marcas locales"
+      ],
+      "analysis": "Para quienes compran en Amazon.com desde Estados Unidos o Latinoamérica, Soil Sunrise ofrece una mezcla mucho más aireada que los sustratos comerciales genéricos. Su combinación de arena hortícola, piedra pómez y fibra ligera permite montar terrarios abiertos con buena sujeción radicular. En cuencos sin drenaje inferior, añade 3 cm de grava volcánica debajo y riega con jeringa.",
+      "queryES": "Soil Sunrise sustrato suculentas",
+      "queryUS": "Soil Sunrise succulent cactus soil mix"
+    },
+    {
+      "name": "LECHUZA-PON Sustrato Mineral",
+      "badge": "100% Mineral y Limpio",
+      "bestFor": "Cultivo mineral puro, capa estética superior y máxima higiene en interior",
+      "dimensionsSpec": "Saco 3 L / 6 L · Grano 4–8 mm",
+      "materialSpec": "Piedra pómez, zeolita, roca volcánica y fertilizante encapsulado",
+      "ecosystemSpec": "Abierto suculentas y capa drenante",
+      "lightOrMoistureSpec": "Aireación máxima · pH estable",
+      "priceRange": "14 € – 20 € / $16 – $23",
+      "keySpecs": [
+        "100 % inorgánico: cero moho, cero mosquitos de la humedad",
+        "Zeolita integrada que bloquea malos olores y regula pH",
+        "Incluye abono de liberación lenta válido para 6 meses",
+        "No se descompone ni pierde volumen con los años"
+      ],
+      "pros": [
+        "Limpieza absoluta al manipularlo dentro de casa",
+        "Prácticamente imposible pudrir una suculenta si no inundas el fondo",
+        "Sirve tanto de sustrato principal como de gravilla decorativa"
+      ],
+      "cons": [
+        "Grano algo grueso para raíces diminutas recién esquejadas",
+        "Requiere lavar la raíz de la tierra original antes de plantar"
+      ],
+      "analysis": "LECHUZA-PON es un aliado sobresaliente en terrarios abiertos de suculentas. Compuesto 100 % por piedra pómez, zeolita y lava volcánica cribada, elimina el apelmazamiento orgánico y mantiene el cristal impecable. Su zeolita absorbe excesos de sales y evita olores. Basta lavar la turba original de las raíces de tu suculenta, dejar secar un día y plantarla directamente en PON.",
+      "queryES": "LECHUZA PON sustrato mineral 3L",
+      "queryUS": "LECHUZA PON mineral plant substrate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tierra-universal-mata-suculentas-en-vidrio",
+      "heading": "Por qué la tierra de vivero o el sustrato universal fracasan en cristal.",
+      "level": 2,
+      "paragraphs": [
+        "En una maceta de terracota con agujero inferior, el agua sobrante escurre por gravedad y las paredes porosas transpiran humedad hacia el exterior. Dentro de un terrario de vidrio, en cambio, no hay evacuación posible ni transpiración lateral: toda gota que añades debe salir exclusivamente por evaporación superior.",
+        "Cuando se utiliza tierra universal rica en turba negra y compost, esa esponja orgánica retiene agua durante semanas en el fondo del recipiente. Privadas de oxígeno, las raíces de las suculentas se pudren en silencio y la base de la planta colapsa antes de que la superficie parezca mojada."
+      ]
+    },
+    {
+      "id": "ingredientes-estrella-sustrato-mineral",
+      "heading": "Qué aportan la piedra pómez, la lava volcánica y la akadama.",
+      "level": 2,
+      "paragraphs": [
+        "Un buen sustrato mineral combina rocas de distinta porosidad. La piedra pómez es ligera, blanca y llena de microcavidades que retienen aire incluso tras el riego, evitando que el sustrato se hunda por su propio peso. La roca volcánica aporta rugosidad para anclar las raíces y drenaje instantáneo.",
+        "Por su parte, la akadama (arcilla volcánica japonesa granulada) y la zeolita actúan como reguladores: cambian ligeramente de color al humedecerse —lo que te avisa visualmente de cuándo toca regar— y retienen nutrientes minerales para que la planta no pase hambre en un medio sin tierra."
+      ],
+      "bullets": [
+        "Piedra pómez (30–50 %): ligereza, oxígeno radicular y pH neutro.",
+        "Lava volcánica (20–30 %): drenaje rápido y estabilidad estructural.",
+        "Zeolita o akadama (10–20 %): indicador visual de humedad y reserva mineral."
+      ]
+    },
+    {
+      "id": "capas-correctas-terrario-abierto-crasas",
+      "heading": "Orden de capas y grosores recomendados en un cuenco abierto.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con el mejor sustrato mineral, conviene respetar una estratificación sencilla en el fondo del vidrio. Empieza con 2 a 3 cm de grava gruesa o arlita lavada en la base: su función es crear una cámara de seguridad si algún día se te escapa un poco más de agua al regar.",
+        "Encima de la grava, añade de 5 a 8 cm de tu sustrato mineral drenante (como SYBASoil o LECHUZA-PON) y remata la superficie con una fina capa de gravilla decorativa o arena de sílice gruesa de 2 a 4 mm para mantener el cuello de las hojas seco y limpio."
+      ],
+      "callout": {
+        "label": "Limpieza previa de raíces",
+        "text": "Antes de plantar una suculenta nueva en sustrato mineral, retira la turba compacta de vivero que rodea sus raíces: si dejas ese cepellón húmedo enterrado, actuará como un tapón impermeable."
+      }
+    },
+    {
+      "id": "como-regar-sustrato-mineral-sin-agujero",
+      "heading": "Cómo regar un terrario de suculentas en sustrato mineral.",
+      "level": 2,
+      "paragraphs": [
+        "Olvídate de la regadera tradicional. En recipientes de cristal sin drenaje inferior, utiliza una botella con boquilla curva de pico estrecho o una jeringa graduada de 20 ml para aplicar el agua directamente alrededor de las raíces, sin mojar el centro de las rosetas.",
+        "Observa a través del cristal: el agua debe humedecer los granos minerales y bajar hasta apenas tocar la grava del fondo, sin formar nunca un charco visible. Espera a que las hojas inferiores muestren una ligera pérdida de firmeza —normalmente cada 15 a 25 días según la estación— antes de volver a regar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sustrato mineral elegir según tu experiencia y ubicación.",
+    "paragraphs": [
+      "Para especies sensibles como *Haworthia* o *Lithops* en vidrio sin agujero, elige una mezcla 90–100 % mineral como el **Sustrato Mineral con Pómez y Lava** o **LECHUZA-PON**.",
+      "Si buscas comodidad lista para usar en crasas clásicas (*Echeveria*, *Sedum*), **SYBASoil Cactus & Suculentas** en Europa o **Soil Sunrise** en América ofrecen un drenaje rápido y fiable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta añadir carbón activado en un terrario abierto de suculentas?",
+      "answer": "No es imprescindible si usas sustrato 100 % mineral y riegas con moderación, aunque añadir un puñado fino en la base ayuda a filtrar impurezas si el recipiente es profundo y retiene algo de agua ocasional."
+    },
+    {
+      "question": "¿Puedo usar arena de playa o arena fina de construcción en el sustrato?",
+      "answer": "No. La arena fina apelmaza el sustrato cuando se moja y bloquea el paso del aire hacia las raíces; además, la arena de playa contiene sales tóxicas. Utiliza siempre arena de sílice gruesa de 2 a 4 mm o gravilla volcánica."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el sustrato mineral de un terrario de suculentas?",
+      "answer": "A diferencia de la turba orgánica, que se degrada y compacta en uno o dos años, la piedra pómez, la lava y la zeolita no se descomponen. Pueden durar más de cinco años manteniendo intacta su capacidad de drenaje."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

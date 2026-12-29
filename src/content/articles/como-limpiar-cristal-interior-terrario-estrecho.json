@@ -1,0 +1,202 @@
+{
+  "id": "info-074",
+  "slug": "como-limpiar-cristal-interior-terrario-estrecho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Limpiar el Cristal Interior de un Terrario Estrecho sin Rayarlo",
+  "metaDescription": "Trucos con esponja telescópica, imán nano y papel de cocina enrollado en pinzas largas para dejar el vidrio transparente.",
+  "primaryKeyword": "como limpiar cristal interior terrario",
+  "secondaryKeywords": [
+    "como limpiar cristal interior terrario guia",
+    "como limpiar cristal interior terrario consejos",
+    "como limpiar cristal interior terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Kit 5 en 1 Acero Inoxidable 27cm",
+    "Flipper Nano Limpiador Magnético"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado y Abierto)",
+    "humidityRange": "40% – 90% HR",
+    "lightRequirement": "Luz indirecta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1441,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar el cristal interior de un terrario estrecho sin rayarlo, evita estropajos abrasivos y productos químicos. Enrolla papel de cocina o microfibra suave en la punta de unas pinzas largas de acero inoxidable y humedécelo ligeramente con agua destilada para retirar polvo y manchas de tierra. Si hay algas adheridas o sarro calcáreo, usa un limpiador magnético nano o una gota de vinagre blanco diluido en agua destilada, secando después con papel limpio.",
+  "comparisonTable": {
+    "caption": "Métodos seguros para limpiar el vidrio interior según el tipo de suciedad y el ancho de la boca.",
+    "headers": [
+      "Tipo de suciedad",
+      "Método recomendado",
+      "Líquido seguro",
+      "Apto para boca estrecha (<6 cm)",
+      "Riesgo de rayar el cristal"
+    ],
+    "rows": [
+      [
+        "Vaho, polvo o tierra seca tras el montaje",
+        "Papel de cocina o microfibra en pinzas largas",
+        "En seco o con agua destilada",
+        "Sí",
+        "Nulo si no arrastras gravilla"
+      ],
+      [
+        "Manchas blancas de cal (agua dura)",
+        "Algodón o gasa en pinza + secado posterior",
+        "Agua destilada + 10% vinagre blanco",
+        "Sí",
+        "Nulo"
+      ],
+      [
+        "Algas verdes adheridas en zona húmeda",
+        "Imán limpiador nano o esponja de melamina",
+        "Agua destilada",
+        "Solo si cabe el imán (≥4 cm)",
+        "Bajo (vigilar granos de arena)"
+      ],
+      [
+        "Película grasa o huellas cerca del cuello",
+        "Pincel ancho o paño de gafas enrollado",
+        "Agua destilada tibia",
+        "Sí",
+        "Nulo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit 5 en 1 Acero Inoxidable 27cm con Estuche",
+      "badge": "Herramienta Base Indispensable",
+      "bestFor": "Acceder a paredes curvas y cuellos estrechos con papel o gasa",
+      "dimensionsSpec": "Pinzas rectas y curvas de 27 cm",
+      "materialSpec": "Acero inoxidable de perfil fino",
+      "ecosystemSpec": "Universal (cerrado, abierto y damajuanas)",
+      "lightOrMoistureSpec": "Apto para limpieza en húmedo y seco",
+      "priceRange": "14 € – 21 € / $15 – $23",
+      "keySpecs": [
+        "Pinza curva ideal para rodear la barriga interior de tarros redondos",
+        "Punta estriada que sujeta el papel de cocina sin que se suelte",
+        "Alcance de 27 cm para frascos medianos y altos",
+        "Incluye espátula plana para apartar suavemente hojas del vidrio"
+      ],
+      "pros": [
+        "Permite limpiar sin introducir químicos ni desmontar plantas",
+        "La punta curva alcanza zonas ciegas debajo del hombro del frasco",
+        "Sirve tanto para limpieza como para mantenimiento y plantación"
+      ],
+      "cons": [
+        "En botellas muy altas (>35 cm) requiere acoplar una extensión o varilla",
+        "Hay que cubrir bien la punta metálica con papel para no tocar el vidrio"
+      ],
+      "analysis": "El truco más limpio para cualquier recipiente de boca estrecha es usar unas pinzas largas de 27 cm como mango improvisado. Al enrollar un cuadrado de papel absorbente o un paño de microfibra alrededor de las puntas cerradas de la pinza curva, obtienes una almohadilla blanda que sigue la curvatura exacta del cristal sin rozar el follaje. A diferencia de los cepillos rígidos de botella, aquí controlas la presión milímetro a milímetro.",
+      "queryES": "kit 5 en 1 herramientas acero inoxidable 27cm terrario",
+      "queryUS": "5 in 1 Aquarium Terrarium Tool Kit Stainless Steel 27cm"
+    },
+    {
+      "name": "Flipper Nano Limpiador Magnético",
+      "badge": "Para Algas en Vidrio Delgado",
+      "bestFor": "Terrarios cerrados con algo de boca donde se forman algas verdes",
+      "dimensionsSpec": "Cabezal interior compacto (~4.5 × 2.5 cm)",
+      "materialSpec": "Imán de neodimio + almohadilla suave no abrasiva",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "Uso en vidrio de hasta 6 mm de grosor",
+      "priceRange": "18 € – 25 € / $19 – $26",
+      "keySpecs": [
+        "Tamaño ultracompacto apto para frascos y urnas pequeñas",
+        "Doble cara: fieltro suave para limpieza y lado raspador plástico",
+        "Flota o se mantiene sujeto desde el exterior sin meter la mano",
+        "Seguro para cristales de 3 a 6 mm habituales en terrarios"
+      ],
+      "pros": [
+        "Limpia sin abrir el terrario en exceso ni aplastar plantas cercanas",
+        "Muy eficaz contra película verde o vaho persistente",
+        "No raya el cristal si se mantiene alejado de la capa de sustrato"
+      ],
+      "cons": [
+        "No pasa por cuellos de botella menores de 3.5 cm",
+        "En vidrios con curvatura muy cerrada el contacto es menor"
+      ],
+      "analysis": "Si tu terrario recibe algo más de luz de la cuenta y desarrolla una película verdosa en la cara frontal, un imán nano como el Flipper Nano ahorra mucho tiempo. Su tamaño reducido cabe en la mayoría de tarros herméticos y urnas geométricas. La regla de oro al usarlo es no acercarlo nunca a menos de un centímetro de la arena o grava decorativa: si un grano mineral queda atrapado entre el imán y el cristal, dejará un arañazo permanente.",
+      "queryES": "Flipper Nano limpiador magnetico cristal",
+      "queryUS": "Flipper Nano Magnetic Glass Cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-no-rayar-vidrio",
+      "heading": "La regla de oro para no rayar el cristal: cuidado con la sílice del sustrato.",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio de los terrarios es sorprendentemente fácil de rayar cuando se limpia a ciegas, no por la suavidad de la esponja, sino por las partículas minerales invisibles que se adhieren al cristal húmedo. Un solo grano de arena de sílice, perlita triturada o grava volcánica atrapado bajo un paño actúa como lija fina en cuanto aplicas presión.",
+        "Antes de frotar cualquier pared interior, pasa primero un pincel limpio y seco de cerdas largas y suaves desde arriba hacia abajo para barrer el polvo mineral suelto. Cuando pases al paño o papel, trabaja siempre de la parte superior hacia la línea del sustrato, y cambia de cara limpia en cuanto notes el más mínimo roce arenoso."
+      ],
+      "bullets": [
+        "Nunca uses estropajos verdes de cocina, lana de acero ni esponjas abrasivas.",
+        "Evita los limpiacristales comerciales con amoníaco o tensioactivos: sus vapores queman el musgo y matan la microfauna.",
+        "Protege siempre la punta metálica de las pinzas con al menos tres capas de papel absorbente."
+      ]
+    },
+    {
+      "id": "truco-pinzas-papel-boca-estrecha",
+      "heading": "Paso a paso con pinzas largas y papel enrollado en cuellos estrechos.",
+      "level": 2,
+      "paragraphs": [
+        "Este método funciona incluso en damajuanas y botellas con bocas de apenas 4 o 5 centímetros. Corta una tira de papel de cocina resistente (que no suelte pelusa) de unos 5 cm de ancho, enróllala firmemente alrededor de las puntas cerradas de unas pinzas curvas largas y asegúrala con una goma elástica pequeña en la parte alta del vástago para que no se desenrolle dentro.",
+        "Pulveriza una sola vez agua destilada sobre el papel —debe quedar ligeramente húmedo, nunca goteando— e introduce la herramienta en vertical. Limpia con movimientos cortos y horizontales desde el cuello hasta unos dos centímetros por encima del musgo. Termina pasando un segundo rollo de papel completamente seco para eliminar cualquier rastro de humedad y evitar marcas al secarse."
+      ],
+      "callout": {
+        "label": "Alternativa para botellas muy profundas",
+        "text": "Si el recipiente mide más de 35 cm de altura y tus pinzas no llegan al fondo, sujeta una bola de algodón o paño de microfibra en la punta de una varilla de bambú o palillo largo de madera usando hilo grueso o cinta de carrocero."
+      }
+    },
+    {
+      "id": "eliminar-cal-y-algas-sin-quimicos",
+      "heading": "Cómo quitar manchas blancas de cal y algas verdes sin dañar las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Las aureolas blancas opacas en el interior suelen deberse a que en algún momento se pulverizó con agua del grifo rica en calcio y magnesio. El agua destilada sola no disuelve el sarro ya incrustado; para eliminarlo, mezcla nueve partes de agua destilada con una parte de vinagre blanco de limpieza o zumo de limón filtrado.",
+        "Humedece ligeramente el papel enrollado en esa solución ácida suave, frota únicamente la mancha calcárea sin que gotee sobre el musgo y pasa inmediatamente otro papel humedecido solo con agua destilada para neutralizar el pH. Si el problema son algas verdes por exceso de luz, repite el proceso con agua oxigenada al 3% aplicada en el paño y reduce después las horas de iluminación."
+      ]
+    },
+    {
+      "id": "prevenir-cristal-sucio-montaje",
+      "heading": "Cómo evitar que el cristal se ensucie desde el primer día.",
+      "level": 2,
+      "paragraphs": [
+        "La mitad de las manchas difíciles en un terrario aparecen durante los primeros diez minutos del montaje, al verter tierra húmeda directamente por la boca del frasco. Usar un embudo de papel o cartulina enrollada para depositar la grava, el carbón y el sustrato directamente en el centro evita que el polvo arcilloso se pegue a las paredes.",
+        "Para el mantenimiento diario, pulveriza siempre con agua destilada, de ósmosis o de lluvia filtrada. Así eliminarás de raíz la aparición de halos de cal y reducirás la limpieza interior a un repaso rápido cada tres o cuatro meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar limpiacristales azul normal por fuera del terrario?",
+      "answer": "Por el exterior sí puedes usarlo si el terrario está bien cerrado y lo aplicas directamente sobre el paño de microfibra en lugar de pulverizar al aire. Nunca lo uses en el interior ni cerca de la boca abierta, ya que el amoníaco o alcohol residual daña los tejidos vegetales."
+    },
+    {
+      "question": "¿Por qué se queda el cristal empañado justo después de limpiarlo por dentro?",
+      "answer": "Si has limpiado con agua tibia o has tenido la mano cerca de la boca del frasco, el contraste térmico genera condensación inmediata. Deja el terrario destapado unos 10 o 15 minutos tras la limpieza para que se equilibre la temperatura y el vidrio quede nítido."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar las paredes interiores?",
+      "answer": "En un terrario sano regado con agua destilada basta con limpiar el interior una o dos veces al año, normalmente coincidiendo con la poda ligera. Limpiarlo todas las semanas altera el equilibrio de humedad y aumenta el riesgo de golpear las plantas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

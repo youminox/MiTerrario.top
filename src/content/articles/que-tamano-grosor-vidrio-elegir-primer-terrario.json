@@ -1,0 +1,178 @@
+{
+  "id": "info-009",
+  "slug": "que-tamano-grosor-vidrio-elegir-primer-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "Qué Tamaño y Grosor de Vidrio Elegir para tu Primer Terrario",
+  "metaDescription": "Por qué los frascos de 3 a 6 litros son mucho más estables que los micro-frascos y qué grosor mínimo soporta el peso de las rocas.",
+  "primaryKeyword": "que tamano elegir primer terrario",
+  "secondaryKeywords": [
+    "que tamano elegir primer terrario guia",
+    "que tamano elegir primer terrario consejos",
+    "que tamano elegir primer terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Relaxdays Tarro Cristal Hermético 5L",
+    "Esschert Design Terrario Vidrio"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto",
+    "humidityRange": "35–90% HR según diseño",
+    "lightRequirement": "Vidrio transparente de alta transmisión",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tu primer terrario conviene elegir un recipiente de entre 3 y 6 litros de capacidad, con una boca mínima de 10 a 12 cm y un grosor de vidrio de al menos 3 a 4 mm. Este volumen crea un tampón térmico y de humedad mucho más estable que los micro-frascos de menos de 1 litro, permite introducir la mano o pinzas sin dificultad y soporta con seguridad el peso de la capa de drenaje, el sustrato húmedo y las rocas decorativas.",
+  "comparisonTable": {
+    "caption": "Guía de capacidad, grosor de vidrio y estabilidad según el tamaño del primer terrario.",
+    "headers": [
+      "Capacidad del recipiente",
+      "Grosor mínimo recomendado",
+      "Estabilidad del microclima",
+      "Facilidad de montaje",
+      "Recomendado para principiantes"
+    ],
+    "rows": [
+      [
+        "Micro (< 1,5 litros)",
+        "2 – 2,5 mm",
+        "Baja (cambios bruscos)",
+        "Difícil (poco espacio)",
+        "No recomendado como primero"
+      ],
+      [
+        "Mediano ideal (3 – 6 litros)",
+        "3 – 4 mm",
+        "Alta (equilibrio estable)",
+        "Muy cómoda",
+        "Sí, rango óptimo"
+      ],
+      [
+        "Grande (8 – 15 litros)",
+        "4 – 5 mm",
+        "Muy alta (inercia térmica)",
+        "Cómoda pero pesado",
+        "Sí, si hay espacio fijo"
+      ],
+      [
+        "Urna geométrica soldada",
+        "3 mm (vidrio plano)",
+        "Media (no hermética)",
+        "Muy fácil (abertura frontal)",
+        "Ideal para suculentas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tarro de Cristal con Tapa de Corcho 4 a 5 Litros (Formato Bombona)",
+      "badge": "Tamaño Ideal Principiantes",
+      "bestFor": "Primer terrario cerrado eterno de sobremesa",
+      "dimensionsSpec": "20 cm diámetro × 28 cm alto · Boca 11 cm · 4,5L",
+      "materialSpec": "Vidrio soplado grueso (3,5 mm) + tapón de corcho natural",
+      "ecosystemSpec": "Cerrado tropical de humedad alta",
+      "lightOrMoistureSpec": "Mantiene 80–90% HR con evaporación mínima",
+      "priceRange": "22 € – 32 € / $25 – $36",
+      "keySpecs": [
+        "Capacidad de 4 a 5 litros que amortigua variaciones de temperatura",
+        "Boca ancha superior a 10 cm para plantar sin herramientas complejas",
+        "Base plana gruesa estable sobre muebles y escritorios"
+      ],
+      "pros": [
+        "Proporción equilibrada para crear capas visibles de grava, carbón y tierra",
+        "Admite de 3 a 5 mini plantas con margen de crecimiento para un año"
+      ],
+      "cons": [
+        "El vidrio reciclado soplado puede presentar ligeras ondas ópticas"
+      ],
+      "analysis": "Un tarro cilíndrico o bombona de 4 a 5 litros con tapa de corcho es el punto de partida más agradecido para aprender cómo respira un terrario cerrado. Frente a los mini botes de cocina de 500 ml —donde una cucharada extra de agua puede anegar todo el sistema en horas—, este volumen ofrece margen de error tanto en el riego inicial como en la composición del paisaje. Además, su boca ancha de unos 11 cm te permite trabajar cómodamente con las manos o con unas pinzas estándar de 25 cm sin golpear las paredes del cristal.",
+      "queryES": "terrario cristal tapa corcho 5 litros",
+      "queryUS": "large glass terrarium jar cork lid 1 gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-micro-frascos-fallan-al-principio",
+      "heading": "Por qué los frascos de 3 a 6 litros son más estables que los micro-frascos.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los mini terrarios de menos de un litro resultan muy llamativos en fotografías, se comportan como ecosistemas frágiles. Al contener muy poca masa de sustrato y un volumen reducido de aire, cualquier subida de temperatura en la habitación dispara la condensación en segundos y calienta las raíces con rapidez.",
+        "En un recipiente de 3 a 6 litros ocurre justo lo contrario: la mayor columna de aire y los dos o tres kilos de grava, carbón y sustrato húmedo actúan como un amortiguador natural. El ciclo del agua se produce de forma gradual, los hongos iniciales se regulan con mayor facilidad y dispones de espacio real para separar especies de distinto vigor."
+      ],
+      "bullets": [
+        "Mayor inercia térmica frente a corrientes de aire o cambios entre día y noche.",
+        "Posibilidad de introducir una capa de drenaje real de 3 a 4 cm sin robar altura útil.",
+        "Espacio suficiente para que los frondes de helechos y Fittonia no toquen el cristal el primer mes."
+      ]
+    },
+    {
+      "id": "grosor-del-vidrio-y-seguridad-estructural",
+      "heading": "Qué grosor de vidrio soporta el peso de rocas, grava y sustrato.",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al reutilizar jarrones decorativos finos o copas grandes de cristal soplado es subestimar el peso del montaje terminado. Un terrario de 5 litros con piedra volcánica, sustrato húmedo y dos rocas de Dragon Stone supera fácilmente los 4,5 o 5 kilos de peso concentrado en la base.",
+        "Para recipientes de hasta 6 litros, busca un grosor de pared mínimo de 3 mm y una base reforzada de al menos 4 a 5 mm. Si vas a construir un paisaje pesado en una urna cúbica o rectangular de 10 litros o más, exige vidrio plano de 4 a 5 mm sellado con silicona neutra transparente. Los jarrones ultra finos de 1,5 mm corren riesgo de agrietarse si apoyas una roca angulosa contra la pared o al mover el terrario lleno para limpiarlo."
+      ],
+      "callout": {
+        "label": "Prueba rápida en tienda",
+        "text": "Pasa el dedo por el borde superior del frasco y observa el grosor de la base a contraluz. Si la pared parece igual de fina que una copa de vino, descártalo para montajes con rocas."
+      }
+    },
+    {
+      "id": "diametro-de-la-boca-y-altura-util",
+      "heading": "La importancia de la boca y la altura interior antes de plantar.",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los litros totales, la geometría de la abertura determina cuánto disfrutarás del montaje. Una damajuana de 10 litros con cuello de 4 cm obliga a trabajar exclusivamente con embudos, pinzas extralargas y mucha paciencia. Para tu primer proyecto, una boca de entre 10 y 15 cm te permite colocar piedras con la mano y corregir pendientes sin estrés.",
+        "Respecto a la altura, ten en cuenta que el drenaje y el sustrato consumirán entre 7 y 10 cm desde el fondo. Si el frasco mide solo 15 cm de alto, apenas quedarán 5 cm libres para las plantas; busca recipientes de al menos 22 a 28 cm de altura total para que las especies tengan aire por encima."
+      ]
+    },
+    {
+      "id": "vidrio-soplado-frente-a-vidrio-plano-soldado",
+      "heading": "Vidrio soplado, borosilicato o cristal plano con soldadura.",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio sódico-cálcico prensado o soplado de los tarros herméticos ofrece gran resistencia mecánica y una estética orgánica, aunque a veces genera una ligera distorsión visual si tiene muchas curvas. El borosilicato, por su parte, es más ligero y cristalino, ideal para cúpulas y campanas de sobremesa.",
+        "Por último, los terrarios geométricos tipo Wardian fabricados con paneles de vidrio plano soldados con estaño permiten una visión nítida sin reflejos curvos. Eso sí, sus juntas rara vez son 100% herméticas, por lo que funcionan mejor como terrarios abiertos o semiabiertos para suculentas, cactus o Tillandsias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para acertar con tu primer recipiente de cristal.",
+    "paragraphs": [
+      "Mide el estante o mesa donde irá colocado el terrario y asegúrate de que el mueble soporte entre 4 y 7 kg sin deformarse ni sufrir con pequeñas gotas al abrir la tapa. Evita ubicar recipientes grandes de vidrio en estanterías flotantes endebles.",
+      "Comprueba también que la tapa cierre de forma limpia: el corcho natural permite un microintercambio de aire muy sano para principiantes, mientras que las tapas de cristal esmerilado o con junta de silicona sellan casi por completo y requieren menos reposiciones de agua al año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pecera vieja de cristal fino para hacer mi primer terrario?",
+      "answer": "Sí, las urnas de acuario suelen estar fabricadas con vidrio plano de 4 a 6 mm y silicona resistente, por lo que soportan sin problemas el peso de rocas y sustrato. Solo tendrás que limpiar bien la cal previa con vinagre y añadir una tapa de metacrilato o cristal si deseas un ecosistema cerrado."
+    },
+    {
+      "question": "¿Por qué no es recomendable empezar con un terrario cerrado en bombilla o frasco de 300 ml?",
+      "answer": "Porque el mínimo error al pulverizar agua satura por completo el sustrato y dispara el moho, además de que casi ninguna planta comercial mantiene un tamaño tan diminuto más allá de unas pocas semanas."
+    },
+    {
+      "question": "¿El vidrio tintado en verde o azul afecta a las plantas del interior?",
+      "answer": "Sí. Los cristales de colores filtran longitudes de onda útiles para la fotosíntesis y reducen la intensidad luminosa real que llega al musgo. Para tu primer terrario elige siempre vidrio totalmente transparente e incoloro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

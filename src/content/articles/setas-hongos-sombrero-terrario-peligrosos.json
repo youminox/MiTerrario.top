@@ -1,0 +1,180 @@
+{
+  "id": "info-108",
+  "slug": "setas-hongos-sombrero-terrario-peligrosos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Pequeñas Setas en el Terrario: ¿Son Peligrosas o Señal de Suelo Vivo?",
+  "metaDescription": "Qué indica la fructificación de saprófitos como *Leucocoprinus*, cuándo retirarlos por estética y cómo regular la humedad.",
+  "primaryKeyword": "salen setas hongos en mi terrario",
+  "secondaryKeywords": [
+    "salen setas hongos en mi terrario guia",
+    "salen setas hongos en mi terrario consejos",
+    "salen setas hongos en mi terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ThermoPro TP49 Mini Higrómetro Digital",
+    "Flairosol Original Pulverizador Niebla Fina"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Húmedo",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "Luz indirecta media (6–10 h)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La aparición de pequeñas setas de sombrero en un terrario cerrado no suele ser peligrosa para tus plantas: indica la presencia de hongos saprófitos (como *Leucocoprinus birnbaumii*) que descomponen materia orgánica muerta del sustrato y liberan nutrientes asimilables. Es señal de un ecosistema vivo, aunque también advierte de humedad elevada y poca ventilación. Basta con retirar el sombrero con pinzas antes de que suelte esporas si te molesta estéticamente.",
+  "comparisonTable": {
+    "caption": "Diferencias clave entre hongos saprófitos benignos y mohos problemáticos en terrarios de interior.",
+    "headers": [
+      "Tipo de hongo",
+      "Aspecto visual",
+      "Qué indica en el sustrato",
+      "¿Daña las plantas?",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Leucocoprinus birnbaumii",
+        "Setas pequeñas amarillo limón con sombrero acampanado",
+        "Sustrato rico en humus/corteza + humedad constante",
+        "No, descompone restos muertos",
+        "Retirar con pinzas si manchan el cristal; ventilar 15 min"
+      ],
+      [
+        "Coprinellus / Mycena miniatura",
+        "Sombreros finos blancos o grises que duran 24–48 h",
+        "Madera o musgo Sphagnum en descomposición lenta",
+        "No, son saprófitos inofensivos",
+        "Dejar que cumplan su ciclo o retirar antes de esporular"
+      ],
+      [
+        "Moho blanco algodonoso",
+        "Pelusa fina pegada al sustrato, madera o tallos",
+        "Exceso de agua estancada y falta de microfauna",
+        "Puede asfixiar brotes tiernos",
+        "Retirar manualmente, ventilar y añadir colémbolos"
+      ],
+      [
+        "Podredumbre gris (Botrytis)",
+        "Capa grisácea pulverulenta sobre hojas vivas",
+        "Condensación continua sobre follaje sin circulación",
+        "Sí, destruye tejido vegetal vivo",
+        "Podar hojas afectadas, secar condensación y reducir riego"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP49 Mini Higrómetro y Termómetro Digital",
+      "badge": "Control de Humedad",
+      "bestFor": "Verificar si las setas brotan por saturación excesiva (>92% HR) dentro de urnas cerradas",
+      "dimensionsSpec": "4.3 × 4.3 × 1.3 cm",
+      "materialSpec": "Carcasa ABS compacta con pantalla LCD",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Rango 10–99% HR con actualización cada 10 s",
+      "priceRange": "10 € – 14 € / $10 – $12",
+      "keySpecs": [
+        "Tamaño diminuto que se oculta fácil tras una roca o raíz",
+        "Mide humedad relativa y temperatura con precisión de ±2–3% HR",
+        "Incluye icono de confort y soporte trasero plegable más imán",
+        "Pila de botón AAA/CR2032 de larga duración"
+      ],
+      "pros": [
+        "Permite detectar picos de 95–99% HR antes de que aparezcan podredumbres",
+        "Muy económico y fiable frente a higrómetros analógicos de aguja"
+      ],
+      "cons": [
+        "No es sumergible; no debe recibir chorros directos de pulverizador",
+        "En 99% HR continuo durante meses puede acortarse la vida de la pila"
+      ],
+      "analysis": "Cuando empiezan a brotar setas repetidamente cada semana en un terrario, suele deberse a que la humedad relativa interior supera de forma constante el 92–95% HR junto con temperaturas cálidas de salón. Colocar un mini sensor como el ThermoPro TP49 en la parte baja del recipiente te da una lectura real en lugar de adivinar solo mirando el vaho del cristal. Si marca 96–99% HR todo el día, abrir la tapa durante una o dos horas permite bajar al rango óptimo de 75–88% HR donde las plantas tropicales prosperan sin saturar el sustrato.",
+      "queryES": "ThermoPro TP49 mini higrometro digital",
+      "queryUS": "ThermoPro TP49 Digital Mini Hygrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-setas-terrario",
+      "heading": "Por qué aparecen setas de sombrero en un terrario recién montado o maduro.",
+      "level": 2,
+      "paragraphs": [
+        "Las esporas de hongos saprófitos viajan de forma natural en la corteza de pino, el humus de lombriz, la fibra de coco e incluso en las raíces de las plantas de vivero. Durante meses pueden permanecer latentes como micelio microscópico dentro del sustrato sin dar señales visibles. Cuando las condiciones de humedad, temperatura (entre 21 °C y 27 °C) y ausencia de corrientes de aire coinciden, el micelio produce pequeños cuerpos fructíferos: las setas.",
+        "La especie más frecuente en terrarios de interior es *Leucocoprinus birnbaumii*, conocida popularmente como la seta amarilla de las macetas. Sus sombreros miden entre uno y tres centímetros, brotan de la noche a la mañana y suelen marchitarse en dos o tres días. Aunque su color amarillo intenso llama mucho la atención, no parasita raíces vivas ni compite con tus helechos o fitonias."
+      ],
+      "bullets": [
+        "Se alimentan exclusivamente de materia orgánica muerta (corteza, hojas caídas, turba).",
+        "Al descomponer lignina y celulosa, liberan minerales que las plantas aprovechan.",
+        "Su aparición confirma que el sustrato no está estéril ni intoxicado por fungicidas."
+      ]
+    },
+    {
+      "id": "peligros-reales-y-mitos",
+      "heading": "Cuándo son inofensivas y en qué casos conviene actuar.",
+      "level": 2,
+      "paragraphs": [
+        "Para las plantas del terrario, las setas saprófitas de sombrero son prácticamente neutras o beneficiosas. El único inconveniente botánico indirecto ocurre si fructifican en masa pegadas a un tallo muy tierno y, al licuarse al morir, dejan una mancha húmeda pegajosa sobre una hoja delicada. En cuanto al hogar, muchas especies de *Leucocoprinus* son levemente tóxicas si se ingieren, pero en un terrario cerrado de cristal no representan ningún riesgo para personas mientras no se manipulen sin lavar las manos ni se coman.",
+        "Lo que sí debes vigilar es el mensaje ambiental que traen consigo. Si brotan decenas de setas cada pocos días y además ves gotas gruesas corriendo por todo el cristal a mediodía, el sustrato está demasiado húmedo. En ese punto, aunque la seta no mate a la planta, el exceso de agua sí puede provocar pudrición radicular."
+      ],
+      "callout": {
+        "label": "Nota de seguridad",
+        "text": "Aunque las esporas dentro de un frasco cerrado no se dispersan por la habitación, retira los sombreros con pinzas si tienes niños pequeños o mascotas curiosas y el terrario es abierto."
+      }
+    },
+    {
+      "id": "como-retirar-y-regular",
+      "heading": "Cómo retirarlas limpiamente y equilibrar el microclima del cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres mantener una estética limpia sin sombreros amarillos o blancos, usa unas pinzas largas de punta fina y sujeta el pie de la seta lo más cerca posible del sustrato. Tira suavemente hacia arriba procurando extraer la base del tallo sin levantar el musgo de alrededor. Hazlo antes de que el sombrero se abra por completo para evitar que caiga polvo de esporas sobre las hojas vecinas.",
+        "No intentes eliminar el micelio aplicando fungicidas químicos dentro de un terrario cerrado: destruirías también la microfauna beneficiosa (como los colémbolos) y dejarías residuos en el cristal. En su lugar, destapa el terrario entre 30 y 60 minutos durante dos o tres días seguidos para disipar el exceso de vapor y limpia el vaho interior con un paño seco."
+      ]
+    },
+    {
+      "id": "papel-de-los-colembolos",
+      "heading": "El papel de los colémbolos y la ventilación en el control biológico.",
+      "level": 2,
+      "paragraphs": [
+        "En terrarios bioactivos o con sustratos ricos en corteza, los colémbolos blancos (*Folsomia candida*) actúan como equipo de limpieza constante. Se alimentan de hifas de moho y tejido fúngico blando, evitando que el micelio domine la superficie del sustrato. Aunque no devoran de golpe una seta grande ya formada, sí frenan la aparición continua de pelusas blancas y mantienen el equilibrio microbiano.",
+        "Combinar una colonia sana de colémbolos con una capa de drenaje funcional (arlita o grava volcánica separada por malla) es la forma más estable de convivir con un suelo vivo sin que los hongos invadan el paisaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramientas ayudan a prevenir explosiones de hongos.",
+    "paragraphs": [
+      "Un mini higrómetro digital colocado dentro de la urna te permite confirmar si la humedad supera el 92% de forma permanente, que es el detonante habitual de las fructificaciones continuas.",
+      "Acompañarlo con un pulverizador de niebla fina (en lugar de regar a chorro) y unas pinzas largas de acero inoxidable te dará control total para hidratar solo cuando toque y retirar cualquier seta puntual en segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si arranco la seta volverán a salir más en el mismo sitio?",
+      "answer": "Es probable que vuelva a salir alguna más, porque la seta es solo el fruto visible; el micelio sigue viviendo bajo el sustrato. Al retirar el sombrero eliminas la dispersión de nuevas esporas y, conforme se agote la materia orgánica fresca o bajes un poco la humedad, dejarán de brotar solas."
+    },
+    {
+      "question": "¿Es malo que aparezcan bolitas blancas diminutas en la tierra junto a las setas?",
+      "answer": "Esas esferas diminutas suelen ser esclerocios del propio hongo *Leucocoprinus* (estructuras de reserva). No son huevos de insectos ni plagas; simplemente forman parte del ciclo del hongo saprófito cuando hay mucha humedad y materia orgánica."
+    },
+    {
+      "question": "¿Debo cambiar todo el sustrato del terrario si salen setas?",
+      "answer": "No hace falta desmontar el terrario. Cambiar el sustrato por un par de setas solo estresa a las plantas establecidas. Retira los sombreros por estética, ventila el cristal unas horas para rebajar la saturación y deja que el ecosistema se autorregule."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

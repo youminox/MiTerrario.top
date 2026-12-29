@@ -1,0 +1,206 @@
+{
+  "id": "info-040",
+  "slug": "como-hacer-pared-vertical-sustrato-keto-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Cómo Hacer una Pared Vertical (Mud Wall) con Sustrato Keto y Akadama",
+  "metaDescription": "Receta de arcilla keto, fibra de coco y akadama molida para adherir musgo y *Ficus pumila* sobre paredes verticales de cristal.",
+  "primaryKeyword": "como hacer fondo embarrado mud wall terrario",
+  "secondaryKeywords": [
+    "como hacer fondo embarrado mud wall terrario guia",
+    "como hacer fondo embarrado mud wall terrario consejos",
+    "como hacer fondo embarrado mud wall terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Keto Soil Sustrato Arcilloso Japonés",
+    "Akadama Grano Fino 1-3 mm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Vertical / Wabi-Kusa / Paludario",
+    "humidityRange": "75–95% HR constante",
+    "lightRequirement": "Luz indirecta media-alta (4000K-6500K)",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir una pared vertical o mud wall estable en un terrario de cristal, mezcla 50% de sustrato arcilloso keto japonés, 25% de akadama de grano fino (1–3 mm) o molida, 15% de fibra de coco o musgo sphagnum picado y 10% de carbón vegetal en polvo. Hidrata gradualmente con agua blanda hasta lograr una textura de plastilina firme que no gotee al apretarla y adhiérela sobre el vidrio limpio con un grosor de 1,5 a 2,5 cm.",
+  "comparisonTable": {
+    "caption": "Proporciones recomendadas de cada ingrediente para lograr adherencia vertical sin colapso ni anaerobiosis.",
+    "headers": [
+      "Ingrediente",
+      "Proporción en volumen",
+      "Función técnica en la pared",
+      "Alternativa válida"
+    ],
+    "rows": [
+      [
+        "Sustrato Keto japonés",
+        "50%",
+        "Aglutinante plástico natural que pega al vidrio",
+        "Arcilla negra de estanque sin abonos"
+      ],
+      [
+        "Akadama grano fino (1–3 mm)",
+        "25%",
+        "Estructura porosa que evita compactación",
+        "Polvo de lava volcánica + pómez fina"
+      ],
+      [
+        "Sphagnum picado / fibra coco",
+        "15%",
+        "Armadura fibrosa antifisuras y retención hídrica",
+        "Turba rubia fibrosa tamizada"
+      ],
+      [
+        "Carbón activo molido",
+        "10%",
+        "Control de olores y hongos por estancamiento",
+        "Carbón vegetal hortícola fino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sustrato Keto Soil Japonés Original (2L)",
+      "badge": "Ingrediente Base",
+      "bestFor": "Crear la pasta adhesiva principal en paredes verticales y kokedamas",
+      "dimensionsSpec": "Bolsa 2 litros · Granulometría pastosa húmeda",
+      "materialSpec": "Turba arcillosa orgánica de origen volcánico japonés",
+      "ecosystemSpec": "Terrario cerrado vertical, Wabi-Kusa y bonsai",
+      "lightOrMoistureSpec": "Alta cohesión con 75–95% HR",
+      "priceRange": "15 € – 22 € / $17 – $24",
+      "keySpecs": [
+        "Textura natural pegajosa al amasar con poca agua",
+        "No contiene fertilizantes químicos que quemen el musgo",
+        "Color negro profundo que simula roca húmeda natural",
+        "Alta capacidad de retención capilar sin escurrir"
+      ],
+      "pros": [
+        "Se adhiere directamente al cristal limpio sin silicona",
+        "Estética oscura muy natural incluso antes de que cierre el musgo",
+        "Permite anclar esquejes de Ficus pumila con palillos"
+      ],
+      "cons": [
+        "Si se seca por completo se contrae y pierde agarre",
+        "Precio por litro superior al de la turba convencional"
+      ],
+      "analysis": "El sustrato keto japonés es insustituible cuando quieres cubrir una pared vertical de vidrio sin recurrir a espumas de poliuretano ni resinas sintéticas. Se trata de una tierra negra altamente orgánica y arcillosa que, al amasarse, adquiere la consistencia de barro moldeable estable. A diferencia de la tierra de macetas común, que se desliza por el cristal en cuanto absorbe agua, el keto conserva su cohesión interna durante años si la humedad del terrario cerrado se mantiene por encima del 75%.",
+      "queryES": "keto soil sustrato japones terrario bonsai",
+      "queryUS": "japanese keto soil muck terrarium moss wall"
+    },
+    {
+      "name": "Akadama Japonesa Grano Fino (1–3 mm)",
+      "badge": "Aireador Estructural",
+      "bestFor": "Aportar porosidad y evitar que la pared de keto se apelmace",
+      "dimensionsSpec": "Saco 2L o 5L · Grano 1–3 mm",
+      "materialSpec": "Arcilla volcánica granular cocida",
+      "ecosystemSpec": "Universal para sustratos técnicos",
+      "lightOrMoistureSpec": "Excelente drenaje capilar interno",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Granulometría fina que se integra sin bultos en la pasta",
+        "Microporos internos que oxigenan las raíces trepadoras",
+        "Cambia a tono marrón oscuro cuando está hidratada",
+        "pH neutro-ligeramente ácido ideal para helechos y musgos"
+      ],
+      "pros": [
+        "Impide que el barro keto forme una masa hermética sin oxígeno",
+        "Facilita el enraizamiento rápido de musgos y Marcgravia",
+        "Reduce las grietas por retracción durante el amasado"
+      ],
+      "cons": [
+        "Requiere tamizado si viene con mucho polvo suelto",
+        "Puede deshacerse tras varios años si se manipula en exceso"
+      ],
+      "analysis": "Usar keto puro en una pared vertical suele provocar dos problemas: exceso de peso y falta de aireación para las raíces finas. Al incorporar un 25% de akadama de grano fino, introduces miles de microcámaras de aire y humedad equilibrada dentro del muro de barro. La akadama absorbe el agua sobrante en los primeros días y la cede poco a poco a los rizoides del musgo, actuando como un regulador térmico e hídrico natural.",
+      "queryES": "akadama grano fino 2 litros bonsai terrario",
+      "queryUS": "fine grain akadama soil 2L bonsai terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-cristal-y-base-de-apoyo",
+      "heading": "Preparación del vidrio y la base para que el muro no se deslice.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de preparar la mezcla, limpia a conciencia la cara interior del cristal trasero con alcohol isopropílico o vinagre blanco y sécala con papel que no suelte pelusa. Cualquier resto de grasa o polvo reduce drásticamente la adherencia inicial del barro keto. Si la urna es alta (más de 30 cm), conviene apoyar la base del muro vertical directamente sobre la capa de drenaje o crear una pequeña repisa con rocas volcánicas que soporte el peso desde abajo.",
+        "Nunca apliques el mud wall en el aire empezando desde arriba: trabaja siempre desde el fondo hacia el borde superior, compactando la primera franja contra el lecho mineral para que la gravedad juegue a tu favor."
+      ]
+    },
+    {
+      "id": "amasado-y-punto-exacto-de-humedad",
+      "heading": "Cómo amasar la mezcla y detectar el punto exacto de humedad.",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla en seco la akadama fina, el musgo sphagnum troceado en fibras de 5 a 10 mm y el carbón activo molido en un bol amplio. Añade después el sustrato keto desmenuzado y comienza a incorporar agua destilada con un pulverizador poco a poco mientras amasas con las manos durante cinco minutos.",
+        "Sabrás que has alcanzado la textura perfecta cuando puedas formar una bola compacta que no se agriete al aplastarla y, al presionar con el pulgar, no escurra ni una sola gota de agua libre. Si la masa queda demasiado líquida o resbaladiza, añade más akadama fina y fibra de coco seca hasta recuperar firmeza."
+      ],
+      "callout": {
+        "label": "Prueba de adherencia previa",
+        "text": "Toma una porción del tamaño de una nuez, presiónala con firmeza contra el cristal vertical y déjala diez minutos. Si no se desliza ni un milímetro hacia abajo, la proporción de agua es correcta para cubrir toda la pared."
+      }
+    },
+    {
+      "id": "aplicacion-por-capas-y-relieves",
+      "heading": "Técnica de aplicación en el cristal y creación de relieves naturales.",
+      "level": 2,
+      "paragraphs": [
+        "Toma porciones pequeñas de pasta y presiónalas firmemente contra el vidrio con los dedos húmedos, solapando cada bloque con el anterior para eliminar bolsas de aire entre el barro y la pared. Mantén un grosor base de entre 1,5 y 2,5 cm; capas más gruesas de 4 cm pesan demasiado y pueden desprenderse por gravedad antes de que las raíces trepadoras las sujeten.",
+        "Aprovecha la plasticidad del keto para esculpir pequeñas terrazas horizontales o incrustar trozos ligeros de roca volcánica y corteza de alcornoque. Estas repisas permiten alojar pequeños helechos o esquejes de Begonia que necesitan algo más de profundidad radicular."
+      ],
+      "bullets": [
+        "Deja rugosa la superficie exterior usando un cepillo de cerdas duras o las yemas de los dedos para facilitar el agarre del musgo.",
+        "Evita tapar por completo las zonas de ventilación si se trata de un terrario semicerrado.",
+        "No pintes el barro con excesiva agua para alisarlo, ya que sellas los poros superficiales."
+      ]
+    },
+    {
+      "id": "plantado-musgo-y-ficus-pumila",
+      "heading": "Cómo fijar musgo y plantas trepadoras sin que caigan.",
+      "level": 2,
+      "paragraphs": [
+        "Con la pared terminada y todavía fresca, presiona suavemente parches finos de musgo Hypnum, Vesicularia o Leucobryum contra el barro húmedo. Cuanto más delgada sea la lámina de musgo, más rápido contactarán sus rizoides con la akadama y menos peso soportará el muro.",
+        "Para plantas trepadoras como Ficus pumila, Marcgravia o Peperomia emarginella, utiliza horquillas pequeñas hechas con alambre fino inoxidable o hilo de nylon verde para sujetar los tallos pegados a la pared durante las primeras cuatro semanas. Una vez que emitan raíces adventicias dentro del sustrato keto, puedes retirar las grapas."
+      ]
+    },
+    {
+      "id": "mantenimiento-humedad-primer-mes",
+      "heading": "Cuidados críticos del primer mes para evitar grietas.",
+      "level": 2,
+      "paragraphs": [
+        "El único riesgo grave de un mud wall es que se seque durante las primeras semanas antes de ser colonizado por el musgo. Cierra la tapa del terrario inmediatamente después de plantar y pulveriza suavemente la pared cada dos o tres días con agua destilada hasta que observes condensación estable en el vidrio frontal.",
+        "Si ves aparecer una pequeña grieta superficial, humedécela ligeramente y presiónala con el dedo para cerrarla de inmediato. En cuestión de cuatro a seis semanas, el entramado de raíces de musgo y Ficus actuará como una malla viva que consolidará la pared de forma permanente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar arcilla polimérica o barro escolar en lugar de sustrato keto?",
+      "answer": "No. La arcilla polimérica es impermeable y tóxica para el enraizamiento, y el barro de alfarería se convierte en un bloque asfixiante sin nutrientes ni porosidad que se deshace con la humedad constante. El sustrato keto está compuesto de turba y suelo orgánico cohesivo específico para plantas."
+    },
+    {
+      "question": "¿Sirve esta pared vertical para un terrario abierto de habitación seca?",
+      "answer": "No es recomendable. En un terrario abierto con humedad inferior al 60%, el barro keto se contrae al secarse, se agrieta y termina despegándose en bloques del cristal. Este sistema está pensado exclusivamente para terrarios cerrados o urnas con alta humedad continua."
+    },
+    {
+      "question": "¿Cómo evito que el barro keto enturbie el agua si hago un paludario?",
+      "answer": "Si la parte inferior de la urna lleva agua libre, deja que la pared de keto termine un centímetro por encima del nivel máximo del agua o coloca una barrera de roca volcánica y musgo sphagnum en la línea de contacto para que el barro no se disuelva directamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

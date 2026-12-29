@@ -1,0 +1,197 @@
+{
+  "id": "info-117",
+  "slug": "condensacion-asimetrica-un-lado-frasco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Condensación en un Solo Lado del Frasco: Qué Revela de tu Habitación",
+  "metaDescription": "Interpretación de gradientes térmicos entre la cara orientada a la ventana y el lado interior, y cuándo girar la urna.",
+  "primaryKeyword": "condensacion solo un lado terrario",
+  "secondaryKeywords": [
+    "condensacion solo un lado terrario guia",
+    "condensacion solo un lado terrario consejos",
+    "condensacion solo un lado terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ThermoPro TP49 Mini Termohigrómetro",
+    "Flairosol Original Pulverizador Niebla Fina"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Hermético",
+    "humidityRange": "75–90% HR interior",
+    "lightRequirement": "Luz indirecta uniforme",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que la condensación aparezca solo en un lado del terrario es totalmente normal: indica un gradiente térmico entre dos caras del vidrio. El vapor de agua se condensa siempre en la pared más fría (normalmente la orientada hacia la ventana en invierno o hacia la corriente de aire) o en el lado opuesto a una fuente de calor. Gira el frasco un cuarto de vuelta cada semana para equilibrar crecimiento y humedad.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según la cara del frasco donde se acumula la condensación.",
+    "headers": [
+      "Cara con condensación",
+      "Causa térmica más frecuente",
+      "¿Es peligroso para las plantas?",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Cara orientada a la ventana (invierno)",
+        "El vidrio de la habitación enfría ese lado del frasco",
+        "No, salvo goterones constantes con <12 °C",
+        "Alejar 15 cm del cristal y girar semanalmente"
+      ],
+      [
+        "Cara opuesta a la ventana (mañana/tarde)",
+        "Radiación solar calienta la cara frontal y empuja vapor atrás",
+        "Precaución si la cara frontal supera 30 °C",
+        "Filtrar luz con visillo para evitar efecto invernadero"
+      ],
+      [
+        "Cara opuesta a un radiador o PC",
+        "Fuente de calor cercana calienta un costado",
+        "Riesgo de deshidratar el lado cálido",
+        "Reubicar a >80 cm de radiadores o torres de PC"
+      ],
+      [
+        "Solo en la tapa o tercio superior",
+        "Lámpara LED superior o aire fresco en el techo",
+        "Ciclo sano habitual",
+        "Mantener rutina sin cambios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP49 Mini Termohigrómetro Digital",
+      "badge": "Diagnóstico de Microclima",
+      "bestFor": "Medir si la temperatura y humedad ambiental de tu habitación generan choques térmicos",
+      "dimensionsSpec": "5.5 × 6.6 × 1.5 cm · Pantalla LCD compacta",
+      "materialSpec": "Carcasa ABS con soporte magnético y de mesa",
+      "ecosystemSpec": "Cerrado tropical y entorno exterior",
+      "lightOrMoistureSpec": "Rango -50 °C a 70 °C · 10% a 99% HR",
+      "priceRange": "11 € – 15 € / $10 – $14",
+      "keySpecs": [
+        "Actualización de lectura cada 10 segundos",
+        "Precisión térmica de ±1 °C",
+        "Indicador de confort ambiental",
+        "Tamaño discreto para colocar junto al terrario"
+      ],
+      "pros": [
+        "Permite detectar corrientes frías junto a ventanas por la noche",
+        "Ayuda a confirmar la temperatura real cerca de lámparas LED",
+        "Muy económico y duradero con pila AAA"
+      ],
+      "cons": [
+        "No es sumergible ni pensado para quedar enterrado en sustrato mojado",
+        "Sin registro histórico por Bluetooth"
+      ],
+      "analysis": "Cuando notas condensación persistente en una sola pared del frasco, colocar un pequeño termohigrómetro como el ThermoPro TP49 primero en el lado de la ventana y luego en el lado interior del mueble revela en minutos cuántos grados de diferencia hay entre ambas caras. Con un salto de apenas 2 o 3 °C ya basta para que el punto de rocío se active únicamente en la pared fría.",
+      "queryES": "ThermoPro TP49 mini termohigrometro digital",
+      "queryUS": "ThermoPro TP49 digital mini hygrometer thermometer"
+    },
+    {
+      "name": "Flairosol Original Pulverizador de Niebla Continua (300 ml)",
+      "badge": "Riego Controlado",
+      "bestFor": "Reponer humedad sin encharcar el sustrato tras ventilar un terrario desequilibrado",
+      "dimensionsSpec": "300 ml · Boquilla 0.3 mm",
+      "materialSpec": "Plástico PET libre de BPA sin gases propelentes",
+      "ecosystemSpec": "Cerrado, abierto y plantas de interior",
+      "lightOrMoistureSpec": "Niebla ultrafina homogénea",
+      "priceRange": "12 € – 16 € / $11 – $15",
+      "keySpecs": [
+        "Pulverización continua de 1.2 segundos por pulsación",
+        "Gotas microscópicas que no aplastan el musgo",
+        "Funciona en cualquier ángulo",
+        "Recargable con agua destilada o de lluvia"
+      ],
+      "pros": [
+        "Evita excesos de agua que disparan la condensación opaca",
+        "Distribuye la humedad por igual en todo el dosel vegetal",
+        "Gatillo ergonómico muy suave"
+      ],
+      "cons": [
+        "No apto para líquidos densos o fertilizantes con partículas",
+        "Boquilla sensible si se usa agua muy calcárea"
+      ],
+      "analysis": "Muchas veces la condensación desigual delata un exceso leve de agua acumulada en un rincón del frasco tras un riego brusco. Cambiar a un pulverizador de niebla ultrafina como el Flairosol permite humedecer solo el musgo y las hojas con una bruma ligera tras ventilar la urna, recuperando ese vaho matutino suave y equilibrado sin empapar las paredes.",
+      "queryES": "Flairosol pulverizador niebla fina plantas",
+      "queryUS": "Flairosol continuous mist spray bottle plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-punto-de-rocio-en-frascos",
+      "heading": "La física detrás del fenómeno: por qué el agua elige una sola pared.",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un terrario cerrado el aire suele estar entre el 80% y el 95% de humedad relativa. En esa situación de casi saturación, basta una caída mínima de temperatura en una superficie sólida para que el vapor de agua pase a estado líquido sobre el vidrio: es el punto de rocío.",
+        "La urna nunca está a una temperatura idéntica en sus 360 grados. La cara que mira hacia el centro de la habitación suele estar 1 o 2 grados más cálida que la cara que mira hacia una pared exterior o una ventana. Como el aire cálido retiene más vapor y el vidrio frío lo condensa, las gotitas migran de forma invisible y se depositan exclusivamente en el lado más fresco."
+      ],
+      "bullets": [
+        "Diferencias de apenas 1.5 °C entre dos caras bastan para crear condensación asimétrica.",
+        "El vidrio sódico-cálcico grueso transmite el frío exterior más lento que el borosilicato fino.",
+        "Las hojas pegadas al cristal bloquean la convección y aumentan el empañamiento local."
+      ]
+    },
+    {
+      "id": "ventana-vs-interior-y-radiadores",
+      "heading": "Gradientes típicos: ventana fría, sol lateral y fuentes de calor.",
+      "level": 2,
+      "paragraphs": [
+        "En otoño e invierno, el patrón más habitual es encontrar vaho denso en la mitad del frasco orientada hacia la ventana, especialmente al amanecer cuando la temperatura exterior ha bajado. Si la distancia al cristal de la ventana es menor de 10 cm, ese lado del terrario actúa como un condensador constante y puede acabar formando chorretones que encharcan un borde del sustrato.",
+        "El patrón opuesto aparece cuando el sol lateral o la cercanía de un radiador, lámpara halógena o torre de ordenador calienta un costado de la urna. En ese caso, la pared caliente se mantiene completamente seca y transparente mientras todo el vapor huye hacia la cara trasera en sombra, creando una cortina espesa de gotas en el lado opuesto."
+      ],
+      "callout": {
+        "label": "Señal de alerta térmica",
+        "text": "Si ves gotas grandes cayendo continuamente por una sola pared durante todo el día —no solo por la mañana y al atardecer—, el terrario está sufriendo un contraste térmico fuerte o tiene exceso de agua en el fondo."
+      }
+    },
+    {
+      "id": "cuando-girar-la-urna-y-cuanto-tiempo",
+      "heading": "Cuándo y cómo girar la urna para equilibrar el ecosistema.",
+      "level": 2,
+      "paragraphs": [
+        "Girar el terrario 90 grados (un cuarto de vuelta) cada 7 días cumple una doble función en terrarios situados cerca de ventanas: reparte la exposición lumínica para que las fitonias y helechos no se inclinen todos hacia el mismo lado, y evita que una misma zona del musgo reciba escorrentía continua por condensación fría.",
+        "No gires el frasco todos los días ni lo cambies de habitación buscando una simetría perfecta; las plantas gastan energía reorientando sus hojas (fototropismo). Una rotación suave semanal o quincenal mantiene la copa simétrica y distribuye la humedad de forma natural sin estresar el microclima."
+      ]
+    },
+    {
+      "id": "cuando-ventilar-o-reubicar-el-terrario",
+      "heading": "Cuándo basta con observar y cuándo debes ventilar o mover el frasco.",
+      "level": 2,
+      "paragraphs": [
+        "Si la condensación unilateral aparece por la mañana y desaparece o se reduce a un vaho ligero al mediodía, el equilibrio hídrico es correcto y no necesitas abrir la tapa. De hecho, esa niebla suave que limpia el cristal en las horas centrales indica que el ciclo del agua funciona.",
+        "Por el contrario, si la pared fría permanece opaca las 24 horas y el musgo de ese lado empieza a verse saturado o translúcido, destapa la urna entre 30 y 60 minutos, seca la pared interior con papel absorbente limpio y separa el recipiente al menos 25 cm de la ventana o fuente de frío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que un lado del terrario esté siempre más empañado que el otro?",
+      "answer": "No es malo si se trata de un vaho fino que varía a lo largo del día. Solo supone un problema cuando la condensación forma gotas gruesas permanentes en una sola cara porque el contraste térmico con una ventana fría o un radiador es muy fuerte."
+    },
+    {
+      "question": "¿Puede el sol directo causar condensación en la cara trasera del frasco?",
+      "answer": "Sí. Al calentar la cara delantera, el agua se evapora rápido en ese lado y se condensa en la pared trasera más fresca. Si ves ese efecto de golpe, retira el terrario del sol directo de inmediato para evitar que la temperatura interior supere los 30 °C."
+    },
+    {
+      "question": "¿Si pongo una luz LED centrada arriba desaparecerá la condensación asimétrica?",
+      "answer": "Suele reducirse bastante porque el calor ligero de la luz y la iluminación llegan de forma uniforme desde arriba. Aun así, si el frasco está pegado a una pared exterior fría o a una ventana sin buen aislamiento, seguirá condensando algo más en ese costado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

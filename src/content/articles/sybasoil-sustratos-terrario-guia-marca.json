@@ -1,0 +1,269 @@
+{
+  "id": "tx-045",
+  "slug": "sybasoil-sustratos-terrario-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sustratos-y-kits",
+  "title": "SYBASoil: Guía de Sustratos y Kits de Drenaje en Amazon.es",
+  "metaDescription": "Análisis de la gama SYBASoil en Europa: mezcla para terrarios cerrados, kit de carbón activo y arcilla expandida, y sustrato para aráceas.",
+  "primaryKeyword": "sybasoil sustratos plantas interior",
+  "secondaryKeywords": [
+    "sybasoil sustratos plantas interior amazon",
+    "sybasoil sustratos plantas interior precio",
+    "sybasoil sustratos plantas interior opiniones",
+    "sustratos y kits interior"
+  ],
+  "amazonBrandsModels": [
+    "SYBASoil Mezcla Terrarios 5L",
+    "SYBASoil Carbón Activo",
+    "SYBASoil Arcilla Expandida",
+    "SYBASoil Aroid Mix 5L"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Semicerrado",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Universal (según plantas)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama SYBASoil ofrece mezclas formuladas en Europa específicamente para plantas de interior y microecosistemas en vidrio. Su mezcla para terrarios de 5 litros combina fibra de coco, humus de lombriz, carbón activo y corteza fina para mantener aireación sin compactarse; combinada con su arcilla expandida y carbón vegetal en formato bolsa, permite montar dos o tres urnas medianas sin comprar sacos industriales.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama SYBASoil disponible en Amazon para montaje de terrarios y plantas tropicales.",
+    "headers": [
+      "Producto SYBASoil",
+      "Formato",
+      "Composición principal",
+      "Uso ideal en terrarios",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "SYBASoil Mezcla Terrarios",
+        "5 L (10 L disponible)",
+        "Fibra coco, humus, carbón, corteza",
+        "Capa vegetal principal en cerrados",
+        "14 € – 19 € / $16 – $22"
+      ],
+      [
+        "SYBASoil Carbón Activo",
+        "1 L / 2 L",
+        "Carbón vegetal activado calibrado",
+        "Capa filtrante entre grava y tierra",
+        "9 € – 14 € / $11 – $16"
+      ],
+      [
+        "SYBASoil Arcilla Expandida",
+        "2,5 L / 5 L",
+        "Bolas de arcilla horneada 4–8 mm",
+        "Capa de drenaje base anti-encharcamiento",
+        "10 € – 15 € / $12 – $17"
+      ],
+      [
+        "SYBASoil Aroid Mix",
+        "5 L / 10 L",
+        "Corteza pino, coco, perlita, humus",
+        "Paludarios y aráceas mini en urna alta",
+        "15 € – 21 € / $17 – $24"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SYBASoil Mezcla para Terrarios 5L",
+      "badge": "Producto Estrella",
+      "bestFor": "Montaje completo de terrarios cerrados con helechos, fitonias y musgos",
+      "dimensionsSpec": "Bolsa resellable 5 litros (~2,1 kg)",
+      "materialSpec": "Fibra de coco, humus de lombriz, corteza fina, perlita y carbón",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Retención equilibrada 75–90% HR sin apelmazar",
+      "priceRange": "14 € – 19 € / $16 – $22",
+      "keySpecs": [
+        "Textura esponjosa lista para usar sin tamizado previo",
+        "Incluye nutrientes suaves de liberación lenta (humus)",
+        "Libre de turba negra pesada que se pudre en vidrio",
+        "Bolsa con cierre hermético para conservar humedad restante"
+      ],
+      "pros": [
+        "Evita el apelmazamiento anaeróbico tras meses de cierre",
+        "pH ligeramente ácido (5,5–6,5) óptimo para musgos y helechos",
+        "Formato de 5 litros muy práctico para pisos urbanos"
+      ],
+      "cons": [
+        "Precio por litro superior a comprar componentes sueltos de 50 L",
+        "En urnas muy pequeñas conviene deshacer algún trozo de corteza grande"
+      ],
+      "analysis": "La mezcla específica para terrarios de SYBASoil resuelve el fallo habitual de usar sustrato universal en un frasco cerrado: compactación rápida y hongos por exceso de abono. Al sustituir la turba pesada por fibra de coco lavada, corteza y humus de lombriz, conserva aireación incluso sobre el 80% de humedad y las raíces colonizan en dos semanas sin mezclas adicionales.",
+      "queryES": "SYBASoil mezcla terrarios 5L sustrato",
+      "queryUS": "SYBASoil terrarium soil mix 5L"
+    },
+    {
+      "name": "SYBASoil Carbón Activo para Terrarios",
+      "badge": "Filtro Biológico Esencial",
+      "bestFor": "Crear la barrera purificadora entre el drenaje y la tierra vegetal",
+      "dimensionsSpec": "Bolsa 1 litro / 2 litros · Grano 2–5 mm",
+      "materialSpec": "Carbón vegetal activado microporoso sin aditivos",
+      "ecosystemSpec": "Cerrado tropical, wabi-kusa y paludarios",
+      "lightOrMoistureSpec": "Inerte · Absorbe toxinas y malos olores",
+      "priceRange": "9 € – 14 € / $11 – $16",
+      "keySpecs": [
+        "Granulometría uniforme de 2 a 5 mm sin exceso de polvo",
+        "Alta porosidad para adsorber compuestos orgánicos",
+        "Neutraliza olores a estancamiento en urnas selladas",
+        "Fácil de dosificar en capas finas de 0,5 a 1 cm"
+      ],
+      "pros": [
+        "Granulado limpio que no tiñe de negro todo el cristal frontal",
+        "Rinde para 4 a 6 terrarios medianos con una sola bolsa",
+        "Compatible también para mezclar al 5% dentro del sustrato"
+      ],
+      "cons": [
+        "Conviene enjuagarlo ligeramente si buscas agua cristalina en paludarios",
+        "No sustituye a una capa de drenaje mineral debajo"
+      ],
+      "analysis": "Sustituir el carbón activo por carbón de barbacoa triturado introduce resinas tóxicas para los musgos. El carbón activo de SYBASoil viene calibrado en gránulos regulares de 2 a 5 mm, libres de aditivos y con muy poco polvo. Al colocar un centímetro entre la arcilla expandida y la mezcla vegetal, captura taninos y compuestos responsables del olor agrio. Un envase de dos litros rinde para media docena de frascos medianos durante años.",
+      "queryES": "SYBASoil carbon activo terrario plantas",
+      "queryUS": "SYBASoil activated charcoal terrarium"
+    },
+    {
+      "name": "SYBASoil Arcilla Expandida (Arlita)",
+      "badge": "Drenaje Ligero",
+      "bestFor": "Urnas grandes o estanterías donde el peso total del vidrio importa",
+      "dimensionsSpec": "Bolsa 2,5 L / 5 L · Calibre 4–8 mm",
+      "materialSpec": "Arcilla natural expandida térmicamente (LECA)",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "Inerte · Retiene humedad capilar sin pudrirse",
+      "priceRange": "10 € – 15 € / $12 – $17",
+      "keySpecs": [
+        "Bolas ligeras de calibre pequeño 4–8 mm aptas para frascos",
+        "Peso muy inferior a la grava de río o piedra volcánica",
+        "Estructura porosa que libera humedad de forma gradual",
+        "pH neutro y reutilizable tras lavado"
+      ],
+      "pros": [
+        "Reduce a la mitad el peso de terrarios grandes de 10 o 15 litros",
+        "Su calibre 4–8 mm encaja mejor en nano urnas que la arlita de obra",
+        "No raya el vidrio fino al verterla con cuidado"
+      ],
+      "cons": [
+        "Al ser ligera puede flotar si inundas el fondo por accidente",
+        "Estéticamente menos natural que la grava volcánica negra vista"
+      ],
+      "analysis": "La arlita convencional de jardinería tiene bolas de 10 a 16 mm que ocupan demasiado volumen en tarros pequeños. SYBASoil selecciona un calibre fino de 4 a 8 mm ideal para terrarios de mesa. Frente a la grava de cuarzo, ahorra más de un kilo de peso en urnas sobre baldas flotantes y su superficie porosa absorbe excedentes de riego. Basta enjuagarla bajo el grifo antes de montar para retirar el polvo rojizo del transporte.",
+      "queryES": "SYBASoil arcilla expandida leca sustrato",
+      "queryUS": "SYBASoil expanded clay pebbles LECA"
+    },
+    {
+      "name": "SYBASoil Aroid Mix (Sustrato Aráceas) 5L",
+      "badge": "Alternativa Ultra Aireada",
+      "bestFor": "Terrarios altos y vitrinas húmedas con Philodendron, Anthurium o Begonia",
+      "dimensionsSpec": "Bolsa resellable 5 litros",
+      "materialSpec": "Corteza de pino, fibra de coco en chips, perlita, humus y carbón",
+      "ecosystemSpec": "Semicerrado húmedo y vitrinas de plantas tropicales",
+      "lightOrMoistureSpec": "Drenaje ultrarrápido · Alta oxigenación radicular",
+      "priceRange": "15 € – 21 € / $17 – $24",
+      "keySpecs": [
+        "Granulometría gruesa con chips de coco y corteza",
+        "Previene la pudrición radicular en epífitas y hemiepífitas",
+        "Nutrición orgánica suave incorporada",
+        "Excelente estructura para raíces gruesas de aráceas mini"
+      ],
+      "pros": [
+        "Drenaje inmediato que impide el encharcamiento en la zona radicular",
+        "Ideal si mezclas 50/50 con sustrato fino para begonia rex",
+        "Mantiene la estructura aireada durante más de dos años"
+      ],
+      "cons": [
+        "Demasiado grueso para plantar musgos tapizantes o Soleirolia encima",
+        "Las piezas grandes dificultan su uso en bocas menores de 5 cm"
+      ],
+      "analysis": "El Aroid Mix de SYBASoil es un recurso sobresaliente en terrarios altos de 15 litros o vitrinas húmedas con mini aráceas o begonias de rizoma sensible. Su combinación de chips de coco, corteza de pino y perlita gruesa oxigena las raíces carnosas incluso al 85% de humedad. No lo uses como capa superior bajo musgos finos; empléalo en profundidad para plantas focales y cubre la superficie con la mezcla estándar de terrarios.",
+      "queryES": "SYBASoil aroid mix sustrato araceas 5L",
+      "queryUS": "SYBASoil aroid potting mix 5L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-sybasoil-frente-sustrato-universal",
+      "heading": "Por qué las mezclas SYBASoil superan al sustrato universal en vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "El sustrato universal está pensado para macetas con drenaje inferior. En un terrario cerrado retiene agua en exceso, se apelmaza sin oxígeno y libera abonos sintéticos que queman el musgo y disparan las algas en el vidrio.",
+        "SYBASoil prescinde de turba pesada y fertilizantes agresivos, combinando fibra de coco, humus estable y corteza calibrada para mantener un ecosistema aireado."
+      ],
+      "callout": {
+        "label": "Consejo de montaje",
+        "text": "Coloca siempre una malla geotextil fina o mosquitera de fibra entre la arcilla expandida y la mezcla de terrarios SYBASoil para que la tierra no caiga entre las bolas con el tiempo."
+      }
+    },
+    {
+      "id": "como-combinar-capas-kit-sybasoil",
+      "heading": "Cómo combinar las capas de arcilla, carbón y sustrato en orden exacto.",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar el sistema modular de SYBASoil en una urna de 4 a 8 litros, extiende primero 3 cm de arcilla expandida lavada como depósito de seguridad.",
+        "Sobre la malla separadora, reparte 1 cm de carbón activo y finaliza con 4 a 6 cm de SYBASoil Mezcla para Terrarios formando ligeros desniveles hacia el fondo."
+      ],
+      "bullets": [
+        "Capa 1 (20% altura): Arcilla expandida de 4–8 mm para drenaje base.",
+        "Capa 2 (separador): Malla sintética fina que impide la mezcla de capas.",
+        "Capa 3 (5% altura): Carbón activo calibrado como filtro biológico.",
+        "Capa 4 (25% altura): Mezcla de terrarios SYBASoil ligeramente humedecida."
+      ]
+    },
+    {
+      "id": "rendimiento-real-bolsa-5-litros",
+      "heading": "Cuántos terrarios puedes montar con cada bolsa de SYBASoil.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cilíndrico de 20 cm de diámetro consume entre 1,2 y 1,5 litros de sustrato vegetal, por lo que la bolsa de 5 L rinde para 3 o 4 proyectos medianos o hasta 6 frascos de 1,5 litros.",
+        "El cierre zip hermético conserva la esponjosidad del sobrante durante meses en un armario seco sin atraer mosquitos."
+      ]
+    },
+    {
+      "id": "comparativa-precio-vs-mezcla-abg-casera",
+      "heading": "SYBASoil frente a preparar una mezcla ABG casera desde cero.",
+      "level": 2,
+      "paragraphs": [
+        "Si montas diez terrarios grandes al año, comprar sacos separados de 20 a 50 litros sale más barato por litro. Pero en un piso urbano donde solo montas uno o tres frascos, acumular cinco sacos abiertos cuesta más dinero inicial y ocupa demasiado espacio.",
+        "Los formatos de 2,5 L y 5 L de SYBASoil ofrecen la proporción exacta lista para verter en el cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el pack SYBASoil adecuado según tu proyecto.",
+    "paragraphs": [
+      "Para montar tu primer terrario cerrado con helechos, fitonias y musgo, combina SYBASoil Mezcla para Terrarios 5 L con una bolsa de Carbón Activo y otra de Arcilla Expandida. Cubres tres urnas medianas sin improvisar materiales.",
+      "Si ya tienes grava volcánica para el fondo, compra solo la Mezcla de Terrarios y el Carbón Activo. Reserva el Aroid Mix únicamente para vitrinas grandes o macetas de aráceas tropicales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El sustrato SYBASoil para terrarios viene húmedo o hay que regarlo?",
+      "answer": "Llega con una humedad residual muy ligera para mantener la esponjosidad en la bolsa, pero no está empapado. Tras plantarlo, conviene pulverizar de forma gradual con agua destilada o filtrada hasta que el sustrato quede oscuro y húmedo al tacto sin gotear al apretarlo."
+    },
+    {
+      "question": "¿Necesito añadir más perlita o humus a la mezcla de terrarios SYBASoil?",
+      "answer": "No es necesario para la mayoría de plantas de terrario cerrado. La fórmula ya incluye fibra de coco, humus de lombriz y fracciones aireantes equilibradas. Solo si cultivas especies muy sensibles al exceso de agua, como ciertas begonias miniatura, puedes añadir un 15% extra de piedra pómez fina o Aroid Mix."
+    },
+    {
+      "question": "¿Puedo usar SYBASoil Mezcla Terrarios para cactus y suculentas?",
+      "answer": "No es la opción adecuada para suculentas desérticas. Su contenido en fibra de coco y humus retiene demasiada humedad para cactus o echeverias en vidrio abierto; para ese tipo de plantas necesitas una mezcla mineral árida con al menos un 60-70% de grava volcánica, arena gruesa y piedra pómez."
+    }
+  ],
+  "relatedSlugs": [
+    "capas-terrario-cerrado-orden-grosor",
+    "como-calcular-litros-sustrato-grava-terrario",
+    "receta-casera-mezcla-abg-terrarios",
+    "para-que-sirve-carbon-activado-terrario"
+  ]
+}

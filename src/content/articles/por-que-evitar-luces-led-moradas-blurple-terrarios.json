@@ -1,0 +1,173 @@
+{
+  "id": "info-059",
+  "slug": "por-que-evitar-luces-led-moradas-blurple-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Por Qué las Luces LED Moradas (Blurple) No Convienen en Terrarios",
+  "metaDescription": "Comparativa científica y estética frente al espectro completo blanco: mejor diagnóstico visual de hojas y mayor comodidad ocular.",
+  "primaryKeyword": "luces led moradas vs blancas cultivo plantas",
+  "secondaryKeywords": [
+    "luces led moradas vs blancas cultivo plantas guia",
+    "luces led moradas vs blancas cultivo plantas consejos",
+    "luces led moradas vs blancas cultivo plantas terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "ONF Flat Nano Plus LED",
+    "Hiro Aquatics Bamboo Base LED"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado, Abierto y Wabi-Kusa)",
+    "humidityRange": "N/A (Iluminación exterior)",
+    "lightRequirement": "LED Blanco Espectro Completo 4000K–6500K (CRI > 90)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las luces LED moradas o 'blurple' (mezcla exclusiva de diodos rojos y azules) no convienen en terrarios decorativos porque distorsionan por completo los colores naturales del musgo y las plantas, impiden detectar a tiempo hojas amarillas, moho o plagas, y generan una iluminación artificial incómoda para la vista en el salón o escritorio. Los LED blancos de espectro completo (4000K–6500K con CRI > 90) ofrecen igual o mayor eficiencia fotosintética con estética natural.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y visual entre LED morado (Blurple) y LED blanco de espectro completo.",
+    "headers": [
+      "Parámetro",
+      "LED Morado (Blurple)",
+      "LED Blanco Espectro Completo",
+      "Impacto en el terrario"
+    ],
+    "rows": [
+      [
+        "Índice de reproducción cromática (CRI)",
+        "Muy bajo (< 40)",
+        "Alto (85 – 95+)",
+        "El blanco muestra verdes y rojos reales"
+      ],
+      [
+        "Detección de problemas",
+        "Muy difícil (todo se ve violáceo)",
+        "Inmediata",
+        "Detectas clorosis, hongos y algas al instante"
+      ],
+      [
+        "Eficiencia fotosintética (PAR)",
+        "Alta en picos azul/rojo",
+        "Alta y equilibrada en todo el espectro",
+        "Las plantas de terrario no necesitan picos extremos"
+      ],
+      [
+        "Confort visual en hogar",
+        "Incómodo (luz de discoteca)",
+        "Agradable y decorativo",
+        "Integra el terrario como pieza viva de salón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base LED (Lámpara 6000K Espectro Completo)",
+      "badge": "Alternativa Natural Recomendada",
+      "bestFor": "Iluminar frascos y urnas de 2 a 8 litros con luz blanca nítida",
+      "dimensionsSpec": "Base de bambú 22 × 22 cm · Brazo regulable hasta 40 cm",
+      "materialSpec": "Bambú natural + cabezal de aluminio LED 9W 6000K",
+      "ecosystemSpec": "Terrarios cerrados, musgos y Wabi-Kusa",
+      "lightOrMoistureSpec": "Luz blanca fría 6000K de espectro completo",
+      "priceRange": "39 € – 52 € / $42 – $56",
+      "keySpecs": [
+        "Espectro blanco completo que respeta el verde real del musgo",
+        "Base estable con brazo orientable en altura",
+        "Potencia contenida de 9W que evita calentar el cristal"
+      ],
+      "pros": [
+        "Estética limpia de escritorio sin reflejos morados molestos",
+        "Permite evaluar al instante la salud de Fittonias y helechos"
+      ],
+      "cons": [
+        "No incluye temporizador integrado (requiere enchufe programable)"
+      ],
+      "analysis": "Sustituir una pinza LED morada barata por una lámpara blanca de espectro completo como la Hiro Aquatics Bamboo Base transforma por completo la experiencia de tener un terrario en casa. Sus diodos de 6000K reproducen los tonos esmeralda del musgo almohadilla y las nervaduras rosadas de la Fittonia con total fidelidad, mientras que su potencia moderada de 9W aporta la intensidad justa para mantener un crecimiento compacto sin recalentar el vidrio ni disparar la condensación.",
+      "queryES": "Hiro Aquatics Bamboo Base LED terrario",
+      "queryUS": "Hiro Aquatics Bamboo LED Light Nano Aquarium Terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-eficiencia-luz-morada-en-plantas-de-interior",
+      "heading": "El origen del mito blurple y por qué ha quedado superado.",
+      "level": 2,
+      "paragraphs": [
+        "Hace más de una década, los diodos LED blancos eran menos eficientes que hoy, por lo que los fabricantes de armarios de cultivo intensivo combinaban únicamente LEDs azules (450 nm) y rojos (660 nm) para ajustar el gasto eléctrico a los picos de absorción de la clorofila A y B. Ese recurso técnico tenía sentido en sótanos cerrados sin valor decorativo.",
+        "Sin embargo, la fotobiología moderna ha demostrado que las plantas también aprovechan la luz verde y amarilla (500–600 nm) —especialmente para penetrar en capas densas de hojas y musgos— y los diodos blancos actuales de espectro completo igualan o superan la eficiencia eléctrica de los antiguos blurple sin sacrificar la calidad visual."
+      ],
+      "bullets": [
+        "Los terrarios decorativos requieren intensidad baja o media, nunca potencia de cultivo industrial.",
+        "La luz blanca incluye el espectro azul y rojo necesario, más las bandas intermedias.",
+        "Las Fittonias y helechos desarrollan mejor coloración foliar bajo luz blanca equilibrada."
+      ]
+    },
+    {
+      "id": "ceguera-diagnostica-bajo-luz-violeta",
+      "heading": "Ceguera diagnóstica: cómo el morado oculta plagas, hongos y clorosis.",
+      "level": 2,
+      "paragraphs": [
+        "En un ecosistema cerrado de cristal, detectar un problema en sus primeras 48 horas marca la diferencia entre salvar una planta o perder todo el montaje. Bajo una lámpara LED morada, las hojas sanas, las hojas que empiezan a amarillear por exceso de agua y las manchas de moho gris adquieren un tono violáceo uniforme casi imposible de distinguir.",
+        "Con un foco LED blanco de alto CRI (Índice de Reproducción Cromática superior a 85 o 90), aprecias de inmediato si el musgo está perdiendo saturación en una esquina, si un fronde de Adiantum empieza a ponerse pálido o si aparecen hilos blancos de hongo sobre una raíz de madera."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Si ves una lámpara barata en Amazon con tres botones que anuncian 'Modo Azul, Modo Rojo y Modo Morado', descártala para tu terrario y busca siempre especificaciones de temperatura de color entre 4000K y 6500K."
+      }
+    },
+    {
+      "id": "confort-visual-y-estetica-en-el-hogar",
+      "heading": "Confort ocular y estética real en salones y escritorios.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario existe para ser observado y aportar calma visual en un espacio interior. Colocar un foco de luz fucsia o violeta encendido diez horas al día en el salón o junto al monitor de trabajo genera fatiga ocular, altera el ambiente de la habitación y convierte un paisaje botánico natural en un objeto artificial.",
+        "Las luminarias blancas de 4000K (blanco neutro cálido) a 5500K–6500K (luz de día) actúan como una lámpara de diseño más sobre la mesa, realzando la textura de las rocas Dragon Stone, el brillo de la condensación matinal y el contraste de las plantas tapizantes."
+      ]
+    },
+    {
+      "id": "que-especificaciones-buscar-en-su-lugar",
+      "heading": "Qué especificaciones sí debes buscar en una luz LED para terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir con acierto, ignora los reclamos genéricos de 'espectro completo profesional' acompañados de fotos rosas y céntrate en tres datos objetivos: temperatura de color entre 4000K y 6500K, índice CRI igual o superior a 85, y una potencia moderada de entre 5W y 12W para frascos medianos.",
+        "Además, prioriza modelos con cuerpo de aluminio que disipen el calor hacia arriba y no hacia el cristal, y conecta la lámpara a un temporizador diario de 8 a 10 horas para ofrecer a las plantas un fotoperiodo estable sin esfuerzo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo reemplazar una luz blurple si ya compraste una por error.",
+    "paragraphs": [
+      "Si ya tienes una lámpara de pinza con modos azul y rojo, comprueba primero si dispone de un modo 'solo luz blanca' o 'luz de día'. Muchas luminarias económicas modernas incluyen diodos blancos junto a los de color; si puedes desactivar los LEDs rosas y dejar únicamente los blancos al 60–80% de intensidad, podrás aprovecharla temporalmente.",
+      "En caso de que todos los diodos sean fijos en color morado, la mejor inversión es sustituirla por una lámpara blanca de 5000K–6000K específica para nano acuarios o terrarios, cuya inversión suele amortizarse en satisfacción visual desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las plantas del terrario crecen menos con luz LED blanca que con luz morada?",
+      "answer": "Al contrario: las plantas de terrario como helechos, musgos, Fittonias y Peperomias no requieren una radiación extrema y crecen de forma más compacta, equilibrada y con colores más vivos bajo LEDs blancos de espectro completo de 4000K a 6500K."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor para un terrario: 4000K o 6500K?",
+      "answer": "Ambas funcionan muy bien. Los 4000K–5000K ofrecen un tono blanco neutro ligeramente más cálido y acogedor para salones, mientras que los 6000K–6500K aportan un blanco frío muy nítido que resalta especialmente los verdes del musgo."
+    },
+    {
+      "question": "¿Puedo usar una bombilla LED doméstica normal en una lámpara de escritorio?",
+      "answer": "Sí, una bombilla LED estándar de 7W a 10W en 4000K o 6500K (con CRI 80+) colocada en un flexo a 25–35 cm sobre el terrario funciona perfectamente para la mayoría de especies de sombra e interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

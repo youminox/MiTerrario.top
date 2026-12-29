@@ -1,0 +1,237 @@
+{
+  "id": "tx-076",
+  "slug": "chihiros-iluminacion-terrarios-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-led",
+  "title": "Chihiros para Terrarios: Serie C II, Z Light Tiny y Control App",
+  "metaDescription": "Guía de modelos compactos de Chihiros aptos para terrarios decorativos: espectro RGB vs blanco puro, lentes zoom y programación de amanecer.",
+  "primaryKeyword": "chihiros led terrarios wabi kusa",
+  "secondaryKeywords": [
+    "chihiros led terrarios wabi kusa amazon",
+    "chihiros led terrarios wabi kusa precio",
+    "chihiros led terrarios wabi kusa opiniones",
+    "iluminacion led interior"
+  ],
+  "amazonBrandsModels": [
+    "Chihiros C II LED",
+    "Chihiros C II RGB",
+    "Chihiros Z Light Tiny"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa",
+    "humidityRange": "70–95% HR",
+    "lightRequirement": "LED 4000K-7000K / RGB WRGB",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1834,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Chihiros ofrece tres luminarias compactas sobresalientes para terrarios y wabi-kusa en Amazon: la Chihiros C II (blanco cálido-neutro, económica y potente), la Chihiros C II RGB (espectro completo configurable por app para resaltar rojos en fitonias y begonias) y la Chihiros Z Light Tiny (foco con lente zoom regulable de 15° a 60° ideal para jarrones altos o damajuanas). Todas integran Bluetooth nativo para programar amanecer y atardecer desde el móvil.",
+  "comparisonTable": {
+    "caption": "Comparativa de pantallas LED Chihiros compactas para terrarios y wabi-kusa.",
+    "headers": [
+      "Modelo Chihiros",
+      "Potencia y lúmenes",
+      "Espectro / LEDs",
+      "Tipo de montaje",
+      "Mejor uso en terrario"
+    ],
+    "rows": [
+      [
+        "Chihiros C II LED",
+        "16 W · 1580 lm",
+        "Blanco ~8000K (60 LEDs)",
+        "Pinza al cristal (hasta 8 mm)",
+        "Urnas abiertas, cubos y wabi-kusa verdes"
+      ],
+      [
+        "Chihiros C II RGB",
+        "20 W · 1580 lm",
+        "RGB 3-en-1 (40 LEDs)",
+        "Pinza al cristal o base opcional",
+        "Terrarios con fitonias rojas, musgos y begonias"
+      ],
+      [
+        "Chihiros Z Light Tiny",
+        "6 W · 400 lm",
+        "WRGB + lente zoom 15–60°",
+        "Brazo flexible con pinza",
+        "Frascos cerrados con tapa, damajuanas y jarrones"
+      ],
+      [
+        "Base Chihiros C II Stand (accesorio)",
+        "Sin LED (soporte)",
+        "Aluminio anodizado negro",
+        "Base de sobremesa independiente",
+        "Tarros cilíndricos cerrados sin borde para pinza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chihiros C II RGB LED con Control Bluetooth App",
+      "badge": "Mejor Espectro y Color",
+      "bestFor": "Terrarios con plantas de follaje rojo, rosado o variegado y musgos vivos",
+      "dimensionsSpec": "240 × 45 × 10 mm · Brazo giratorio 360°",
+      "materialSpec": "Cuerpo de aluminio anodizado disipador + pinza vidrio hasta 8 mm",
+      "ecosystemSpec": "Wabi-kusa, cubos abiertos y urnas con base soporte",
+      "lightOrMoistureSpec": "20 W · 1580 lm · RGB ajustable por canales",
+      "priceRange": "75 € – 95 € / $79 – $99",
+      "keySpecs": [
+        "Controlador Bluetooth integrado compatible con app My Chihiros",
+        "Ajuste independiente de canales Rojo, Verde y Azul",
+        "Programación automática de rampa de amanecer y atardecer",
+        "Giro de 360 grados para orientar la luz sobre el paisaje"
+      ],
+      "pros": [
+        "Realza de forma espectacular los tonos rojos de fitonias y alternantheras",
+        "No requiere temporizador externo ni enchufes inteligentes",
+        "Disipación pasiva silenciosa sin ventiladores"
+      ],
+      "cons": [
+        "Su pinza requiere cristal recto de hasta 8 mm o comprar la base aparte",
+        "Al 100 % de potencia puede generar exceso de calor en tarros muy pequeños"
+      ],
+      "analysis": "La Chihiros C II RGB es la pantalla favorita de los aficionados al wabi-kusa y los nano-terrarios de diseño. A diferencia de los focos blancos económicos que aplanan los colores del musgo y las hojas, sus 40 LEDs RGB 3-en-1 permiten personalizar el tono exacto desde la aplicación My Chihiros. Subiendo ligeramente el canal rojo y verde, las nerviaciones de las fitonias y los reflejos metálicos de ciertas begonias lucen vibrantes sin necesidad de saturar la potencia total. En terrarios cerrados pequeños basta con regularla entre el 35 % y el 55 % de intensidad con una rampa suave de 30 minutos al amanecer y atardecer. Si tu recipiente es un frasco redondo o lleva tapa de corcho, necesitarás añadir la base metálica de sobremesa de la propia marca para sostenerla de forma independiente.",
+      "queryES": "Chihiros C II RGB LED",
+      "queryUS": "Chihiros C II RGB LED"
+    },
+    {
+      "name": "Chihiros C II LED (Versión Blanco Puro)",
+      "badge": "Mejor Potencia-Precio",
+      "bestFor": "Terrarios verdes de musgos, helechos y wabi-kusa de bajo presupuesto",
+      "dimensionsSpec": "240 × 45 × 10 mm · Altura regulable",
+      "materialSpec": "Aluminio negro mate + soporte regulable",
+      "ecosystemSpec": "Cubos de vidrio y wabi-kusa",
+      "lightOrMoistureSpec": "16 W · 1580 lm · Blanco ~8000K",
+      "priceRange": "48 € – 64 € / $52 – $68",
+      "keySpecs": [
+        "Misma app Bluetooth y programación horaria que el modelo RGB",
+        "60 LEDs blancos de alta eficiencia fotosintética",
+        "Temporizador integrado con memoria ante cortes breves"
+      ],
+      "pros": [
+        "Un 30 % más económica que la versión RGB manteniendo la app",
+        "Penetración lumínica excelente para plantas exigentes",
+        "Estética minimalista muy limpia sobre escritorio"
+      ],
+      "cons": [
+        "Tono frío (~8000K) menos cálido para salones acogedores",
+        "No permite ajustar el balance de rojos y azules"
+      ],
+      "analysis": "Si tu terrario apuesta por paisajes monocromáticos de musgo Leucobryum, helechos rizados y rocas volcánicas oscuras, la Chihiros C II estándar ofrece un rendimiento fotosintético idéntico por bastante menos dinero que su hermana RGB. Sus 1580 lúmenes al máximo superan con holgura las necesidades de un cubo de 30 × 30 cm, por lo que en terrarios cerrados conviene limitarla al 40–60 % desde la aplicación móvil para evitar sobrecalentar el cristal o disparar el crecimiento de algas en el vidrio húmedo.",
+      "queryES": "Chihiros C II LED pantalla",
+      "queryUS": "Chihiros C II LED light"
+    },
+    {
+      "name": "Chihiros Z Light Tiny (Foco Zoom WRGB)",
+      "badge": "Ideal Frascos y Damajuanas",
+      "bestFor": "Terrarios cerrados con tapa, jarrones altos y cuellos estrechos",
+      "dimensionsSpec": "Cabezal compacto Ø 42 mm · Brazo cuello de cisne",
+      "materialSpec": "Aluminio + lente óptica zoom regulable",
+      "ecosystemSpec": "Cerrado tropical en tarros, botellas y damajuanas",
+      "lightOrMoistureSpec": "6 W · 400 lm · WRGB + ángulo 15° a 60°",
+      "priceRange": "45 € – 62 € / $49 – $65",
+      "keySpecs": [
+        "Lente frontal giratoria para concentrar o abrir el haz de 15° a 60°",
+        "Alimentación USB 5V compatible con cargadores estándar",
+        "Control completo por app My Chihiros (WRGB + horario)",
+        "Incluye pinza versátil para estantería o borde de mesa"
+      ],
+      "pros": [
+        "El haz cerrado de 15° atraviesa cuellos estrechos sin deslumbrar la habitación",
+        "Cabezal pequeño que no tapa la vista superior del frasco",
+        "6 W son suficientes sin generar calor peligroso dentro del vidrio"
+      ],
+      "cons": [
+        "Potencia insuficiente para urnas grandes de más de 40 cm de ancho",
+        "La pinza necesita un borde de mesa o estante cercano si el frasco es cerrado"
+      ],
+      "analysis": "La Chihiros Z Light Tiny resuelve el gran problema de iluminar terrarios cerrados con tapa de corcho o damajuanas altas: dónde sujetar la lámpara y cómo evitar que la luz se disperse por todo el salón. Gracias a su brazo flexible y a su pinza de sujeción en estante, puedes situar el foco justo encima de un frasco sin apoyarte en el cristal. Pero su característica estrella es el anillo zoom de la lente: cerrando el ángulo a 15° o 20°, proyectas un cono concentrado que penetra 40 cm hacia el fondo de una garrafa iluminando solo las plantas y creando un efecto teatral espectacular en el escritorio.",
+      "queryES": "Chihiros Z Light Tiny",
+      "queryUS": "Chihiros Z Light Tiny"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-serie-c2-y-z-tiny",
+      "heading": "Diferencias prácticas entre la serie C II y la Z Light Tiny.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas familias comparten el ecosistema de control Bluetooth de Chihiros, responden a geometrías de terrario opuestas. La serie C II está pensada como barra lineal para cubos sin tapa o platos wabi-kusa abiertos, apoyándose en el borde superior del cristal mediante una pinza fija. Si quieres usarla sobre un tarro cerrado con tapa, debes adquirir la base metálica de sobremesa Chihiros C II Base para convertirla en lámpara independiente.",
+        "La Z Light Tiny, en cambio, nace como foco puntual tipo spotlight con brazo flexible y alimentación USB. Su potencia de 6 W y sus 400 lúmenes están calibrados para no cocer un microclima cerrado de 3 a 15 litros, ofreciendo además el ajuste óptico del haz de luz."
+      ],
+      "bullets": [
+        "Elige C II o C II RGB para urnas abiertas de 20 a 35 cm o conjuntos de varios frascos juntos.",
+        "Elige Z Light Tiny para destacar un único terrario cerrado, una botella o una damajuana en una estantería."
+      ]
+    },
+    {
+      "id": "app-my-chihiros-amanecer-atardecer",
+      "heading": "Control desde la app My Chihiros: rampa suave y fotoperiodo.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mayores ventajas de pagar el salto de calidad hacia Chihiros frente a flexos LED genéricos de Amazon es el controlador Bluetooth integrado en el propio cable. Desde la aplicación gratuita My Chihiros (iOS y Android) puedes fijar un fotoperiodo exacto —por ejemplo, de 09:00 a 18:00— con una rampa progresiva de 30 minutos al encender y al apagar.",
+        "Esta transición gradual evita el choque térmico repentino dentro de terrarios herméticos y permite bajar la intensidad máxima al 40 % o 50 % si notas que el musgo empieza a amarillear por exceso de radiación. El reloj interno guarda la programación en la propia lámpara, de modo que no necesitas tener el móvil cerca cada día."
+      ],
+      "callout": {
+        "label": "Configuración recomendada",
+        "text": "Para un terrario cerrado tropical bajo una C II RGB, empieza con 8 horas diarias al 45 % de potencia (R: 60 %, G: 40 %, B: 50 %) y observa la respuesta de las hojas durante tres semanas antes de subir intensidad."
+      }
+    },
+    {
+      "id": "espectro-blanco-vs-rgb-wrgb",
+      "heading": "Espectro blanco puro frente a RGB y WRGB en plantas de terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas de sotobosque realizan la fotosíntesis sin problemas tanto bajo LEDs blancos de 6500–8000K como bajo matrices RGB o WRGB. La diferencia real es visual y térmica. Los LEDs blancos de la C II estándar entregan un blanco frío muy nítido, ideal para destacar verdes intensos y agua cristalina en paludarios.",
+        "Sin embargo, los picos de rojo y azul de la C II RGB y de la Z Light Tiny WRGB realzan los pigmentos antociánicos de Fittonia, Begonia rex mini, Peperomia caperata 'Rosso' y Bromelias miniatura, haciendo que el terrario parezca más vivo a simple vista incluso trabajando a baja potencia."
+      ]
+    },
+    {
+      "id": "calor-y-distancia-seguridad",
+      "heading": "Gestión del calor y distancia mínima sobre el vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa de aluminio de las Chihiros disipa el calor hacia arriba, pero la radiación directa a pocos centímetros de un tarro cerrado puede elevar la temperatura interior entre 3 y 5 °C. Mantén siempre una separación mínima de 10 a 15 cm entre la pantalla y la tapa del terrario.",
+        "Si utilizas la C II RGB al 80 % o más en verano, vigila el termohigrómetro interior durante las primeras tardes. La regla de oro en luminarias de alta gama es aprovechar su potencia regulable por app para trabajar sobrado al 40–60 %, lo que además alarga la vida útil de los diodos LED."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Chihiros comprar según tu presupuesto y recipiente.",
+    "paragraphs": [
+      "Si montas un único frasco de cristal, una urna cilíndrica con tapa de corcho o una damajuana de cuello estrecho, la Chihiros Z Light Tiny es la compra más práctica y limpia: su lente zoom concentra la luz dentro del vidrio sin molestar en la habitación y no requiere accesorios extra.",
+      "Si prefieres iluminar un cubo abierto estilo wabi-kusa o una pequeña batería de dos o tres frascos alineados en una balda, apuesta por la Chihiros C II RGB (acompañada de la base de sobremesa si los recipientes son cerrados). Y si tu presupuesto es más ajustado pero no quieres renunciar a la app Bluetooth de amanecer, la C II blanca ofrece la misma fiabilidad electrónica por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Chihiros C II sirve para un terrario cerrado redondo sin borde recto?",
+      "answer": "La pinza incluida está diseñada para vidrios planos de hasta 8 mm de grosor, por lo que no se sujeta en frascos curvos ni con tapa puesta. Para usarla en terrarios redondos o cerrados debes comprar aparte la base metálica de sobremesa Chihiros C II Stand."
+    },
+    {
+      "question": "¿Se pierde la programación de la app si se va la luz en casa?",
+      "answer": "Los modelos actuales integran una pequeña pila o memoria interna que conserva la configuración durante cortes breves, aunque tras apagones prolongados conviene abrir la app My Chihiros un segundo para que sincronice de nuevo la hora exacta por Bluetooth."
+    },
+    {
+      "question": "¿Es suficiente la Z Light Tiny de 6 W para que crezca el musgo?",
+      "answer": "Sí, sobradamente. En un frasco de hasta 25 cm de diámetro, 400 lúmenes concentrados con la lente a 20–30° generan una intensidad lumínica más que suficiente para musgos vivos, helechos y fitonias sin riesgo de quemaduras."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-luz-necesita-terrario-cerrado-sol-directo",
+    "sintomas-falta-o-exceso-luz-terrario-etiolacion",
+    "temperatura-color-kelvin-cri-terrarios-led",
+    "cuantas-horas-encender-luz-led-terrario-fotoperiodo"
+  ]
+}

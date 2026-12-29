@@ -1,0 +1,209 @@
+{
+  "id": "info-123",
+  "slug": "principios-paisajismo-japones-iwagumi-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Paisajismo Japonés (Iwagumi y Nature Style) Aplicado a Terrarios",
+  "metaDescription": "Reglas de colocación de rocas impares (Oyaishi, Fukuishi, Soeishi), punto focal y armonía natural en miniatura.",
+  "primaryKeyword": "paisajismo japones iwagumi en terrarios",
+  "secondaryKeywords": [
+    "paisajismo japones iwagumi en terrarios guia",
+    "paisajismo japones iwagumi en terrarios consejos",
+    "paisajismo japones iwagumi en terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Ohko Stone Roca Dragón Pack Nano",
+    "Raíz Spider Wood Nano Azalea para Terrarios"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Wabi-Kusa",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media / LED",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estilo japonés Iwagumi aplicado a terrarios consiste en crear un paisaje minimalista dominado por un grupo impar de rocas del mismo tipo mineral. Se basa en una piedra principal (Oyaishi) situada en un punto áureo e inclinada ligeramente, acompañada por piedras secundarias más pequeñas (Fukuishi y Soeishi) que refuerzan la dirección del flujo visual, rodeadas de musgo y tapizantes bajas.",
+  "comparisonTable": {
+    "caption": "Jerarquía clásica de rocas en un montaje Iwagumi para terrario.",
+    "headers": [
+      "Nombre japonés",
+      "Rol en el paisaje",
+      "Tamaño relativo",
+      "Posición e inclinación",
+      "Cantidad habitual"
+    ],
+    "rows": [
+      [
+        "Oyaishi",
+        "Roca principal y punto focal",
+        "100% (la más grande y con carácter)",
+        "En tercio izquierdo o derecho; inclinada 15–30°",
+        "1"
+      ],
+      [
+        "Fukuishi",
+        "Roca secundaria de equilibrio",
+        "50 – 65% de Oyaishi",
+        "Al lado opuesto o trasero; misma inclinación",
+        "1"
+      ],
+      [
+        "Soeishi",
+        "Roca de apoyo junto a la principal",
+        "30 – 45% de Oyaishi",
+        "En la base de Oyaishi; apuntando en su dirección",
+        "1 – 2"
+      ],
+      [
+        "Suteishi",
+        "Roca de sacrificio (detalle natural)",
+        "10 – 20% de Oyaishi",
+        "Semienterrada en primer plano entre musgo",
+        "1 – 2 (siempre total impar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ohko Stone Roca Dragón Pack Nano",
+      "badge": "Roca Ideal Iwagumi",
+      "bestFor": "Componer formaciones rocosas escalonadas con textura erosionada",
+      "dimensionsSpec": "Piezas de 4 a 14 cm · Pack ~2–3 kg",
+      "materialSpec": "Roca arcillosa natural porosa (Ohko Stone)",
+      "ecosystemSpec": "Terrarios cerrados, abiertos y Wabi-Kusa",
+      "lightOrMoistureSpec": "Completamente inerte: no altera el pH del sustrato",
+      "priceRange": "15 € – 22 € / $16 – $24",
+      "keySpecs": [
+        "Textura cavernosa y estrías direccionales ideales para simular acantilados",
+        "Roca 100% inerte que no libera cal al pulverizar",
+        "Fácil de partir con cincel suave para obtener piedras de apoyo (Soeishi)",
+        "Tonalidad ocre-grisácea que contrasta con el verde del musgo"
+      ],
+      "pros": [
+        "Permite alinear las vetas de todas las rocas en la misma dirección",
+        "No alcaliniza el suelo ni daña musgos ácidos",
+        "Su porosidad retiene humedad superficial para fijar musgo"
+      ],
+      "cons": [
+        "Requiere lavado minucioso previo porque trae arcilla en los huecos",
+        "Es algo frágil si se golpea fuerte durante el transporte"
+      ],
+      "analysis": "En el paisajismo Iwagumi, la coherencia geológica lo es todo: todas las piedras deben parecer fragmentos de una misma montaña. La Ohko Stone (Roca Dragón) es una de las opciones más agradecidas para terrarios pequeños porque sus vetas y cavidades marcan una dirección natural muy clara. Al elegir el pack nano, puedes seleccionar una pieza alta y angulosa como Oyaishi y golpear con cuidado otra roca envuelta en un trapo para obtener fragmentos Suteishi idénticos en color y textura. Al ser inerte, nunca alterará el pH del sustrato ni soltará sales blancas al cristal.",
+      "queryES": "Ohko Stone roca dragon terrario acuario",
+      "queryUS": "Ohko Dragon Stone aquascaping rocks"
+    },
+    {
+      "name": "Raíz Spider Wood Nano Azalea para Terrarios",
+      "badge": "Para Nature Style",
+      "bestFor": "Montajes estilo Ryuboku / Nature Style combinando madera retorcida y roca",
+      "dimensionsSpec": "Piezas ramificadas de 12 a 22 cm",
+      "materialSpec": "Madera natural curada de raíz de azalea",
+      "ecosystemSpec": "Cerrado tropical y paludarios",
+      "lightOrMoistureSpec": "Requiere hervido previo o cepillado para reducir biofilm inicial",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Ramificaciones finas y sinuosas que imitan raíces de árboles centenarios",
+        "Color marrón claro que oscurece a tono cálido al humedecerse",
+        "Fácil de cortar con sierra de mano para ajustar al frasco",
+        "Excelente soporte para musgo Vesicularia o Ficus pumila"
+      ],
+      "pros": [
+        "Aporta líneas orgánicas dinámicas que guían la mirada",
+        "Crea sensación de bosque antiguo en recipientes de 3 a 6 litros",
+        "Se integra muy bien con rocas oscuras o Ohko Stone"
+      ],
+      "cons": [
+        "Puede generar biofilm blanquecino los primeros 15 días si no se hierve",
+        "Las puntas muy finas requieren cuidado al limpiar el cristal"
+      ],
+      "analysis": "Mientras que el Iwagumi puro solo emplea piedras y vegetación baja, el Nature Style japonés (inspirado por Takashi Amano) combina rocas y raíces ramificadas en una composición llamada Ryuboku. La Spider Wood en formato nano es la madera favorita para esta escuela en tarros medianos porque sus ramas finas imitan a la perfección las raíces aéreas de un bosque nuboso. Si la combinas con un grupo de tres rocas en la base y dejas que Ficus pumila o musgo de Java trepen por sus brazos, logras un paisaje naturalista con muchísimo movimiento.",
+      "queryES": "raiz spider wood nano azalea terrario",
+      "queryUS": "spider wood driftwood nano terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "iwagumi-vs-nature-style-en-terrarios",
+      "heading": "Diferencias entre Iwagumi puro y Nature Style en terrarios.",
+      "level": 2,
+      "paragraphs": [
+        "Ambos enfoques nacieron en el paisajismo acuático japonés y se trasladaron con éxito a los terrarios húmedos. El Iwagumi es estrictamente minimalista: utiliza únicamente rocas de un solo tipo geológico y una selección muy sobria de musgos o tapizantes bajas (como Leucobryum, Soleirolia o Selaginella), buscando transmitir la serenidad de una ladera alpina o un jardín zen.",
+        "El Nature Style, en cambio, abre la puerta a una mayor variedad botánica y al uso de maderas retorcidas (Ryuboku) junto con helechos enanos y plantas trepadoras. Reproduce un fragmento de bosque salvaje, manteniendo siempre una estructura asimétrica equilibrada y un espacio negativo abierto que permita respirar al ojo."
+      ]
+    },
+    {
+      "id": "regla-numeros-impares-y-proporcion-aurea",
+      "heading": "La regla de los números impares y el punto focal.",
+      "level": 2,
+      "paragraphs": [
+        "El cerebro humano tiende a dividir los grupos pares en dos mitades simétricas y estáticas. Por eso, el Iwagumi trabaja siempre con conjuntos impares: 3, 5 o 7 rocas (en tarros pequeños de 2 a 5 litros, 3 o 5 rocas suelen ser el límite ideal para no saturar).",
+        "Nunca coloques la roca principal (Oyaishi) justo en el centro exacto del recipiente. Sitúala en uno de los tercios laterales (proporción aproximada 1:1.618) e inclínala ligeramente hacia el lado contrario o hacia el fondo. De ese modo, la mirada recorre el terrario siguiendo la diagonal de la piedra en lugar de quedarse bloqueada en el centro."
+      ],
+      "bullets": [
+        "Usa siempre rocas del mismo material y color para mantener unidad visual.",
+        "Entierra entre un 25% y un 35% de la base de cada roca en el sustrato para que parezcan afloramientos naturales y no piedras apoyadas encima.",
+        "Alinea las vetas o estrías de todas las piedras en un ángulo coherente."
+      ],
+      "callout": {
+        "label": "Prueba en seco",
+        "text": "Antes de colocar las piedras dentro del tarro definitivo, ensaya la composición en una bandeja con arena o sobre una hoja de papel con la silueta de la base del frasco. Ahorrarás arañazos en el cristal."
+      }
+    },
+    {
+      "id": "espacio-negativo-y-eleccion-botanica",
+      "heading": "El valor del espacio vacío y las plantas adecuadas.",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los pilares de la estética japonesa (Ma) es el espacio negativo: las zonas despejadas que rodean el grupo de rocas. Si llenas cada centímetro de sustrato con helechos altos, ocultarás la base de las piedras y perderás la sensación de monumentalidad.",
+        "Para conservar la escala de montaña en miniatura, elige plantas de hoja diminuta alrededor del hardscape: musgo cojín en las transiciones, Ficus pumila 'Quercifolia' en la parte trasera y pequeñas matas de Pilea depressa o Hydrocotyle tripartita en las grietas."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-aplicar-iwagumi",
+      "heading": "Errores frecuentes que rompen la armonía del diseño.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es elegir tres rocas casi del mismo tamaño y alinearlas como soldados a la misma altura. La jerarquía debe ser evidente: la Oyaishi tiene que dominar claramente sobre la Fukuishi y las Soeishi.",
+        "Otro error típico en tarros cilíndricos es apoyar las piedras pegadas al cristal frontal o dejar que las hojas más grandes tapen la base de la roca principal a los dos meses. Poda con regularidad el perímetro de las piedras para mantener limpias sus líneas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir rocas y maderas para tu primer montaje japonés.",
+    "paragraphs": [
+      "Compra siempre rocas inertes que no liberen carbonatos al pulverizar agua blanda: la Ohko Stone (Roca Dragón), la pizarra negra o el basalto volcánico son apuestas seguras. Evita rocas calizas muy blancas si vas a cultivar musgos acidófilos.",
+      "Si prefieres un estilo Nature Style con atmósfera de bosque húmedo, añade una pieza de Spider Wood Nano Azalea en la composición y asegúrate de adquirir piedras de distintos tamaños dentro del mismo lote para cumplir la jerarquía Oyaishi–Fukuishi–Soeishi sin forzar proporciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar el estilo Iwagumi en un tarro redondo o bombonera pequeña?",
+      "answer": "Sí, especialmente con composiciones de 3 rocas (tríada Sanzon Iwagumi). En recipientes curvos, coloca la Oyaishi ligeramente desplazada del centro y orientada hacia el interior del círculo para aprovechar la curvatura del vidrio sin generar reflejos incómodos."
+    },
+    {
+      "question": "¿La roca Seiryu Stone sirve para terrarios cerrados?",
+      "answer": "La Seiryu Stone es preciosa para Iwagumi, pero contiene vetas calcáreas que pueden elevar el pH del agua estancada en acuarios. En terrarios donde solo pulverizas agua destilada en pequeñas cantidades su efecto es mucho menor, aunque si quieres cero riesgo para musgos delicados es mejor optar por Ohko Stone o roca volcánica."
+    },
+    {
+      "question": "¿Cómo evito que las rocas se hundan o se muevan con el tiempo?",
+      "answer": "Apoya la base de las piedras grandes sobre la capa de drenaje o sobre una cama firme de sustrato compactado, nunca sobre musgo suelto. Si la composición tiene mucha pendiente, puedes fijar rocas pequeñas entre sí usando algodón hidrófilo y cianoacrilato líquido (pegamento instantáneo seguro tras secar) antes de plantar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

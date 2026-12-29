@@ -1,0 +1,185 @@
+{
+  "id": "info-100",
+  "slug": "como-eliminar-manchas-cal-interior-cristal-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Cómo Quitar Manchas Blancas de Cal del Interior del Cristal sin Dañar Plantas",
+  "metaDescription": "Técnica segura con bastoncillo o microfibra ligeramente humedecida en solución suave de vinagre/ácido cítrico sin gotear al sustrato.",
+  "primaryKeyword": "quitar manchas de cal cristal terrario",
+  "secondaryKeywords": [
+    "quitar manchas de cal cristal terrario guia",
+    "quitar manchas de cal cristal terrario consejos",
+    "quitar manchas de cal cristal terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Flairosol Original 300ml",
+    "Kit 5 en 1 Acero Inoxidable 27cm"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Abierto (Vidrio y Acrílico)",
+    "humidityRange": "Mantenimiento estético seguro",
+    "lightRequirement": "No aplica",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar manchas blancas de cal del interior de un terrario ya plantado, humedece ligeramente un paño de microfibra o bastoncillo con una solución suave de vinagre blanco diluido al 25% o ácido cítrico al 2% en agua destilada, sin que llegue a gotear al sustrato. Frota la marca mineral, aclara con otro paño humedecido solo en agua destilada y seca al instante.",
+  "comparisonTable": {
+    "caption": "Soluciones antical seguras frente a productos prohibidos en terrarios plantados.",
+    "headers": [
+      "Producto / Técnica",
+      "Dilución Segura",
+      "Apto para Vidrio",
+      "Apto para Acrílico",
+      "Riesgo para Plantas"
+    ],
+    "rows": [
+      [
+        "Vinagre blanco de limpieza",
+        "1 parte vinagre : 3 agua destilada",
+        "Sí",
+        "Sí (uso puntual)",
+        "Bajo si no gotea al sustrato"
+      ],
+      [
+        "Ácido cítrico en polvo",
+        "2 g por cada 100 ml agua destilada",
+        "Sí (sin olor fuerte)",
+        "Sí",
+        "Bajo si se aclara después"
+      ],
+      [
+        "Agua destilada + microfibra",
+        "Pura (para manchas recientes)",
+        "Sí",
+        "Sí (cero riesgo)",
+        "Nulo"
+      ],
+      [
+        "Limpiacristales con amoníaco",
+        "Prohibido",
+        "Riesgo de vapores",
+        "Daña el acrílico",
+        "Alto (quema follaje y raíces)"
+      ],
+      [
+        "Estropajo verde o cuchilla en seco",
+        "Prohibido en húmedo sin cuidado",
+        "Raya si hay arena",
+        "Destruye la transparencia",
+        "Nulo, pero daña la urna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flairosol Original 300ml Pulverizador Niebla Fina",
+      "badge": "Prevención Antical",
+      "bestFor": "Pulverizar agua destilada en microgotas que no dejan chorretones",
+      "dimensionsSpec": "300 ml · Boquilla 0.3 mm",
+      "materialSpec": "PET libre de BPA",
+      "ecosystemSpec": "Cerrado tropical / helechos / musgos",
+      "lightOrMoistureSpec": "Niebla continua uniforme sin gotas gruesas",
+      "priceRange": "11 € – 16 € / $12 – $18",
+      "keySpecs": [
+        "Dispersión uniforme que evita acumulaciones de agua en el cristal",
+        "Compatible con agua destilada, de lluvia o ósmosis",
+        "Gatillo ergonómico presurizado sin propelentes"
+      ],
+      "pros": [
+        "Reduce drásticamente la necesidad de limpiar el cristal",
+        "No aplasta musgos delicados al pulverizar"
+      ],
+      "cons": [
+        "Requiere usar siempre agua sin cal para no obstruir la boquilla"
+      ],
+      "analysis": "Limpiar la cal es mucho menos frecuente cuando cambias la forma de hidratar el terrario. Los pulverizadores baratos disparan gotas gruesas que escurren por las paredes y dejan cercos blancos al evaporarse. El Flairosol Original genera una bruma fina que se mantiene en suspensión sobre el follaje y el musgo sin formar regueros en el vidrio, siempre que lo rellenes con agua destilada o de ósmosis.",
+      "queryES": "Flairosol original pulverizador 300ml",
+      "queryUS": "Flairosol original mist spray bottle 300ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-manchas-blancas-en-el-cristal",
+      "heading": "Por qué aparecen manchas blancas de cal en el interior del cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Esas marcas opacas con contorno blanquecino son depósitos de carbonato de calcio y magnesio. Aparecen cada vez que el agua dura del grifo toca la pared del terrario —ya sea al pulverizar las plantas o al regar cerca del borde— y se evapora bajo la luz ambiental o del LED. El agua pura pasa a estado gaseoso, pero los minerales disueltos quedan cristalizados sobre el vidrio.",
+        "Conviene distinguir la cal del moho superficial o las algas. La cal tiene un tacto áspero, color blanco tiza y forma aros concéntricos secos justo donde estuvo una gota; el moho tiene aspecto algodonoso sobre materia orgánica, y las algas forman velos verdosos cerca de la línea del sustrato."
+      ],
+      "bullets": [
+        "Agua del grifo superior a 150 ppm de TDS deja cerco visible tras cada pulverización.",
+        "Pulverizar demasiado cerca de la pared multiplica los chorretones.",
+        "Los abonos líquidos salpicados también dejan residuos cristalinos blancos."
+      ]
+    },
+    {
+      "id": "tecnica-segura-vinagre-acido-citrico",
+      "heading": "Técnica segura paso a paso sin que caiga ácido al sustrato.",
+      "level": 2,
+      "paragraphs": [
+        "Nunca pulverices la mezcla antical directamente dentro del terrario, porque la bruma ácida quemaría las hojas finas de helechos o fitonias y alteraría el pH del musgo. En su lugar, prepara un vaso pequeño con tres partes de agua destilada y una parte de vinagre blanco de limpieza, o bien disuelve media cucharadita de ácido cítrico en cien mililitros de agua destilada.",
+        "Moja una esquina de un paño de microfibra limpio —o un bastoncillo de algodón si trabajas en un frasco estrecho— y escúrrelo hasta que esté húmedo pero no chorree. Para zonas profundas, envuelve la microfibra en la punta de unas pinzas largas de paisajismo y sujétala con una goma elástica."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Después de disolver la cal con la solución ácida, pasa siempre un segundo paño humedecido solo con agua destilada para retirar cualquier resto de vinagre o ácido cítrico y seca de inmediato con microfibra limpia."
+      }
+    },
+    {
+      "id": "limpieza-en-terrarios-de-boca-estrecha",
+      "heading": "Cómo limpiar la cal en damajuanas y frascos de cuello estrecho.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la abertura mide apenas cinco o seis centímetros, la mano no cabe y el trabajo exige herramientas largas. Las esponjas magnéticas de acuario funcionan bien en paredes planas, pero resbalan o no llegan a las curvas pronunciadas de una damajuana.",
+        "La solución más limpia consiste en fijar un trozo pequeño de microfibra suave al extremo de unas pinzas rectas o curvas de 27 cm. Trabaja desde arriba hacia abajo en pasadas cortas, evitando tocar los granos de grava o arena del sustrato para no atrapar partículas duras que puedan rayar el cristal al frotar."
+      ]
+    },
+    {
+      "id": "vidrio-vs-acrilico-precauciones-distintas",
+      "heading": "Precauciones si tu terrario es de acrílico en lugar de vidrio.",
+      "level": 2,
+      "paragraphs": [
+        "En urnas de vidrio convencional, la cal muy incrustada en zonas altas alejadas de las plantas puede rasparse con muchísimo cuidado usando una cuchilla de plástico o una tarjeta rígida en ángulo plano, siempre con el cristal húmedo. Sin embargo, en terrarios acrílicos como los biOrb AIR está terminantemente prohibido usar raspadores rígidos, estropajos o alcohol.",
+        "El acrílico se raya con facilidad y el alcohol o los limpiacristales con amoníaco pueden volverlo opaco creando microfisuras irreversibles. Limítate al ácido cítrico al 2% aplicado con microfibra ultrasuave de gafas y aclara al momento con agua destilada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar que vuelvan a salir manchas blancas en tu terrario.",
+    "paragraphs": [
+      "Eliminar la cal es sencillo, pero prevenirla te ahorrará trabajo cada mes. El cambio más efectivo consiste en sustituir el agua del grifo por agua destilada, agua de ósmosis inversa o agua de lluvia filtrada tanto para el riego inicial como para cualquier pulverización posterior.",
+      "Si además utilizas un pulverizador de niebla fina tipo Flairosol y apuntas ligeramente hacia el centro de la urna en lugar de disparar contra el cristal, las microgotas hidratarán el musgo sin dejar marcas visibles en las paredes. Para limpiar pequeñas salpicaduras de tierra o condensación rutinaria, basta con tener un paño de microfibra limpio y unas pinzas largas guardadas junto a tu zona de cuidado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El olor del vinagre dentro de un terrario cerrado perjudica a las plantas?",
+      "answer": "Si aplicas poca cantidad en el paño, aclaras con agua destilada y dejas la tapa abierta durante 20 o 30 minutos tras limpiar, los vapores se disipan sin afectar al follaje. Si prefieres cero olor, utiliza ácido cítrico diluido al 2%."
+    },
+    {
+      "question": "¿Puedo usar un limpiacristales normal de casa por fuera y por dentro?",
+      "answer": "Por el exterior puedes usarlo aplicando el producto sobre el paño lejos de la urna abierta, pero nunca en el interior. El amoníaco y los tensioactivos dejan residuos tóxicos que queman el musgo y las raíces superficiales."
+    },
+    {
+      "question": "¿Por qué sigue quedando blanco el cristal incluso después de frotar con agua?",
+      "answer": "El agua neutra no disuelve el carbonato cálcico ya cristalizado; mientras el cristal está mojado parece transparente, pero al secar reaparece el cerco. Necesitas un ácido suave como vinagre diluido o ácido cítrico para romper el mineral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

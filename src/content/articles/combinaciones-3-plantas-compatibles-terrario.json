@@ -1,0 +1,202 @@
+{
+  "id": "info-146",
+  "slug": "combinaciones-3-plantas-compatibles-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "7 Combinaciones Ganadoras de 3 Plantas Compatibles para Terrarios",
+  "metaDescription": "Fórmulas equilibradas (alta focal + media de color + tapizante) que crecen al mismo ritmo sin ahogarse mutuamente.",
+  "primaryKeyword": "combinaciones plantas compatibles terrario cerrado",
+  "secondaryKeywords": [
+    "combinaciones plantas compatibles terrario cerrado guia",
+    "combinaciones plantas compatibles terrario cerrado consejos",
+    "combinaciones plantas compatibles terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "DecoAlive Pack Mini Plantas Terrario",
+    "Roca Dragón Ohko Stone Nano"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de oro para combinar tres plantas en un terrario cerrado es elegir especies con idéntica exigencia de humedad (75–90 % HR) y luz indirecta, repartidas en tres alturas: una planta focal vertical o trasera, una especie de relleno medio con contraste de color o textura, y una tapizante rastrera de crecimiento controlado.",
+  "comparisonTable": {
+    "caption": "7 tríos botánicos probados para terrarios cerrados (nivel principiante e intermedio).",
+    "headers": [
+      "Estilo del trío",
+      "Planta 1 (Focal / Altura)",
+      "Planta 2 (Media / Color)",
+      "Planta 3 (Tapizante)",
+      "Nivel"
+    ],
+    "rows": [
+      [
+        "1. Clásico Indestructible",
+        "Nephrolepis exaltata mini (Helecho)",
+        "Fittonia albivenis (Nervios rojos)",
+        "Leucobryum glaucum (Musgo bola)",
+        "Principiante"
+      ],
+      [
+        "2. Selva Miniatura",
+        "Asparagus plumosus (Esparraguera)",
+        "Peperomia caperata 'Rosso'",
+        "Ficus pumila 'Quercifolia'",
+        "Principiante"
+      ],
+      [
+        "3. Contraste Plateado",
+        "Chamaedorea elegans mini",
+        "Pilea cadierei (Planta aluminio)",
+        "Selaginella kraussiana",
+        "Principiante"
+      ],
+      [
+        "4. Coleccionista Oscuro",
+        "Begonia amphioxus",
+        "Macodes petola (Orquídea joya)",
+        "Musgo Java / Vesicularia",
+        "Intermedio"
+      ],
+      [
+        "5. Rosa y Terciopelo",
+        "Syngonium podophyllum 'Pixie'",
+        "Fittonia 'Pink Angel'",
+        "Soleirolia soleirolii (Lágrimas)",
+        "Principiante"
+      ],
+      [
+        "6. Bosquecillo Nórdico",
+        "Ficus ginseng (micro-esqueje)",
+        "Pteris cretica (Helecho cinta)",
+        "Hypnum (Musgo plano)",
+        "Intermedio"
+      ],
+      [
+        "7. Todo Follaje Texturizado",
+        "Asplenium nidus 'Crispy Wave'",
+        "Peperomia rotundifolia",
+        "Marcgravia sintenisii",
+        "Intermedio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DecoAlive Pack Mini Plantas Terrario",
+      "badge": "Selección Lista para Plantar",
+      "bestFor": "Evitar comprar macetas grandes y asegurar especies compatibles de humedad alta",
+      "dimensionsSpec": "Pack 3 a 6 macetas de 5,5 cm",
+      "materialSpec": "Plantas vivas naturales (fitonia, helecho, hiedra, peperomia)",
+      "ecosystemSpec": "Cerrado tropical y semicerrado",
+      "lightOrMoistureSpec": "70–90% HR · Luz indirecta",
+      "priceRange": "15 € – 24 € / $17 – $26",
+      "keySpecs": [
+        "Tamaño mini real (8–12 cm de altura) perfecto para frascos de 3 a 6 litros",
+        "Variedades seleccionadas por tolerancia a ambientes cerrados húmedos",
+        "Embalaje protector para transporte sin rotura de tallos",
+        "Permite montar uno o dos terrarios con contraste inmediato"
+      ],
+      "pros": [
+        "Ahorra tiempo buscando especies mini compatibles en varios viveros",
+        "Todas comparten el mismo rango de humedad y temperatura interior",
+        "Raíces jóvenes fáciles de limpiar y acomodar entre rocas"
+      ],
+      "cons": [
+        "La selección exacta puede variar según disponibilidad estacional",
+        "Conviene lavar suavemente las hojas antes de cerrar el frasco"
+      ],
+      "analysis": "Uno de los mayores obstáculos al montar un terrario de tres plantas es encontrar ejemplares realmente pequeños en viveros convencionales, donde suelen vender macetas de 12 cm imposibles de encajar en un frasco de 4 litros. El pack de mini plantas de DecoAlive resuelve ese problema entregando macetas de 5,5 cm con especies tropicales compatibles como fitonias, helechos compactos y hiedras enanas. Al compartir necesidades hídricas, ninguna se pudre por exceso de humedad ni se seca mientras las demás prosperan.",
+      "queryES": "DecoAlive pack mini plantas terrario",
+      "queryUS": "live terrarium plants pack 3 miniature tropical"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-tres-estratos",
+      "heading": "La regla de los tres estratos: altura, volumen medio y suelo.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario visualmente equilibrado imita la estructura vertical de un bosque tropical en miniatura. Si plantas tres especies de porte rastrero, el paisaje queda plano; si eliges tres plantas altas, competirán por la luz superior y se aplastarán contra la tapa en dos meses.",
+        "La fórmula estándar coloca la planta más alta en el tercio trasero (para dar profundidad), la planta de color o hoja llamativa en el plano medio junto a una piedra focal, y la especie tapizante o musgo cubriendo el primer plano."
+      ],
+      "bullets": [
+        "Planta focal trasera: aporta verticalidad y textura frondosa (ej. helecho mini o palma salón).",
+        "Planta media de acento: rompe el verde uniforme con nervaduras rosas, blancas o plateadas.",
+        "Tapizante frontal: cubre el sustrato expuesto y retiene la humedad superficial."
+      ]
+    },
+    {
+      "id": "combinaciones-principiantes",
+      "heading": "Las 3 mejores combinaciones para principiantes sin experiencia.",
+      "level": 2,
+      "paragraphs": [
+        "Si es tu primer terrario cerrado, la combinación número 1 (Helecho mini + Fitonia + Musgo bola) es prácticamente infalible. La fitonia actúa además como indicador biológico: si sus hojas pierden rigidez, te avisa de inmediato de que falta agua antes de que el resto sufra.",
+        "Las combinaciones 2 (Esparraguera plumosa + Peperomia 'Rosso' + Ficus hoja de roble) y 3 (Palma chamaedorea mini + Pilea aluminio + Selaginella) ofrecen un ritmo de crecimiento moderado y toleran pequeñas oscilaciones de luz en salones normales."
+      ]
+    },
+    {
+      "id": "combinaciones-intermedias-coleccionista",
+      "heading": "Combinaciones avanzadas para urnas medianas y sistemas LED.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya controlas la ventilación o dispones de un terrario con iluminación LED dedicada, puedes dar el salto a especies de coleccionista como Begonia amphioxus combinada con la orquídea joya Macodes petola y musgo vesicularia.",
+        "Otra fórmula muy agradecida en urnas de 5 a 10 litros es unir un Asplenium 'Crispy Wave' de hojas rizadas con Peperomia rotundifolia y una trepadora lenta como Marcgravia, que se adhiere a troncos y rocas húmedas."
+      ],
+      "callout": {
+        "label": "Error frecuente",
+        "text": "Nunca mezcles una suculenta (como Echeveria o Haworthia) con musgo vivo o fitonias en el mismo recipiente. Tienen necesidades de agua opuestas y una de las dos morirá irremediablemente."
+      }
+    },
+    {
+      "id": "control-ritmo-crecimiento",
+      "heading": "Cómo evitar que una especie ahogue a sus compañeras.",
+      "level": 2,
+      "paragraphs": [
+        "Incluso entre plantas compatibles, algunas especies como la hiedra común o el ficus pumila normal crecen mucho más rápido que las begonias o peperomias. Para evitar que invadan todo el cristal, planta los ejemplares más vigorosos en un lateral y pódalos con tijeras curvas cada 3 o 4 meses.",
+        "Asimismo, deja al menos 3 o 4 centímetros de sustrato libre entre los tallos principales el día del montaje. Así permites que las raíces se expandan y que el aire circule alrededor de las hojas bajas sin favorecer hongos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu combinación de 3 plantas según el tamaño del frasco.",
+    "paragraphs": [
+      "En recipientes pequeños de 1,5 a 2,5 litros, limita la selección a especies verdaderamente enanas como Fittonia mini, Ficus pumila 'Quercifolia' y musgo cojín; un helecho estándar llenaría el bote en seis semanas.",
+      "Para frascos de 4 a 8 litros sí puedes introducir plantas de porte medio como Peperomia caperata, Syngonium 'Pixie' o pequeñas palmas Chamaedorea. Revisa siempre que las raíces quepan en la capa de sustrato sin tocar el falso fondo de grava."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo plantar 3 especies distintas en un frasco de solo 1 litro?",
+      "answer": "Es posible únicamente si usas microespecies de crecimiento muy lento (por ejemplo, un esqueje pequeño de Ficus quercifolia, una ramita de fitonia mini y musgo). En menos de 1,5 litros suele quedar más limpio usar 1 planta focal y musgo."
+    },
+    {
+      "question": "¿Qué hago si una de las tres plantas crece el doble de rápido que las otras?",
+      "answer": "Pódala sin miedo por encima de un nudo de hojas usando tijeras limpias. Muchas plantas de terrario (como fitonias, pileas y ficus) responden a la poda ramificándose de forma más compacta y densa, y puedes replantar los esquejes cortados en otro frasco."
+    },
+    {
+      "question": "¿Las plantas de vivero normal sirven para terrario cerrado?",
+      "answer": "Sí, siempre que sean variedades tropicales de tamaño mini y laves bien sus raíces para eliminar restos de tierra con fertilizantes químicos o perlita gruesa antes de pasarlas al sustrato del terrario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

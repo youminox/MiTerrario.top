@@ -1,0 +1,267 @@
+{
+  "id": "tx-009",
+  "slug": "terrarios-h-potter-wardian-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Terrarios H. Potter: Cajas Wardian Clásicas y Modelos Destacados",
+  "metaDescription": "Análisis de la marca H. Potter en Amazon: urnas victorianas con bandeja estanca, grosor de vidrio, acabados en metal envejecido y mejores modelos.",
+  "primaryKeyword": "terrarios h potter wardian",
+  "secondaryKeywords": [
+    "terrarios h potter wardian amazon",
+    "terrarios h potter wardian precio",
+    "terrarios h potter wardian opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "H. Potter Classic Wardian Case",
+    "H. Potter Tall Glass Terrarium",
+    "H. Potter Metal Frame Tabletop"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Semicerrado / Abierto",
+    "humidityRange": "60–80% HR",
+    "lightRequirement": "Luz indirecta media-alta",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1853,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "H. Potter es la marca de referencia en Amazon para quienes buscan cajas Wardian de estilo victoriano con estructura metálica soldada a mano y bandeja inferior estanca. A diferencia de los portavelas decorativos genéricos, sus modelos soportan sustrato húmedo real sin gotear sobre muebles y ofrecen techos desmontables o abatibles que facilitan el plantado y el control de la humedad en helechos, orquídeas mini y Fittonias.",
+  "comparisonTable": {
+    "caption": "Comparativa de los modelos más populares de terrarios H. Potter disponibles en Amazon.",
+    "headers": [
+      "Modelo H. Potter",
+      "Dimensiones aprox.",
+      "Sistema de acceso",
+      "Acabado de estructura",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "H. Potter Classic Wardian Case (GAR150)",
+        "35 × 24 × 38 cm",
+        "Techo abatible con cadena",
+        "Cobre envejecido / bronce oscuro",
+        "Invernadero de mesa para helechos y orquídeas mini"
+      ],
+      [
+        "H. Potter Tall Glass Terrarium (GAR222)",
+        "30 × 20 × 45 cm",
+        "Techo desmontable completo",
+        "Soldadura carbón mate / hierro",
+        "Composiciones verticales con troncos y Ficus"
+      ],
+      [
+        "H. Potter Metal Frame Tabletop (GAR246)",
+        "28 × 21 × 33 cm",
+        "Panel superior extraíble",
+        "Acabado envejecido rústico",
+        "Escritorios, repisas y suculentas o tropicales"
+      ],
+      [
+        "H. Potter Large Glass Wardian (GAR400)",
+        "44 × 28 × 50 cm",
+        "Doble puerta o techo amplio",
+        "Metal pesado con bandeja sellada",
+        "Pieza protagonista de salón con paisaje completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "H. Potter Classic Wardian Case Terrarium (GAR150)",
+      "badge": "Ganador Absoluto",
+      "bestFor": "Recrear una caja Wardian victoriana auténtica con alta humedad y fácil mantenimiento",
+      "dimensionsSpec": "35,5 × 24 × 38 cm · Bandeja inferior de 6 cm",
+      "materialSpec": "Vidrio transparente de 3 mm + soldadura libre de plomo + bandeja estanca",
+      "ecosystemSpec": "Semicerrado húmedo (65–80% HR)",
+      "lightOrMoistureSpec": "Luz indirecta media · Ventilación regulable por techo",
+      "priceRange": "115 € – 145 € / $99 – $129",
+      "keySpecs": [
+        "Techo a dos aguas con bisagras y soporte para dejarlo entreabierto",
+        "Bandeja base metálica pintada y sellada a prueba de fugas",
+        "Soldadura artesanal libre de plomo con pátina oscura",
+        "Amplio acceso superior que permite plantar sin pinzas largas"
+      ],
+      "pros": [
+        "Estética clásica de invernadero de colección muy difícil de igualar",
+        "Permite regular la condensación abriendo unos centímetros la cubierta",
+        "Bandeja profunda suficiente para capa de grava, malla y sustrato"
+      ],
+      "cons": [
+        "No es hermético al 100%; requiere riegos ligeros cada 2 o 3 semanas",
+        "Peso considerable una vez montado con piedra y sustrato húmedo"
+      ],
+      "analysis": "El modelo GAR150 es el buque insignia de H. Potter y el diseño que mejor honra a las cajas Wardian originales del siglo XIX. Su punto fuerte frente a las urnas geométricas baratas es la bandeja inferior independiente con recubrimiento protector, diseñada específicamente para contener drenaje y sustrato húmedo sin filtrar agua sobre aparadores de madera. El techo abatible facilita enormemente tanto el montaje inicial del paisaje como la poda posterior de helechos y Fittonias, evitando tener que introducir las manos por huecos estrechos.",
+      "queryES": "H. Potter Classic Wardian Case terrarium",
+      "queryUS": "H. Potter Classic Wardian Case terrarium GAR150"
+    },
+    {
+      "name": "H. Potter Tall Glass Terrarium (GAR222)",
+      "badge": "Mejor Formato Vertical",
+      "bestFor": "Plantas de porte alto, maderas ramificadas y espacios con poca profundidad",
+      "dimensionsSpec": "30 × 20 × 45 cm · Bandeja base de 5,5 cm",
+      "materialSpec": "Vidrio de 3 mm + marco metálico acabado carbón",
+      "ecosystemSpec": "Semicerrado tropical o aéreo ventilado",
+      "lightOrMoistureSpec": "Luz indirecta media-alta · Ideal bajo LED vertical",
+      "priceRange": "95 € – 125 € / $85 – $115",
+      "keySpecs": [
+        "Cúpula piramidal completamente extraíble para trabajar cómodo",
+        "45 cm de altura interior útil para hardscape vertical",
+        "Base con cuatro patas discretas que elevan la bandeja del mueble",
+        "Soldadura uniforme en tono oscuro que enmarca el paisaje"
+      ],
+      "pros": [
+        "Ocupa poca superficie en mesas estrechas o alféizares amplios",
+        "Retirar toda la parte superior de cristal simplifica la limpieza del vidrio",
+        "Admite orquídeas miniatura montadas sobre tronco o helechos altos"
+      ],
+      "cons": [
+        "Al ser alto, requiere buena iluminación desde arriba para que no se estire la base",
+        "La cúpula de vidrio suelta exige manipularla con cuidado al retirarla"
+      ],
+      "analysis": "Con sus 45 cm de altura, el GAR222 rompe la limitación habitual de los frascos convencionales donde las plantas tocan el techo en pocos meses. Al poder levantar por completo la campana superior de vidrio y metal, trabajas directamente sobre la bandeja base como si fuera una maceta abierta, colocando piedras, raíces de vid y sustrato con total precisión antes de volver a encajar la estructura. Resulta sobresaliente para combinar Ficus pumila trepando por un tronco central con musgos y helechos en la base.",
+      "queryES": "H. Potter Tall Glass Terrarium",
+      "queryUS": "H. Potter Tall Glass Terrarium GAR222"
+    },
+    {
+      "name": "H. Potter Metal Frame Tabletop Terrarium (GAR246)",
+      "badge": "Compacto Versátil",
+      "bestFor": "Escritorios, estanterías robustas y regalos de alta gama",
+      "dimensionsSpec": "28 × 21 × 33 cm · Formato compacto de mesa",
+      "materialSpec": "Vidrio claro 3 mm + marco metálico envejecido",
+      "ecosystemSpec": "Semicerrado o abierto para suculentas/Tillandsias",
+      "lightOrMoistureSpec": "Luz indirecta media-alta",
+      "priceRange": "75 € – 99 € / $69 – $89",
+      "keySpecs": [
+        "Tamaño equilibrado para mesas auxiliares o despachos",
+        "Acceso superior amplio mediante tapa desmontable",
+        "Bandeja estanca integrada con reborde protector",
+        "Compatible con musgos, Peperomias o composiciones secas"
+      ],
+      "pros": [
+        "Precio más accesible dentro del catálogo de la marca",
+        "Fácil de mover entre habitaciones si necesitas cambiar la luz",
+        "Acabado artesanal sin bordes afilados expuestos"
+      ],
+      "cons": [
+        "Capacidad limitada para plantas de crecimiento vigoroso",
+        "Si se usa con suculentas conviene retirar o calzar la tapa para ventilar"
+      ],
+      "analysis": "El GAR246 traslada la estética Wardian de H. Potter a un formato manejable para quienes no disponen de espacio para una urna grande de salón. Mantiene el mismo estándar de vidrio de 3 mm y soldadura limpia que sus hermanos mayores, pero con unas proporciones de 28 × 21 cm que encajan sin agobiar en cualquier escritorio o consola. Es una opción muy equilibrada tanto para un pequeño bosque húmedo de Fittonias como para un montaje abierto de Tillandsias sobre arena y piedra dragón.",
+      "queryES": "H. Potter Metal Frame Tabletop Terrarium",
+      "queryUS": "H. Potter Metal Frame Tabletop Terrarium GAR246"
+    },
+    {
+      "name": "H. Potter Large Glass Wardian Terrarium (GAR400)",
+      "badge": "Pieza de Colección",
+      "bestFor": "Salones amplios y proyectos avanzados de paisajismo botánico",
+      "dimensionsSpec": "44 × 28 × 50 cm · Gran volumen interior",
+      "materialSpec": "Vidrio reforzado + estructura pesada con bandeja sellada",
+      "ecosystemSpec": "Semicerrado tropical complejo",
+      "lightOrMoistureSpec": "Luz indirecta brillante o barra LED superior",
+      "priceRange": "175 € – 220 € / $159 – $199",
+      "keySpecs": [
+        "Más de 50 litros de volumen interior para composiciones complejas",
+        "Doble acceso superior para trabajar cómodamente a dos manos",
+        "Estructura rígida preparada para soportar hardscape pesado",
+        "Presencia arquitectónica equivalente a un mueble botánico"
+      ],
+      "pros": [
+        "Permite combinar hasta 6 o 8 especies diferentes con jerarquía visual",
+        "Microclima muy estable gracias al gran volumen de aire interior",
+        "Ideal para orquídeas miniatura, Begonias rex compactas y helechos"
+      ],
+      "cons": [
+        "Inversión elevada y disponibilidad intermitente en Amazon España",
+        "Requiere un soporte firme por su peso total una vez plantado"
+      ],
+      "analysis": "El GAR400 juega en otra liga dentro de los terrarios domésticos. Con casi medio metro de ancho y 50 cm de altura, permite diseñar verdaderos paisajes con senderos de grava, terrazas de roca y múltiples estratos vegetales sin que las hojas rocen el cristal. Al igual que el resto de cajas Wardian de H. Potter, no es un recipiente sellado herméticamente, sino un microinvernadero ventilado de forma sutil por las juntas del techo, algo que agradecen especies delicadas como las Begonias de terrario o las orquídeas joya (Macodes petola).",
+      "queryES": "H. Potter Large Glass Terrarium",
+      "queryUS": "H. Potter Large Glass Wardian Terrarium GAR400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-h-potter-urnas-baratas",
+      "heading": "Qué diferencia a H. Potter de las urnas geométricas genéricas.",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya comprado un terrario de cristal y metal barato en plataformas genéricas conoce el problema: al primer riego abundante, el agua se filtra por las esquinas inferiores y mancha la madera del mueble. H. Potter diseña sus modelos pensando en jardinería viva real, incorporando una bandeja inferior metálica independiente con sellado estanco y tratamiento anticorrosivo.",
+        "Además, emplean vidrio de 3 mm de grosor con soldadura libre de plomo (un detalle relevante para no contaminar el sustrato ácido a largo plazo) y embalajes reforzados con espuma de alta densidad para reducir roturas en tránsito."
+      ],
+      "bullets": [
+        "Bandeja inferior estanca de 5 a 6 cm de profundidad para alojar drenaje y sustrato.",
+        "Soldadura libre de plomo con acabado envejecido en bronce, cobre o carbón.",
+        "Cubiertas abatibles o desmontables que evitan tener que plantar a través de ranuras estrechas."
+      ]
+    },
+    {
+      "id": "gestion-humedad-caja-wardian",
+      "heading": "Cómo funciona la humedad en una caja Wardian frente a un frasco hermético.",
+      "level": 2,
+      "paragraphs": [
+        "Una caja Wardian de H. Potter no tiene junta de goma hermética como un tarro con tapa de corcho o clip. Las uniones metálicas del techo permiten un intercambio gaseoso mínimo y constante que sitúa la humedad interior entre el 65% y el 80%, evitando el aire estancado que suele pudrir a las Begonias o a las orquídeas joya.",
+        "A cambio de esa ventilación saludable, no es un sistema de cero mantenimiento durante un año entero: necesitarás comprobar el sustrato cada dos o tres semanas y aportar un riego suave o pulverización cuando notes que la capa superficial empieza a aclarar su color."
+      ],
+      "callout": {
+        "label": "Consejo de durabilidad",
+        "text": "Aunque la bandeja base viene sellada de fábrica, coloca siempre una lámina fina de plástico geotextil o silicona neutra de acuario en las esquinas interiores si planeas mantener humedad muy alta durante años."
+      }
+    },
+    {
+      "id": "montaje-capas-recomendado-h-potter",
+      "heading": "Montaje de capas recomendado para aprovechar la bandeja estanca.",
+      "level": 2,
+      "paragraphs": [
+        "Dado que la bandeja inferior tiene entre 5 y 6 cm de altura y es opaca, debes calcular bien el grosor de las capas para que las raíces no queden visibles ni demasiado altas respecto a la línea visual del marco. Una proporción equilibrada consiste en usar 2 cm de arlita fina o grava volcánica en el fondo, malla separadora encima y entre 4 y 6 cm de sustrato aireado.",
+        "Este diseño oculta la capa de drenaje dentro de la propia bandeja metálica, dejando a la vista únicamente el paisaje de musgo, rocas y follaje tras los cristales limpios."
+      ]
+    },
+    {
+      "id": "disponibilidad-espana-usa-latam",
+      "heading": "Disponibilidad en Amazon España frente a Amazon Estados Unidos.",
+      "level": 2,
+      "paragraphs": [
+        "H. Potter es una marca estadounidense con catálogo completo y stock estable en Amazon.com, donde suelen encontrarse todos sus tamaños desde el GAR150 hasta el GAR400. En Amazon.es la disponibilidad fluctúa según importación, apareciendo con frecuencia mediante envío internacional o distribuidores europeos.",
+        "Antes de comprar desde España o Latinoamérica, comprueba en la ficha si el vendedor incluye gestión de aduanas en el precio final y verifica el estado de los cristales nada más recibir la caja."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el modelo H. Potter adecuado para tu espacio y plantas.",
+    "paragraphs": [
+      "Si buscas el icono clásico con techo abatible que permite regular la ventilación día a día, el H. Potter Classic Wardian Case (GAR150) es la compra más equilibrada. Para estanterías estrechas o composiciones con ramas altas y plantas trepadoras, el Tall Glass (GAR222) aprovecha mejor la verticalidad sin ocupar fondo.",
+      "Recuerda que, al tener cristales planos y marco oscuro, estos terrarios lucen especialmente bien frente a una ventana con luz indirecta o bajo una barra LED cálida-neutra de 4000K, que resalta la textura envejecida del metal sin generar reflejos molestos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los terrarios H. Potter pierden agua por la base al regarlos?",
+      "answer": "No si se respetan los niveles normales de humedad de un terrario. Incorporan una bandeja metálica inferior soldada y pintada que retiene el agua de drenaje sin manchar el mueble, aunque nunca deben llenarse como un acuario."
+    },
+    {
+      "question": "¿Son 100% herméticos los terrarios H. Potter?",
+      "answer": "No. Al estar construidos con paneles de vidrio y techo abatible o desmontable sin goma de sellado, permiten una microventilación natural. Mantienen una humedad alta (65–80% HR) ideal para plantas delicadas, pero requieren riegos ligeros cada 2 o 3 semanas."
+    },
+    {
+      "question": "¿Se pueden cultivar suculentas dentro de una caja Wardian H. Potter?",
+      "answer": "Sí, especialmente en los modelos de techo desmontable como el GAR222 o GAR246 si dejas la parte superior abierta o retirada para garantizar ventilación continua y evitar condensación sobre las hojas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "info-119",
+  "slug": "humedad-relativa-optima-segun-tipo-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Humedad Relativa Óptima (%) según Tipo de Terrario y Especie",
+  "metaDescription": "Rangos exactos de humedad para terrarios tropicales cerrados (75–90%), semicerrados (55–70%) y áridos abiertos (30–45%).",
+  "primaryKeyword": "humedad ideal terrario plantas porcentaje",
+  "secondaryKeywords": [
+    "humedad ideal terrario plantas porcentaje guia",
+    "humedad ideal terrario plantas porcentaje consejos",
+    "humedad ideal terrario plantas porcentaje terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado, Semicerrado y Abierto)",
+    "humidityRange": "30–90% HR según ecosistema",
+    "lightRequirement": "Luz indirecta controlada según urna",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1399,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La humedad relativa (HR) ideal de un terrario depende directamente del tipo de ecosistema y del origen botánico de sus plantas: un terrario tropical cerrado debe mantenerse entre el 75 % y el 90 % HR; un montaje semicerrado o geométrico con ventilación parcial funciona mejor entre el 55 % y el 70 % HR; y un terrario abierto de suculentas o cactus necesita entre el 30 % y el 45 % HR para evitar podredumbre radicular.",
+  "comparisonTable": {
+    "caption": "Rangos óptimos de humedad relativa, temperatura y ventilación por tipo de terrario.",
+    "headers": [
+      "Tipo de Terrario",
+      "Humedad Óptima (HR)",
+      "Riesgo por Exceso",
+      "Especies Representativas",
+      "Frecuencia de Ventilación"
+    ],
+    "rows": [
+      [
+        "Cerrado Tropical / Eterno",
+        "75 % – 90 %",
+        ">95 %: moho blanco y pudrición",
+        "Fitonia, Ficus pumila, musgos, helechos",
+        "10–15 min cada 2–4 semanas si condensa mucho"
+      ],
+      [
+        "Semicerrado / Geométrico",
+        "55 % – 70 %",
+        ">80 % sin aireación: oídio foliar",
+        "Peperomia, Pilea, Syngonium mini, Begonia",
+        "Ventilación pasiva diaria por abertura parcial"
+      ],
+      [
+        "Wabi-Kusa Húmedo",
+        "65 % – 85 %",
+        "Agua estancada sin luz: algas verdes",
+        "Anubias, Cryptocoryne, Hydrocotyle, musgo",
+        "Abierto con pulverización 1–2 veces al día"
+      ],
+      [
+        "Abierto Árido / Desértico",
+        "30 % – 45 %",
+        ">60 % sostenido: pudrición de cuello",
+        "Haworthia, Echeveria, Crassula, Lithops",
+        "Ventilación abierta 100 % del tiempo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Govee H5074 / H5100 Mini Termohigrómetro Bluetooth",
+      "badge": "Medición Precisa",
+      "bestFor": "Monitorizar la humedad real dentro de terrarios cerrados y semicerrados sin abrir la tapa",
+      "dimensionsSpec": "4,3 × 4,3 × 1,6 cm · Sensor suizo Sensirion",
+      "materialSpec": "Carcasa ABS compacta resistente a salpicaduras ligeras",
+      "ecosystemSpec": "Cerrado tropical, semicerrado y vitrinas botánicas",
+      "lightOrMoistureSpec": "Rango 0–99 % HR (precisión ±3 % HR) · Registro histórico vía app",
+      "priceRange": "15 € – 22 € / $14 – $20",
+      "keySpecs": [
+        "Sensor digital suizo de alta precisión con respuesta rápida",
+        "Historial de curvas diarias de temperatura y humedad en el móvil",
+        "Tamaño ultracompacto fácil de ocultar tras una roca o raíz",
+        "Alertas configurables si la humedad cae por debajo o sube del rango"
+      ],
+      "pros": [
+        "Evita abrir la urna constantemente para comprobar el microclima",
+        "Detecta picos peligrosos de condensación nocturna",
+        "Batería de larga duración (hasta 1 año)"
+      ],
+      "cons": [
+        "Si se moja directamente con el pulverizador puede marcar 99 % temporalmente",
+        "En mini frascos de menos de 1,5 L ocupa demasiado espacio visual"
+      ],
+      "analysis": "Adivinar la humedad de un terrario solo por las gotas en el cristal suele llevar a errores, porque la condensación depende del contraste térmico entre el interior de la urna y la habitación. Un mini termohigrómetro Bluetooth como el Govee H5074 o el H5100 permite conocer el porcentaje exacto sin romper el equilibrio hermético del frasco. Gracias a su gráfica horaria en la app, puedes ver cómo baja la humedad relativa al mediodía cuando sube la temperatura de la sala y cómo se acerca al 88–92 % durante la madrugada. Es la forma más objetiva de saber si tu terrario necesita dos pulverizaciones extra o diez minutos de aireación.",
+      "queryES": "Govee H5074 H5100 mini termohigrometro bluetooth",
+      "queryUS": "Govee H5074 mini hygrometer thermometer bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-humedad-relativa",
+      "heading": "Por qué la humedad relativa define la supervivencia de cada especie.",
+      "level": 2,
+      "paragraphs": [
+        "La humedad relativa mide el porcentaje de vapor de agua presente en el aire respecto al máximo que ese aire podría retener a una temperatura dada. En las plantas de terrario, este parámetro regula la apertura de los estomas y la velocidad de transpiración: si el aire es demasiado seco para una especie selvática como Fittonia o Selaginella, pierde agua más rápido de lo que sus raíces pueden absorberla y colapsa en horas.",
+        "En el extremo opuesto, las plantas suculentas poseen cutículas cerosas diseñadas para ambientes secos. Someterlas a más de un 60 % de humedad continua bloquea su transpiración normal y favorece ataques de hongos en la base del tallo."
+      ]
+    },
+    {
+      "id": "rango-terrarios-cerrados-tropicales",
+      "heading": "Terrarios cerrados tropicales (75 % – 90 % HR): el equilibrio de la condensación.",
+      "level": 2,
+      "paragraphs": [
+        "En una urna hermética con tapa de corcho o vidrio, el objetivo es situarse entre el 75 % y el 90 % de humedad relativa. Este rango permite que el musgo vivo absorba vapor ambiental directamente por sus hojas y que helechos delicados como Adiantum o Nephrolepis mantengan frondas turgentes sin bordes secos.",
+        "Superar el 95 % de forma permanente —cuando el vidrio chorrea agua las 24 horas del día y no se aclara nunca— indica exceso de agua libre en el sustrato. En ese punto, la falta de evaporación impide que las raíces respiren y acelera la aparición de moho blanco."
+      ],
+      "callout": {
+        "label": "Regla visual de la niebla matinal",
+        "text": "Un terrario cerrado bien calibrado muestra una ligera neblina o gotitas finas en una cara del cristal por la mañana y al atardecer, y permanece transparente durante las horas centrales del día."
+      }
+    },
+    {
+      "id": "terrarios-semicerrados-y-geometricos",
+      "heading": "Terrarios semicerrados y geométricos (55 % – 70 % HR): el punto medio.",
+      "level": 2,
+      "paragraphs": [
+        "Los terrarios de cristal geométrico con una cara abierta o los frascos con tapa suelta generan un microclima intermedio de entre el 55 % y el 70 % HR, ligeramente superior al aire seco de una vivienda con calefacción (que suele rondar el 35–45 %). Este entorno resulta ideal para especies tropicales resistentes que sufren si están empapadas todo el tiempo, como Peperomia prostrata, Pilea peperomioides mini, Begonia maculata joven o pequeños ficus.",
+        "Para sostener ese 60–65 % sin que el sustrato se seque cada dos días, conviene añadir una capa generosa de musgo sphagnum bajo la vegetación y pulverizar suavemente cada 3 o 4 días con niebla fina."
+      ]
+    },
+    {
+      "id": "terrarios-abiertos-suculentas-y-aire",
+      "heading": "Terrarios abiertos áridos (30 % – 45 % HR) y tillandsias.",
+      "level": 2,
+      "paragraphs": [
+        "Los boles abiertos de suculentas, haworthias y cactus enanos replican ambientes semidesérticos donde el aire circula libremente y la humedad relativa se mantiene entre el 30 % y el 45 %. Aunque el sustrato reciba un riego puntual cada dos semanas, el vapor debe disiparse rápido tras el riego.",
+        "Las plantas de aire (Tillandsia) constituyen una excepción interesante dentro de los recipientes abiertos: toleran un aire ambiente del 45–60 % HR, siempre que reciban pulverizaciones regulares o baños cortos de inmersión seguidos de un secado completo en menos de 4 horas."
+      ]
+    },
+    {
+      "id": "como-corregir-humedad-alta-o-baja",
+      "heading": "Cómo subir o bajar la humedad de tu terrario sin dañar las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Si el higrómetro marca menos de lo necesario en un montaje tropical, comprueba primero que la tapa ajusta bien; a veces un corcho reseco deja escapar vapor por el borde. Pulveriza con agua destilada en tandas cortas (4–5 pulsaciones) y espera 24 horas antes de volver a medir para no pasarte.",
+        "Si por el contrario la humedad supera el 92 % de forma continua, retira la tapa durante 2 o 3 horas lejos de corrientes frías, limpia la condensación interior con papel absorbente limpio y repite el proceso dos días seguidos hasta estabilizar el ciclo."
+      ],
+      "bullets": [
+        "Para bajar humedad rápido: destapar 1–3 horas + secar paredes internas con papel sin perfume.",
+        "Para subir humedad de forma estable: añadir capa superficial de musgo vivo + pulverizar niebla fina.",
+        "Evita colocar cualquier terrario sobre radiadores o bajo salidas de aire acondicionado, ya que alteran la HR en cuestión de minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir accesorios de control de humedad adecuados.",
+    "paragraphs": [
+      "Contar con un pulverizador de niebla ultrafina (tipo Flairosol) y un mini higrómetro digital transforma por completo el mantenimiento de tus terrarios. Los pulverizadores baratos de chorro grueso encharcan el musgo en dos disparos y manchan el cristal, mientras que la niebla micronizada reparte la humedad de manera uniforme.",
+      "Si tienes varios terrarios en casa, no necesitas un higrómetro fijo en cada frasco: puedes rotar un único sensor compacto durante 48 horas por cada urna nueva hasta confirmar que su ciclo de condensación ha quedado perfectamente ajustado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo que un terrario cerrado alcance el 95 % de humedad por la noche?",
+      "answer": "Un pico nocturno cercano al 90–95 % es normal cuando baja la temperatura de la habitación, siempre que durante el día descienda hacia el 75–85 % y la condensación se disipe parcialmente. Lo perjudicial es mantener un 95–99 % constante día y noche sin tregua."
+    },
+    {
+      "question": "¿Dónde debo colocar el higrómetro dentro del terrario para que mida bien?",
+      "answer": "Sitúalo a media altura, apoyado sobre una roca o una raíz seca, nunca enterrado en el sustrato húmedo ni pegado al cristal frío. De ese modo medirá la humedad real del aire que rodea las hojas."
+    },
+    {
+      "question": "¿Qué hago si la humedad de mi casa en invierno baja del 30 % y afecta a mi terrario abierto?",
+      "answer": "Para terrarios semicerrados o wabi-kusa en inviernos secos por calefacción, coloca una bandeja con guijarros húmedos cerca o cubre parcialmente la abertura superior con una lámina de metacrilato dejando una rendija de ventilación de 1 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "info-082",
+  "slug": "como-extraer-agua-sobrante-falso-fondo-jeringa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-terrario",
+  "title": "Cómo Sacar Agua Sobrante del Falso Fondo con Jeringa y Tubo Delgado",
+  "metaDescription": "Rescate quirúrgico sin desmontar plantas: introduce un tubo flexible pegado al cristal hasta la capa de grava y aspira el exceso.",
+  "primaryKeyword": "sacar exceso agua fondo terrario jeringa",
+  "secondaryKeywords": [
+    "sacar exceso agua fondo terrario jeringa guia",
+    "sacar exceso agua fondo terrario jeringa consejos",
+    "sacar exceso agua fondo terrario jeringa terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Jeringa Veterinaria 100 ml con Tubo Silicona",
+    "Fluval Kit Limpieza y Tubo Flexible Acuario"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1762,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar el exceso de agua del fondo de un terrario sin desmontar el paisaje, conecta un tubo de silicona de 4 a 6 mm a una jeringa de 60 a 100 ml, deslízalo pegado al cristal interior hasta tocar la capa de arlita o grava y aspira lentamente. Extrae líquido hasta dejar apenas 3 a 5 mm en el fondo, evitando que el agua toque la malla separadora y el sustrato.",
+  "comparisonTable": {
+    "caption": "Diagnóstico del nivel de agua en el falso fondo y acción recomendada.",
+    "headers": [
+      "Nivel en el falso fondo",
+      "Síntoma visible en el cristal",
+      "Riesgo para las raíces",
+      "Acción con jeringa y tubo",
+      "Frecuencia de revisión"
+    ],
+    "rows": [
+      [
+        "Seco o película mínima (1-3 mm)",
+        "Grava húmeda sin espejo líquido",
+        "Bajo en cerrados; normal",
+        "No extraer; pulverizar solo si falta condensación",
+        "Cada 3-4 semanas"
+      ],
+      [
+        "Óptimo funcional (3-8 mm)",
+        "Línea fina de agua en la base",
+        "Nulo si hay malla geotextil",
+        "Mantener nivel; vigilar evaporación",
+        "Cada 2 semanas"
+      ],
+      [
+        "Exceso moderado (1-2 cm)",
+        "Grava sumergida casi hasta la malla",
+        "Medio: capilaridad asciende al sustrato",
+        "Aspirar con jeringa hasta bajar a 5 mm",
+        "Revisar a los 3 días"
+      ],
+      [
+        "Encharcamiento crítico (>2 cm o toca malla)",
+        "Sustrato oscuro empapado y olor ácido",
+        "Alto: hipoxia radicular y podredumbre",
+        "Extracción total + destapar 24-48 horas",
+        "Diaria durante 5 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jeringa de 100 ml con Tubo de Silicona 1 m (4x6 mm)",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Extracción precisa en frascos, damajuanas y terrarios de boca estrecha",
+      "dimensionsSpec": "Jeringa 100 ml · Tubo 100 cm (diámetro int. 4 mm)",
+      "materialSpec": "Polipropileno graduado + silicona flexible grado alimentario",
+      "ecosystemSpec": "Cerrado tropical y paludarios mini",
+      "lightOrMoistureSpec": "Uso en mantenimiento húmedo",
+      "priceRange": "7 € – 12 € / $8 – $13",
+      "keySpecs": [
+        "Capacidad de 100 ml por embolada para drenar rápido",
+        "Tubo de silicona flexible que no raya el vidrio",
+        "Boquilla cónica estándar compatible con manguera de aireación de 4/6 mm",
+        "Desmontable y lavable tras cada uso"
+      ],
+      "pros": [
+        "Permite llegar a esquinas profundas sin mover rocas ni musgo",
+        "Control milimétrico de la succión para no arrastrar grava fina",
+        "Sirve también para dosificar agua destilada en zonas concretas"
+      ],
+      "cons": [
+        "El tubo puede obstruirse si aspira partículas de carbón activado",
+        "Requiere varias cargas si el terrario supera los 15 litros"
+      ],
+      "analysis": "Una jeringa de 100 ml acoplada a un metro de tubo de silicona de 4/6 mm es el sistema más limpio para corregir un riego excesivo sin alterar la composición botánica. A diferencia de inclinar el recipiente —maniobra arriesgada que desliza la capa de sustrato y aplasta helechos o fitonias—, la aspiración vertical pegada al cristal respeta la arquitectura del terrario. El diámetro de 4 mm internos genera la velocidad de succión justa para evacuar agua estancada sin succionar bolitas de arlita ni arena volcánica. Además, la transparencia de la manguera permite detectar al instante si aparece turbidez o partículas de tierra, señal de que la punta ha perforado la malla separadora y conviene reubicarla unos milímetros hacia un lateral.",
+      "queryES": "jeringa 100ml tubo silicona",
+      "queryUS": "100ml syringe silicone tubing"
+    },
+    {
+      "name": "Juego de Pinzas Largas Acero Inoxidable 27 cm (Recta y Curva)",
+      "badge": "Complemento de Rescate",
+      "bestFor": "Guiar la punta del tubo hasta el falso fondo sin doblarlo",
+      "dimensionsSpec": "27 cm longitud · Punta dentada fina",
+      "materialSpec": "Acero inoxidable anticorrosión",
+      "ecosystemSpec": "Universal terrarios de cristal",
+      "lightOrMoistureSpec": "Resistente a inmersión y sustratos húmedos",
+      "priceRange": "11 € – 16 € / $10 – $15",
+      "keySpecs": [
+        "Acero inoxidable 304 resistente al óxido",
+        "Punta curva ideal para rodear troncos y rocas",
+        "Ranuras antideslizantes en el mango"
+      ],
+      "pros": [
+        "Guía el tubo blando en ángulos imposibles",
+        "Evita aplastar tallos delicados con los dedos"
+      ],
+      "cons": [
+        "Insuficiente para damajuanas de más de 35 cm de altura"
+      ],
+      "analysis": "Cuando el tubo de silicona es muy flexible, tiende a curvarse al chocar con la malla geotextil o con raíces densas de ficus y musgos. Sujetar el extremo inferior con unas pinzas curvas de 27 cm permite abrir un microcanal limpio junto a la pared de vidrio y dirigir la toma de agua exactamente al punto más bajo del drenaje. Una vez completada la extracción, las mismas pinzas ayudan a recolocar cualquier brizna de musgo desplazada en segundos.",
+      "queryES": "pinzas largas acuario terrario 27cm acero inoxidable",
+      "queryUS": "long aquascaping tweezers 27cm stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-urgente-sacar-agua",
+      "heading": "Cuándo es urgente extraer agua del falso fondo.",
+      "level": 2,
+      "paragraphs": [
+        "El falso fondo de grava volcánica, arlita o piedra pómez actúa como depósito de seguridad para evitar que el sustrato se sature. El problema aparece cuando el nivel líquido sube hasta tocar la malla separadora o la propia tierra. Por acción capilar, el sustrato absorbe esa agua de forma continua, desplazando el oxígeno de los poros y asfixiando las raíces de especies sensibles como fitonias, peperomias o musgos tapizantes.",
+        "Si observas que el sustrato permanece negro y brillante durante más de 48 horas seguidas, que los tallos más bajos se ablandan o que aparece un olor agrio al abrir la tapa, debes intervenir de inmediato. Actuar en las primeras horas evita tener que vaciar todo el frasco y perder semanas de enraizamiento."
+      ],
+      "bullets": [
+        "El agua del drenaje supera el 70 % de la altura de la grava o toca la malla.",
+        "La condensación cubre los cuatro lados del cristal durante todo el día sin aclararse al mediodía.",
+        "Aparecen manchas oscuras en la base de los tallos o hojas translúcidas."
+      ]
+    },
+    {
+      "id": "material-necesario-para-aspirar",
+      "heading": "Material necesario y preparación del tubo guía.",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas bombas eléctricas ni sifones voluminosos diseñados para acuarios grandes, ya que su caudal arrancaría el sustrato al instante. Basta una jeringa de 60 o 100 ml y un tramo de tubo de silicona de 4 mm de diámetro interior (el mismo que se utiliza en aireadores de acuariofilia). Corta el extremo que entrará en el terrario en bisel ligero o en ángulo recto con dos muescas diminutas para que no haga ventosa contra el vidrio del fondo.",
+        "Si el terrario es muy alto o tiene vegetación densa, introduce un alambre fino de aluminio anodizado o un palo de brocheta por fuera del tubo —sujeto con una goma elástica pequeña— para darle rigidez durante el descenso, o bien guíalo con pinzas de aquascaping."
+      ],
+      "callout": {
+        "label": "Truco técnico",
+        "text": "Enrolla un pequeño trozo de malla fina o gasa limpia en la punta del tubo si tu falso fondo es de arena gruesa o grava muy menuda; así evitarás que los granos bloqueen la entrada de la jeringa."
+      }
+    },
+    {
+      "id": "paso-a-paso-extraccion-quirurgica",
+      "heading": "Paso a paso para extraer el agua sin ensuciar el paisaje.",
+      "level": 2,
+      "paragraphs": [
+        "Elige una esquina trasera o lateral donde haya menos follaje y separa suavemente el musgo con unas pinzas. Apoya la punta del tubo contra el vidrio interior y empújalo hacia abajo con movimientos cortos de rotación hasta notar que atraviesa la tierra y la malla geotextil. Si encuentras resistencia fuerte en la malla, no fuerces en exceso: busca el borde donde la tela se junta con el cristal, que siempre cede con facilidad.",
+        "Una vez que la punta toque el fondo de vidrio entre las piedras de drenaje, conecta la jeringa con el émbolo completamente bajado y tira despacio. Verás ascender agua ligeramente ambarina o transparente. Cuando la jeringa se llene, desconéctala del tubo sin sacar el tubo del terrario —o pinza el tubo con los dedos para no perder el cebado—, vacíala en un vaso y repite la operación."
+      ],
+      "bullets": [
+        "Deja entre 3 y 5 mm de lámina de agua en la base si es un terrario tropical cerrado; no hace falta dejarlo seco al 100 %.",
+        "Al retirar el tubo, súbelo girándolo suavemente para no arrastrar partículas de sustrato hacia la superficie.",
+        "Presiona con las pinzas el borde de la malla y recoloca el musgo para sellar visualmente el punto de entrada."
+      ]
+    },
+    {
+      "id": "recuperacion-post-drenaje",
+      "heading": "Recuperación del microclima tras retirar el exceso.",
+      "level": 2,
+      "paragraphs": [
+        "Después de vaciar el depósito, el sustrato superior seguirá saturado durante dos o tres días. Deja la tapa entreabierta entre 12 y 24 horas en una habitación ventilada sin sol directo para acelerar la evaporación del exceso superficial. Si notas mal olor en la tierra, espolvorea una pizca de carbón activado molido en la superficie o añade colémbolos para acelerar la descomposición limpia de restos orgánicos.",
+        "Durante las dos semanas siguientes no vuelvas a pulverizar. Observa el ciclo diario de condensación: cuando el cristal muestre vaho suave solo por la mañana y por la tarde, el equilibrio hídrico habrá quedado restablecido."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-drenar",
+      "heading": "Errores frecuentes que debes evitar durante el rescate.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es intentar volcar el terrario sobre el fregadero para escurrir el agua por la boca. Aunque parezca rápido, el peso del sustrato húmedo y las rocas rompe los tallos, enturbia los cristales con barro y deshace las capas separadas por la malla. Otro error frecuente es usar papel absorbente en la superficie creyendo que secará el fondo: el papel solo retira humedad de los primeros milímetros mientras el depósito inferior sigue ahogando las raíces.",
+        "Tampoco conviene dejar el terrario abierto bajo luz solar directa para secarlo rápido; el efecto lupa del vidrio elevará la temperatura interior por encima de 35 °C y cocerá las hojas en cuestión de minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de extracción elegir según el tamaño de tu terrario.",
+    "paragraphs": [
+      "Para frascos de conserva y urnas de hasta 5 litros, una jeringa de 50 o 60 ml con 40 cm de tubo de silicona de 4 mm ofrece manejo ágil con una sola mano. Si trabajas con damajuanas de 10 a 25 litros o botellas de cuello estrecho, busca jeringas de 100 a 150 ml acompañadas de al menos un metro de tubo flexible y unas pinzas largas que te permitan dirigir la punta sin doblar la manguera.",
+      "Asegúrate de que el tubo sea transparente y de pared semirrígida (silicona de 1 mm de grosor de pared o PVC flexible): los tubos demasiado blandos se colapsan al succionar con fuerza si alguna partícula obstruye la boquilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el agua extraída del terrario para regar otras plantas?",
+      "answer": "Sí, si el agua sale clara y sin olor a huevo podrido, contiene nutrientes suaves lavados del sustrato y sirve para regar plantas de interior comunes. Si huele a sulfuro o está muy turbia por descomposición anaeróbica, deséchala directamente para no transferir hongos o bacterias indeseadas."
+    },
+    {
+      "question": "¿Qué hago si la malla geotextil no deja pasar el tubo hasta el fondo?",
+      "answer": "Nunca atravieses la malla a la fuerza por el centro porque abrirás un agujero por donde caerá tierra al drenaje. Desliza el tubo pegado al cristal: en el perímetro siempre existe una holgura de un milímetro por donde el tubo baja sin romper la tela separadora."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene revisar el nivel del falso fondo?",
+      "answer": "Basta una inspección visual cada dos semanas mirando la franja inferior del vidrio. En un terrario cerrado bien calibrado, el agua nunca debería superar un tercio de la altura de la grava. Si sube de forma constante sin que hayas regado, reduce el tiempo de iluminación o revisa si la fuente de calor cercana acelera la condensación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-miniatura-terrarios",
+    "fluval-plant-aquascaping-tool-set-analisis",
+    "tapete-impermeable-plegable-montaje-terrarios-analisis",
+    "kit-5-en-1-acero-inoxidable-27cm-analisis"
+  ]
+}

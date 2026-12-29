@@ -1,0 +1,191 @@
+{
+  "id": "info-042",
+  "slug": "hay-que-abonar-fertilizar-terrario-cerrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "¿Hay Que Abonar o Fertilizar un Terrario Cerrado? Riesgos Reales",
+  "metaDescription": "Por qué el abono químico quema briófitos, dispara algas en el vidrio y provoca un crecimiento excesivo incompatible con el frasco.",
+  "primaryKeyword": "se debe abonar un terrario cerrado",
+  "secondaryKeywords": [
+    "se debe abonar un terrario cerrado guia",
+    "se debe abonar un terrario cerrado consejos",
+    "se debe abonar un terrario cerrado terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Sybasoil Terrarium Mix Sustrato",
+    "Biobizz Worm Humus de Lombriz"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical Autosuficiente",
+    "humidityRange": "75–92% HR",
+    "lightRequirement": "Luz indirecta suave / LED 8 h",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, un terrario cerrado no debe abonarse con fertilizantes líquidos ni químicos convencionales. En un recipiente sin drenaje de salida, las sales minerales no se lavan y se acumulan en el sustrato, quemando los rizoides sensibles del musgo, disparando algas verdes sobre el vidrio y forzando un crecimiento descontrolado que obliga a podar constantemente. Un sustrato orgánico bien formulado al inicio basta para años.",
+  "comparisonTable": {
+    "caption": "Impacto real de distintos tipos de nutrientes dentro de un terrario cerrado sin desagüe.",
+    "headers": [
+      "Tipo de Aporte",
+      "Efecto en Musgos",
+      "Efecto en Plantas Vasculares",
+      "Riesgo de Algas / Sales",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Abono líquido NPK químico (macetas)",
+        "Quemadura osmótica marrón en 48–72 h",
+        "Estiramiento rápido y hojas blandas",
+        "Muy alto (salinidad sin drenaje)",
+        "Prohibido en cerrados"
+      ],
+      [
+        "Varitas o bolitas de liberación lenta",
+        "Toxicidad localizada en zona de contacto",
+        "Desequilibrio nutricional prolongado",
+        "Alto en el agua de fondo",
+        "No recomendado"
+      ],
+      [
+        "Humus de lombriz maduro (5–10 % en mezcla inicial)",
+        "Tolerado sin quemaduras",
+        "Crecimiento lento y compacto",
+        "Bajo si hay carbón y luz moderada",
+        "Recomendado al montar"
+      ],
+      [
+        "Reciclaje natural de hojas caídas",
+        "Aporte suave continuo",
+        "Equilibrio estable a largo plazo",
+        "Nulo en sistemas maduros",
+        "Ideal (autosuficiente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sybasoil Terrarium Mix Sustrato Específico (2,5 L)",
+      "badge": "Nutrición Inicial Equilibrada",
+      "bestFor": "Montar terrarios cerrados con la carga exacta de materia orgánica sin necesidad de fertilizar después",
+      "dimensionsSpec": "Bolsa de 2,5 L (rinde para 2–3 frascos medianos)",
+      "materialSpec": "Fibra de coco, corteza de pino, carbón activo y humus suave",
+      "ecosystemSpec": "Cerrado tropical con musgos y plantas de sotobosque",
+      "lightOrMoistureSpec": "Baja conductividad eléctrica (sin sales añadidas)",
+      "priceRange": "14 € – 19 € / $16 – $22",
+      "keySpecs": [
+        "Contenido mineral moderado para frenar el crecimiento excesivo",
+        "Incluye carbón vegetal para estabilizar compuestos nitrogenados",
+        "Libre de fertilizantes sintéticos agresivos para briófitos",
+        "Estructura aireada que dura varios años sin apelmazarse"
+      ],
+      "pros": [
+        "Permite plantar musgo de bosque y helechos sin riesgo de quemadura",
+        "Mantiene las plantas compactas dentro de botellas y tarros",
+        "Aporta microorganismos beneficiosos para el ciclo cerrado"
+      ],
+      "cons": [
+        "No sirve para cultivos exigentes fuera del terrario",
+        "Si montas urnas grandes necesitarás dos bolsas"
+      ],
+      "analysis": "La clave para no tener que abonar nunca un terrario cerrado reside en la formulación del sustrato el día del montaje. A diferencia de la tierra universal de vivero —que suele venir cargada de abono NPK químico de liberación rápida—, una mezcla específica como Sybasoil aporta únicamente la fracción suave de humus necesaria para que las raíces se establezcan, sin elevar la conductividad del agua ni intoxicar las delicadas almohadillas de musgo.",
+      "queryES": "Sybasoil sustrato terrario",
+      "queryUS": "Sybasoil terrarium soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-abono-quema-un-terrario",
+      "heading": "Por qué un fertilizante normal destruye un recipiente sin desagüe.",
+      "level": 2,
+      "paragraphs": [
+        "En una maceta tradicional con agujeros en la base, cada riego abundante arrastra el exceso de nitratos, fosfatos y sales minerales fuera del sustrato. En un terrario cerrado de vidrio ocurre exactamente lo contrario: todo lo que introduces queda atrapado de forma permanente en la misma masa de tierra y agua.",
+        "Cuando aplicas fertilizante líquido para plantas verdes, las sales se concentran en la capa superficial por evaporación y condensación. Las plantas vasculares absorben ese chute de nitrógeno, pero el problema estalla primero en los musgos, que carecen de raíces verdaderas y absorben agua directamente por sus hojitas, sufriendo deshidratación osmótica y volviéndose marrones en pocos días."
+      ],
+      "bullets": [
+        "Acumulación salina irreversible en la capa de grava inferior.",
+        "Quemadura química en rizoides de *Leucobryum*, musgo estrella y hepáticas.",
+        "Crecimiento etiolado y débil de *Fittonia* o *Ficus* que obliga a podar cada tres semanas.",
+        "Explosión de algas verdes pegadas al cristal y de moho oportunista."
+      ]
+    },
+    {
+      "id": "el-objetivo-es-frenar-el-crecimiento",
+      "heading": "En un frasco cerrado buscas crecimiento lento, no explosión vegetal.",
+      "level": 2,
+      "paragraphs": [
+        "Quienes preguntan cómo abonar su terrario suelen trasladar la lógica del huerto o de las plantas de maceta al paisaje en miniatura. Sin embargo, dentro de un frasco de 3 o 5 litros, el éxito estético consiste precisamente en mantener las plantas en un estado de crecimiento contenido y compacto.",
+        "Un sustrato deliberadamente pobre en nitrógeno disponible hace que los helechos emitan frondes pequeñas, que las fitonias mantengan entrenudos cortos y que el musgo conserve su textura aterciopelada pegada a la roca. Si aceleras el metabolismo vegetal con abono, en dos meses las hojas chocarán contra la tapa, taparán la luz al suelo y perderás toda la escala del micro-paisaje."
+      ],
+      "callout": {
+        "label": "Dato botánico",
+        "text": "En condiciones de luz indirecta moderada y humedad constante, las especies de sotobosque como *Ficus pumila* o *Selaginella* requieren menos del 10 % de los nutrientes que demandaría una planta de exterior."
+      }
+    },
+    {
+      "id": "como-se-nutre-un-ecosistema-maduro",
+      "heading": "Cómo recicla sus propios nutrientes un terrario sin añadir nada.",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros años, las raíces obtienen los minerales necesarios de la pequeña proporción de materia orgánica madura (como humus de lombriz o compost vegetal curado al 5–10 %) presente en el sustrato inicial. Paralelamente, las hojas más viejas que amarillean y caen sobre el musgo no son basura inútil.",
+        "Bacterias nitrificantes, hongos saprófitos y microfauna como los colémbolos descomponen esos restos vegetales lentamente, liberando de nuevo nitrógeno, potasio y calcio en dosis minúsculas y asimilables. Es un circuito cerrado de economía circular biológica que se autorregula siempre que no introduzcas químicos externos."
+      ]
+    },
+    {
+      "id": "excepciones-muy-puntuales-tras-anos",
+      "heading": "Qué hacer si un terrario de muchos años muestra carencias reales.",
+      "level": 2,
+      "paragraphs": [
+        "Solo en montajes muy antiguos —por ejemplo, tras 4 o 5 años en un sustrato casi mineral de akadama o arena— puede observarse clorosis generalizada (hojas nuevas completamente pálidas con nervios verdes pese a tener buena luz). En ese escenario excepcional tampoco uses abono de maceta estándar.",
+        "La alternativa segura consiste en retirar con pinzas la capa superficial envejecida e introducir una cucharadita de humus de lombriz puro o renovar parcialmente el sustrato alrededor de las plantas principales. Si prefieres un aporte líquido en casos extremos de plantas exigentes como orquídeas mini en urna amplia, diluye un fertilizante suave para orquídeas al 10 % de la dosis recomendada por el fabricante y aplícalo únicamente con jeringa sobre la raíz, jamás sobre el musgo."
+      ]
+    },
+    {
+      "id": "errores-que-parecen-falta-de-abono",
+      "heading": "Síntomas que confundes con falta de abono (y no lo son).",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar en nutrientes, descarta las causas reales de decadencia en un frasco cerrado. Las hojas amarillas en la base suelen deberse a falta de luz por sombras proyectadas por otras plantas o por suciedad en el cristal, mientras que el crecimiento detenido con puntas marrones suele indicar agua del grifo rica en cal o exceso de temperatura.",
+        "Corregir la iluminación a 8 horas diarias con una pantalla LED adecuada y cambiar el agua de ajuste por agua destilada resuelve el 95 % de los problemas de vigor sin tocar la química del suelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo asegurar nutrientes suaves desde el día del montaje.",
+    "paragraphs": [
+      "Lee siempre la etiqueta del sustrato antes de comprar: descarta bolsas de tierra universal enriquecida con fertilizantes químicos de liberación controlada (las típicas bolitas amarillas o verdes de osmocote) porque en un frasco cerrado liberan demasiadas sales con el calor y la humedad constante.",
+      "Opta por mezclas específicas para terrarios tropicales o formula tu propia base combinando fibra de coco lavada, corteza de pino fina, carbón activo, piedra pómez y apenas un 10 % de humus de lombriz maduro. Con esa proporción garantizas vigor inicial sin comprometer la salud del musgo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar humus de lombriz líquido o té de compost en un terrario cerrado?",
+      "answer": "No es aconsejable añadir extractos líquidos orgánicos dentro de un frasco cerrado. Aunque no queman por sales químicas, aportan demasiada carga de materia orgánica soluble de golpe, lo que suele desencadenar proliferación de hongos filamentosos, mal olor y agua turbia en el drenaje."
+    },
+    {
+      "question": "¿Por qué las plantas de mi terrario se han vuelto pequeñas y compactas?",
+      "answer": "Ese comportamiento es normal y deseable. Se llama nanismo adaptativo: al tener un volumen limitado de raíces y nutrientes moderados, especies como *Fittonia* o *Ficus pumila* reducen el tamaño de sus hojas nuevas para adaptarse a la escala del recipiente sin ahogar el diseño."
+    },
+    {
+      "question": "¿Y en un wabi-kusa o terrario abierto de plantas acuáticas emergidas sí se abona?",
+      "answer": "En un wabi-kusa o paludario abierto donde realizas cambios parciales de agua o pulverizaciones frecuentes, algunas especies de tallo rápido agradecen una microdosis muy diluida de fertilizante acuático foliar cada 3–4 semanas, pero nunca en un terrario cerrado tradicional de musgo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

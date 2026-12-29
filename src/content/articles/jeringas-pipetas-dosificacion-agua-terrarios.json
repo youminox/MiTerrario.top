@@ -1,0 +1,266 @@
+{
+  "id": "tx-108",
+  "slug": "jeringas-pipetas-dosificacion-agua-terrarios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "herramientas-terrario",
+  "title": "Mejores Pipetas Largas y Jeringas de Riego Preciso para Nano Terrarios",
+  "metaDescription": "Controla al mililitro el agua destilada en terrarios diminutos y extrae excesos del falso fondo con jeringas largas con tubo flexible.",
+  "primaryKeyword": "pipetas jeringas riego terrario",
+  "secondaryKeywords": [
+    "pipetas jeringas riego terrario amazon",
+    "pipetas jeringas riego terrario precio",
+    "pipetas jeringas riego terrario opiniones",
+    "herramientas terrario interior"
+  ],
+  "amazonBrandsModels": [
+    "Pipetas Pasteur 10ml Largas",
+    "Jeringa 60ml con Tubo Silicona",
+    "Botella Lavado Pico Curvo 250ml"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal",
+    "humidityRange": "40–95% HR",
+    "lightRequirement": "Cualquier iluminación",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1648,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hidratar frascos de boca estrecha y nano terrarios sin encharcar el musgo ni manchar el cristal, combina una botella de lavado de pico curvo de 250 ml para riegos dirigidos y una jeringa de 60 ml con tubo de silicona para succionar agua sobrante del falso fondo. En recipientes menores de un litro, las pipetas graduadas de 10 ml ofrecen control gota a gota.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de herramientas de dosificación y drenaje para terrarios de interior.",
+    "headers": [
+      "Herramienta",
+      "Capacidad",
+      "Alcance / Longitud",
+      "Uso principal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Jeringa 60ml con Tubo Silicona",
+        "60 ml",
+        "Tubo de 50–100 cm",
+        "Drenaje del falso fondo y riego profundo",
+        "8 € – 13 €"
+      ],
+      [
+        "Botella Lavado Pico Curvo 250ml",
+        "250 ml",
+        "Cánula curva de 12 cm",
+        "Riego dirigido bajo hojas en terrarios medianos",
+        "7 € – 11 €"
+      ],
+      [
+        "Pipetas Pasteur 10ml Largas",
+        "10 ml",
+        "Cuerpo de 28–30 cm",
+        "Dosificación milimétrica en nano frascos",
+        "8 € – 12 €"
+      ],
+      [
+        "Pipeta Rígida Acrílica 30ml",
+        "30 ml",
+        "Tubo rígido de 35–45 cm",
+        "Hidratación puntual y limpieza de detritos",
+        "9 € – 15 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jeringa 60ml con Tubo de Silicona Flexible (Kit Drenaje)",
+      "badge": "Imprescindible para Emergencias",
+      "bestFor": "Extraer exceso de agua estancada en la arlita y regar terrarios profundos",
+      "dimensionsSpec": "Jeringa 60 ml + manguera Ø 4–6 mm (80–100 cm)",
+      "materialSpec": "Polipropileno médico + silicona blanda transparente",
+      "ecosystemSpec": "Cerrado tropical, paludarios y botellas altas",
+      "lightOrMoistureSpec": "Compatible con agua destilada y abonos suaves",
+      "priceRange": "8 € – 13 € / $9 – $15",
+      "keySpecs": [
+        "Escala impresa de 5 en 5 ml resistente al borrado por roce",
+        "Tubo flexible recortable a la altura exacta de tu urna o damajuana",
+        "Émbolo con junta de goma hermética para generar vacío real al succionar",
+        "Boquilla Luer o cónica compatible con sondas de distinto diámetro"
+      ],
+      "pros": [
+        "Permite salvar un terrario encharcado sin desmontar el paisaje",
+        "Llega al fondo de damajuanas de 45 cm de altura con boca de 4 cm",
+        "Sirve también para introducir microdosis de agua cerca de raíces profundas"
+      ],
+      "cons": [
+        "El tubo blando puede doblarse si intenta atravesar sustrato compacto",
+        "La junta de goma del émbolo se endurece tras varios meses si no se seca bien"
+      ],
+      "analysis": "Cuando el agua supera la mitad de la arlita, las raíces quedan expuestas a pudrición anaeróbica. Esta jeringa de 60 ml con tubo de silicona resuelve el problema en dos minutos: desliza la manguera por una esquina hasta el fondo y tira del émbolo con suavidad. Su volumen de 60 ml reduce las extracciones y genera succión suficiente sin obstruirse, sirviendo también para regar el borde de botellas altas sin mojar el cuello.",
+      "queryES": "jeringa 60ml con tubo silicona flexible",
+      "queryUS": "60ml syringe with silicone tubing"
+    },
+    {
+      "name": "Botella de Lavado con Pico Curvo LDPE 250ml (Pack 2 uds)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Riego diario de precisión en terrarios abiertos, Wabi-Kusa y frascos medianos",
+      "dimensionsSpec": "250 ml · altura total 18 cm · boquilla Ø 1.5 mm",
+      "materialSpec": "Polietileno de baja densidad (LDPE) flexible y translúcido",
+      "ecosystemSpec": "Abiertos de suculentas, Wabi-Kusa y cerrados en mantenimiento",
+      "lightOrMoistureSpec": "Chorro laminar fino sin salpicaduras",
+      "priceRange": "7 € – 11 € / $8 – $12",
+      "keySpecs": [
+        "Cánula estrecha curvada a 45° para apuntar debajo de rosetas de plantas",
+        "Cuerpo compresible que regula la presión del chorro con dos dedos",
+        "Marcas de volumen cada 25 ml para controlar el gasto semanal",
+        "Punta recortable si necesitas un caudal mayor para hidratar musgo seco"
+      ],
+      "pros": [
+        "Evita mojar las hojas aterciopeladas de begonias o suculentas",
+        "No levanta tierra ni desentierra raíces finas al aplicar poca presión",
+        "Cuesta menos de diez euros el par y dura años sin deformarse"
+      ],
+      "cons": [
+        "El alcance de la cánula no llega al fondo de botellas de más de 25 cm",
+        "No sirve para succionar agua acumulada en el drenaje"
+      ],
+      "analysis": "La botella de lavado con pico curvo es la herramienta más cómoda cuando el terrario ya está estabilizado. En terrarios abiertos de suculentas, mojar el centro de la roseta provoca pudrición del cuello; su cánula estrecha se desliza bajo las hojas inferiores y deposita 10 o 15 ml sobre la gravilla sin tocar el follaje. En Wabi-Kusa permite rellenar el bol o hidratar musgo sin dispersar el sustrato. El formato de 250 ml ofrece mejor equilibrio en mano que los de 500 ml.",
+      "queryES": "botella lavado pico curvo 250ml riego plantas",
+      "queryUS": "squeeze wash bottle curved nozzle 250ml"
+    },
+    {
+      "name": "Pipetas Pasteur Largas Graduadas 10ml (Pack de 10 o 20 uds)",
+      "badge": "Precisión Nano",
+      "bestFor": "Microterrarios en bombillas, tarros de especias y frascos menores de 1 litro",
+      "dimensionsSpec": "10 ml · longitud 29–30 cm · punta fina Ø 2 mm",
+      "materialSpec": "Polietileno transparente de un solo cuerpo",
+      "ecosystemSpec": "Nano terrarios cerrados y cultivos in vitro",
+      "lightOrMoistureSpec": "Control exacto en mililitros (1–10 ml)",
+      "priceRange": "8 € – 12 € / $9 – $14",
+      "keySpecs": [
+        "Longitud extralarga de casi 30 cm para entrar sin meter la mano",
+        "Graduación en relieve de 1 ml en 1 ml imposible de borrar",
+        "Bulbo superior amplio de compresión suave y retorno rápido",
+        "Plástico flexible que permite curvar ligeramente la punta con calor suave"
+      ],
+      "pros": [
+        "Dosifica cantidades mínimas (2 a 5 ml) ideales para tarros diminutos",
+        "Al ser de una sola pieza no tiene juntas que pierdan estanqueidad",
+        "Permite aspirar gotas de condensación sucia o restos de hojas descompuestas"
+      ],
+      "cons": [
+        "Capacidad limitada para recipientes superiores a 3 litros",
+        "El plástico fino puede doblarse si presionas contra piedras o raíces duras"
+      ],
+      "analysis": "En nano terrarios de 500 ml o frascos pequeños, incluso una botella de lavado arroja demasiada agua de golpe. Las pipetas Pasteur largas de 10 ml ofrecen control mililitro a mililitro y miden casi 30 cm para alcanzar la base del musgo sin rozar la boca del cristal. Resultan ideales para hidratar parches de musgo recién plantado o añadir tres mililitros exactos de agua destilada.",
+      "queryES": "pipetas pasteur largas 10ml plastico",
+      "queryUS": "long transfer pipettes 10ml plastic"
+    },
+    {
+      "name": "Pipeta Rígida de Acrílico 30ml / 50ml con Pera de Silicona",
+      "badge": "Más Duradera",
+      "bestFor": "Terrarios altos de diseño, limpiezas puntuales y extracción de agua",
+      "dimensionsSpec": "30 ml · tubo rígido de 35–45 cm",
+      "materialSpec": "Tubo acrílico transparente + bulbo desmontable de silicona",
+      "ecosystemSpec": "Terrarios cerrados altos, urnas geométricas y paludarios",
+      "lightOrMoistureSpec": "Uso mixto riego y aspiración",
+      "priceRange": "9 € – 15 € / $10 – $17",
+      "keySpecs": [
+        "Cuerpo rígido que no se desvía al apuntar entre rocas y ramas densas",
+        "Pera de silicona desmontable para higienizar el interior con facilidad",
+        "Escala grabada para medir tanto riegos como extracciones",
+        "Punta biselada que evita obstrucciones rápidas con restos vegetales"
+      ],
+      "pros": [
+        "Mucho más precisa que una manguera blanda cuando hay obstáculos en el camino",
+        "Resiste años de uso sin amarillear ni agrietarse",
+        "Excelente para retirar restos de hojas muertas o bolitas de moho superficial"
+      ],
+      "cons": [
+        "No puede doblarse para sortear esquinas cerradas en botellas con cuello estrecho",
+        "Si se cae sobre suelo duro el tubo acrílico puede partirse"
+      ],
+      "analysis": "Inspirada en las pipetas de acuariofilia marina, la pipeta rígida acrílica de 30 ml aporta una rigidez que las pipetas desechables no tienen. En terrarios densos con Spider Wood y helechos, un tubo flexible se enreda antes de llegar al sustrato, mientras que el vástago rígido atraviesa el follaje sin dañar brotes. Su bulbo desmontable facilita limpiarla por dentro tras aspirar detritos.",
+      "queryES": "pipeta larga acrilico 30ml acuario terrario",
+      "queryUS": "long acrylic dropper pipette 30ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-regadera-ni-pulverizador",
+      "heading": "Por qué la regadera y el pulverizador fallan en nano terrarios.",
+      "level": 2,
+      "paragraphs": [
+        "Pulverizar desde arriba en frascos pequeños empapa el cristal con gotas que dejan cercos minerales, moja hojas sensibles como *Fittonia* o suculentas favoreciendo pudrición, e impide medir cuánta agua llega al sustrato.",
+        "Las herramientas de dosificación dirigida llevan el agua directo a la raíz midiendo el aporte en mililitros exactos."
+      ],
+      "bullets": [
+        "Cero salpicaduras sobre el vidrio interior recién limpiado",
+        "Control numérico real del volumen aplicado en cada mantenimiento",
+        "Protección del follaje sensible a la humedad estancada sobre las hojas"
+      ]
+    },
+    {
+      "id": "como-extraer-agua-falso-fondo",
+      "heading": "Cómo extraer agua sobrante del falso fondo sin desmontar el terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Si hay agua acumulada por encima de la mitad de la arlita durante más de 48 horas, introduce el tubo de silicona de la jeringa de 60 ml pegado a una pared lateral hasta el fondo y tira del émbolo con suavidad.",
+        "No intentes dejar la base seca como un desierto: basta con rebajar el nivel hasta que solo quede humedad ligera en el tercio inferior de las piedras."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Coloca un trozo mínimo de malla mosquitera o esponja fina en la punta del tubo de silicona si tu capa de drenaje contiene arena gruesa; así evitarás que los granos bloqueen la jeringa al aspirar."
+      }
+    },
+    {
+      "id": "dosis-orientativa-segun-volumen",
+      "heading": "Cuántos mililitros dosificar según el tamaño del recipiente.",
+      "level": 2,
+      "paragraphs": [
+        "En un terrario cerrado estable, los riegos de reposición son esporádicos: un frasco de 1 litro suele requerir de 5 a 10 ml de agua destilada cada dos o tres meses.",
+        "En recipientes de 5 litros, una dosis segura oscila entre 20 y 35 ml repartidos en tres puntos con botella de pico curvo, observando la condensación durante 24 horas."
+      ]
+    },
+    {
+      "id": "limpieza-y-almacenamiento-herramientas",
+      "heading": "Mantenimiento básico de jeringas y pipetas para evitar moho.",
+      "level": 2,
+      "paragraphs": [
+        "El agua estancada dentro de una pipeta o detrás de la goma genera biopelícula en pocos días. Vacía el sobrante tras cada uso, desmonta el émbolo y déjalo secar al aire en vertical.",
+        "Si aspiraste agua turbia del falso fondo, enjuaga con agua templada y jabón neutro antes de aclarar con agua destilada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit elegir según tus terrarios.",
+    "paragraphs": [
+      "Para uno o dos terrarios cerrados de 2 a 5 litros, combina una botella de pico curvo de 250 ml y una jeringa de 60 ml con tubo de silicona. Añade pipetas Pasteur de 10 ml si cuidas microfrascos menores de un litro, o la pipeta rígida de 30 ml para urnas altas con ramas densas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua del grifo con estas pipetas y jeringas?",
+      "answer": "Es recomendable usar siempre agua destilada, de ósmosis o de lluvia filtrada. Así evitas manchas blancas de cal en el cristal y depósitos calcáreos que atascan las puntas finas o endurecen la goma."
+    },
+    {
+      "question": "¿Qué diámetro de tubo necesito para drenar un terrario ya montado?",
+      "answer": "Un tubo de silicona de 4 a 6 mm entra con facilidad entre el cristal y la malla separadora sin levantar el musgo y permite un flujo rápido con jeringa de 60 ml."
+    },
+    {
+      "question": "¿Cuánto dura una jeringa de 60 ml antes de que se endurezca el émbolo?",
+      "answer": "Si la lavas tras usarla y guardas el émbolo separado del cuerpo sin comprimir, dura entre dos y tres años de uso doméstico."
+    }
+  ],
+  "relatedSlugs": [
+    "como-podar-terrario-cerrado-desbordado",
+    "como-limpiar-cristal-interior-terrario-estrecho",
+    "mantenimiento-anual-terrario-eterno-checklist",
+    "como-usar-pinzas-largas-plantar-sin-romper-raices"
+  ]
+}

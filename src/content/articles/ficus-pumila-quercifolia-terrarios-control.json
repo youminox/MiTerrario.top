@@ -1,0 +1,185 @@
+{
+  "id": "info-127",
+  "slug": "ficus-pumila-quercifolia-terrarios-control",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "*Ficus pumila* y *Quercifolia* (Hoja de Roble) en Terrario: Control y Poda",
+  "metaDescription": "Cómo lograr que tapice rocas y fondos verticales sin devorar a las demás plantas del frasco.",
+  "primaryKeyword": "ficus pumila quercifolia terrario",
+  "secondaryKeywords": [
+    "ficus pumila quercifolia terrario guia",
+    "ficus pumila quercifolia terrario consejos",
+    "ficus pumila quercifolia terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Tijeras Curvas Acero Inoxidable 25 cm Aquascaping",
+    "Roca Dragón Ohko Stone Nano Pack"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–92% HR",
+    "lightRequirement": "Luz indirecta media-alta (4000K-6500K)",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ficus pumila y su variedad miniatura Ficus quercifolia (hoja de roble) son trepadoras vigorosas que se adhieren a rocas y maderas mediante raíces adventicias. Para evitar que ahoguen a fittonias o helechos, debes guiar sus tallos sobre el hardscape, podar cada 3 a 4 semanas por encima de un nudo y mantener la luz en rango medio para frenar entrenudos largos.",
+  "comparisonTable": {
+    "caption": "Diferencias botánicas y de manejo entre Ficus pumila clásico y Ficus pumila var. quercifolia en terrario.",
+    "headers": [
+      "Parámetro",
+      "Ficus pumila (Estándar / Variegata)",
+      "Ficus pumila var. quercifolia",
+      "Impacto en el terrario"
+    ],
+    "rows": [
+      [
+        "Tamaño de hoja juvenil",
+        "1,2 a 2,5 cm (forma acorazonada)",
+        "0,5 a 1,1 cm (lobulada tipo roble)",
+        "Quercifolia conserva mejor la escala en nano frascos"
+      ],
+      [
+        "Velocidad de crecimiento",
+        "Muy rápida (3–5 cm/mes en fase activa)",
+        "Moderada-rápida (1,5–3 cm/mes)",
+        "El estándar requiere poda quincenal; quercifolia mensual"
+      ],
+      [
+        "Capacidad de agarre",
+        "Raíces adventicias agresivas en vidrio y roca",
+        "Raíces adventicias finas sobre superficies porosas",
+        "Conviene despegar brotes que invadan el cristal frontal"
+      ],
+      [
+        "Humedad óptima",
+        "70% – 90% HR",
+        "75% – 95% HR",
+        "Quercifolia se deshidrata rápido si baja del 65% HR"
+      ],
+      [
+        "Riesgo de fase adulta",
+        "Alto tras 18–24 meses sin poda",
+        "Bajo si se pinzan brotes erectos",
+        "La fase adulta produce hojas de 5–7 cm y tallos leñosos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tijeras Curvas de Precisión 25 cm Acero Inoxidable para Terrarios",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Recorte selectivo de tallos trepadores en frascos estrechos",
+      "dimensionsSpec": "25 cm longitud · punta curva de 2,5 cm",
+      "materialSpec": "Acero inoxidable quirúrgico anticorrosión",
+      "ecosystemSpec": "Terrarios cerrados y abiertos",
+      "lightOrMoistureSpec": "Resistente a humedad constante y látex vegetal",
+      "priceRange": "11 € – 17 € / $12 – $18",
+      "keySpecs": [
+        "Cuchilla curva para seguir el contorno de rocas y troncos",
+        "Mango largo de 25 cm apto para bocas estrechas",
+        "Filo limpio que evita desgarros en tallos finos"
+      ],
+      "pros": [
+        "Permite podar detrás de rocas sin aplastar el musgo",
+        "Acero inoxidable que no se oxida tras lavar el látex del ficus"
+      ],
+      "cons": [
+        "No sirve para ramas leñosas de más de 5 mm",
+        "Requiere secar bien las hojas tras cada sesión"
+      ],
+      "analysis": "Podar Ficus pumila o quercifolia con tijeras domésticas dentro de un frasco termina dañando plantas vecinas o dejando cortes machacados que pudren con la humedad. Unas tijeras curvas de 25 cm permiten deslizar la hoja paralela a la roca dragón o al tronco, cortando justo por encima de un nudo sin tocar los musgos de la base. Tras cortar ficus conviene limpiar la hoja con un paño húmedo porque su savia blanca se vuelve pegajosa al secarse.",
+      "queryES": "tijeras curvas aquascaping 25 cm acero inoxidable",
+      "queryUS": "curved aquascaping scissors 10 inch stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pumila-quercifolia",
+      "heading": "Por qué el Ficus quercifolia supera al Ficus pumila clásico en nano terrarios.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos pertenecen a la misma especie botánica, su comportamiento dentro de una urna de cristal es muy distinto. El Ficus pumila estándar desarrolla estolones vigorosos capaces de cruzar un frasco de 3 litros en cuestión de semanas, proyectando sombra sobre plantas más lentas como las criptocorinas emergidas, las fittonias compactas o las colonias de musgo Leucobryum.",
+        "El Ficus pumila var. quercifolia, conocido popularmente como ficus hoja de roble, mantiene hojas diminutas y lobuladas de menos de un centímetro mientras conserve alta humedad ambiental. Esa microescala crea una sensación inmediata de bosque antiguo en miniatura, cubriendo rocas y cortezas con una alfombra densa que tarda mucho más en desbordar el diseño original."
+      ],
+      "bullets": [
+        "En recipientes menores de 4 litros, prioriza siempre Ficus quercifolia frente a la variedad estándar.",
+        "Evita plantar esquejes de Ficus pumila justo en el primer plano; colócalos en la zona trasera o lateral junto al hardscape.",
+        "La variedad variegata crece un 25% más lento que la verde pura, aunque exige algo más de luz LED para no revertir a verde."
+      ]
+    },
+    {
+      "id": "anclaje-en-rocas-y-fondos",
+      "heading": "Cómo guiarlo sobre rocas, madera y fondos sin que invada el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Al plantar un esqueje enraizado, no intentes enterrar todo el tallo bajo el sustrato. Coloca únicamente los dos centímetros basales con raíces en la mezcla de turba y fibra de coco, y apoya el resto del tallo directamente contra la roca o la madera húmeda. Durante las dos primeras semanas puedes sujetar el tallo con una horquilla fina de acero inoxidable o un pequeño trozo de musgo sphagnum húmedo presionado sobre un nudo.",
+        "Cuando el ficus detecta una superficie húmeda y porosa, emite pequeñas raíces blancas desde cada nudo en cinco a diez días. Si algún brote comienza a pegarse al vidrio frontal, despégalo suavemente con unas pinzas largas antes de que sus raíces dejen marcas de adhesión sobre el cristal y redirígelo hacia la parte trasera del montaje."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Humedece la roca o el tronco con un pulverizador fino cada dos o tres días durante el primer mes; la película de agua superficial es el estímulo que activa las raíces adventicias del Ficus quercifolia."
+      }
+    },
+    {
+      "id": "poda-y-control-de-vigor",
+      "heading": "Técnica de poda y pinzado para evitar la fase adulta leñosa.",
+      "level": 2,
+      "paragraphs": [
+        "El Ficus pumila presenta dimorfismo foliar: en su fase juvenil es rastrero y de hoja diminuta, pero si alcanza la tapa superior y recibe mucha luz sin podas, pasa a fase adulta generando tallos leñosos y hojas de más de cinco centímetros que rompen la escala del frasco.",
+        "Para conservarlo en estado juvenil, poda cada tres o cuatro semanas dos milímetros por encima de un nudo foliar orientado hacia la roca o el fondo; así ramifica lateralmente formando un tapiz compacto."
+      ],
+      "bullets": [
+        "Retira inmediatamente los restos cortados del interior para evitar focos de moho.",
+        "Si aparece un tallo erguido con hojas grandes y gruesas, córtalo desde la base.",
+        "No podes más del 40% del follaje en una sola sesión si el montaje es reciente."
+      ]
+    },
+    {
+      "id": "luz-humedad-y-compatibilidad",
+      "heading": "Ajuste de luz, humedad y plantas compatibles en el mismo frasco.",
+      "level": 2,
+      "paragraphs": [
+        "El Ficus quercifolia exige entre un 75% y un 92% de humedad relativa para conservar sus hojas tersas. Si aparecen bordes crujientes suele deberse a corrientes de aire en terrarios semicerrados o falta de condensación nocturna. Bajo luz LED indirecta de 4000K–6500K durante ocho horas diarias se estabiliza sin problemas.",
+        "Una intensidad lumínica moderada frena entrenudos largos y le permite convivir con helechos miniatura como Nephrolepis 'Duffii', musgo almohadilla y Peperomia emarginella."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de introducir Ficus pumila o quercifolia en tu montaje.",
+    "paragraphs": [
+      "Verifica el volumen real de tu recipiente: en frascos menores de 2 litros, el Ficus pumila convencional saturará las paredes en dos meses; reserva esos espacios para Ficus quercifolia. Usa el estándar en urnas de 6 a 15 litros con fondo de xaxim o roca dragón.",
+      "Revisa que el esqueje tenga tres o cuatro nudos sanos y lava sus raíces antes de plantar. Unas tijeras curvas largas facilitarán la poda mensual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se le caen las hojas al Ficus quercifolia recién plantado?",
+      "answer": "Suele ocurrir por un descenso brusco de humedad durante la aclimatación o por exceso de agua estancada en las raíces. Asegúrate de que el sustrato esté húmedo pero aireado y mantén el terrario cerrado para estabilizar la humedad por encima del 75% HR."
+    },
+    {
+      "question": "¿Puedo usar esquejes sin raíz directamente en el terrario?",
+      "answer": "Sí, tanto Ficus pumila como Ficus quercifolia enraízan con facilidad en terrarios cerrados. Basta con apoyar un tallo de 4 a 6 nudos sobre musgo sphagnum húmedo o sustrato suelto; en 10 a 15 días desarrollará raíces blancas activas."
+    },
+    {
+      "question": "¿La savia blanca del ficus daña a otras plantas del terrario?",
+      "answer": "En pequeñas cantidades al podar no daña a las plantas vecinas, pero puede manchar el cristal o el follaje cercano si gotea. Seca las gotas de látex con un bastoncillo o papel absorbente y limpia siempre el filo de tus tijeras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

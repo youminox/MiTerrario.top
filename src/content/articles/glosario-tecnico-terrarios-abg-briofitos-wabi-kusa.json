@@ -1,0 +1,260 @@
+{
+  "id": "info-150",
+  "slug": "glosario-tecnico-terrarios-abg-briofitos-wabi-kusa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Glosario Técnico de Terrarios: de ABG y Briófitos a Falso Fondo y PPFD",
+  "metaDescription": "Diccionario práctico con los 35 términos esenciales que encontrarás en guías avanzadas de terrarios y paisajismo botánico.",
+  "primaryKeyword": "glosario terminos terrarios abg wabi kusa",
+  "secondaryKeywords": [
+    "glosario terminos terrarios abg wabi kusa guia",
+    "glosario terminos terrarios abg wabi kusa consejos",
+    "glosario terminos terrarios abg wabi kusa terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Sustrato ABG Profesional Terrarios",
+    "Kit Herramientas Paisajismo Pinzas Tijeras"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto / Wabi-Kusa / Universal",
+    "humidityRange": "35–95% HR",
+    "lightRequirement": "Luz indirecta / LED 4000K-6500K",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1678,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Este glosario reúne los 35 términos técnicos más utilizados en terrarios de interior y paisajismo botánico, organizados en cinco bloques: sustratos y capas (ABG, arlita, falso fondo, carbón activado), botánica (briófitos, epífitas, rizoides, wabi-kusa), microclima (HR, condensación, punto de rocío), iluminación (Kelvin, PPFD, lúmenes) y diseño (hardscape, regla de los tercios, perspectiva forzada).",
+  "comparisonTable": {
+    "caption": "Resumen rápido de los términos técnicos más buscados en sustratos, luz y microclima de terrarios.",
+    "headers": [
+      "Término técnico",
+      "Categoría",
+      "Definición práctica",
+      "Valor o uso de referencia"
+    ],
+    "rows": [
+      [
+        "Sustrato ABG",
+        "Sustratos",
+        "Mezcla clásica del Jardín Botánico de Atlanta",
+        "Corteza, esfagno, fibra de coco, carbón y turba"
+      ],
+      [
+        "Falso fondo",
+        "Drenaje",
+        "Capa inferior de arlita o grava para exceso de agua",
+        "2 a 4 cm de espesor bajo malla geotextil"
+      ],
+      [
+        "Briófitos",
+        "Botánica",
+        "Plantas no vasculares (musgos y hepáticas)",
+        "Absorben agua por hojas; prefieren pH 5,5–6,2"
+      ],
+      [
+        "Wabi-Kusa",
+        "Paisajismo",
+        "Bola de sustrato cubierta de musgo y plantas emergidas",
+        "Se cultiva en platos abiertos con lámina de agua"
+      ],
+      [
+        "PPFD",
+        "Iluminación",
+        "Densidad de flujo de fotones fotosintéticos útiles",
+        "40–100 µmol/m²/s para musgos y fitonias"
+      ],
+      [
+        "Hardscape",
+        "Diseño",
+        "Estructura mineral y leñosa (rocas, raíces, arena)",
+        "Se monta antes de plantar la vegetación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sustrato ABG Mezcla Profesional para Terrarios Tropicales",
+      "badge": "Fórmula Estándar",
+      "bestFor": "Terrarios cerrados de larga duración que necesitan aireación y drenaje sin apelmazarse",
+      "dimensionsSpec": "Bolsa 3 L / 5 L · Listo para usar",
+      "materialSpec": "Corteza de pino, fibra de coco, esfagno, carbón vegetal y turba",
+      "ecosystemSpec": "Cerrado tropical / Semiabierto",
+      "lightOrMoistureSpec": "pH 5,5–6,2 · Alta retención con aireación",
+      "priceRange": "14 € – 22 € / $16 – $25",
+      "keySpecs": [
+        "No se compacta ni forma barro anaeróbico con los años",
+        "Equilibrio entre retención de humedad y drenaje rápido",
+        "Incluye carbón vegetal para controlar olores y hongos",
+        "Apto para fitonias, helechos, begonias y musgos"
+      ],
+      "pros": [
+        "Ahorra comprar cinco ingredientes por separado",
+        "Estructura esponjosa duradera más de 4 años",
+        "Seguro para raíces finas de epífitas y tropicales"
+      ],
+      "cons": [
+        "Precio por litro superior a la tierra universal de maceta",
+        "Requiere humedecerse ligeramente antes de plantar"
+      ],
+      "analysis": "La mezcla ABG (Atlanta Botanical Garden) es el término que más dudas genera al iniciarse, y con razón: sustituye a la tierra de jardín ordinaria, que se pudre y compacta en frascos cerrados. Comprar una mezcla ABG ya equilibrada te garantiza la proporción exacta de corteza, esfagno y carbón activado para mantener raíces oxigenadas en ambientes al 90% de humedad.",
+      "queryES": "sustrato ABG terrario tropical mezcla",
+      "queryUS": "ABG mix terrarium substrate tropical"
+    },
+    {
+      "name": "Kit Herramientas Paisajismo Acero Inoxidable 5 en 1",
+      "badge": "Imprescindible en Montaje",
+      "bestFor": "Plantar en frascos de boca estrecha, nivelar arena y podar musgos con precisión",
+      "dimensionsSpec": "Pinzas 27 cm + tijera curva 25 cm + espátula 32 cm",
+      "materialSpec": "Acero inoxidable anticorrosión",
+      "ecosystemSpec": "Universal (cerrado, abierto y wabi-kusa)",
+      "lightOrMoistureSpec": "Resistente a humedad y sustratos ácidos",
+      "priceRange": "13 € – 19 € / $14 – $20",
+      "keySpecs": [
+        "Pinza recta y pinza curva para sujetar esquejes",
+        "Espátula doble para alisar sustrato y arena cosmética",
+        "Tijera de onda para podar musgos a ras",
+        "Funda protectora incluida"
+      ],
+      "pros": [
+        "Evita manchar las paredes internas del vidrio al plantar",
+        "Permite trabajar en tarros Bormioli o damajuanas",
+        "Dura toda la vida si se seca tras cada uso"
+      ],
+      "cons": [
+        "Las puntas finas requieren cuidado para no rayar el cristal",
+        "No sirve para cortar ramas gruesas de madera seca"
+      ],
+      "analysis": "Un kit largo de acero inoxidable marca la diferencia entre pelear con un frasco de 5 litros o disfrutar del montaje. La espátula plana deja las capas frontales limpias contra el cristal, mientras que las pinzas curvas permiten anclar esquejes de fitonia y porciones de musgo justo detrás de las rocas del hardscape sin dañar el resto de la composición.",
+      "queryES": "kit herramientas aquascaping pinzas tijeras terrario",
+      "queryUS": "aquascaping tools kit stainless steel terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sustratos-drenaje-y-capas",
+      "heading": "1. Sustratos, drenaje y capas del terrario (9 términos).",
+      "level": 2,
+      "paragraphs": [
+        "La base química y física de cualquier terrario determina si durará tres semanas o cinco años. Estos son los términos que verás en cualquier guía de montaje por capas."
+      ],
+      "bullets": [
+        "ABG (Atlanta Botanical Garden): mezcla clásica sin tierra común compuesta por 2 partes de helecho arborescente o fibra de coco gruesa, 2 de musgo esfagno picado, 2 de corteza de orquídea, 1 de turba y 1 de carbón vegetal.",
+        "Arlita (arcilla expandida): bolitas cerámicas ligeras y porosas usadas para crear la capa de drenaje inferior.",
+        "Carbón activado / vegetal: carbono poroso que adsorbe compuestos orgánicos, evita malos olores y frena la proliferación bacteriana en el sustrato.",
+        "Falso fondo: cámara inferior de drenaje (arlita, grava volcánica o rejilla) separada del sustrato para evitar que las raíces toquen agua estancada.",
+        "Malla geotextil / malla mosquitera: lámina sintética permeable que separa el falso fondo del sustrato para que la tierra no caiga entre la grava.",
+        "Musgo Sphagnum (esfagno): musgo fibroso de alta retención hídrica (absorbe hasta 20 veces su peso) con propiedades ligeramente ácidas y antisépticas.",
+        "Perlita: vidrio volcánico expandido blanco y ligero que aporta aireación en mezclas para suculentas o terrarios abiertos.",
+        "Pómice / piedra pómez: roca volcánica ligera ideal para sustratos minerales drenantes.",
+        "Turba rubia: materia orgánica parcialmente descompuesta de pH ácido (4,0–5,0) muy usada en mezclas tropicales."
+      ]
+    },
+    {
+      "id": "botanica-y-tipos-de-plantas",
+      "heading": "2. Botánica aplicada y tipos de plantas (8 términos).",
+      "level": 2,
+      "paragraphs": [
+        "Conocer la fisiología básica de las plantas te ayuda a colocar cada especie en la zona de humedad y luz correcta dentro del recipiente."
+      ],
+      "bullets": [
+        "Acidófila: planta o musgo que necesita sustratos ácidos (pH 5,0–6,5) para absorber nutrientes.",
+        "Briófitos: grupo botánico que incluye musgos y hepáticas; carecen de raíces verdaderas y absorben agua por toda su superficie.",
+        "Epífita: planta que crece apoyada sobre rocas o troncos usando raíces de anclaje, sin parasitar el soporte (ej. tillandsias, bromelias, ciertas orquídeas y helechos).",
+        "Estolón / rastrera: tallo horizontal que genera nuevas plántulas al tocar el sustrato húmedo (ej. Ficus pumila, Pilea depressa).",
+        "Fronda: hoja característica de los helechos.",
+        "Pecíolo: rabillo que une la lámina de la hoja con el tallo.",
+        "Rizoide: filamento fino similar a una raíz con el que el musgo se fija a rocas y madera.",
+        "Rizoma: tallo subterráneo o superficial horizontal del que brotan hojas y raíces (muy común en helechos y anubias)."
+      ]
+    },
+    {
+      "id": "microclima-y-agua",
+      "heading": "3. Microclima, humedad y mantenimiento biológico (6 términos).",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un recipiente cerrado se producen fenómenos físicos específicos que conviene saber leer para ajustar riegos y ventilación."
+      ],
+      "bullets": [
+        "Agua destilada / ósmosis: agua libre de sales minerales (TDS cercano a 0) que evita manchas blancas de cal en el cristal y protege a los musgos.",
+        "Ciclo cerrado: recirculación continua de agua mediante transpiración foliar, condensación en el vidrio frío y retorno por gravedad al sustrato.",
+        "Condensación: gotículas de agua formadas en la cara interna del vidrio cuando el aire húmedo interior se enfría al contacto con el exterior.",
+        "Etiolación: estiramiento anormal, pálido y débil de los tallos por falta de luz suficiente.",
+        "Humedad Relativa (HR): porcentaje de vapor de agua presente en el aire respecto al máximo que puede contener a esa temperatura.",
+        "Podredumbre radicular: necrosis blanda y oscura de las raíces causada por encharcamiento prolongado y falta de oxígeno (anaerobiosis)."
+      ]
+    },
+    {
+      "id": "iluminacion-tecnica-led",
+      "heading": "4. Iluminación técnica para interiores (5 términos).",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no hay ventana cercana o quieres colores compactos todo el año, estas métricas determinan si un foco LED sirve realmente para cultivar plantas."
+      ],
+      "bullets": [
+        "Espectro completo (Full Spectrum): luz LED que cubre longitudes de onda azules y rojas necesarias para la fotosíntesis, manteniendo un tono blanco agradable.",
+        "Fotoperiodo: número de horas diarias de luz continua que recibe el terrario (habitualmente 8 a 10 horas mediante temporizador).",
+        "Kelvin (K): temperatura de color percibida; entre 4000K (blanco neutro) y 6500K (luz día) es el rango óptimo para terrarios.",
+        "Lúmenes (lm): medida de brillo percibido por el ojo humano, útil como orientación básica pero menos precisa que el PAR.",
+        "PPFD (µmol/m²/s): cantidad real de fotones fotosintéticamente activos que llegan por segundo a cada metro cuadrado de follaje."
+      ]
+    },
+    {
+      "id": "paisajismo-y-formatos",
+      "heading": "5. Paisajismo botánico y formatos de urna (7 términos).",
+      "level": 2,
+      "paragraphs": [
+        "Por último, el vocabulario de diseño y contenedores te permitirá interpretar guías avanzadas de aquascaping terrestre y composiciones en cristal."
+      ],
+      "bullets": [
+        "Cloche: campana de vidrio transparente que cubre un plato base formando un microclima húmedo elegante y de fácil acceso.",
+        "Hardscape: conjunto de elementos inertes (rocas, gravas, arenas y raíces curadas) que forman el esqueleto visual del terrario.",
+        "Hygrolon: tejido sintético poroso que absorbe agua por capilaridad para tapizar paredes verticales con musgo.",
+        "Paludario: urna que combina una zona acuática sumergida y una zona terrestre húmeda emergida.",
+        "Perspectiva forzada: técnica visual que usa rocas grandes al frente, pequeñas al fondo y caminos estrechos para simular gran profundidad.",
+        "Wabi-Kusa: técnica japonesa que consiste en cultivar bolas de sustrato envueltas en musgo con plantas acuáticas en forma emergida sobre platos con poca agua.",
+        "Wardian Case: urna acristalada clásica de estilo victoriano con armazón metálico, precursora histórica del terrario moderno."
+      ],
+      "callout": {
+        "label": "Consejo de lectura",
+        "text": "Si estás empezando, domina primero cuatro conceptos clave: falso fondo, malla geotextil, mezcla ABG y agua destilada. Con esos cuatro pilares evitarás el 90% de los fallos iniciales."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo aplicar este glosario al planificar tu primer montaje.",
+    "paragraphs": [
+      "No necesitas comprar todos los materiales avanzados el primer día. Empieza identificando el tipo de ecosistema que quieres: si buscas un terrario cerrado húmedo, prioriza un buen falso fondo de arlita, malla separadora y sustrato ABG real antes de gastar en rocas caras.",
+      "Una vez montada la base técnica, añade herramientas largas de acero inoxidable y un temporizador básico para el foco LED de 5000K–6500K. Controlar la luz y el drenaje es lo que convierte un simple frasco con plantas en un ecosistema estable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar sustrato ABG en todos los terrarios?",
+      "answer": "Es obligatorio en terrarios cerrados húmedos con plantas tropicales porque no se compacta ni pudre con la humedad constante. En terrarios abiertos secos de cactus o suculentas debes usar un sustrato mineral drenante con arena gruesa, pómice o perlita."
+    },
+    {
+      "question": "¿Cuántos PPFD necesita un terrario de musgos y fitonias?",
+      "answer": "La mayoría de musgos, helechos y fitonias prosperan perfectamente entre 35 y 90 µmol/m²/s de PPFD durante 8 a 10 horas al día. Valores superiores a 150 µmol/m²/s pueden quemar hojas delicadas o disparar el crecimiento de algas."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre Wabi-Kusa y un terrario cerrado?",
+      "answer": "El terrario cerrado encierra la humedad en un recipiente con tapa para crear un ciclo autónomo. El Wabi-Kusa suele cultivarse en platos abiertos o recipientes bajos, con bolas de sustrato parcialmente sumergidas en una lámina de agua y plantas acuáticas adaptadas a vivir al aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

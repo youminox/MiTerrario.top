@@ -1,0 +1,151 @@
+{
+  "id": "info-038",
+  "slug": "como-preparar-sustrato-mineral-suculentas-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Cómo Preparar un Sustrato 80% Mineral para Terrarios de Suculentas",
+  "metaDescription": "Proporción exacta de piedra pómez, akadama, lava triturada, arena gruesa de sílice y mínimo humus para raíces secas.",
+  "primaryKeyword": "sustrato casero suculentas terrario abierto",
+  "secondaryKeywords": [
+    "sustrato casero suculentas terrario abierto guia",
+    "sustrato casero suculentas terrario abierto consejos",
+    "sustrato casero suculentas terrario abierto terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "LECHUZA-PON Sustrato Mineral",
+    "Sybasoil Mezcla Sustrato Cactus y Suculentas"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Abierto / Desértico",
+    "humidityRange": "30–50% HR",
+    "lightRequirement": "Luz brillante directa/indirecta alta",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un terrario abierto de cristal carece de orificios de drenaje en el fondo, por lo que necesita un sustrato 80% mineral para evitar la pudrición radicular. La fórmula exacta combina **30% piedra pómez** (3–6 mm), **25% roca volcánica triturada**, **15% akadama o zeolita**, **10% arena gruesa de sílice** (2–4 mm) y solo **20% de humus de lombriz o fibra de coco** tamizada.",
+  "comparisonTable": {
+    "caption": "Función física y proporción exacta de cada ingrediente en un sustrato 80% mineral para terrarios sin drenaje.",
+    "headers": ["Componente", "Proporción", "Granulometría", "Función principal en el terrario", "¿Se puede sustituir?"],
+    "rows": [
+      ["Piedra pómez", "30%", "3 – 6 mm", "Aireación ligera y microporos", "Por perlita gruesa (flota más)"],
+      ["Lava volcánica roja/negra", "25%", "3 – 6 mm", "Drenaje rápido y anclaje de raíz", "Por tezontle o grava volcánica"],
+      ["Akadama o zeolita", "15%", "2 – 5 mm", "Retención controlada y cambio de color al secar", "Por arcilla horneada (seramis)"],
+      ["Arena gruesa de sílice", "10%", "2 – 4 mm", "Evita compactación (nunca arena fina)", "Por gravilla de cuarzo fina"],
+      ["Humus de lombriz / fibra coco", "20%", "Tamizada", "Aporte orgánico y nutrición suave", "Por sustrato de cactus tamizado"]
+    ]
+  },
+  "products": [
+    {
+      "name": "LECHUZA-PON Sustrato Mineral",
+      "badge": "Alternativa Lista para Usar",
+      "bestFor": "Quienes prefieren un sustrato 100% mineral ya mezclado y libre de plagas",
+      "dimensionsSpec": "Saco de 3 L o 6 L · Granulometría 3–6 mm",
+      "materialSpec": "Piedra pómez, zeolita, lava volcánica y abono de liberación lenta",
+      "ecosystemSpec": "Terrarios abiertos de suculentas, Haworthias y cactus",
+      "lightOrMoistureSpec": "Drenaje inmediato sin encharcamiento",
+      "priceRange": "13 € – 19 € / $15 – $22",
+      "keySpecs": [
+        "Compuesto 100% inorgánico que no se descompone ni apelmaza",
+        "Evita la aparición de mosquitos del sustrato (Bradysia)",
+        "pH estable ligeramente ácido-neutro óptimo para crasas",
+        "Apto como capa principal o mezclado al 80% con un poco de coco"
+      ],
+      "pros": [
+        "Ahorra comprar cuatro sacos distintos si solo montas un terrario",
+        "No genera hongos ni pudre cuellos de Echeveria",
+        "Estética mineral limpia y uniforme"
+      ],
+      "cons": [
+        "Incluye gránulos de fertilizante de liberación lenta (excesivo si riegas mucho)",
+        "Conviene enjuagar el polvo fino antes de verter en vidrio transparente"
+      ],
+      "analysis": "Si no quieres almacenar varios sacos de áridos en casa para montar un único terrario geométrico, LECHUZA-PON resuelve la base mineral en un solo producto. Reúne piedra pómez, zeolita y lava en un calibre ideal para suculentas pequeñas. En recipientes de cristal sin agujero en la base, su capacidad para evacuar el agua sobrante hacia el fondo y mantener oxígeno alrededor de las raíces reduce drásticamente el riesgo de pudrición.",
+      "queryES": "LECHUZA PON sustrato mineral 3L",
+      "queryUS": "LECHUZA PON mineral plant substrate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-terrario-necesita-mas-mineral-que-maceta",
+      "heading": "Por qué un terrario abierto exige 80% mineral frente a una maceta.",
+      "level": 2,
+      "paragraphs": [
+        "Las mezclas comerciales etiquetadas como 'tierra para cactus y suculentas' suelen contener entre un 60% y un 75% de turba negra o fibra de coco. Esa proporción funciona en macetas de barro con agujero inferior porque el agua sobrante escapa por gravedad y las paredes de terracota transpiran.",
+        "En un terrario de cristal, en cambio, no hay salida inferior y el vidrio es impermeable. Si usas sustrato comercial directo, la turba retiene la humedad durante semanas en la base, crea condiciones anaeróbicas y pudre las raíces de *Haworthia* o *Echeveria* en cuestión de días. Subir la fracción mineral al 80% garantiza que cada riego se evapore y drene con rapidez."
+      ],
+      "bullets": [
+        "Secado en 48–72 horas: objetivo ideal tras un riego moderado.",
+        "Cero compactación: los gránulos duros mantienen túneles de aire permanentes."
+      ]
+    },
+    {
+      "id": "ingredientes-y-errores-granulometria",
+      "heading": "Cómo elegir los áridos y evitar el error de la arena de playa.",
+      "level": 2,
+      "paragraphs": [
+        "Cada componente mineral cumple un papel distinto. La piedra pómez aporta ligereza y microporos llenos de aire; la roca volcánica da peso estructural para que las plantas no vuelquen; y la akadama cambia de tono (oscuro cuando está húmeda, ocre claro al secarse), actuando como un indicador visual gratuito de cuándo toca regar.",
+        "El error más grave al preparar una mezcla casera es usar arena fina de playa, de obra o arena decorativa de colores. Las partículas finas inferiores a 1 mm rellenan todos los huecos entre piedras y convierten el sustrato en un bloque de cemento impermeable. Usa siempre arena de sílice gruesa de acuario o cuarzo de 2 a 4 mm."
+      ],
+      "callout": {
+        "label": "Prueba de drenaje rápida",
+        "text": "Aprieta un puñado de tu mezcla ligeramente húmeda en el puño y ábrelo: debe desmoronarse al instante en gránulos sueltos. Si forma una bola compacta, añade más piedra pómez."
+      }
+    },
+    {
+      "id": "preparacion-lavado-y-montaje-capas",
+      "heading": "Lavado previo, mezcla y orden de capas en el cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mezclar, tamiza o enjuaga ligeramente la piedra pómez y la lava volcánica en un colador para eliminar el polvo mineral fino. Si viertes áridos sin limpiar en un terrario de vidrio, el polvo terminará manchando las paredes transparentes en el primer riego y formará una película fangosa en el fondo.",
+        "Una vez secos los áridos, mézclalos en un bol amplio junto al 20% de humus de lombriz o fibra de coco bien desmenuzada. En la urna, coloca primero 2 o 3 cm de grava volcánica gruesa (6–10 mm) como falso drenaje, una fina capa de carbón vegetal activo para evitar malos olores y, encima, entre 5 y 7 cm de tu sustrato 80% mineral."
+      ]
+    },
+    {
+      "id": "adaptar-formula-segun-especie-suculenta",
+      "heading": "Cómo ajustar la fórmula según el tipo de suculenta.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las crasas toleran el mismo nivel de humedad residual. Si vas a plantar cactus sin espinas, *Lithops* o *Echeveria* muy compactas, puedes llevar la receta hasta un 90% mineral reduciendo el humus al 10%.",
+        "Por el contrario, para géneros de raíz algo más fibrosa y origen semi-sombreado como *Haworthia cooperi*, *Gasteria* o *Crassula ovata* enana, la proporción estándar 80/20 ofrece el equilibrio perfecto entre drenaje rápido y retención mínima para que las raíces no se sequen por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprar si preparas tu mezcla en casa.",
+    "paragraphs": [
+      "Si planeas montar varios terrarios abiertos, comprar sacos separados de piedra pómez (3–6 mm), lava volcánica y akadama resulta mucho más económico a largo plazo y te permite ajustar la receta a cada planta. Guarda los áridos secos en cubos herméticos para evitar polvo y humedad ambiental.",
+      "Para un proyecto puntual o un primer terrario geométrico pequeño, un sustrato mineral premezclado como LECHUZA-PON o una mezcla específica de grado bonsai te evitará sobrantes innecesarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar perlita en lugar de piedra pómez en un terrario de suculentas?",
+      "answer": "Funciona a nivel de drenaje, pero tiene dos inconvenientes estéticos en terrarios abiertos: es muy ligera y con cada riego tiende a flotar hacia la superficie del sustrato, además de ponerse verdosa o amarillenta con la luz. La piedra pómez pesa lo justo para quedarse en su sitio."
+    },
+    {
+      "question": "¿Es obligatorio poner malla separadora entre la grava de drenaje y el sustrato mineral?",
+      "answer": "Es muy recomendable colocar una malla geotextil fina o mosquitera plástica entre la capa de grava inferior y el sustrato 80% mineral. Así evitas que el humus y la arena gruesa se filtren hacia el fondo y ocupen el espacio reservado para el agua sobrante."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que renovar el sustrato mineral en un terrario abierto?",
+      "answer": "Al tener un 80% de roca volcánica y pómez, no se degrada ni pierde estructura como la turba. Puede durar de 3 a 5 años intacto; basta con retirar hojas secas de la base y renovar la capa superficial si las suculentas crecen demasiado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

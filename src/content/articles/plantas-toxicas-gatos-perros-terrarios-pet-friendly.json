@@ -1,0 +1,217 @@
+{
+  "id": "info-144",
+  "slug": "plantas-toxicas-gatos-perros-terrarios-pet-friendly",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "Plantas para Terrario Seguras para Gatos y Perros (*Pet-Friendly*)",
+  "metaDescription": "Lista verificada de especies no tóxicas (*Fittonia*, *Pilea*, *Peperomia*, *Calathea*, helecho de Boston) y especies a evitar con mascotas.",
+  "primaryKeyword": "plantas terrario seguras gatos perros pet friendly",
+  "secondaryKeywords": [
+    "plantas terrario seguras gatos perros pet friendly guia",
+    "plantas terrario seguras gatos perros pet friendly consejos",
+    "plantas terrario seguras gatos perros pet friendly terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Decoalive Pack Mini Plantas de Interior",
+    "Terrario Cerrado con Tapa Segura de Vidrio"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Abierto Pet-Friendly",
+    "humidityRange": "65–85% HR (tropicales seguras)",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las plantas de terrario más seguras y verificadas como **no tóxicas para gatos y perros** (según los listados de referencia de la ASPCA) son la **Fittonia (*Fittonia albivenis*)**, la **Peperomia (*Peperomia caperata* y *rotundifolia*)**, la **Pilea (*Pilea depressa* y *peperomioides*)**, las **Calatheas y Marantas** enanas, y el **helecho de Boston (*Nephrolepis exaltata*)**. Combinadas dentro de un terrario de cristal cerrado o con tapa pesada, eliminan el riesgo de intoxicación incluso si una mascota curiosa logra acceder a las hojas.",
+  "comparisonTable": {
+    "caption": "Guía rápida de compatibilidad botánica con gatos y perros en terrarios domésticos.",
+    "headers": [
+      "Especie / Género",
+      "Seguridad (ASPCA)",
+      "Tipo de Terrario",
+      "Observaciones con Mascotas"
+    ],
+    "rows": [
+      [
+        "Fittonia albivenis (Planta nervio)",
+        "No tóxica (Segura)",
+        "Cerrado / Semicerrado",
+        "Totalmente segura; colores vivos sin riesgo"
+      ],
+      [
+        "Peperomia spp. (Caperata, Prostrata)",
+        "No tóxica (Segura)",
+        "Cerrado / Abierto húmedo",
+        "Hojas carnosas inocuas si se mordisquean"
+      ],
+      [
+        "Pilea depressa / Pilea glauca",
+        "No tóxica (Segura)",
+        "Cerrado / Semicerrado",
+        "Crecimiento rastrero inocuo para gatos y perros"
+      ],
+      [
+        "Nephrolepis exaltata (Helecho de Boston)",
+        "No tóxico (Seguro)",
+        "Cerrado mediano-grande",
+        "Ojo: evitar 'helecho espárrago', que sí es tóxico"
+      ],
+      [
+        "Calathea / Goeppertia / Maranta",
+        "No tóxica (Segura)",
+        "Cerrado grande",
+        "Seguras y muy vistosas en follaje"
+      ],
+      [
+        "Pothos, Philodendron, Syngonium, Hedera",
+        "TÓXICAS",
+        "Evitar con mascotas",
+        "Contienen oxalatos de calcio o saponinas irritantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Decoalive Pack de Mini Plantas Naturales para Terrarios",
+      "badge": "Selección Compacta",
+      "bestFor": "Iniciar un terrario con especies pequeñas seleccionando variedades seguras como *Fittonia* y *Helecho*",
+      "dimensionsSpec": "Macetas mini de 5–6 cm de diámetro",
+      "materialSpec": "Plantas vivas de interior cultivadas en vivero",
+      "ecosystemSpec": "Cerrado tropical / Semicerrado",
+      "lightOrMoistureSpec": "Luz indirecta media · Humedad 70–85%",
+      "priceRange": "15 € – 24 € / $18 – $28",
+      "keySpecs": [
+        "Tamaño mini listo para bocas de 10–12 cm sin recortar raíces en exceso",
+        "Incluye habitualmente *Fittonia*, *Pilea* o helechos compatibles",
+        "Envío protegido en embalaje vertical",
+        "Permite revisar exactamente cada especie antes de plantar"
+      ],
+      "pros": [
+        "Ahorra tiempo buscando macetas mini en viveros locales",
+        "Plantas jóvenes que se adaptan rápido al microclima del cristal",
+        "Buena variedad de texturas y colores para un solo frasco"
+      ],
+      "cons": [
+        "En packs surtidos aleatorios debes comprobar si viene alguna *Hedera* o *Syngonium* para apartarla",
+        "Conviene lavar ligeramente las raíces si traen restos de abono de vivero"
+      ],
+      "analysis": "Al comprar packs de mini plantas online para hogares con mascotas, la regla de oro es **identificar cada maceta al abrir la caja** antes de plantarla. Muchos lotes surtidos combinan especies totalmente seguras como *Fittonia* y *Peperomia* con alguna hiedra (*Hedera helix*) o *Syngonium* que conviene dejar fuera del alcance de gatos curiosos. Elegir lotes donde puedas verificar las especies incluidas te permite montar un terrario colorido y 100 % *pet-friendly* en una sola tarde.",
+      "queryES": "pack mini plantas terrario fittonia",
+      "queryUS": "mini terrarium plants pack fittonia peperomia"
+    },
+    {
+      "name": "Terrario Cerrado de Vidrio Grueso con Tapa Pesada",
+      "badge": "Barrera Física Segura",
+      "bestFor": "Hogares con gatos aficionados a morder hojas o escarbar sustratos",
+      "dimensionsSpec": "Capacidad 5–10 L · Vidrio de 3–4 mm",
+      "materialSpec": "Vidrio grueso estable con tapa de cristal o corcho ajustado",
+      "ecosystemSpec": "Cerrado tropical",
+      "lightOrMoistureSpec": "Humedad 75–90% HR",
+      "priceRange": "28 € – 45 € / $30 – $50",
+      "keySpecs": [
+        "Base ancha difícil de volcar por un gato en movimiento",
+        "Tapa ajustada que impide el acceso directo a hojas y sustrato",
+        "Sin bordes cortantes ni piezas pequeñas sueltas",
+        "Fácil de limpiar por fuera si recibe huellas o pelo"
+      ],
+      "pros": [
+        "Doble seguridad: plantas no tóxicas + barrera física de cristal",
+        "Evita que el gato escarbe la grava o la fibra de coco",
+        "Mantiene la humedad sin necesidad de pulverizar a diario"
+      ],
+      "cons": [
+        "Nunca debe colocarse en el borde de estanterías estrechas sin sujeción",
+        "Las cúpulas ligeras sin ranura son más fáciles de desplazar por mascotas"
+      ],
+      "analysis": "Incluso utilizando plantas totalmente inocuas, un terrario abierto con grava suelta resulta irresistible para muchos gatos jóvenes. Apostar por un **recipiente cerrado de base ancha y vidrio grueso con tapa bien encajada** protege tanto la salud de tu mascota como la integridad del ecosistema. La estabilidad de la base es tan importante como la selección botánica.",
+      "queryES": "terrario cristal grande con tapa corcho pesado",
+      "queryUS": "heavy glass closed terrarium jar with lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mejores-especies-pet-friendly-para-terrarios",
+      "heading": "Las 5 familias de plantas más seguras y vistosas para terrarios con mascotas.",
+      "level": 2,
+      "paragraphs": [
+        "Montar un terrario seguro para perros y gatos no significa renunciar al color ni a las texturas llamativas. La reina indiscutible de los montajes cerrados, la ***Fittonia albivenis***, es completamente no tóxica y ofrece nervaduras en rosa, blanco, rojo o verde lima que iluminan cualquier rincón sin sol directo.",
+        "Junto a ella, el género ***Peperomia*** (*P. caperata*, *P. rotundifolia* o *P. prostrata*) aporta hojas carnosas y porte compacto inocuo. Si buscas cobertura rastrera, la ***Pilea depressa*** y el **helecho de Boston** (*Nephrolepis exaltata*) completan un sotobosque frondoso y seguro, mientras que las variedades mini de *Calathea* y *Maranta* funcionan de maravilla en damajuanas grandes."
+      ],
+      "bullets": [
+        "Fittonia albivenis: ideal para primer plano y contrastes de color.",
+        "Peperomia prostrata y caperata: textura ornamental segura.",
+        "Pilea depressa: tapizante rápida de hoja diminuta.",
+        "Helecho de Boston (Nephrolepis): volumen aéreo sin toxicidad."
+      ]
+    },
+    {
+      "id": "especies-habituales-que-debes-evitar",
+      "heading": "Plantas de terrario comunes que son tóxicas para gatos y perros.",
+      "level": 2,
+      "paragraphs": [
+        "Varias trepadoras y miniaturas muy populares en tiendas de terrarios contienen compuestos irritantes o tóxicos si se ingieren. El grupo más frecuente es el de las aráceas como ***Epipremnum aureum*** (potos), ***Philodendron*** y ***Syngonium***: todas poseen cristales insolubles de oxalato de calcio que provocan irritación oral inmediata, salivación excesiva y vómitos en mascotas.",
+        "También debes descartar la **hiedra común (*Hedera helix*)**, muy usada en terrarios clásicos pero tóxica por sus saponinas, y el llamado **helecho espárrago (*Asparagus setaceus* o *densiflorus*)**. Aunque en las tiendas se vende junto a los helechos verdaderos, pertenece a otra familia botánica y sus bayas y follaje resultan irritantes para perros y gatos."
+      ],
+      "callout": {
+        "label": "Confusión frecuente",
+        "text": "El helecho de Boston (Nephrolepis exaltata) es 100% seguro, pero el 'helecho espárrago' o plumoso (Asparagus setaceus) SÍ es tóxico. Revisa siempre el nombre científico en la etiqueta."
+      }
+    },
+    {
+      "id": "suculentas-y-musgos-son-seguros",
+      "heading": "¿Son seguros los musgos y las suculentas de terrarios abiertos?",
+      "level": 2,
+      "paragraphs": [
+        "Los musgos vivos habituales en terrarios decorativos (como *Leucobryum*, *Hypnum* o musgo de Java) no se consideran tóxicos para perros ni gatos, aunque ingerir grandes cantidades de sustrato adherido puede causar molestias digestivas leves por fibra o piedrecitas.",
+        "En cuanto a los terrarios abiertos de suculentas, las **Echeveria**, **Haworthia** y **Sempervivum** son seguras y no tóxicas. En cambio, debes evitar las **Crassula** (como el árbol de jade, *Crassula ovata*), los **Aloe** y sobre todo las **Euphorbia**, cuya savia lechosa es altamente irritante."
+      ]
+    },
+    {
+      "id": "seguridad-fisica-vidrio-y-ubicacion",
+      "heading": "Más allá de las plantas: vidrio seguro, fertilizantes y ubicación.",
+      "level": 2,
+      "paragraphs": [
+        "En un hogar con gatos ágiles o perros jóvenes, la seguridad depende tanto del recipiente como de la especie vegetal. Evita los terrarios geométricos abiertos con soldaduras ligeras en mesas bajas si tu gato suele mordisquear hojas o empujar objetos por el borde. Un frasco cerrado de vidrio grueso con base ancha resulta mucho más difícil de volcar.",
+        "Por último, recuerda que cualquier abono líquido, abrillantador de hojas o pesticida aplicado al sustrato convierte en peligrosa incluso a la planta más inocua. En un terrario bioactivo bien montado no necesitas fertilizantes químicos ni tratamientos agresivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para montar un terrario 100% pet-friendly.",
+    "paragraphs": [
+      "Verifica siempre el nombre científico de cada planta en la ficha del vivero antes de comprar: quédate con *Fittonia*, *Peperomia*, *Pilea*, *Calathea* o *Nephrolepis exaltata* para montajes húmedos, y *Haworthia* o *Echeveria* para cuencos abiertos.",
+      "Elige un recipiente cerrado con tapa pesada o bien encajada, colócalo en una superficie estable lejos de zonas de salto habituales de tu gato y prescinde por completo de abonos químicos en el sustrato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El musgo vivo del terrario es tóxico si mi gato lo lame o muerde?",
+      "answer": "Los musgos ornamentales habituales como el musgo bola o el *Sphagnum* no son químicamente tóxicos para gatos ni perros. Sin embargo, ingerir sustrato, perlita o grava adherida al musgo puede provocar vómitos o molestias estomacales, por lo que conviene mantener el terrario tapado."
+    },
+    {
+      "question": "¿Qué hago si ya tengo un terrario con potos o hiedra en casa?",
+      "answer": "Si el terrario es completamente cerrado con una tapa pesada y está ubicado en una estantería alta inaccesible para tu mascota, el riesgo es mínimo. Si es un recipiente abierto al alcance de un perro o gato curioso, es más seguro sustituir esas plantas por *Fittonia* o *Pilea*."
+    },
+    {
+      "question": "¿El agua del fondo del terrario o los colémbolos son peligrosos para las mascotas?",
+      "answer": "No. Los colémbolos son microorganismos del suelo inofensivos que no pican ni sobreviven fuera de la humedad del sustrato, y el agua de percolación con taninos naturales tampoco supone un riesgo si el recipiente permanece cerrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

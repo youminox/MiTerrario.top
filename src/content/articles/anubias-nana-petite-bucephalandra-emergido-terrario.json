@@ -1,0 +1,193 @@
+{
+  "id": "info-138",
+  "slug": "anubias-nana-petite-bucephalandra-emergido-terrario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-plantas",
+  "title": "*Anubias nana petite* y *Bucephalandra* en Modo Emergido en Terrarios",
+  "metaDescription": "Cómo aclimatar plantas de acuario de crecimiento lentísimo a la vida terrestre en frascos con 90% de humedad.",
+  "primaryKeyword": "anubias bucephalandra emergido terrario",
+  "secondaryKeywords": [
+    "anubias bucephalandra emergido terrario guia",
+    "anubias bucephalandra emergido terrario consejos",
+    "anubias bucephalandra emergido terrario terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Wabi-Kusa",
+    "humidityRange": "85–98% HR",
+    "lightRequirement": "LED 5000K–6500K baja-media",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1479,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto *Anubias barteri var. nana 'Petite'* como las distintas variedades de *Bucephalandra* son plantas reófitas anfibias que prosperan de maravilla en modo emergido dentro de terrarios cerrados. Su éxito exige mantener la humedad relativa por encima del 85 % durante las primeras cuatro semanas, no enterrar jamás el rizoma bajo el sustrato y fijarlas sobre roca porosa o madera con hilo fino o cianoacrilato en gel.",
+  "comparisonTable": {
+    "caption": "Requisitos comparados de *Anubias nana petite* y *Bucephalandra* en terrario emergido.",
+    "headers": [
+      "Parámetro de cultivo",
+      "Anubias nana 'Petite'",
+      "Bucephalandra (sp. Mini / Kedagang)",
+      "Notas prácticas"
+    ],
+    "rows": [
+      [
+        "Humedad relativa mínima",
+        "80–95 % HR",
+        "85–98 % HR",
+        "Sensible a corrientes secas al inicio"
+      ],
+      [
+        "Fijación recomendada",
+        "Roca volcánica, Dragon Stone o raíz",
+        "Roca porosa, madera húmeda o musgo",
+        "Nunca enterrar el rizoma verde"
+      ],
+      [
+        "Velocidad de crecimiento",
+        "Muy lenta (1–2 hojas/mes)",
+        "Lenta a media según luz",
+        "Ideal para frascos nano sin podas"
+      ],
+      [
+        "Intensidad lumínica",
+        "Baja a media",
+        "Media (realza tonos azulados/rojizos)",
+        "Evitar sol directo para no quemar hojas"
+      ],
+      [
+        "Tolerancia al cambio sumergido-emergido",
+        "Alta (conserva la mayoría de hojas)",
+        "Media (puede mudar hojas viejas)",
+        "Cortar solo hojas blandas al aclimatar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roca Dragón (Ohko Stone) Pack Nano para Acuario y Terrario",
+      "badge": "Soporte Ideal",
+      "bestFor": "Anclar rizomas de Anubias y Bucephalandra sin enterrarlos en la tierra",
+      "dimensionsSpec": "Piezas 5 – 15 cm · Pack 2 kg / 5 kg",
+      "materialSpec": "Roca arcillosa porosa natural sin cal",
+      "ecosystemSpec": "Terrarios cerrados tropicales, wabi-kusa y paludarios",
+      "lightOrMoistureSpec": "Inerte en pH y rica en grietas retentivas de humedad",
+      "priceRange": "14 € – 22 € / $16 – $25",
+      "keySpecs": [
+        "Superficie llena de oquedades naturales para encajar rizomas",
+        "Completamente inerte: no sube la dureza ni alcaliniza el musgo",
+        "Coloración ocre-dorada que contrasta con el verde oscuro de Anubias",
+        "Fácil de partir con martillo para adaptar a frascos pequeños"
+      ],
+      "pros": [
+        "Aporta relieve vertical inmediato en terrarios miniatura",
+        "Retiene microhumedad en sus poros cerca de las raíces adherentes",
+        "No se descompone ni mancha el agua de drenaje"
+      ],
+      "cons": [
+        "Llega con polvo arcilloso en las grietas: requiere buen cepillado previo",
+        "Bordes algo frágiles si se golpea fuerte"
+      ],
+      "analysis": "Al trabajar con plantas epífitas de rizoma como *Anubias nana petite* y *Bucephalandra*, el hardscape cumple una función biológica además de estética: sirve de anclaje aéreo lejos del sustrato encharcado. La Roca Dragón (Ohko Stone) resulta especialmente práctica porque su textura escamada permite encajar el rizoma en una grieta con un pellizco de musgo *Sphagnum* húmedo alrededor, sin necesidad siquiera de pegamento en muchos montajes. Al ser inerte, no altera el pH ligeramente ácido que prefieren estas especies y crea un microclima húmedo justo bajo las raíces mientras las hojas disfrutan de aireación libre.",
+      "queryES": "roca dragon ohko stone nano terrario acuario",
+      "queryUS": "Ohko dragon stone nano rocks terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "naturaleza-anfibia-reofitas-terrario",
+      "heading": "Por qué estas plantas de acuario viven mejor fuera del agua.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de aficionados las conoce por los acuarios plantados, ni *Anubias* ni *Bucephalandra* son plantas estrictamente acuáticas en la naturaleza. Ambas crecen en las orillas rocosas de arroyos tropicales en África Occidental y Borneo respectivamente, pasando gran parte del año con sus raíces sujetas a piedras húmedas y sus hojas expuestas al aire saturado del sotobosque.",
+        "En modo emergido dentro de un terrario cerrado disponen de acceso ilimitado al dióxido de carbono atmosférico, que difunde miles de veces más rápido en el aire que disuelto en el agua. Como resultado, desarrollan hojas más compactas, gruesas y resistentes, e incluso florecen con pequeñas espatas blancas con mucha más frecuencia que bajo el agua."
+      ],
+      "bullets": [
+        "Crecimiento ultracompacto: apenas superan los 3–6 cm de altura en varios años.",
+        "Sin algas pincel ni punto verde: problema clásico del acuario que desaparece en terrario.",
+        "Floración frecuente en ecosistemas cerrados maduros con luz estable."
+      ]
+    },
+    {
+      "id": "aclimatacion-sumergido-emergido",
+      "heading": "Cómo aclimatarlas paso a paso si vienen de un acuario o tarrina in vitro.",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico de estas especies no es su mantenimiento a largo plazo, sino la transición desde el medio sumergido o el gel de cultivo *in vitro* hacia la vida aérea. Las hojas formadas bajo el agua carecen de una cutícula cerosa gruesa capaz de frenar la transpiración; si las metes en un recipiente medio abierto, se deshidratarán y secarán en menos de 48 horas.",
+        "Si compras una tarrina *in vitro*, lava con agua tibia y sin cloro todo el gel nutritivo de las raíces para que no alimente moho en el terrario. Coloca la planta en un recipiente completamente cerrado con musgo húmedo en la base (90–95 % de humedad relativa) y mantén la tapa cerrada durante tres o cuatro semanas. Si alguna hoja sumergida antigua se vuelve blanda o amarillenta, recórtala con tijeras limpias: el rizoma producirá hojas nuevas adaptadas al aire."
+      ],
+      "callout": {
+        "label": "Ventaja del cultivo in vitro",
+        "text": "Las tarrinas in vitro de laboratorio ya vienen libres de caracoles y algas, y sus hojas juveniles se adaptan al modo emergido mucho más rápido que los ejemplares adultos de acuario."
+      }
+    },
+    {
+      "id": "regla-rizoma-y-metodos-fijacion",
+      "heading": "La regla de oro del rizoma y cómo fijarlas sobre roca o madera.",
+      "level": 2,
+      "paragraphs": [
+        "Tanto *Anubias* como *Bucephalandra* poseen un tallo horizontal grueso llamado rizoma del que brotan las hojas hacia arriba y las raíces de anclaje hacia abajo. Enterrar el rizoma bajo tierra húmeda provoca su pudrición bacteriana en cuestión de semanas, un fallo típico cuando se plantan como si fueran *Fittonia*.",
+        "Fíjalas siempre en superficie sobre roca volcánica, Roca Dragón o madera de *Spider Wood* previamente curada. Puedes sujetarlas atando el rizoma con hilo de algodón fino (que se degradará solo cuando las raíces agarren) o aplicando una gota minúscula de pegamento en gel de cianoacrilato únicamente en dos puntos de contacto sobre la piedra seca, evitando cubrir las raíces jóvenes."
+      ],
+      "bullets": [
+        "Nunca cubras el rizoma con sustrato: déjalo expuesto al aire húmedo.",
+        "Usa un pequeño mechón de musgo *Sphagnum* bajo el rizoma si la roca está muy alta y seca.",
+        "Solo cianoacrilato en gel (apto para acuario): el líquido común quema los tejidos."
+      ]
+    },
+    {
+      "id": "luz-riego-y-abonado-minimo",
+      "heading": "Iluminación, humedad y nutrición sin excesos en frascos nano.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de este dúo botánico es su bajísima demanda metabólica. Basta una luz LED blanca de 5000K–6500K de intensidad baja o media durante 8 horas diarias para mantener las hojas sanas. Si sometes a una *Anubias nana petite* a luz intensa muy cerca de la lámpara, sus hojas adquirirán un tono verde amarillento apagado.",
+        "Las *Bucephalandra* agradecen un punto ligeramente mayor de iluminación indirecta para expresar sus reflejos metálicos azulados, cobrizos o púrpura en el haz. En cuanto a nutrición, dentro de un terrario cerrado sobre sustrato orgánico o roca húmeda apenas requieren abono; una pulverización bimestral con fertilizante foliar muy diluido (un cuarto de dosis de acuario) es más que suficiente."
+      ]
+    },
+    {
+      "id": "diseno-en-terrrarios-nano-y-wabi-kusa",
+      "heading": "Ideas de diseño: cómo combinarlas con musgos y helechos miniatura.",
+      "level": 2,
+      "paragraphs": [
+        "Por su escala reducida y porte rastrero, *Anubias nana petite* y las variedades mini de *Bucephalandra* funcionan como piezas focales junto a grietas de rocas o en la transición entre la zona baja de musgo tapizante y las plantas de fondo. Su textura coriácea y verde oscuro contrasta de forma espectacular con la suavidad plumosa del musgo *Vesicularia* o *Leucobryum*.",
+        "Evita plantar especies invasivas de crecimiento rápido como *Ficus pumila* justo al lado de un rizoma joven, ya que cubrirán la epífita en pocas semanas y le robarán la luz. Combínalas mejor con otros compañeros pausados como *Selaginella uncinata* controlada, *Cryptanthus* miniatura o *Marcgravia* de hoja pequeña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar Anubias o Bucephalandra para terrario.",
+    "paragraphs": [
+      "Al adquirir ejemplares en tiendas de acuariofilia o en Amazon, prioriza siempre tarrinas de cultivo *in vitro* o macetas cultivadas en invernadero emergido frente a esquejes recién sacados de acuarios profundos. Las plantas cultivadas en invernadero ya poseen hojas aéreas con estomas funcionales, por lo que no sufrirán pérdida foliar al entrar en tu terrario.",
+      "Acompaña tu pedido con roca porosa inerte (volcánica negra o Dragon Stone) y un tubo pequeño de gel adhesivo para aquascaping o hilo de nailon transparente. Con esos tres elementos podrás crear composiciones de nivel profesional en frascos de apenas uno o dos litros que se mantendrán ordenadas durante años sin podas agresivas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede plantar una Anubias directamente en el sustrato del terrario?",
+      "answer": "No se debe enterrar el rizoma. Si quieres colocarla en la parte baja del terrario, apóyala sobre la superficie del sustrato o sobre una piedra plana dejando que solo las raíces finas toquen la tierra mientras el tallo horizontal queda completamente al aire."
+    },
+    {
+      "question": "¿Por qué se están poniendo transparentes algunas hojas de mi Bucephalandra recién montada?",
+      "answer": "Es el proceso normal de muda (*melting*) cuando una planta cultivada bajo el agua pasa a modo emergido. Retira las hojas blandas con pinzas para evitar hongos; mientras el rizoma permanezca firme y verde, brotarán hojas aéreas nuevas más resistentes en dos o tres semanas."
+    },
+    {
+      "question": "¿Pueden vivir en un terrario abierto sin tapa?",
+      "answer": "En un terrario abierto dentro de una casa con humedad ambiental inferior al 60 %, las hojas de *Anubias* y *Bucephalandra* acaban secándose por los bordes y deteniendo su crecimiento. Necesitan un recipiente cerrado o semicerrado que conserve al menos un 80–85 % de humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rocas-raices-plantas-terrarios-amazon",
+    "roca-dragon-ohko-stone-pack-nano-analisis",
+    "decoalive-pack-mini-plantas-terrario-analisis",
+    "raiz-spider-wood-nano-azalea-terrarios-analisis"
+  ]
+}

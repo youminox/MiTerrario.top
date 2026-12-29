@@ -1,0 +1,179 @@
+{
+  "id": "info-036",
+  "slug": "malla-separadora-falso-fondo-materiales-caseros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Malla Separadora del Falso Fondo: Qué Materiales Sirven sin Pudrirse",
+  "metaDescription": "Comparamos mosquitera de fibra de vidrio, malla geotextil, tela de tul sintético y por qué jamás debes usar gasa de algodón.",
+  "primaryKeyword": "malla separadora drenaje terrario alternativas",
+  "secondaryKeywords": [
+    "malla separadora drenaje terrario alternativas guia",
+    "malla separadora drenaje terrario alternativas consejos",
+    "malla separadora drenaje terrario alternativas terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Paludario",
+    "humidityRange": "75–95% HR",
+    "lightRequirement": "N/A (Capa estructural)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor malla separadora para el falso fondo de un terrario es la mosquitera de fibra de vidrio o polipropileno (luz de malla de 1 a 1,5 mm), seguida por el tul 100% poliéster de costura o el geotextil no tejido fino. Jamás utilices gasa de algodón, filtros de papel o tela orgánica: se descomponen en pocas semanas, generan mal olor y permiten que el sustrato colapse sobre la grava.",
+  "comparisonTable": {
+    "caption": "Comparativa de materiales para la malla separadora del falso fondo en terrarios húmedos.",
+    "headers": [
+      "Material",
+      "Resistencia a pudrición",
+      "Paso de agua",
+      "Retención de sustrato",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Mosquitera de fibra de vidrio (PVC recubierto)",
+        "Excelente (décadas)",
+        "Instantáneo",
+        "Muy buena (retiene fibra y perlita)",
+        "Opción #1 recomendada"
+      ],
+      [
+        "Tul sintético 100% poliéster (doble capa)",
+        "Excelente (inerte)",
+        "Muy rápido",
+        "Buena en doble capa",
+        "Mejor alternativa casera económica"
+      ],
+      [
+        "Malla geotextil / fieltro de paisaje",
+        "Muy alta (polipropileno)",
+        "Medio-lento",
+        "Total (no pasa ni polvo fino)",
+        "Útil, pero no usar capas muy gruesas"
+      ],
+      [
+        "Estropajo verde o esponja reticulada fina",
+        "Alta (nylon / poliuretano)",
+        "Rápido",
+        "Buena, aunque ocupa más grosor",
+        "Válido en nano-terrarios sin malla"
+      ],
+      [
+        "Gasa médica de algodón / papel de cocina",
+        "Nula (se pudre en 3–6 semanas)",
+        "Bueno al inicio, luego colapsa",
+        "Falla al deshacerse",
+        "Prohibido en terrarios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Malla Mosquitera de Fibra de Vidrio Recortable (Rollo 100 × 120 cm)",
+      "badge": "Estándar Profesional",
+      "bestFor": "Montar decenas de terrarios cerrados con drenaje limpio y eterno",
+      "dimensionsSpec": "Rollo 100 × 120 cm · Luz de malla ~1,2 mm",
+      "materialSpec": "Fibra de vidrio recubierta de PVC inerte",
+      "ecosystemSpec": "Cerrado tropical, botellas y urnas Wardian",
+      "lightOrMoistureSpec": "Inalterable al 100% HR permanente",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "No se deshilacha al cortar con tijeras normales",
+        "Flexible para adaptarse a frascos redondos y cuellos de botella",
+        "Inerte frente a hongos, bacterias y ácidos húmicos",
+        "Un rollo rinde para más de 25 terrarios medianos"
+      ],
+      "pros": [
+        "Durabilidad prácticamente ilimitada bajo humedad constante",
+        "Deja bajar el exceso de agua al instante sin crear efecto tapón",
+        "Muy fácil de limpiar y reutilizar si desmontas un proyecto"
+      ],
+      "cons": [
+        "Un rollo ocupa espacio si solo vas a montar un frasco pequeño",
+        "Los granos muy finos de arena sílica pueden colarse si no pones carbón encima"
+      ],
+      "analysis": "La mosquitera de fibra de vidrio recubierta de PVC es el material que utilizan los constructores de terrarios profesionales y vivarios botánicos desde hace décadas. A diferencia de la mosquitera metálica de aluminio o acero galvanizado —que acaba oxidándose y liberando sales en sustratos ácidos—, la fibra de vidrio es completamente inerte, se recorta en segundos al diámetro exacto del frasco y mantiene una rigidez justa para sostener la capa de carbón activo y tierra sin hundirse entre las bolas de arlita.",
+      "queryES": "malla mosquitera fibra de vidrio recortable terrario",
+      "queryUS": "fiberglass window screen mesh roll terrarium drainage"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-real-malla-separadora",
+      "heading": "Por qué necesitas una malla separadora entre drenaje y sustrato.",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes piensan que basta con poner bolas de arcilla expandida o grava volcánica en el fondo y echar la tierra directamente encima. Durante las primeras semanas parece funcionar, pero cada vez que el agua condensa y desciende por gravedad arrastra partículas finas de turba, humus y fibra de coco hacia los huecos de la grava.",
+        "Al cabo de unos meses, el falso fondo queda colmatado de barro negro. Cuando eso ocurre, el agua libre entra en contacto continuo con la zona radicular, desaparece el oxígeno del suelo y las bacterias anaerobias producen ese característico olor a huevo podrido que arruina un terrario cerrado. La malla separadora actúa como un filtro mecánico permanente: deja pasar el agua y el aire, pero mantiene el sustrato separado de la reserva hídrica."
+      ]
+    },
+    {
+      "id": "mejores-alternativas-caseras-sinteticas",
+      "heading": "Materiales caseros que sí funcionan sin degradarse en humedad.",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres montar tu terrario hoy mismo sin esperar a comprar una malla específica, puedes revisar qué tienes por casa siempre que cumpla una regla innegociable: debe ser 100% sintético e inerte. Los polímeros como el poliéster, el polipropileno y el nylon resisten décadas enteras enterrados en sustrato húmedo sin alimentar mohos ni perder tracción.",
+        "La alternativa doméstica más limpia es la tela de tul sintético (de poliéster o nylon, habitual en manualidades o bolsas de organza). Como su entramado es muy abierto, conviene doblarla en dos capas cruzadas a 45 grados. También sirven las bolsas de malla fina de polipropileno para lavar ropa delicada, la malla plástica de los sacos de naranjas (bien lavada y en doble capa si el poro es grande) o un retal de malla geotextil fina de jardinería."
+      ],
+      "bullets": [
+        "Mosquitera de fibra de vidrio: la mejor opción global por rigidez y tamaño de poro (~1,2 mm).",
+        "Tul de poliéster en doble capa: excelente recurso de emergencia y muy fácil de introducir por cuellos estrechos.",
+        "Malla antihierbas o geotextil no tejido fino: retiene hasta el polvo de carbón, aunque puede ralentizar un poco el drenaje si es muy grueso.",
+        "Medias de nylon finas: válidas en frascos nano si se estiran bien sobre el borde de la grava."
+      ]
+    },
+    {
+      "id": "materiales-prohibidos-que-se-pudren",
+      "heading": "Por qué jamás debes usar gasa de algodón, filtros de café ni metal.",
+      "level": 2,
+      "paragraphs": [
+        "En internet abundan tutoriales rápidos que recomiendan usar gasa de botiquín, tela de sábana vieja o filtros de papel de cafetera como separador. Es uno de los errores más destructivos en terrarios cerrados: el algodón y la celulosa son materia orgánica pura.",
+        "En un entorno cerrado con 85% de humedad constante y microorganismos del sustrato, la celulosa actúa como sustrato perfecto para hongos saprófitos. En 3 a 6 semanas la gasa se deshace en una pasta viscosa, libera sulfuros y permite que la tierra caiga de golpe sobre la arlita. Tampoco uses mosquitera metálica de acero o aluminio: la acidez natural de la turba y el musgo sphagnum corroe el metal con rapidez."
+      ],
+      "callout": {
+        "label": "Prueba rápida de material",
+        "text": "Si dudas si una tela encontrada en casa es algodón o poliéster, acerca con cuidado una pequeña esquina a una llama: el algodón arde dejando ceniza gris con olor a papel quemado (no sirve); el poliéster o nylon se funde formando una bolita plástica dura."
+      }
+    },
+    {
+      "id": "como-cortar-e-instalar-sin-bordes-visibles",
+      "heading": "Cómo cortar e instalar la malla para que no se vea desde fuera.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la malla cumple una función técnica vital, nadie quiere ver una franja azul o blanca cortando la estética del paisaje en el cristal frontal. Para ocultarla, recorta el círculo o rectángulo unos 4 o 5 mm más pequeño que el perímetro interior del recipiente, dejando que los bordes exteriores queden ligeramente retranqueados respecto al vidrio.",
+        "Coloca primero la capa de carbón activo fino sobre el centro de la malla y empuja un poco de musgo sphagnum o sustrato en el perímetro exterior para sellar el borde visual contra el cristal. De este modo, desde fuera solo se apreciará una transición natural entre la grava volcánica y la tierra oscura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el filtro de cafetera de papel como malla separadora en un terrario?",
+      "answer": "No. El filtro de papel está hecho de celulosa natural, por lo que se empapa, se descompone en pocas semanas dentro de un terrario húmedo y termina bloqueando el paso del agua hacia el falso fondo."
+    },
+    {
+      "question": "¿Puedo usar mosquitera metálica de aluminio o acero inoxidable?",
+      "answer": "Es preferible evitarla. El aluminio y las mallas galvanizadas se oxidan con la acidez de la turba y el musgo sphagnum; incluso el acero inoxidable puede tener bordes cortantes que rayan el vidrio interior al introducirlo. La fibra de vidrio recubierta de PVC es más segura y económica."
+    },
+    {
+      "question": "¿Cómo meto la malla separadora en una botella de cuello estrecho?",
+      "answer": "Recorta la malla flexible (fibra de vidrio o tul de poliéster) al diámetro del fondo de la botella, enróllala como un cigarrillo fino, introdúcela con unas pinzas largas y despliegala dentro usando una varilla o rastrillo telescópico antes de añadir el carbón activo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

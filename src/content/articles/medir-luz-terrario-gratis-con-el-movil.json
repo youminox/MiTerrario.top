@@ -1,0 +1,206 @@
+{
+  "id": "info-058",
+  "slug": "medir-luz-terrario-gratis-con-el-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-led",
+  "title": "Cómo Medir Gratis la Luz Real que Llega a tu Terrario con el Móvil",
+  "metaDescription": "Usa el sensor de luz y apps de luxómetro en el teléfono con nuestra tabla de conversión a intensidad útil para terrarios.",
+  "primaryKeyword": "medir luz plantas terrario con el movil",
+  "secondaryKeywords": [
+    "medir luz plantas terrario con el movil guia",
+    "medir luz plantas terrario con el movil consejos",
+    "medir luz plantas terrario con el movil terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal (Cerrado / Abierto / Wabi-Kusa)",
+    "humidityRange": "N/A (Parámetro lumínico)",
+    "lightRequirement": "800 – 10,000 lux según especie",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes medir gratis la luz que recibe tu terrario instalando una aplicación de luxómetro (como Photone o Lux Light Meter) y colocando la cámara frontal o el sensor de luz ambiental junto al vidrio del recipiente. Para evitar lecturas erráticas bajo LED, cubre la lente con una tira de papel blanco de impresora de 80 g/m² a modo de difusor. En terrarios cerrados tropicales busca entre 1,000 y 3,000 lux (15–45 µmol/m²/s), evitando superar los 5,000 lux de sol directo.",
+  "comparisonTable": {
+    "caption": "Tabla de conversión orientativa de Lux (móvil) a PPFD útil bajo LED blanco 4000K–6500K y especies recomendadas.",
+    "headers": [
+      "Lectura en móvil (Lux)",
+      "PPFD estimado (µmol/m²/s)",
+      "Nivel lumínico",
+      "Plantas de terrario compatibles",
+      "Riesgo térmico en cristal"
+    ],
+    "rows": [
+      [
+        "400 – 800 lux",
+        "6 – 12 µmol/m²/s",
+        "Muy bajo (insuficiente)",
+        "Solo supervivencia lenta de musgos de sombra",
+        "Nulo"
+      ],
+      [
+        "1,000 – 2,200 lux",
+        "15 – 32 µmol/m²/s",
+        "Medio-bajo (óptimo cerrado)",
+        "Musgos, *Fittonia*, *Ficus pumila*, helechos",
+        "Muy bajo"
+      ],
+      [
+        "2,500 – 4,500 lux",
+        "35 – 65 µmol/m²/s",
+        "Medio-alto (colores vivos)",
+        "*Peperomia*, *Begonia* mini, *Marcgravia*, *Pilea*",
+        "Moderado (vigilar si es sol)"
+      ],
+      [
+        "6,000 – 12,000 lux",
+        "85 – 175 µmol/m²/s",
+        "Alto (terrario abierto)",
+        "Suculentas, *Haworthia*, *Echeveria*, cactus",
+        "Alto si el recipiente es cerrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hiro Aquatics Bamboo Base Full Spectrum LED",
+      "badge": "Solución LED con Base",
+      "bestFor": "Terrarios de frasco sin luz natural suficiente en estanterías o escritorios",
+      "dimensionsSpec": "Base de bambú 15 × 15 cm · Foco LED 5 W / 9 W",
+      "materialSpec": "Bambú tratado + brazo metálico + LED 6000K",
+      "ecosystemSpec": "Cerrado tropical / Wabi-Kusa",
+      "lightOrMoistureSpec": "6000K Full Spectrum · 1,800–3,200 lux a 20 cm",
+      "priceRange": "34 € – 48 € / $36 – $49",
+      "keySpecs": [
+        "Brazo orientable de 360° para ajustar altura e intensidad en lux",
+        "Espectro completo equilibrado para musgos y follaje variegado",
+        "Disipación pasiva silenciosa con baja emisión de calor hacia el vidrio",
+        "Alimentación USB 5V compatible con temporizadores estándar"
+      ],
+      "pros": [
+        "Integra soporte estable y fuente lumínica en una sola pieza estética",
+        "Permite clavar exactamente 2,000 lux midiendo con el móvil a ras de tapa",
+        "Realza los tonos rojos de *Fittonia* y el verde de *Leucobryum*"
+      ],
+      "cons": [
+        "No incluye temporizador programable integrado en el cable básico",
+        "El diámetro de la base limita frascos muy anchos de más de 18 cm"
+      ],
+      "analysis": "Cuando mides con el teléfono la esquina de tu salón y descubres que apenas recibe 350 lux —algo habitual a más de dos metros de una ventana—, ninguna planta de terrario mantendrá su porte compacto. La base LED de Hiro Aquatics resuelve esa carencia aportando un haz focalizado de 6000K que entrega entre 1,800 y 3,200 lux medidos justo sobre la superficie del sustrato. Al disponer de cuello flexible, puedes subir o bajar el foco guiándote por las lecturas en tiempo real de tu móvil hasta clavar la intensidad exacta sin recalentar el interior.",
+      "queryES": "Hiro Aquatics Bamboo Base LED terrario",
+      "queryUS": "Hiro Aquatics Bamboo Base LED terrarium"
+    },
+    {
+      "name": "Dr.meter LX1330B Luxómetro Digital de Mano",
+      "badge": "Calibración Precisa",
+      "bestFor": "Coleccionistas con varios terrarios que buscan mediciones repetibles",
+      "dimensionsSpec": "14.9 × 7.1 × 4.1 cm · Sonda con cable extensible",
+      "materialSpec": "Carcasa ABS + fotodiodo de silicio con filtro CIE",
+      "ecosystemSpec": "Universal",
+      "lightOrMoistureSpec": "Rango de 0 a 200,000 lux (±4 % precisión)",
+      "priceRange": "28 € – 36 € / $29 – $39",
+      "keySpecs": [
+        "Sensor externo independiente para introducir junto al cristal",
+        "Cuatro escalas automáticas o manuales hasta 200,000 lux",
+        "Función Hold para congelar la lectura en rincones incómodos",
+        "Respuesta rápida de 2 mediciones por segundo"
+      ],
+      "pros": [
+        "Elimina la variación entre sensores de distintos teléfonos",
+        "Cabe fácilmente entre el foco LED y la tapa del terrario",
+        "Permite calibrar una sola vez tu app móvil por comparación directa"
+      ],
+      "cons": [
+        "Requiere pila de 9V para funcionar",
+        "Solo mide iluminancia (lux), no PAR directo en micromoles"
+      ],
+      "analysis": "Si bien el teléfono basta para orientarte de forma gratuita, los sensores integrados en smartphones varían notablemente entre fabricantes y suelen recortar lecturas por encima de 10,000 lux. Un luxómetro dedicado económico como el Dr.meter LX1330B incorpora un fotodiodo con cúpula difusora cosenoidal calibrada de fábrica y una sonda separada por cable que puedes apoyar exactamente a la altura de la copa de tus plantas.",
+      "queryES": "Dr.meter LX1330B luxometro digital",
+      "queryUS": "Dr.meter LX1330B digital illuminance light meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-ojo-humano-engana",
+      "heading": "Por qué el ojo humano engaña al valorar la luz interior.",
+      "level": 2,
+      "paragraphs": [
+        "La pupila humana se dilata y adapta automáticamente a la penumbra de una habitación, haciéndonos creer que un escritorio situado a tres metros de la ventana está bien iluminado. Sin embargo, la caída de intensidad lumínica sigue la ley del inverso del cuadrado: alejar un terrario de 50 cm a 2 metros respecto al cristal de la ventana puede reducir los fotones disponibles en más de un 85 %.",
+        "Para una planta vascular o un briófito, esa diferencia separa un crecimiento compacto y sano de la etiolación —tallos largos, débiles y pálidos buscando luz— seguida de pudrición basal. Medir objetivamente con el sensor del teléfono elimina las suposiciones antes incluso de plantar el recipiente."
+      ],
+      "bullets": [
+        "Una sala que parece luminosa a simple vista suele rondar apenas los 250–400 lux.",
+        "El cristal del propio terrario absorbe entre un 8 % y un 12 % de la luz incidente.",
+        "La condensación en las paredes internas dispersa parte del haz, reduciendo la luz útil."
+      ]
+    },
+    {
+      "id": "como-medir-paso-a-paso-con-el-movil",
+      "heading": "Protocolo paso a paso para medir con el smartphone.",
+      "level": 2,
+      "paragraphs": [
+        "Descarga una aplicación gratuita sin registro obligatorio que lea directamente el sensor de iluminancia o la cámara frontal: en Android funcionan con fluidez Lux Light Meter (Doggo Apps) o Phyphox; en iOS, Photone incluye calibración específica para cámara con difusor de papel y lectura directa en lux y PPFD.",
+        "Para obtener un dato fiable, realiza tres mediciones a distintas horas del día (mañana, mediodía y media tarde) colocando el teléfono exactamente en el punto donde irá el terrario, orientado hacia la ventana o hacia el foco LED. Anota los valores y calcula una media de exposición durante las 8 o 10 horas centrales de luz."
+      ],
+      "callout": {
+        "label": "Truco del difusor de papel",
+        "text": "En iPhone o móviles que utilizan la cámara frontal en lugar de un sensor ambiental dedicado, recorta una tira de papel blanco estándar de 80 g/m² y sujétala plana sobre la lente frontal antes de abrir la app Photone. Esto evita que el sensor se sature y mejora la precisión angular."
+      }
+    },
+    {
+      "id": "interpretar-lux-a-ppfd-en-terrarios",
+      "heading": "Cómo traducir los lux del teléfono a luz útil para plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Los lux miden el brillo percibido por el ojo humano (ponderado hacia el verde-amarillo), mientras que las plantas realizan la fotosíntesis usando fotones en el espectro PAR (400 a 700 nm), expresado en PPFD (µmol/m²/s). Afortunadamente, en fuentes de luz natural indirecta o LEDs blancos de espectro completo (4000K a 6500K), existe una equivalencia práctica muy estable: basta multiplicar los lux por 0.0145 para obtener el PPFD aproximado.",
+        "Así, una lectura de 1,800 lux en tu móvil equivale a unos 26 µmol/m²/s, un valor excelente para musgos tapizantes, *Fittonia*, *Pilea depressa* y microhelechos en terrario cerrado. Si en cambio mides 15,000 lux junto a una ventana orientada al sur, estás recibiendo sol directo excesivo para un frasco hermético, aunque sería ideal para un cuenco abierto con suculentas."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-medir",
+      "heading": "Errores comunes que distorsionan la lectura del teléfono.",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más repetido consiste en inclinar el móvil hacia el suelo en lugar de orientar el sensor en perpendicular hacia la fuente principal de luz. También altera el resultado hacer sombra con tu propio cuerpo o cabeza mientras observas la pantalla, especialmente cuando mides debajo de un foco LED cercano.",
+        "Por último, recuerda que la luz solar directa varía drásticamente entre invierno y verano. Un rincón que en julio marca 4,500 lux a las cinco de la tarde puede caer por debajo de 600 lux en diciembre, momento en el que convendrá apoyar el fotoperiodo con una lámpara LED temporizada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene pasar del móvil a un luxómetro o añadir luz LED.",
+    "paragraphs": [
+      "Utiliza el móvil como herramienta de diagnóstico inicial gratuita cada vez que cambies un terrario de estantería o compres una planta nueva. Si todas tus mediciones diurnas caen por debajo de 800 lux, no intentes compensar con más agua ni abono: la única solución real es acercar el recipiente a una ventana luminosa o instalar una lámpara LED de escritorio con espectro 5000K–6500K.",
+      "Si te dedicas a montar varios terrarios o cultivas especies exigentes en coloración como *Begonia* botánicas o *Marcgravia*, invertir en un luxómetro digital económico te permitirá replicar exactamente las mismas condiciones de intensidad entre distintas urnas sin depender de la calibración variable de la cámara del teléfono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier aplicación de luxómetro gratuita para medir luz LED?",
+      "answer": "Sí, para LEDs blancos domésticos o de cultivo (4000K–6500K) las apps basadas en sensor ambiental o cámara con difusor de papel ofrecen una aproximación válida con un margen de error de ±10–15 %. Sin embargo, no sirven para medir focos LED morados (rojo/azul) sin calibración específica."
+    },
+    {
+      "question": "¿Debo medir la luz con el móvil dentro o fuera del terrario de vidrio?",
+      "answer": "Mídela fuera, justo pegado a la tapa superior o al lateral por donde entra la luz, y resta aproximadamente un 10 % para descontar la absorción del cristal. Evita introducir el teléfono dentro de un terrario recién pulverizado para no exponer los altavoces y puertos a condensación."
+    },
+    {
+      "question": "¿Cuántas horas al día necesito mantener esos 1,500–2,500 lux?",
+      "answer": "Un fotoperiodo estable de 8 a 10 horas diarias es el estándar óptimo para terrarios cerrados tropicales. Superar las 12–14 horas continuas con esa intensidad suele disparar la aparición de algas verdes sobre la cara interna del vidrio y sobre las piedras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-terrarios-cerrados",
+    "mejores-bases-madera-led-terrarios-frasco",
+    "hiro-aquatics-bamboo-base-led-analisis",
+    "onf-flat-nano-plus-led-analisis"
+  ]
+}

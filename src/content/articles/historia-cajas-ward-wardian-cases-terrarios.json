@@ -1,0 +1,166 @@
+{
+  "id": "info-011",
+  "slug": "historia-cajas-ward-wardian-cases-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "terrarios-de-vidrio",
+  "title": "La Historia de las Cajas de Ward (Wardian Cases) y su Diseño Actual",
+  "metaDescription": "Cómo el descubrimiento accidental del Dr. Nathaniel Ward en 1829 dio origen a los terrarios cerrados modernos y al estilo arquitectónico Wardian.",
+  "primaryKeyword": "historia cajas de ward wardian cases",
+  "secondaryKeywords": [
+    "historia cajas de ward wardian cases guia",
+    "historia cajas de ward wardian cases consejos",
+    "historia cajas de ward wardian cases terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado / Semicerrado (Estilo Wardian)",
+    "humidityRange": "70–90% HR",
+    "lightRequirement": "Luz indirecta media (800–2,000 lux)",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1175,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cajas de Ward nacieron en Londres en 1829 cuando el médico Nathaniel Bagshaw Ward observó que un helecho y una brizna de hierba germinaban y sobrevivían durante años dentro de un frasco de vidrio sellado mientras estudiaba una crisálida. Ese hallazgo demostró que las plantas podían reciclar su propia humedad, revolucionó el transporte botánico oceánico y dio forma a los terrarios arquitectónicos actuales.",
+  "comparisonTable": {
+    "caption": "Evolución entre la caja de Ward victoriana original y los terrarios estilo Wardian contemporáneos.",
+    "headers": [
+      "Característica",
+      "Caja de Ward Victoriana (Siglo XIX)",
+      "Terrario Estilo Wardian Actual"
+    ],
+    "rows": [
+      [
+        "Estructura y marco",
+        "Madera de teca o caoba barnizada y hierro forjado",
+        "Latón soldado con estaño, aluminio negro o acero"
+      ],
+      [
+        "Sellado del vidrio",
+        "Masilla de linaza sobre vidrio soplado",
+        "Soldadura metálica o silicona neutra transparente"
+      ],
+      [
+        "Función principal",
+        "Transporte marítimo de especies y salón victoriano",
+        "Decoración botánica de interior y colección de helechos"
+      ],
+      [
+        "Ventilación",
+        "Casi hermética; apertura puntual para ajuste",
+        "Puerta lateral o tejado abatible semicerrado"
+      ],
+      [
+        "Iluminación habitual",
+        "Ventanales orientados al norte o sur",
+        "Luz indirecta doméstica o barra LED 4000K–6000K"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NCYP Terrario Geométrico Estilo Casa Wardian con Puerta Abatible",
+      "badge": "Inspiración Clásica",
+      "bestFor": "Recrear una caja de Ward de sobremesa para helechos y fittonias",
+      "dimensionsSpec": "24 × 14 × 21 cm · Techo a dos aguas",
+      "materialSpec": "Vidrio transparente + marco soldado en latón o negro",
+      "ecosystemSpec": "Semicerrado húmedo (ideal con sellado parcial)",
+      "lightOrMoistureSpec": "Luz indirecta media · 70–85% HR",
+      "priceRange": "32 € – 44 € / $34 – $46",
+      "keySpecs": [
+        "Diseño arquitectónico de invernadero clásico",
+        "Puerta frontal o lateral con pestillo metálico",
+        "Base estanca apta para capa de drenaje",
+        "Soldadura artesanal en las juntas"
+      ],
+      "pros": [
+        "Permite acceder con las manos para podar y limpiar con facilidad",
+        "Estética atemporal que encaja en escritorios y estanterías",
+        "Buena altura útil para especies tropicales de porte vertical"
+      ],
+      "cons": [
+        "Al no ser hermético al 100%, requiere pulverización periódica",
+        "Las juntas inferiores deben revisarse antes de añadir agua libre"
+      ],
+      "analysis": "Los terrarios con forma de casita a dos aguas de NCYP trasladan la silueta inconfundible de las cajas de Ward victorianas a un formato ligero de sobremesa. Su puerta abatible facilita el paisajismo frente a las botellas estrechas, aunque las ranuras del marco permiten un intercambio de aire moderado. Si buscas humedad superior al 85% para musgos delicados, basta con colocar una tira fina de silicona transparente en el borde de la puerta.",
+      "queryES": "ncyp terrario casa wardian puerta vidrio marco negro laton",
+      "queryUS": "ncyp wardian case glass terrarium house door"
+    }
+  ],
+  "sections": [
+    {
+      "id": "descubrimiento-accidental-1829",
+      "heading": "El frasco de cristal de 1829 que cambió la botánica mundial.",
+      "level": 2,
+      "paragraphs": [
+        "A principios del siglo XIX, el Londres industrial sufría una contaminación por hollín de carbón tan intensa que cultivar helechos delicados en el jardín del Dr. Nathaniel Bagshaw Ward resultaba prácticamente imposible. En el verano de 1829, Ward enterró la crisálida de una polilla esfinge en un poco de tierra húmeda dentro de un frasco de vidrio de boca ancha y lo cerró con una tapa metálica para observar su metamorfosis.",
+        "Meses antes de que emergiera el insecto, Ward notó algo inesperado: en la superficie de la tierra habían germinado un diminuto helecho (*Dryopteris filix-mas*) y una brizna de hierba. Fascinado, dejó el frasco cerrado en su ventana durante casi cuatro años sin añadir una sola gota de agua. Las gotas que se condensaban de día sobre el vidrio resbalaban por la noche de vuelta al suelo, creando un ciclo hidrológico autónomo protegido del aire tóxico de la ciudad."
+      ]
+    },
+    {
+      "id": "del-laboratorio-a-los-barcos-oceanicos",
+      "heading": "Cómo las cajas de Ward hicieron posible el viaje de plantas por mar.",
+      "level": 2,
+      "paragraphs": [
+        "Hasta entonces, más del 90% de las plantas vivas enviadas por barco desde Asia, Sudamérica o Australia morían en la travesía debido a la salinidad marina, las heladas o la falta de agua dulce. Tras publicar sus observaciones y colaborar con el viverista George Loddiges, Ward encargó en 1833 dos cajas acristaladas selladas llenas de helechos ingleses rumbo a Sídney.",
+        "Después de ocho meses de navegación por latitudes extremas, las plantas llegaron sanas a Australia; en el viaje de regreso, las mismas cajas trajeron especies australianas intactas a Londres. Durante las décadas siguientes, las cajas de Ward permitieron trasladar plántulas de té desde China hacia la India, árboles de caucho amazónicos hacia el Sudeste Asiático y miles de orquídeas y palmeras ornamentales hacia los jardines botánicos europeos."
+      ],
+      "callout": {
+        "label": "Dato histórico",
+        "text": "El propio Charles Darwin elogió las cajas de Ward tras observar su eficacia para conservar especímenes vivos en expediciones largas donde el agua dulce se racionaba para la tripulación."
+      }
+    },
+    {
+      "id": "fiebre-victoriana-pteridomania",
+      "heading": "Pteridomanía y salones victorianos: el nacimiento del terrario doméstico.",
+      "level": 2,
+      "paragraphs": [
+        "Una vez perfeccionado el diseño, la clase media y alta británica adoptó la caja de Ward como pieza central de los salones en plena «pteridomanía» o fiebre por los helechos. Los carpinteros y herreros fabricaban auténticos mini-invernaderos de caoba, hierro fundido y vidrio biselado con tejados a dos aguas que imitaban el Crystal Palace de 1851.",
+        "Estos muebles botánicos protegían la colección frente al humo de las chimeneas y las lámparas de gas domésticas. De aquella tradición estética proceden directamente los terrarios geométricos actuales con tejado triangular, marcos oscuros y puertas frontales abatibles."
+      ],
+      "bullets": [
+        "Las cajas originales incluían una bandeja inferior metálica para retener la humedad del drenaje.",
+        "Muchas incorporaban pequeñas rejillas superiores ajustables para evitar el exceso de condensación en verano.",
+        "Las especies favoritas eran *Adiantum* (culantrillo), *Asplenium*, *Selaginella* y begonias de hoja decorativa."
+      ]
+    },
+    {
+      "id": "como-recrear-estilo-wardian-hoy",
+      "heading": "Cómo adaptar una caja de Ward moderna en casa sin pudrición.",
+      "level": 2,
+      "paragraphs": [
+        "Las réplicas modernas de sobremesa suelen fabricarse con vidrio de 3 mm soldado con estaño y plomo o aleaciones sin plomo. A diferencia de un tarro hermético de conservas, la mayoría de las cajas estilo Wardian actuales son semicerradas: sus puertas abatibles dejan pasar una mínima corriente de aire, lo que reduce el riesgo de hongos pero exige vigilar la humedad cada 10 o 15 días.",
+        "Para montar una con éxito, coloca primero 3 cm de arlita o grava volcánica y una malla separadora, ya que la base metálica soldada suele tolerar humedad pero no agua estancada permanente durante años. Rellena con sustrato aireado, combina un helecho de porte bajo con *Fittonia* o *Selaginella* y sitúala bajo luz indirecta brillante, evitando el sol directo que convertiría el tejado de vidrio en un horno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre una caja de Ward y un terrario cerrado moderno?",
+      "answer": "En esencia comparten el mismo principio físico del ciclo cerrado de agua. Históricamente, la caja de Ward se refería a una estructura arquitectónica con marco de madera o metal y paneles planos de vidrio pensada para transportar o exhibir plantas, mientras que hoy el término terrario engloba también frascos, esferas y botellas continuas."
+    },
+    {
+      "question": "¿Son estancos los terrarios estilo Wardian de latón o marco negro soldado?",
+      "answer": "Muchos modelos llevan una bandeja interior sellada o soldadura continua en la base, pero no todos soportan agua libre como un acuario. Conviene comprobar la estanqueidad con un poco de agua antes de montar el sustrato y evitar encharcar el falso fondo por encima de 1 cm."
+    },
+    {
+      "question": "¿Qué plantas lucen mejor en un terrario con forma de caja de Ward?",
+      "answer": "Los helechos enanos (*Nephrolepis*, *Pteris*, *Asplenium*), la *Fittonia*, la *Pilea depressa*, las *Peperomia* pequeñas y los musgos almohadilla aprovechan muy bien la altura vertical del tejado a dos aguas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-terrarios-de-cristal-interior",
+    "mejores-terrarios-cerrados-eternos",
+    "mejores-terrarios-abiertos-suculentas",
+    "biorb-air-60-analisis-opiniones"
+  ]
+}

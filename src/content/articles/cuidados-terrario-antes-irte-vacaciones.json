@@ -1,0 +1,169 @@
+{
+  "id": "info-111",
+  "slug": "cuidados-terrario-antes-irte-vacaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "humedad-y-accesorios",
+  "title": "Cómo Preparar tus Terrarios Antes de Irte 15 o 30 Días de Vacaciones",
+  "metaDescription": "Checklist para terrarios cerrados (casi cero trabajo) y abiertos: programación de temporizadores LED y control de temperatura.",
+  "primaryKeyword": "cuidar terrario en vacaciones",
+  "secondaryKeywords": [
+    "cuidar terrario en vacaciones guia",
+    "cuidar terrario en vacaciones consejos",
+    "cuidar terrario en vacaciones terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Temporizador Enchufe Digital Programable",
+    "Govee H5074 Mini Termohigrómetro"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Universal",
+    "humidityRange": "35–90% HR",
+    "lightRequirement": "Temporizador LED 8–10 h/día",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1103,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un terrario cerrado equilibrado aguanta perfectamente entre 15 y 30 días sin riego alguno mientras cierres bien la tapa, retires hojas secas, lo apartes del sol directo de verano y dejes su lámpara LED conectada a un temporizador automático de 8 horas diarias. Para terrarios abiertos de suculentas basta un riego profundo 4 días antes de salir, mientras que los abiertos tropicales o wabi-kusa necesitan cubrirse temporalmente o contar con riego puntual.",
+  "comparisonTable": {
+    "caption": "Plan de preparación según tipo de terrario y duración de la ausencia.",
+    "headers": [
+      "Tipo de terrario",
+      "Autonomía real sin riego",
+      "Preparación 48 h antes",
+      "Ajuste de luz / ventilación",
+      "Riesgo principal en vacaciones"
+    ],
+    "rows": [
+      [
+        "Cerrado hermético",
+        "30 – 90 días",
+        "Limpiar hojas muertas y revisar vaho",
+        "Apartar de ventanas soleadas; LED 8 h",
+        "Golpe de calor si se cierran persianas"
+      ],
+      [
+        "Semicerrado / Cúpula",
+        "12 – 20 días",
+        "Pulverizar ligeramente el musgo",
+        "Reducir corriente de aire o sellar junta",
+        "Deshidratación lenta en clima seco"
+      ],
+      [
+        "Abierto de suculentas",
+        "18 – 28 días",
+        "Regar moderado 4 días antes y escurrir",
+        "Luz indirecta brillante sin sol extremo",
+        "Riego excesivo por miedo antes de salir"
+      ],
+      [
+        "Abierto tropical / Wabi-Kusa",
+        "4 – 7 días",
+        "Cubrir parcialmente con film perforado",
+        "Bajar intensidad LED a 6–7 h diarias",
+        "Secado completo del musgo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brennenstuhl Temporizador Digital Programable Semanal para Enchufe",
+      "badge": "Imprescindible en Ausencias",
+      "bestFor": "Automatizar el encendido y apagado de las lámparas LED de tus terrarios durante 15 o 30 días.",
+      "dimensionsSpec": "Enchufe europeo/universal según región · Pantalla LCD",
+      "materialSpec": "Carcasa ignífuga + batería interna de respaldo",
+      "ecosystemSpec": "Universal (iluminación LED terrarios)",
+      "lightOrMoistureSpec": "Ciclos fijos de 8 a 10 h diarias sin intervención",
+      "priceRange": "12 € – 18 € / $14 – $20",
+      "keySpecs": [
+        "Hasta 10 o 20 programas diarios y semanales precisos",
+        "Batería interna que conserva la hora si hay microcortes eléctricos",
+        "Compatible con regletas múltiples para varios terrarios a la vez",
+        "Evita dejar la luz encendida 24 h por error durante el viaje"
+      ],
+      "pros": [
+        "Mantiene el fotoperiodo estable aunque bajes las persianas de casa",
+        "Fácil de configurar en dos minutos antes de salir",
+        "Elimina el estrés por cambios bruscos de luz al regresar"
+      ],
+      "cons": [
+        "Ocupa algo de espacio en regletas con tomas muy juntas",
+        "No regula intensidad (dimmer), solo encendido y apagado"
+      ],
+      "analysis": "Uno de los errores más comunes antes de salir de vacaciones es bajar todas las persianas de la vivienda por seguridad y dejar los terrarios a oscuras durante tres semanas, o bien dejar una lámpara LED encendida de forma continua. Ambas situaciones desajustan por completo la fotosíntesis y favorecen la aparición de algas y podredumbre. Conectar todas tus luces de cultivo a una regleta controlada por un temporizador digital fiable como el Brennenstuhl garantiza ciclos regulares de 8 horas de luz y 16 de oscuridad. Al contar con pila interna de memoria, incluso un corte breve de suministro eléctrico no desprograma el horario.",
+      "queryES": "Brennenstuhl temporizador digital enchufe",
+      "queryUS": "digital programmable outlet timer indoor plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "revision-48-horas-antes-en-terrarios-cerrados",
+      "heading": "Revisión 48 horas antes en terrarios cerrados.",
+      "level": 2,
+      "paragraphs": [
+        "Un terrario cerrado sano es el compañero de viaje perfecto porque recicla su propia agua indefinidamente. Sin embargo, nunca lo dejes sin revisar justo antes de cerrar la puerta: 48 horas antes de partir, observa el ciclo de condensación matinal. Si el vidrio amanece con una neblina suave en un tercio de la pared y se aclara al mediodía, el equilibrio hídrico es óptimo para aguantar un mes entero.",
+        "Aprovecha esa inspección para retirar con pinzas cualquier hoja amarillenta, flor marchita o tallo que esté presionando directamente contra el cristal. Dejar materia orgánica en descomposición dentro durante varias semanas sin vigilancia facilita la aparición de moho blanco."
+      ],
+      "callout": {
+        "label": "No riegues 'por si acaso'",
+        "text": "El impulso de añadir un chorro extra de agua antes de viajar suele causar más pérdidas que la sequía. Un frasco cerrado saturado sin ventilación durante 20 días puede pudrirse por anoxia."
+      }
+    },
+    {
+      "id": "como-gestionar-temperatura-y-persianas-en-verano",
+      "heading": "Cómo gestionar temperatura y persianas bajadas en verano.",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una casa permanece cerrada en julio o agosto sin ventilación ni aire acondicionado, la temperatura interior puede subir entre 5 y 8 grados respecto a los días en que hay movimiento y ventanas abiertas. Si tus terrarios cerrados estaban junto a una ventana sur u oeste, muévelos hacia el centro de la habitación o a una estantería interior antes de irte.",
+        "Si vas a bajar las persianas por completo, no dejes las plantas a oscuras más de cuatro o cinco días. Colócalos bajo una lámpara LED económica conectada a un temporizador programado a 8 horas diarias; el calor que emite un LED moderno de 5 a 10W es mínimo y mantiene el ecosistema activo sin recalentarlo."
+      ]
+    },
+    {
+      "id": "estrategia-para-terrarios-abiertos-y-suculentas",
+      "heading": "Estrategia para terrarios abiertos de suculentas y tropicales.",
+      "level": 2,
+      "paragraphs": [
+        "Los terrarios abiertos de cactus, haworthias y echeverias toleran sin problema ausencias de 20 a 25 días. Riega de forma moderada tres o cuatro días antes del viaje para comprobar que el sustrato drena bien y no queda agua acumulada en el fondo antes de marcharte.",
+        "En cambio, los terrarios abiertos de plantas tropicales o los platos wabi-kusa pierden humedad muy rápido. Para ausencias de hasta dos semanas, puedes cubrir temporalmente la boca del recipiente con film transparente de cocina haciendo cuatro o cinco perforaciones pequeñas con un palillo, reduciendo drásticamente la evaporación hasta tu regreso."
+      ]
+    },
+    {
+      "id": "que-hacer-al-regresar-del-viaje",
+      "heading": "Primeros pasos al regresar del viaje.",
+      "level": 2,
+      "paragraphs": [
+        "Al volver a casa, no abras ni riegues todos los terrarios de golpe. Observa primero a través del vidrio: si las plantas conservan turgencia y el musgo mantiene color verde vivo, solo tendrás que podar algún tallo que haya crecido hacia la luz y limpiar el cristal.",
+        "Si algún terrario abierto presenta hojas ligeramente arrugadas por sequía o un wabi-kusa perdió agua del plato, rehidrata poco a poco pulverizando en dos tandas separadas por un par de horas en lugar de inundar el sustrato de golpe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguanta un terrario cerrado sin abrirse ni regarse?",
+      "answer": "Un terrario hermético bien equilibrado puede permanecer sin riego entre 1 y 6 meses, e incluso más tiempo si la tapa sella con goma. Para viajes de 15 a 30 días no requiere ninguna intervención hídrica."
+    },
+    {
+      "question": "¿Conviene dejar el aire acondicionado o ventilador encendido para los terrarios?",
+      "answer": "No es necesario ni recomendable por consumo y seguridad eléctrica. Basta con alejar los recipientes de cristales soleados, colocarlos en la habitación más fresca de la casa y mantener un ciclo LED suave de 8 horas."
+    },
+    {
+      "question": "¿Qué hago si un vecino o familiar va a regar mis terrarios abiertos?",
+      "answer": "Deja instrucciones visuales exactas y muy conservadoras: por ejemplo, 'solo 3 pulverizaciones en este cuenco el día 10' y prohíbe expresamente tocar los terrarios cerrados con tapa, que suelen ser los que más sufren por exceso de riego bienintencionado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pulverizadores-higrometros-terrarios",
+    "flairosol-original-pulverizador-niebla-analisis",
+    "govee-h5074-h5100-mini-termohigrometro-analisis",
+    "thermopro-tp49-mini-higrometro-analisis"
+  ]
+}

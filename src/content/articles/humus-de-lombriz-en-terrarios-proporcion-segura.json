@@ -1,0 +1,178 @@
+{
+  "id": "info-044",
+  "slug": "humus-de-lombriz-en-terrarios-proporcion-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Humus de Lombriz en Terrarios: Dosis Segura (5–10%) sin Hongos",
+  "metaDescription": "Cómo aporta micronutrientes de liberación lenta sin apelmazar el sustrato ni provocar floraciones fúngicas.",
+  "primaryKeyword": "humus de lombriz en terrarios dosis",
+  "secondaryKeywords": [
+    "humus de lombriz en terrarios dosis guia",
+    "humus de lombriz en terrarios dosis consejos",
+    "humus de lombriz en terrarios dosis terrarios interior"
+  ],
+  "amazonBrandsModels": [],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical",
+    "humidityRange": "75–90% HR",
+    "lightRequirement": "Luz indirecta media",
+    "difficulty": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción segura de humus de lombriz sólido en un terrario cerrado se sitúa entre el 5% y el 10% del volumen total de la mezcla de sustrato (ABG o similar). En esa dosis aporta flora microbiana beneficiosa y micronutrientes de liberación lenta para helechos y fitonias durante años sin apelmazar la tierra, mientras que superar el 20% retiene demasiada humedad, bloquea la oxigenación radicular y dispara el moho blanco.",
+  "comparisonTable": {
+    "caption": "Fórmula equilibrada de sustrato tipo ABG con dosis segura de humus de lombriz.",
+    "headers": [
+      "Componente del sustrato",
+      "Proporción en volumen",
+      "Función principal",
+      "Riesgo si se excede"
+    ],
+    "rows": [
+      [
+        "Fibra de coco o turba rubia",
+        "35% – 40%",
+        "Base esponjosa y retención hídrica media",
+        "Compactación tras 2 años"
+      ],
+      [
+        "Corteza de pino fina (3–8 mm)",
+        "25% – 30%",
+        "Estructura y cámaras de aire para raíces",
+        "Secado demasiado rápido"
+      ],
+      [
+        "Musgo Sphagnum picado",
+        "15% – 20%",
+        "Humedad capilar y acidez suave",
+        "Saturación si no hay drenaje"
+      ],
+      [
+        "Carbón activo / Piedra pómez",
+        "10% – 15%",
+        "Filtración de toxinas y aireación mineral",
+        "Sustrato demasiado pobre"
+      ],
+      [
+        "Humus de lombriz tamizado",
+        "5% – 10%",
+        "Nutrición lenta y microbiología estable",
+        "Apelmazamiento y moho blanco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Humus de Lombriz Rojo 100% Puro Tamizado (Saco 3L–5L)",
+      "badge": "Enmienda Biológica Segura",
+      "bestFor": "Enriquecer mezclas caseras de sustrato ABG al 5–10% en terrarios tropicales",
+      "dimensionsSpec": "Bolsa con cierre zip 3 L / 5 L · Granulometría fina tamizada",
+      "materialSpec": "Estiércol compostado y digerido por lombriz roja californiana",
+      "ecosystemSpec": "Cerrado tropical de helechos, fitonias y ficus",
+      "lightOrMoistureSpec": "pH neutro (6.8–7.2) · Liberación lenta sin quemar raíces",
+      "priceRange": "9 € – 14 € / $10 – $16",
+      "keySpecs": [
+        "Textura suelta y sin olores fuertes gracias a maduración completa",
+        "Rico en ácidos húmicos y fúlvicos que mejoran la absorción mineral",
+        "Libre de fertilizantes químicos sintéticos que salinizan frascos cerrados",
+        "Una bolsa de 3 litros rinde para decenas de terrarios medianos"
+      ],
+      "pros": [
+        "No quema las raíces finas ni siquiera en brotes recién enraizados",
+        "Aporta microorganismos que compiten contra hongos patógenos agresivos",
+        "Mantiene nutrido un terrario cerrado durante años sin abonos líquidos"
+      ],
+      "cons": [
+        "Si se usa solo sin corteza ni fibra de coco se convierte en barro denso",
+        "Puede contener algún huevo latente de mosquita del sustrato si la bolsa estuvo mal sellada"
+      ],
+      "analysis": "A diferencia del compost fresco o los abonos granulados de liberación rápida, el humus de lombriz maduro posee una conductividad eléctrica baja y un pH cercano a la neutralidad, lo que lo convierte en el único fertilizante orgánico verdaderamente seguro dentro de un recipiente sin drenaje. Su papel en un terrario no es actuar como tierra principal, sino como inoculante biológico y reserva suave de nitrógeno, calcio y micronutrientes. Aplicado en un modesto 5% a 10% sobre una base aireada de fibra de coco, corteza y carbón, evita que las plantas amarilleen al cabo de un año sin provocar crecimientos desbocados ni brotes de moho.",
+      "queryES": "humus de lombriz puro 5 litros jardineria",
+      "queryUS": "pure worm castings organic potting amendment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-humus-como-sustrato-base",
+      "heading": "Por qué nunca debes usar humus de lombriz como tierra principal.",
+      "level": 2,
+      "paragraphs": [
+        "El humus de lombriz puro tiene una granulometría extremadamente fina, similar al poso de café húmedo. En una maceta exterior al viento puede mezclarse al 20% o 30% sin grandes problemas porque el agua sobrante escapa por los agujeros inferiores y el aire circula con fuerza. Dentro de un frasco de vidrio cerrado, en cambio, esa textura fina colapsa los poros de aireación.",
+        "Cuando superas el 15% o 20% de humus en la mezcla, el sustrato se compacta formando una masa pastosa que impide respirar a las raíces. En ese entorno anóxico proliferan bacterias anaeróbicas con olor agrio y aparecen floraciones continuas de hongos saprófitos sobre la superficie."
+      ],
+      "bullets": [
+        "Falta de macroporos de oxígeno alrededor del cepellón",
+        "Exceso de nitrógeno disponible que dispara el crecimiento desproporcionado",
+        "Mayor riesgo de pudrición de tallos tiernos en *Fittonia* y *Peperomia*"
+      ]
+    },
+    {
+      "id": "dosis-exacta-segun-tipo-de-plantas",
+      "heading": "Proporción recomendada según el tipo de terrario y plantas.",
+      "level": 2,
+      "paragraphs": [
+        "No todas las composiciones botánicas agradecen la misma carga orgánica. En terrarios cerrados clásicos con helechos, *Ficus pumila*, *Fittonia* o *Begonia*, la horquilla del 8% al 10% en volumen ofrece vigor constante sin desequilibrar el microclima. Si vas a montar un paisaje minimalista dominado por musgos vivos y piedras Iwagumi sin apenas plantas vasculares, reduce la dosis al 5% o prescinde directamente del humus.",
+        "En terrarios abiertos de suculentas y cactus, el humus de lombriz debe mantenerse por debajo del 5% (o sustituirse por completo por grava volcánica, piedra pómez y un 15% de sustrato mineral), ya que el exceso de materia orgánica húmeda pudre el cuello de estas plantas."
+      ],
+      "callout": {
+        "label": "Consejo de experto",
+        "text": "Mezcla el humus de lombriz siempre en seco con la fibra de coco, la corteza de pino y el carbón activado antes de hidratar el conjunto; así se reparte de manera uniforme sin formar grumos compactos en el fondo."
+      }
+    },
+    {
+      "id": "como-esterilizar-o-prevenir-mosquitas",
+      "heading": "Cómo prevenir mosquitas del sustrato y esporas indeseadas.",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un producto vivo rico en materia orgánica, una bolsa de humus de lombriz mal almacenada en almacenes húmedos puede albergar huevos de mosquita negra (*Bradysia* o *Sciaridae*). Aunque no dañan gravemente a plantas adultas, ver docenas de mosquitas volando dentro de un terrario decorativo resulta molesto.",
+        "Evita hornear el humus a temperaturas altas porque destruirías su flora microbiana beneficiosa, que es precisamente lo que lo hace valioso. En su lugar, inspecciona la textura al abrir el saco (debe oler a bosque húmedo, nunca a amoníaco) y añade una pizca de colémbolos blancos al montar el terrario: estos microartrópodos compiten por los restos orgánicos e impiden cualquier plaga de moho."
+      ]
+    },
+    {
+      "id": "senales-de-exceso-en-el-terrario",
+      "heading": "Señales de que te has pasado con el humus y cómo corregirlo.",
+      "level": 2,
+      "paragraphs": [
+        "Si durante las tres primeras semanas tras el montaje observas un manto blanco algodonoso recurrente que vuelve a salir dos días después de retirarlo, o percibes agua oscura con olor a ciénaga en el falso fondo, es probable que la mezcla tenga demasiada carga orgánica o humedad.",
+        "Ventila el frasco un par de horas al día durante cuatro jornadas, extrae el agua libre del drenaje con jeringa y añade una colonia activa de colémbolos. Si el sustrato ya está convertido en barro compacto, lo más sano es rehacer la mezcla añadiendo corteza de pino y piedra pómez para devolverle estructura aérea."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en la etiqueta de un buen humus para terrarios.",
+    "paragraphs": [
+      "Elige humus de lombriz 100% puro, maduro y tamizado fino, sin aditivos químicos NPK ni grumos pegajosos. Si prefieres no mezclar cinco ingredientes por separado, opta por un sustrato premezclado para terrarios (como Sybasoil o mezclas ABG) que ya incorpora la fracción orgánica equilibrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo añadir humus de lombriz por encima del musgo en un terrario ya montado?",
+      "answer": "No es buena idea espolvorearlo sobre el musgo vivo porque ensucia las frondas y puede favorecer la aparición de algas o moho superficial. Si quieres nutrir un terrario antiguo, retira con pinzas un par de puntos discretos junto a las raíces principales e inserta una mínima cantidad bajo la superficie."
+    },
+    {
+      "question": "¿Sirve el humus de lombriz líquido en lugar del sólido?",
+      "answer": "Conviene evitar el humus líquido en terrarios cerrados. Al aplicarse disuelto en agua, se filtra rápido hacia la capa de drenaje inferior donde se estanca y fermenta, tiñendo el agua de marrón oscuro y generando mal olor."
+    },
+    {
+      "question": "¿El humus de lombriz caduca si guardo la bolsa abierta varios meses?",
+      "answer": "No caduca como un alimento, pero si se seca por completo al sol pierde parte de su actividad microbiana. Ciérralo bien con su zip o en un cubo hermético en un lugar fresco y mantendrá sus propiedades durante más de dos años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}

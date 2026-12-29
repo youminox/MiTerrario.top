@@ -1,0 +1,255 @@
+{
+  "id": "tx-036",
+  "slug": "terrario-geometrico-soldado-vs-vidrio-soplado",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "terrarios-de-vidrio",
+  "title": "Terrario Geométrico Soldado vs Vidrio Soplado: Fugas y Humedad",
+  "metaDescription": "Diferencias prácticas entre urnas de caras soldadas con estaño y recipientes de vidrio de una pieza para ecosistemas cerrados o abiertos.",
+  "primaryKeyword": "terrario geometrico soldado vs vidrio soplado",
+  "secondaryKeywords": [
+    "terrario geometrico soldado vs vidrio soplado amazon",
+    "terrario geometrico soldado vs vidrio soplado precio",
+    "terrario geometrico soldado vs vidrio soplado opiniones",
+    "terrarios de vidrio interior"
+  ],
+  "amazonBrandsModels": [
+    "NCYP Casa Geométrica 24cm",
+    "Anchor Hocking Heritage Hill 7.5L",
+    "Syndicate Glass Cloche Dome"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Abierto / Campana",
+    "humidityRange": "40–95% HR según formato",
+    "lightRequirement": "Luz indirecta media / LED 4000K-6000K",
+    "difficulty": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1771,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vidrio soplado o moldeado de una pieza (tarros grandes y campanas cloche) gana por goleada en estanqueidad cero fugas y retención de humedad superior al 85% para terrarios tropicales cerrados. El terrario geométrico soldado con estaño ofrece líneas arquitectónicas limpias sin distorsión óptica y acceso lateral cómodo, pero sus juntas no son estancas de fábrica y resulta ideal para ecosistemas abiertos de suculentas o semiabiertos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre terrario geométrico soldado y vidrio de una pieza (tarro y campana cloche).",
+    "headers": [
+      "Parámetro",
+      "Geométrico Soldado (NCYP 24cm)",
+      "Vidrio Moldeado (Anchor Hocking 7.5L)",
+      "Campana Soplada (Syndicate Cloche)",
+      "Mejor opción"
+    ],
+    "rows": [
+      [
+        "Estanqueidad en la base",
+        "Baja (requiere silicona extra)",
+        "100% estanca (una sola pieza)",
+        "Depende del plato base",
+        "Anchor Hocking 7.5L"
+      ],
+      [
+        "Retención de humedad",
+        "Media (60–75% HR)",
+        "Muy alta (85–95% HR)",
+        "Alta (75–90% HR)",
+        "Anchor Hocking 7.5L"
+      ],
+      [
+        "Distorsión visual del cristal",
+        "Cero (vidrio plano perfecto)",
+        "Ligera curvatura en bordes",
+        "Mínima en vidrio fino",
+        "Geométrico Soldado"
+      ],
+      [
+        "Acceso para plantar y podar",
+        "Excelente (puerta lateral)",
+        "Bueno (boca ancha 16 cm)",
+        "Total al levantar la campana",
+        "Campana Cloche"
+      ],
+      [
+        "Ecosistema óptimo",
+        "Suculentas / Semiabierto",
+        "Bosque húmedo cerrado eterno",
+        "Musgos, helechos y orquídeas",
+        "Según planta elegida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NCYP Casa Geométrica 24cm Vidrio Soldado",
+      "badge": "Mejor Estética Arquitectónica",
+      "bestFor": "Terrarios abiertos de suculentas, tillandsias o semiabiertos con puerta lateral",
+      "dimensionsSpec": "24 × 14 × 20,6 cm · ~5 L",
+      "materialSpec": "Vidrio plano 3 mm + cinta de cobre y estaño negro",
+      "ecosystemSpec": "Abierto suculentas / Semiabierto tropical",
+      "lightOrMoistureSpec": "Humedad 40–75% HR",
+      "priceRange": "34 € – 46 € / $36 – $48",
+      "keySpecs": [
+        "Paneles planos sin ningún tipo de distorsión óptica",
+        "Puerta batiente lateral para riego y poda rápida",
+        "Ventilación pasiva natural por juntas de puerta",
+        "Diseño poligonal ligero de estilo invernadero"
+      ],
+      "pros": [
+        "Visión nítida y fotogénica de las plantas sin reflejos curvos",
+        "Ideal para cactus y echeverias que odian el exceso de condensación",
+        "Fácil de colocar en estanterías estrechas"
+      ],
+      "cons": [
+        "Posibles microfugas en la base si no se sella con silicona neutra",
+        "No mantiene la humedad estable por sí solo durante meses"
+      ],
+      "analysis": "La urna geométrica NCYP de 24 cm representa lo mejor de la técnica Tiffany aplicada al paisajismo doméstico: planos de vidrio perfectamente rectos que no deforman las hojas ni las rocas al mirarlos de lado. Sin embargo, la soldadura artesanal de estaño nunca es tan estanca como el vidrio fundido de una sola pieza. Si la usas para plantas tropicales, dedica 10 minutos a sellar las aristas inferiores con silicona para acuarios antes de añadir la grava de drenaje.",
+      "queryES": "NCYP terrario geometrico casa vidrio 24cm",
+      "queryUS": "NCYP geometric glass terrarium house 24cm"
+    },
+    {
+      "name": "Anchor Hocking Heritage Hill 7.5L Tarro Vidrio",
+      "badge": "Cero Fugas y Gran Volumen",
+      "bestFor": "Terrarios cerrados eternos de gran formato con helechos, musgos y raíces",
+      "dimensionsSpec": "Ø 21 × 32 cm · 7,5 L (2 Galones)",
+      "materialSpec": "Vidrio grueso moldeado de una pieza + tapa cristal",
+      "ecosystemSpec": "Cerrado tropical eterno",
+      "lightOrMoistureSpec": "Humedad 85–95% HR constante",
+      "priceRange": "28 € – 38 € / $25 – $35",
+      "keySpecs": [
+        "Cuerpo monolítico sin juntas ni soldaduras en la base",
+        "Boca extra ancha que permite meter ambos brazos o herramientas",
+        "Tapa de vidrio pesada con pomo superior cómodo",
+        "Capacidad generosa de 7,5 litros para relieves altos"
+      ],
+      "pros": [
+        "Imposible que gotee agua sobre el mueble bajo ningún concepto",
+        "Mantiene el ciclo del agua cerrado durante meses sin regar",
+        "Vidrio grueso muy resistente a golpes accidentales"
+      ],
+      "cons": [
+        "El vidrio moldeado presenta ligeras ondas ópticas en los laterales",
+        "Pesa bastante una vez montado con 2 kg de sustrato y rocas"
+      ],
+      "analysis": "El Anchor Hocking Heritage Hill de 7,5 litros (2 galones) es uno de los recipientes favoritos de los creadores de terrarios eternos porque combina el volumen de una urna grande con la seguridad absoluta de un bloque de vidrio sin costuras. Al no tener soldaduras inferiores, puedes crear un falso fondo generoso de arlita con agua de reserva sin temer filtraciones. Su tapa de vidrio encaja por gravedad y deja pasar la luz LED cenital sin pérdidas.",
+      "queryES": "Anchor Hocking Heritage Hill tarro vidrio 7.5L",
+      "queryUS": "Anchor Hocking Heritage Hill 2 gallon glass jar"
+    },
+    {
+      "name": "Syndicate Glass Cloche Dome Campana Soplada",
+      "badge": "Acceso Total y Elegancia",
+      "bestFor": "Orquídeas miniatura, musgos delicados y composiciones en plato de cerámica",
+      "dimensionsSpec": "Ø 18 × 26 cm · ~5 L",
+      "materialSpec": "Vidrio soplado transparente + base independiente",
+      "ecosystemSpec": "Cerrado / Semiabierto de exhibición",
+      "lightOrMoistureSpec": "Humedad 75–90% HR",
+      "priceRange": "32 € – 45 € / $34 – $46",
+      "keySpecs": [
+        "Cúpula extraíble que deja el paisaje 100% libre al trabajar",
+        "Vidrio soplado fino con gran claridad visual",
+        "Permite regular la humedad calzando ligeramente la base",
+        "Estética clásica de museo botánico"
+      ],
+      "pros": [
+        "El montaje y la poda son los más cómodos de los tres formatos",
+        "Sin soldaduras metálicas que puedan oxidarse con el tiempo",
+        "Aspecto sofisticado sobre mesas de salón o recibidores"
+      ],
+      "cons": [
+        "El vidrio soplado fino es más frágil al manipular la cúpula",
+        "El sustrato queda contenido solo en la altura del plato base"
+      ],
+      "analysis": "La campana cloche de Syndicate ofrece una solución intermedia muy inteligente frente a las urnas soldadas y los tarros altos. Al ser una cúpula de vidrio soplado de una sola pieza, no tiene juntas propensas a fugas en la parte superior, y al levantarse por completo permite plantar sobre el plato base con total comodidad. Si la combinas con un plato hondo de cerámica esmaltada o vidrio, retiene suficiente humedad para musgos y helechos con apenas una pulverización mensual.",
+      "queryES": "campana cristal cloche terrario plantas vidrio",
+      "queryUS": "Syndicate Glass Cloche Dome terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "soldadura-vs-una-pieza-riesgo-fugas",
+      "heading": "Fugas de agua y resistencia estructural: soldadura frente a vidrio continuo.",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia física más importante entre ambos mundos está en la unión de la base. Un terrario geométrico soldado se fabrica cortando láminas planas de vidrio, rodeando cada borde con cinta de cobre adhesiva y fundiendo estaño encima. Por muy cuidadoso que sea el artesano, basta un poro microscópico en una esquina inferior para que el agua del drenaje acabe manchando el mueble.",
+        "En un recipiente de vidrio soplado o moldeado como el Anchor Hocking, la base y las paredes forman un único cuerpo continuo de sílice fundida. La estanqueidad inferior es del 100% de por vida. Por eso, si vas a construir un terrario húmedo con capa freática en la arlita, el vidrio de una pieza ofrece tranquilidad total sin necesidad de bricolaje previo con silicona."
+      ],
+      "bullets": [
+        "En terrarios soldados, sella siempre las aristas interiores con silicona neutra transparente.",
+        "El estaño negro puede mostrar puntos de oxidación blanca si el agua es muy dura y se evapora sobre la junta.",
+        "El vidrio de una pieza soporta sin deformarse el peso de rocas grandes."
+      ]
+    },
+    {
+      "id": "control-humedad-y-evaporacion",
+      "heading": "Control de humedad: por qué el vidrio soplado gana en cerrados.",
+      "level": 2,
+      "paragraphs": [
+        "Los terrarios geométricos soldados suelen incluir caras abiertas o puertas abatibles con holguras de 1 a 2 milímetros entre el marco y el cristal. Esa ventilación involuntaria hace que la humedad relativa caiga con rapidez en habitaciones secas, obligando a pulverizar cada semana si cultivas musgos o fitonias.",
+        "Un tarro de vidrio moldeado con tapa o una campana cloche bien asentada crean una cámara de vapor casi estanca. En el Anchor Hocking de 7,5L, la humedad se estabiliza de forma natural entre el 85% y el 95% HR, generando el ciclo de lluvia interna que permite mantener helechos y briófitos sanos durante meses sin intervenir."
+      ],
+      "callout": {
+        "label": "Regla rápida de elección",
+        "text": "Si quieres suculentas o cactus: elige geométrico soldado con apertura frontal. Si quieres musgos, helechos y cero riegos frecuentes: elige vidrio de una pieza con tapa."
+      }
+    },
+    {
+      "id": "estetica-optica-y-fotografia",
+      "heading": "Calidad óptica, reflejos y distorsión de las plantas.",
+      "level": 2,
+      "paragraphs": [
+        "Donde el terrario geométrico soldado brilla sin competencia es en la nitidez visual. Al mirar a través de paneles planos de vidrio flotado de 3 mm, las plantas, las vetas de las rocas y la textura del musgo se ven con fidelidad absoluta, sin efecto lupa ni curvaturas.",
+        "El vidrio moldeado grueso de los tarros grandes suele presentar ligeras ondas verticales propias del molde industrial, que distorsionan un poco la escena cuando miras cerca de los bordes. El vidrio soplado artesanal de las campanas cloche ofrece mejor transparencia que el tarro moldeado, aunque al ser curvo genera reflejos más amplios frente a ventanas."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-acceso-interior",
+      "heading": "Comodidad de plantado, poda y limpieza del cristal.",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar la condensación mineral o los restos de sustrato en el interior de una urna depende del ángulo de acceso. La campana cloche de Syndicate es la reina de la comodidad: levantas el cristal, podas con tijeras normales y limpias la cúpula en el fregadero en treinta segundos.",
+        "En los geométricos soldados con puerta lateral, el acceso es muy cómodo para el mantenimiento semanal, aunque las esquinas agudas de los polígonos acumulan algo más de suciedad si no usas un pincel. Los tarros de boca ancha como el Anchor Hocking permiten trabajar bien, pero exigen pinzas largas para llegar al fondo sin rozar el cuello."
+      ]
+    },
+    {
+      "id": "veredicto-cuando-comprar-cada-formato",
+      "heading": "Veredicto práctico: qué formato elegir según tu proyecto.",
+      "level": 2,
+      "paragraphs": [
+        "Elige un terrario geométrico soldado (como el NCYP de 24 cm) si buscas una pieza decorativa de líneas modernas para suculentas, crasuláceas, tillandsias o un jardín seco de interior, o si estás dispuesto a sellar su base con silicona para un montaje semiabierto.",
+        "Elige vidrio de una pieza (Anchor Hocking 7.5L) para terrarios cerrados eternos de bosque húmedo con cero fugas, y apuesta por una campana cloche de vidrio soplado si cultivas orquídeas miniatura o musgos de exhibición y quieres la máxima comodidad para podar y admirar el montaje sin barreras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Tres comprobaciones antes de comprar tu próximo recipiente de vidrio.",
+    "paragraphs": [
+      "Primero, verifica siempre el diámetro real de la boca si compras un tarro de una pieza: cualquier apertura inferior a 12 cm complica mucho el uso de rocas medianas y manos adultas. Segundo, si compras un modelo soldado por internet, revisa las aristas inferiores nada más recibirlo y haz la prueba de estanqueidad con papel absorbente.",
+      "Por último, recuerda que la luz directa del sol atraviesa tanto el vidrio plano como el curvo, pero los recipientes curvos de vidrio soplado o moldeado pueden concentrar los rayos en un punto focal. Coloca siempre tu terrario en luz indirecta brillante o bajo iluminación LED fría de 4000K–6500K."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer hermético un terrario geométrico soldado?",
+      "answer": "La base sí se puede hacer 100% estanca aplicando un cordón fino de silicona neutra en todas las aristas inferiores. Sin embargo, la puerta batiente siempre tendrá una pequeña rendija, por lo que seguirá siendo un terrario semiabierto de evaporación lenta."
+    },
+    {
+      "question": "¿Por qué a veces se empaña demasiado un tarro de vidrio de una pieza?",
+      "answer": "Un tarro cerrado debe mostrar una ligera neblina en el cristal por la mañana y al atardecer, despejándose a mediodía. Si está completamente opaco por gotas gruesas todo el día, hay exceso de agua: retira la tapa durante 2 o 3 horas para equilibrar la humedad."
+    },
+    {
+      "question": "¿El vidrio soplado fino de las campanas cloche aguanta bien el peso?",
+      "answer": "La cúpula de una campana cloche no soporta peso de sustrato ni rocas porque solo cubre el montaje desde arriba. Todo el peso descansa sobre la base o plato inferior, lo que hace al conjunto muy seguro si el plato es estable."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-terrario-cerrado-eterno-paso-a-paso",
+    "como-hacer-terrario-abierto-interior-sin-pudricion",
+    "diferencias-terrario-cerrado-abierto-paludario-wabi-kusa",
+    "como-funciona-ciclo-agua-oxigeno-terrario-hermetico"
+  ]
+}

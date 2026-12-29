@@ -1,0 +1,222 @@
+{
+  "id": "info-028",
+  "slug": "receta-casera-mezcla-abg-terrarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-y-kits",
+  "title": "Receta Casera de la Mezcla ABG (Atlanta Botanical Garden) para Terrarios",
+  "metaDescription": "Proporciones exactas de fibra de coco, musgo Sphagnum, corteza de pino, carbón y piedra pómez para un sustrato que dura años sin compactarse.",
+  "primaryKeyword": "receta mezcla abg sustrato terrarios",
+  "secondaryKeywords": [
+    "receta mezcla abg sustrato terrarios guia",
+    "receta mezcla abg sustrato terrarios consejos",
+    "receta mezcla abg sustrato terrarios terrarios interior"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss Musgo Sphagnum Nueva Zelanda",
+    "Corteza de Pino para Orquídeas Grano Fino 5L"
+  ],
+  "terrariumSpecBadge": {
+    "ecosystemType": "Cerrado Tropical / Paludario",
+    "humidityRange": "70% – 95% HR constante",
+    "lightRequirement": "Luz indirecta media-alta",
+    "difficulty": "Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La receta original de la mezcla ABG (Atlanta Botanical Garden) combina 2 partes de fibra de helecho arborescente (sustituible hoy por piedra pómez o perlita), 2 partes de musgo Sphagnum picado, 2 partes de corteza de pino fina, 1 parte de fibra de coco o turba rubia y 1 parte de carbón activo granulado. Se mide siempre en volumen para lograr un sustrato esponjoso, ácido y resistente a la compactación durante más de cinco años.",
+  "comparisonTable": {
+    "caption": "Fórmula estándar ABG adaptada a materiales accesibles en España y Latinoamérica (medida en partes por volumen).",
+    "headers": [
+      "Ingrediente",
+      "Proporción (partes)",
+      "Porcentaje aprox.",
+      "Función estructural y biológica",
+      "Sustituto válido si falta"
+    ],
+    "rows": [
+      [
+        "Musgo Sphagnum deshidratado y picado",
+        "2 partes",
+        "25 %",
+        "Retiene humedad sin encharcar y aporta acidez suave",
+        "Turba rubia fibrosa (no sustituye al 100 %)"
+      ],
+      [
+        "Corteza de pino o abeto fina (4–8 mm)",
+        "2 partes",
+        "25 %",
+        "Crea estructura sólida duradera y bolsas de aire",
+        "Corteza de orquídea tamizada"
+      ],
+      [
+        "Piedra pómez o roca volcánica fina (3–6 mm)",
+        "2 partes",
+        "25 %",
+        "Sustituye al helecho arborescente; drena y no se degrada",
+        "Perlita gruesa o akadama dura"
+      ],
+      [
+        "Fibra de coco tamizada (o turba rubia)",
+        "1 parte",
+        "12,5 %",
+        "Aglutina la mezcla para que las raíces finas se sujeten",
+        "Humus de lombriz (máx. 0,5 partes)"
+      ],
+      [
+        "Carbón activo granulado (3–5 mm)",
+        "1 parte",
+        "12,5 %",
+        "Adsorbe toxinas de descomposición y mantiene frescura",
+        "Carbón vegetal triturado sin aditivos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum de Nueva Zelanda 150g",
+      "badge": "Estándar Botánico",
+      "bestFor": "Preparar mezcla ABG de alta durabilidad sin fibras quebradizas que se pudran rápido",
+      "dimensionsSpec": "Bloque prensado 150 g (~12 L hidratado)",
+      "materialSpec": "Sphagnum cristatum cosechado de forma sostenible",
+      "ecosystemSpec": "Cerrado tropical",
+      "lightOrMoistureSpec": "Retención hasta 20 veces su peso en agua",
+      "priceRange": "18 € – 24 € / $19 – $26",
+      "keySpecs": [
+        "Fibras largas y resistentes de 10 cm",
+        "Libre de polvo y restos leñosos",
+        "pH naturalmente ácido (4,5 – 5,5)",
+        "Se rehidrata en menos de 10 minutos"
+      ],
+      "pros": [
+        "Tarda años en descomponerse comparado con musgos baratos",
+        "Su estructura esponjosa airea la mezcla ABG al instante",
+        "Un bloque rinde para varios litros de sustrato casero"
+      ],
+      "cons": [
+        "Requiere trocearlo con tijeras antes de mezclarlo",
+        "Precio superior al Sphagnum chileno genérico"
+      ],
+      "analysis": "La calidad del Sphagnum determina si tu mezcla ABG aguantará cinco años firme o se apelmazará en doce meses. Besgrow Spagmoss (Sphagnum cristatum) resiste la degradación microbiana continua en tarros cerrados. Hidrátalo con agua destilada, escúrrelo y córtalo con tijeras en fragmentos de 1 a 2 cm para integrarlo con la corteza y el carbón sin formar nudos.",
+      "queryES": "Besgrow Spagmoss musgo sphagnum 150g",
+      "queryUS": "Besgrow Spagmoss New Zealand Sphagnum Moss 150g"
+    },
+    {
+      "name": "Corteza de Pino para Orquídeas Grano Fino 5L",
+      "badge": "Esqueleto del Sustrato",
+      "bestFor": "Aportar rigidez mecánica y evitar el colapso del sustrato en terrarios húmedos",
+      "dimensionsSpec": "Bolsa 5 L · calibre 4–9 mm",
+      "materialSpec": "Corteza de pino marítimo tratada térmicamente",
+      "ecosystemSpec": "Tropical húmedo y epífitas",
+      "lightOrMoistureSpec": "Drenante y aireada",
+      "priceRange": "10 € – 14 € / $12 – $16",
+      "keySpecs": [
+        "Calibre fino ideal para raíces de miniaturas",
+        "Tratada al vapor para eliminar resinas e insectos",
+        "Descomposición muy lenta en ambientes húmedos",
+        "pH ligeramente ácido compatible con tropicales"
+      ],
+      "pros": [
+        "No requiere tamizado complejo como las cortezas de jardín",
+        "Aporta tracción para fijar tallos rastreros",
+        "Precio accesible por litro"
+      ],
+      "cons": [
+        "Puede contener un porcentaje menor de trozos de más de 1 cm",
+        "Conviene enjuagarla si trae polvo fino en el fondo"
+      ],
+      "analysis": "La corteza de jardín habitual tiene trozos grandes inutilizables dentro de un frasco. Usar corteza fina para orquídeas (4 a 9 mm) resuelve el problema: encaja con la piedra pómez y permite plantar mini helechos o Fittonias sin chocar contra bloques duros. Al venir tratada térmicamente, reduces el riesgo de introducir hongos o larvas.",
+      "queryES": "corteza de pino fina orquideas 5 litros",
+      "queryUS": "fine orchid bark pine bark 4-8mm terrarium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-por-que-no-se-compacta",
+      "heading": "Por qué nació la mezcla ABG y qué la hace superior a la tierra universal.",
+      "level": 2,
+      "paragraphs": [
+        "El equipo del Atlanta Botanical Garden desarrolló esta fórmula para mantener plantas tropicales en urnas húmedas sin renovar el suelo cada año. La tierra universal de maceta se satura en un tarro sin agujeros, colapsa sus poros y asfixia las raíces en meses.",
+        "La mezcla ABG invierte esa lógica: alrededor del 75 % de su volumen son materiales rígidos o fibrosos de descomposición lenta que conservan canales de oxígeno estables incluso con humedades superiores al 85 %."
+      ]
+    },
+    {
+      "id": "sustituto-helecho-arborescente",
+      "heading": "El problema ético del helecho arborescente y cómo sustituirlo hoy.",
+      "level": 2,
+      "paragraphs": [
+        "La receta clásica original incluía dos partes de fibra de helecho arborescente (tree fern fiber). Sin embargo, la extracción silvestre de estos helechos de crecimiento lentísimo llevó a muchas especies a listas de protección CITES, encareciendo y restringiendo su venta legal.",
+        "En terrarios decorativos modernos de interior, sustituir esas dos partes por piedra pómez (pómice) de 3 a 6 milímetros o roca volcánica fina ofrece el mismo soporte mecánico indestructible, cero impacto ecológico y una aireación superior a la perlita blanca, que tiende a flotar y desentonar visualmente contra el cristal."
+      ],
+      "bullets": [
+        "Piedra pómez (3–6 mm): color gris claro discreto, no flota y retiene microhumedad en sus poros.",
+        "Grava volcánica fina (3–5 mm): tono rojizo o negro natural que se camufla perfectamente tras el vidrio.",
+        "Perlita gruesa: útil si ya la tienes en casa, aunque con el tiempo sube a la superficie."
+      ]
+    },
+    {
+      "id": "preparacion-paso-a-paso",
+      "heading": "Cómo preparar, hidratar y almacenar la mezcla en casa.",
+      "level": 2,
+      "paragraphs": [
+        "Usa siempre un recipiente de medida idéntico (un vaso de plástico o una taza) para respetar las proporciones en volumen, nunca en peso. Si pesaras el carbón frente a la piedra pómez, destruirías por completo el equilibrio de la fórmula.",
+        "Mezcla primero los ingredientes secos en un barreño amplio y deja el musgo Sphagnum rehidratado y picado para el final. Al integrarlo húmedo, el polvo fino del carbón y la fibra de coco se adhieren suavemente a las fibras sin generar nubes de polvo."
+      ],
+      "bullets": [
+        "Paso 1: Hidrata la fibra de coco (si viene en ladrillo prensado) y el musgo Sphagnum por separado con agua sin cal ni cloro.",
+        "Paso 2: Escurre ambos con la mano hasta que al apretarlos suelten apenas una o dos gotas.",
+        "Paso 3: Pica el Sphagnum con tijeras en trozos de 1–2 cm para que no haga grumos.",
+        "Paso 4: Mezcla corteza, piedra pómez, carbón, coco y Sphagnum hasta obtener una textura suelta que no forme barro al apretarla en el puño."
+      ],
+      "callout": {
+        "label": "Prueba del puño",
+        "text": "Aprieta un puñado de tu mezcla ABG terminada: debe mantener brevemente la forma de tu mano y desmoronarse sola al tocarla con un dedo. Si gotea o queda hecha una bola compacta, añade un poco más de corteza y pómice."
+      }
+    },
+    {
+      "id": "ajustes-segun-plantas",
+      "heading": "Cómo adaptar la receta según las especies de tu terrario.",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la proporción 2-2-2-1-1 funciona de maravilla para casi cualquier terrario cerrado tropical con Fittonias, helechos, Begonias rex o musgos, pequeños ajustes marcan la diferencia si montas ecosistemas especializados.",
+        "Para especies epífitas como pequeñas orquídeas miniaturas o bromelias Neoregelia, reduce la fibra de coco a media parte y sube la corteza a tres partes. Si en cambio buscas un crecimiento muy vigoroso de musgos tapizantes y Pileas, puedes sustituir media parte de fibra de coco por humus de lombriz tamizado sin riesgo de saturar el sistema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué formato comprar para fabricar tu propia ABG sin llenar la casa de sacos.",
+    "paragraphs": [
+      "Si planeas montar al menos tres o cuatro terrarios durante el año, fabricar tu propia mezcla ABG resulta mucho más rentable que comprar bolsas comerciales pequeñas. Prioriza un buen musgo Sphagnum de fibra larga, corteza fina de orquídea tratada y carbón activo granulado sin aditivos químicos.",
+      "Evita usar carbón de barbacoa (contiene aceites y acelerantes) o fibra de coco sin lavar rica en sales marinas, ya que ambas cosas queman las puntas de los musgos en cuestión de días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar perlita en lugar de piedra pómez en la receta ABG?",
+      "answer": "Sí, la perlita cumple la misma función de aireación y drenaje interno. Su único inconveniente en terrarios de vidrio es estético: sus bolitas blancas destacan mucho pegadas al cristal y tienden a flotar hacia la superficie cuando pulverizas el sustrato."
+    },
+    {
+      "question": "¿La mezcla ABG sirve para suculentas y cactus?",
+      "answer": "No es la opción recomendada para un terrario abierto desértico. La mezcla ABG está diseñada para retener humedad constante mediante el Sphagnum y el coco; para suculentas conviene un sustrato mineral al 70–80 % con pómice, arena gruesa y apenas un 20 % de materia orgánica."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva la mezcla ABG sobrante guardada?",
+      "answer": "Si la dejas secar al aire antes de guardarla en un cubo o bolsa hermética, se conserva indefinidamente sin perder propiedades. Si la almacenas húmeda, conviene airearla cada pocas semanas para evitar olores a fermentación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-terrario-eterno",
+    "mejores-sustratos-terrarios-cerrados",
+    "besgrow-spagmoss-musgo-sphagnum-analisis",
+    "sybasoil-mezcla-sustrato-terrarios-analisis"
+  ]
+}
