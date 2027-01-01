@@ -2,8 +2,26 @@ import Link from "next/link";
 import type { ArticleCardDTO, ArticleData } from "@/lib/types";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_URL } from "@/lib/site";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import ReadingProgress from "@/components/ReadingProgress";
+
+const STATIC_PRICE_HEADER_RE =
+  /^(precio(\s+(aprox\.?|orientativo|estimado|aproximado|medio))?(\s*\([^)]*\))?|rango\s+de\s+precio)$/i;
+
+function sanitizeComparisonTable<T extends { headers: string[]; rows: string[][] }>(
+  table?: T
+): T | undefined {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows)) return table;
+  const keepIndices = table.headers
+    .map((h, i) => (STATIC_PRICE_HEADER_RE.test(h.trim()) ? -1 : i))
+    .filter((i) => i >= 0);
+  if (keepIndices.length === table.headers.length || keepIndices.length === 0) return table;
+  return {
+    ...table,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 interface ArticleLayoutProps {
   article: ArticleData;
@@ -25,6 +43,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
   const cluster = getClusterById(article.cluster);
   const isTx = article.type === "transactional";
   const hasPhoto = Boolean(isTx && article.requiresImage && article.image);
+  const cleanComparisonTable = sanitizeComparisonTable(article.comparisonTable);
 
   const tocItems: { id: string; label: string }[] = [];
   if (article.comparisonTable?.rows?.length) {
@@ -265,16 +284,16 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               </section>
 
               {/* Comparison Table Above the Fold */}
-              {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (
+              {cleanComparisonTable && cleanComparisonTable.rows?.length > 0 && (
                 <section id="tabla-comparativa" className="scroll-mt-28">
                   <h2 className="ravel-h text-3xl sm:text-4xl">
-                    {article.comparisonTable.caption || "Tabla comparativa rápida."}
+                    {cleanComparisonTable.caption || "Tabla comparativa rápida."}
                   </h2>
                   <div className="mt-5 overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
                     <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                       <thead className="bg-[#100d0c] text-[#ece0d8]">
                         <tr>
-                          {article.comparisonTable.headers.map((h) => (
+                          {cleanComparisonTable.headers.map((h) => (
                             <th key={h} className="px-4 py-3.5 font-mono text-xs font-bold uppercase">
                               {h}
                             </th>
@@ -282,7 +301,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, rIdx) => (
+                        {cleanComparisonTable.rows.map((row, rIdx) => (
                           <tr key={rIdx} className="hover:bg-[#f7efe9]">
                             {row.map((cell, cIdx) => (
                               <td
@@ -310,11 +329,11 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                       ? "Análisis del modelo y alternativas recomendadas."
                       : "Modelos seleccionados y análisis real."}
                   </h2>
-                  <div className="space-y-6">
-                    {article.products.map((prod, idx) => (
-                      <AmazonProductCard key={prod.name} product={prod} rankIndex={idx} />
-                    ))}
-                  </div>
+                  <AmazonLiveComparisonBlock
+                    products={article.products}
+                    showRank
+                    singleProductMode={article.transactionalSubtype === "single-product"}
+                  />
                 </section>
               )}
 
@@ -403,11 +422,11 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   <h2 className="ravel-h text-3xl sm:text-4xl">
                     Material y equipo recomendado en Amazon para esta guía.
                   </h2>
-                  <div className="space-y-5">
-                    {article.products.map((prod) => (
-                      <AmazonProductCard key={prod.name} product={prod} compact />
-                    ))}
-                  </div>
+                  <AmazonLiveComparisonBlock
+                    products={article.products}
+                    compact
+                    showRank={false}
+                  />
                 </section>
               )}
 
